@@ -19,7 +19,7 @@ con.read_parquet(str(d/'observations_pending.parquet')).create_view('observation
 if not a.queue:
     markers={
        'edu_url':r'(?i)ucas\.com|parcoursup|bigfuture|postupi\.online|vuzopedia|profguide|universitaly|universitats\.gencat|educaweb|daad\.de|uni-assist|admission|college|univer|kalkulator-ege|ucheba\.ru|schoolfinder|gaokao\.cn|\.edu\b',
-       'history_url':r'(?i)notas?-corte|notes?-tall|historical-entry|prohodn|prokhodn|cut.?off|numerus-clausus|rang.dernier.admis|indicative-grade|selection-rank',
+       'history_url':r'(?i)notas?-corte|notes?-tall|historical-entry|prohodn|prokhodn|cut.?off|numerus-clausus|rang.dernier.admis|indicative-grade|selection-rank|/provinceline',
        'formal_url':r'(?i)entry-requirements|admission-requirements|admis.*minimum|minobrnauki\.gov\.ru|obrnadzor\.gov\.ru/.{0,24}(?:ege|gve)|publication\.pravo\.gov\.ru|qtac\.edu\.au/.{0,30}prerequisit',
        'competition_url':r'(?i)spiski-postupayush|rating-abiturientov|konkursn.{0,20}spis|parcoursup.{0,90}(?:rang|attente)|liste.attente|graduatori',
        'conversion_url':r'(?i)shkal.{0,16}perevod|perevod.ball|sat-score-range|/what-is-good-score|ucas-tariff-calculator|convert.{0,16}score',

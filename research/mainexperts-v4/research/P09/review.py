@@ -82,11 +82,15 @@ def classify(row):
     if FORECAST.search(q) and (fam=='K038' or edu):
         return 'accept','K038','D2','I06','Явный запрос индивидуального прогноза или симулятора'
     if fam=='P09-K43':
+        if re.search(r'^(?:c[oó]mo calcular|how to calculate|как рассчит)',q):
+            return 'accept',fam,'D1','I01','Запрос правила или объяснения формулы. Инструмент в формулировке не запрошен.'
         return 'accept',fam,'D2','I06','Расчёт конкурсного балла либо сравнение с исторической границей. Вероятность не следует из формулировки.'
     if GENERIC_CALC.search(q) and not FORECAST.search(q):
         if have(signal,'conversion_url'):
             return 'adjacent',fam,'','','P10: интерфейс пересчёта баллов; конкурсный прогноз не следует из запроса'
         return 'ambient',fam,'','','Калькулятор ЕГЭ или набора без определённого результата либо каталожный ввод'
+    if re.search(r'最低.{0,8}(?:录取|錄取)分|(?:录取|錄取).{0,8}最低分',q) and (have(signal,'history_url') or '/provinceline' in uri):
+        return 'accept','K037','D1','I01','Минимум фактически зачисленных по региону, не условие участия'
     if MINIMUM.search(q) and (edu or have(signal,'formal_url')):
         return 'accept','K126','D1','I01','Установленный порог или минимальное правило участия, требует сверки процедуры и года'
     if HISTORY.search(q) or lexical=='K037' and re.search(r'indicative grade profile|provisional cut',q):
