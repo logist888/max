@@ -130,6 +130,9 @@ function short(s,n=48) { return s.length>n ? s.slice(0,n-1)+"…" : s; }
 function title(name,subtitle) {
   return `<header class="page-title"><h1>${esc(name)}</h1><p>${esc(subtitle)}</p></header>`;
 }
+function numberFilter(field,label,value) {
+  return `<div class="field"><label for="f-${field}">${label}</label><input type="number" inputmode="decimal" min="0" step="any" id="f-${field}" data-filter="${field}" placeholder="Любая" value="${esc(value)}"></div>`;
+}
 function select(field,label,options,selected,wide=false) {
   return `<div class="field${wide?" wide":""}"><label for="f-${esc(field)}">${esc(label)}</label><select id="f-${esc(field)}" data-filter="${esc(field)}">${options.map(([v,t]) => `<option value="${esc(v)}"${v===selected?" selected":""}>${esc(t)}</option>`).join("")}</select></div>`;
 }
@@ -159,12 +162,13 @@ function photo(s) {
 
 const defaults = {
   projects:{words:"",status:"matched",page:1},
-  queries:{words:"",cluster:"",level:"",market:"*",engine:"",project:"",route:"",page:1},
+  queries:{words:"",cluster:"",level:"",market:"*",engine:"",project:"",route:"",metric:"",estimate:"",volumeMin:"",volumeMax:"",volumeSort:"",page:1},
   routes:{words:"",scope:"",project:"",shape:"",page:1},
   gallery:{words:"",project:"",route:"",page:1},
   sources:{words:"",kind:"files",region:"",page:1},
 };
 const state=Object.fromEntries(Object.entries(defaults).map(([key,value])=>[key,{...value}]));
+const queryMetrics=[...new Set(data.queries.map(q=>q.metric).filter(Boolean))].sort();
 const projectOptions = data.projects.filter(p=>p.keys || p.routes).map(p=>[p.id,p.name]);
 for (const r of data.routes) if (!projectOptions.some(([k])=>k===r.project)) projectOptions.push([r.project,r.name || r.domain]);
 projectOptions.sort((a,b)=>SORT.compare(a[1],b[1]));
@@ -230,7 +234,11 @@ const views = {
         select("level","Уровень",[["","Все"],...Object.entries(levels).map(([k,v])=>[k,k+" · "+v])],s.level) +
         select("market","Рынок",[["*","Все"],...queryMarkets.map(v=>[v,marketLabel(v)])],s.market) +
         select("engine","Поисковик",[["","Все"],...queryEngines.map(v=>[v,v])],s.engine) +
-        select("project","Проект",[["","Все"],...projectOptions.filter(([k])=>hitsByProject.has(k))],s.project,true));
+        select("project","Проект",[["","Все"],...projectOptions.filter(([k])=>hitsByProject.has(k))],s.project,true) +
+        select("metric","Тип оценки",[["","Все метрики"],...queryMetrics.map(v=>[v,metrics[v]||v])],s.metric,true) +
+        select("estimate","Наличие оценки",[["","Все"],["present","Есть оценка"],["missing","Без оценки"]],s.estimate) +
+        numberFilter("volumeMin","Частотность от",s.volumeMin) + numberFilter("volumeMax","Частотность до",s.volumeMax) +
+        select("volumeSort","Сортировка по оценке",[["","Исходный порядок"],["desc","Сначала высокие"],["asc","Сначала низкие"]],s.volumeSort,true));
   },
   routes(s) {
     return title("Маршруты и оплата","По каждому маршруту видны публичный результат, следующее действие, цена, получатель и предел проверки.") +
@@ -271,6 +279,8 @@ function listProjects(s) {
 }
 function listQueries(s) {
   const w=norm(s.words);
+  const min=s.volumeMin===""?null:Number(s.volumeMin);
+  const max=s.volumeMax===""?null:Number(s.volumeMax);
   const selectedProject=hitsByProject.get(s.project);
   const selectedRoute=hitsByRoute.get(s.route);
   const found=data.queries.filter(q=>
@@ -280,7 +290,16 @@ function listQueries(s) {
     (!s.engine || q.engine===s.engine) &&
     (!s.project || selectedProject?.has(q.id)) &&
     (!s.route || selectedRoute?.has(q.id)) &&
+    (!s.metric || q.metric===s.metric) &&
+    (!s.estimate || (s.estimate==="present" ? q.volume!==null : q.volume===null)) &&
+    (min===null || q.volume!==null && q.volume>=min) &&
+    (max===null || q.volume!==null && q.volume<=max) &&
     match(querySearchIndex.get(q.id),w));
+  if(s.volumeSort) found.sort((a,b)=>{
+    if(a.volume===null) return b.volume===null ? 0 : 1;
+    if(b.volume===null) return -1;
+    return s.volumeSort==="asc" ? a.volume-b.volume : b.volume-a.volume;
+  });
   return {
     found,
     render: rows=>tabulate(["Исходный запрос","Кластер и намерение","Рынок","Поиск","Оценка"],rows.map(q=>[
@@ -346,7 +365,9 @@ function updateResults() {
   active.page=Math.max(1,Math.min(totalPages,active.page));
   const start=(active.page-1)*perPage;
   let html=`<div class="results-head"><span role="status" aria-live="polite">${found.length ? "Совпадений · "+num(found.length) : "Совпадений · 0"}</span>${found.length?`<span>${num(start+1)}–${num(Math.min(start+perPage,found.length))}</span>`:""}</div>`;
-  if (!found.length) html+=empty("По этим условиям совпадений нет. Измените запрос или сбросьте фильтры.");
+  if (!found.length && current==="queries" && active.volumeMin!=="" && active.volumeMax!=="" && Number(active.volumeMin)>Number(active.volumeMax)) {
+    html+=empty("Минимальная частотность должна быть не выше максимальной.");
+  } else if (!found.length) html+=empty("По этим условиям совпадений нет. Измените запрос или сбросьте фильтры.");
   else html+=render(found.slice(start,start+perPage));
   if (totalPages>1) {
     const pageButton=(delta,label,disabled)=>`<button class="btn" type="button" data-action="page" data-value="${delta}" ${disabled?"disabled":""}>${label}</button>`;
@@ -522,15 +543,17 @@ document.addEventListener("click", e=>{
   if (close) document.getElementById(close.dataset.close)?.close();
 });
 app.addEventListener("input",e=>{
-  if (e.target.dataset.filter!=="words" || !state[current]) return;
-  state[current].words=e.target.value;
+  const field=e.target.dataset.filter;
+  if (field!=="words" && field!=="volumeMin" && field!=="volumeMax" || !state[current]) return;
+  if (e.target.type==="number" && !e.target.validity.valid) return;
+  state[current][field]=e.target.value;
   state[current].page=1;
   clearTimeout(searchTimer);
   searchTimer=setTimeout(updateResults,110);
 });
 app.addEventListener("change",e=>{
   const field=e.target.dataset.filter;
-  if (!field || field==="words" || !state[current]) return;
+  if (!field || field==="words" || !state[current] || e.target.type==="number" && !e.target.validity.valid) return;
   state[current][field]=e.target.value;
   state[current].page=1;
   if (field==="kind") {
