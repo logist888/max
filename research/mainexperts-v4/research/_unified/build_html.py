@@ -62,6 +62,7 @@ gids = sorted({groups[r["QUERY_ID"]]["GROUP_ID"] for r in queries} - {""})
 gi = {g: i for i, g in enumerate(gids)}
 D["g"] = [gi.get(groups[r["QUERY_ID"]]["GROUP_ID"], -1) for r in queries]
 D["gTitle"] = [titles[g]["TITLE_EN"] for g in gids]
+D["gBucket"] = [titles[g]["BUCKET"] for g in gids]
 clusters = sorted({l["CLUSTER"] for l in links}); ci = {c: i for i, c in enumerate(clusters)}
 intents = sorted({l["INTENT_ID"] for l in links}); ii = {c: i for i, c in enumerate(intents)}
 levels = ["D1", "D2", "D3"]

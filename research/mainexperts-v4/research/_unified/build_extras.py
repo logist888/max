@@ -5,7 +5,7 @@
 """
 import argparse, base64, csv, io, json
 from pathlib import Path
-from PIL import Image
+from PIL import Image, ImageStat
 csv.field_size_limit(10**9)
 ap = argparse.ArgumentParser()
 ap.add_argument("dirs", type=Path)
@@ -46,14 +46,15 @@ for pi, p in enumerate(points):
     for r in rows(d, "screenshots"):
         rel = r.get("HTML_JPEG") or r.get("FILE") or r.get("ORIGINAL")
         f = d / rel
-        t = -1
+        t = -1; blank = 0
         if f.is_file():
             with Image.open(f) as im:
                 im = im.convert("RGB")
+                blank = 1 if max(ImageStat.Stat(im.resize((64, 64))).stddev) < 3 else 0
                 if im.width > a.thumb: im = im.resize((a.thumb, round(im.height * a.thumb / im.width)))
                 b = io.BytesIO(); im.save(b, "JPEG", quality=58, optimize=True)
             thumbs.append(base64.b64encode(b.getvalue()).decode()); t = len(thumbs) - 1
-        X["shots"].append([pi, r["SCREENSHOT_ID"], r["PATH_ID"], r["STEP_ID"], r["URL"], r["CAPTURED_AT"], r.get("DEVICE", ""), r.get("PIXELS", ""), r["PROVES"], t])
+        X["shots"].append([pi, r["SCREENSHOT_ID"], r["PATH_ID"], r["STEP_ID"], r["URL"], r["CAPTURED_AT"], r.get("DEVICE", ""), r.get("PIXELS", ""), r["PROVES"], t, blank])
     for r in rows(d, "source_coverage"):
         si = sidx(r)
         X["sources"].append([pi, si, i0(r["query_rows"]), r["status"], i0(r.get("included_keys", 0)), i0(r.get("included_observations", 0))])
