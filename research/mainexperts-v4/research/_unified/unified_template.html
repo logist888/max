@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MainExperts · Сквозная семантика P01–P26</title>
+<style>
+:root{--bg:#f8f8f8;--ink:#101010;--mut:#6b6b6b;--gold:#c0a870;--card:#fff;--line:#e3e0d8;--ok:#2f6b3a}
+@media (prefers-color-scheme:dark){:root{--bg:#141414;--ink:#f1efe9;--mut:#9a968c;--card:#1d1d1d;--line:#2e2c27}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.45 "Segoe UI",system-ui,sans-serif}
+header{background:#101010;color:#f8f8f8;padding:14px 20px}header h1{margin:0;font-size:18px;font-weight:600}header p{margin:4px 0 0;color:#c0a870;font-size:12.5px}
+main{padding:14px 20px;max-width:1500px;margin:0 auto}
+nav{display:flex;gap:6px;margin:0 0 10px;flex-wrap:wrap}
+nav button,.chip{border:1px solid var(--line);background:var(--card);color:var(--ink);padding:6px 12px;border-radius:6px;cursor:pointer;font:inherit}
+nav button.on,.chip.on{background:#101010;color:#c0a870;border-color:#101010}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:12px;margin-bottom:10px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:8px}
+.field label{display:block;font-size:11.5px;color:var(--mut);margin-bottom:2px}
+.field input,.field select{width:100%;padding:5px 7px;border:1px solid var(--line);border-radius:5px;background:var(--bg);color:var(--ink);font:inherit}
+.field.wide{grid-column:span 2}
+.points{display:flex;flex-wrap:wrap;gap:5px;margin-bottom:8px}.chip{padding:3px 8px;font-size:12px}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:6px;overflow:hidden}.seg button{border:0;border-radius:0;padding:6px 12px;background:var(--card);color:var(--ink);cursor:pointer;font:inherit}.seg button.on{background:#101010;color:#c0a870}
+table{width:100%;border-collapse:collapse;background:var(--card);font-size:13px}th,td{padding:6px 8px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{position:sticky;top:0;background:var(--card);font-size:12px;color:var(--mut);cursor:default}td.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+tr.click{cursor:pointer}tr.click:hover{background:rgba(192,168,112,.12)}
+small{color:var(--mut)}.badge{display:inline-block;padding:0 6px;border-radius:9px;border:1px solid var(--line);font-size:11px;margin-right:3px}
+.head{display:flex;justify-content:space-between;align-items:center;margin:8px 0;color:var(--mut);font-size:12.5px;gap:10px;flex-wrap:wrap}
+.pager button{border:1px solid var(--line);background:var(--card);color:var(--ink);padding:4px 10px;border-radius:5px;cursor:pointer}
+dialog{width:min(1100px,94vw);max-height:88vh;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink);padding:16px}
+dialog::backdrop{background:rgba(0,0,0,.45)}
+.note{color:var(--mut);font-size:12px;margin:6px 0}
+#loading{padding:40px;text-align:center;color:var(--mut)}
+</style>
+</head>
+<body>
+<header><h1>MainExperts · сквозная семантика P01–P26</h1><p id="sub">Загрузка данных…</p></header>
+<main>
+<div id="loading">Распаковка данных…</div>
+<div id="app" hidden>
+<nav id="tabs"></nav>
+<div class="panel" id="filters"></div>
+<div id="out"></div>
+</div>
+</main>
+<dialog id="dlg"></dialog>
+<script id="blob" type="text/plain">__BLOB__</script>
+<script>
+(async function(){
+const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const b64=document.getElementById("blob").textContent.trim();
+const bin=Uint8Array.from(atob(b64),c=>c.charCodeAt(0));
+const ds=new Blob([bin]).stream().pipeThrough(new DecompressionStream("gzip"));
+const D=JSON.parse(await new Response(ds).text());
+const N=D.orig.length, NL=D.lq.length;
+const METRIC={keys_exact:"Keys: точная оценка (рынок не задан)",ahrefs_volume:"Ahrefs: рыночная оценка",ahrefs_top_location_volume:"Ahrefs: ведущий рынок",vendor_unspecified:"Методика не указана","":"—"};
+const TR={original_english:"исходно английский",translated:"переведён",not_translated:"не переведён"};
+const LANG={ru:"русский",en:"английский",es:"испанский",fr:"французский",de:"немецкий",it:"итальянский",zh:"китайский",ar:"арабский",pt:"португальский",nl:"нидерландский",id:"индонезийский",tr:"турецкий",vi:"вьетнамский",ja:"японский",ko:"корейский",pl:"польский",und:"не определён"};
+const num=v=>v==null?"—":Number(v).toLocaleString("ru-RU");
+const S={view:"queries",lang:"orig",points:new Set(D.pointNames.map((_,i)=>i)),market:"*",engine:"",metric:"",est:"",vmin:"",vmax:"",sort:"desc",cluster:"",intent:"",level:"",qlang:"",tr:"",words:"",page:1,sumMetric:"ahrefs_volume",sumEngine:"Google",gpage:1};
+const lowO=new Array(N),lowE=new Array(N);
+const lowTxt=(i,en)=>en?(lowE[i]??=D.en[i].toLowerCase()):(lowO[i]??=D.orig[i].toLowerCase());
+const PER=100;
+document.getElementById("sub").textContent=`${num(N)} уникальных запросов · ${num(NL)} связей запрос × точка · ${D.gTitle.length.toLocaleString("ru-RU")} интент-групп · ${D.pointNames.length} точек`+(D.label?` · ${D.label}`:"");
+// ---- фильтрация
+function filtered(ignorePoints){
+  const ok=new Uint8Array(N);
+  const en=S.lang==="en";
+  const w=S.words.trim().toLowerCase();
+  const min=S.vmin===""?null:Number(S.vmin), max=S.vmax===""?null:Number(S.vmax);
+  const mk=S.market==="*"?-2:D.marketV.indexOf(S.market), eg=S.engine===""?-2:D.engineV.indexOf(S.engine), me=S.metric===""?-2:D.metricV.indexOf(S.metric);
+  const ql=S.qlang===""?-2:D.langV.indexOf(S.qlang), tr=S.tr===""?-2:D.trV.indexOf(S.tr);
+  const hasW=!!w;
+  for(let i=0;i<N;i++){
+    if(mk!==-2&&D.market[i]!==mk)continue;
+    if(eg!==-2&&D.engine[i]!==eg)continue;
+    if(me!==-2&&D.metric[i]!==me)continue;
+    if(ql!==-2&&D.lang[i]!==ql)continue;
+    if(tr!==-2&&D.tr[i]!==tr)continue;
+    const v=D.vol[i];
+    if(S.est==="present"&&v===null)continue;
+    if(S.est==="missing"&&v!==null)continue;
+    if(min!==null&&(v===null||v<min))continue;
+    if(max!==null&&(v===null||v>max))continue;
+    if(hasW&&!lowTxt(i,en).includes(w)&&!(en?false:lowTxt(i,true).includes(w)))continue;
+    ok[i]=1;
+  }
+  const cl=S.cluster===""?-1:Number(S.cluster), it=S.intent===""?-1:Number(S.intent), lv=S.level===""?-1:Number(S.level);
+  const qok=new Uint8Array(N); const pcount=new Int32Array(D.pointNames.length);
+  for(let k=0;k<NL;k++){
+    const q=D.lq[k]; if(!ok[q])continue;
+    if(cl>=0&&D.lc[k]!==cl)continue; if(it>=0&&D.li[k]!==it)continue; if(lv>=0&&D.ld[k]!==lv)continue;
+    pcount[D.lp[k]]++;
+    if(!ignorePoints&&!S.points.has(D.lp[k]))continue;
+    qok[q]=1;
+  }
+  return {qok,pcount};
+}
+function sel(id,label,opts,val,wide){return `<div class="field${wide?" wide":""}"><label for="f-${id}">${label}</label><select id="f-${id}" data-f="${id}">${opts.map(([v,t])=>`<option value="${esc(v)}"${String(v)===String(val)?" selected":""}>${esc(t)}</option>`).join("")}</select></div>`}
+function inp(id,label,val,ph,type="text"){return `<div class="field"><label for="f-${id}">${label}</label><input id="f-${id}" data-f="${id}" type="${type}" ${type==="number"?'min="0" step="any"':""} placeholder="${ph||""}" value="${esc(val)}"></div>`}
+function renderFilters(){
+  const marketOpts=[["*","Все рынки"],...D.marketV.map(v=>[v,v===""?"Рынок не задан":v])];
+  const el=document.getElementById("filters");
+  const chips=D.pointNames.map((n,i)=>`<button class="chip${S.points.has(i)?" on":""}" data-p="${i}" title="${esc(n)}">${esc(n.split(" · ")[0])}</button>`).join("");
+  el.innerHTML=`<div class="points"><button class="chip" data-p="all">Все точки</button><button class="chip" data-p="none">Снять все</button>${chips}</div>
+  <div class="head" style="margin-top:0"><div><span class="seg" role="group" aria-label="Язык запросов"><button data-lang="orig" class="${S.lang==="orig"?"on":""}">Оригинал</button><button data-lang="en" class="${S.lang==="en"?"on":""}">English</button></span> <small>English: исходные английские запросы и переводы остальных</small></div><button class="chip" data-reset="1">Сбросить фильтры</button></div>
+  <div class="grid">${inp("words","Поиск по тексту",S.words,S.lang==="en"?"e.g. student visa":"например, общежитие")}
+  ${sel("market","Рынок",marketOpts,S.market)}
+  ${sel("engine","Поисковик",[["","Все"],...D.engineV.filter(Boolean).map(v=>[v,v])],S.engine)}
+  ${sel("metric","Тип оценки",[["","Все"],...D.metricV.filter(Boolean).map(v=>[v,METRIC[v]||v])],S.metric,true)}
+  ${sel("est","Наличие оценки",[["","Все"],["present","Есть оценка"],["missing","Без оценки"]],S.est)}
+  ${inp("vmin","Частотность от",S.vmin,"Любая","number")}${inp("vmax","Частотность до",S.vmax,"Любая","number")}
+  ${sel("sort","Сортировка по оценке",[["","Исходный порядок"],["desc","Сначала высокие"],["asc","Сначала низкие"]],S.sort,true)}
+  ${sel("cluster","Кластер",[["","Все"],...D.clusters.map((c,i)=>[i,c[0]+" · "+c[1]])],S.cluster,true)}
+  ${sel("intent","Намерение",[["","Все"],...D.intents.map((c,i)=>[i,c[0]+" · "+c[1]])],S.intent)}
+  ${sel("level","Доказательность",[["","Все"],[0,"D1 · справка"],[1,"D2 · инструмент или действие"],[2,"D3 · платная помощь"]],S.level)}
+  ${sel("qlang","Язык исходного запроса",[["","Все"],...D.langV.map(v=>[v,LANG[v]||v])],S.qlang)}
+  ${sel("tr","Статус перевода",[["","Все"],...D.trV.map(v=>[v,TR[v]||v])],S.tr)}</div>`;
+}
+function tabs(){
+  const t=[["queries","Запросы"],["groups","Интент-группы"],["points","Точки"],["about","О данных"]];
+  document.getElementById("tabs").innerHTML=t.map(([k,n])=>`<button data-view="${k}" class="${S.view===k?"on":""}">${n}</button>`).join("");
+}
+function pager(total,page,key){
+  const pages=Math.max(1,Math.ceil(total/PER));
+  return `<span class="pager"><button data-page="${key}:-1" ${page<=1?"disabled":""}>Назад</button> ${page} / ${pages} <button data-page="${key}:1" ${page>=pages?"disabled":""}>Далее</button></span>`;
+}
+function sortIdx(arr){
+  if(S.sort){const d=S.sort==="asc"?1:-1;arr.sort((a,b)=>{const x=D.vol[a],y=D.vol[b];if(x===null)return y===null?0:1;if(y===null)return -1;return d*(x-y)})}
+  return arr;
+}
+function viewQueries(f){
+  const idx=[];for(let i=0;i<N;i++)if(f.qok[i])idx.push(i);
+  sortIdx(idx);
+  const en=S.lang==="en",start=(S.page-1)*PER,rows=idx.slice(start,start+PER);
+  const bad=S.vmin!==""&&S.vmax!==""&&Number(S.vmin)>Number(S.vmax);
+  return `<div class="head"><span role="status">Совпадений · ${num(idx.length)}</span>${pager(idx.length,S.page,"q")}</div>`+(bad?`<div class="panel">Минимальная частотность должна быть не выше максимальной.</div>`:"")+
+  `<table><thead><tr><th>${en?"Запрос (English)":"Запрос (оригинал)"}</th><th>${en?"Оригинал":"English"}</th><th>Язык</th><th>Рынок</th><th>Поисковик</th><th>Оценка</th><th>Группа</th></tr></thead><tbody>`+
+  rows.map(i=>`<tr><td>${esc(en?(D.en[i]||"—"):D.orig[i])}</td><td><small>${esc(en?D.orig[i]:(D.en[i]||"—"))}</small></td><td>${esc(LANG[D.langV[D.lang[i]]]||D.langV[D.lang[i]])}<br><small>${esc(TR[D.trV[D.tr[i]]]||"")}</small></td><td>${esc(D.marketV[D.market[i]]||"не задан")}</td><td>${esc(D.engineV[D.engine[i]]||"—")}</td><td class="n">${num(D.vol[i])}<br><small>${esc(METRIC[D.metricV[D.metric[i]]]||"")}</small></td><td><small>${D.g[i]>=0?esc(D.gTitle[D.g[i]]):"—"}</small></td></tr>`).join("")+`</tbody></table>`;
+}
+function groupAgg(f){
+  const gm=new Map(), mi=D.metricV.indexOf(S.sumMetric), ei=D.engineV.indexOf(S.sumEngine);
+  for(let i=0;i<N;i++){
+    if(!f.qok[i]||D.g[i]<0)continue;
+    let e=gm.get(D.g[i]); if(!e){e={g:D.g[i],n:0,sum:0,withSum:0,langs:new Set(),markets:new Set(),pts:new Set(),total:0};gm.set(D.g[i],e)}
+    e.n++;e.langs.add(D.lang[i]);if(D.marketV[D.market[i]])e.markets.add(D.market[i]);
+    const v=D.vol[i]; if(v!==null)e.total++;
+    if(v!==null&&D.metric[i]===mi&&D.engine[i]===ei){e.sum+=v;e.withSum++}
+  }
+  for(let k=0;k<NL;k++){const q=D.lq[k];if(!f.qok[q]||!S.points.has(D.lp[k])||D.g[q]<0)continue;gm.get(D.g[q])?.pts.add(D.lp[k])}
+  return [...gm.values()];
+}
+function viewGroups(f){
+  const rows=groupAgg(f);
+  rows.sort((a,b)=>S.sort==="asc"?a.sum-b.sum:b.sum-a.sum);
+  const start=(S.gpage-1)*PER, page=rows.slice(start,start+PER);
+  const ctl=`<div class="panel"><div class="grid">${sel("sumMetric","Метрика для суммы",D.metricV.filter(Boolean).map(v=>[v,METRIC[v]||v]),S.sumMetric,true)}${sel("sumEngine","Поисковик для суммы",D.engineV.filter(Boolean).map(v=>[v,v]),S.sumEngine)}</div>
+  <p class="note">Сумма считается только по запросам выбранной метрики и поисковика. Разные метрики, поисковики и неопределённые рынки не складываются. Одинаковые по смыслу запросы разных языков одной группы суммируются: для Ahrefs это размер рынка по разным формулировкам.</p></div>`;
+  return ctl+`<div class="head"><span role="status">Групп · ${num(rows.length)}</span>${pager(rows.length,S.gpage,"g")}</div>
+  <table><thead><tr><th>Интент-группа (English)</th><th>Точки</th><th>Запросов</th><th>Языков</th><th>Рынков</th><th>Сумма оценок</th></tr></thead><tbody>`+
+  page.map(e=>`<tr class="click" data-g="${e.g}"><td>${esc(D.gTitle[e.g])}</td><td><small>${[...e.pts].sort((a,b)=>a-b).map(p=>D.pointNames[p].split(" · ")[0]).join(", ")}</small></td><td class="n">${num(e.n)}</td><td class="n">${e.langs.size}</td><td class="n">${e.markets.size}</td><td class="n">${e.withSum?num(e.sum):"—"}<br><small>${e.withSum} из ${e.n} с этой метрикой</small></td></tr>`).join("")+`</tbody></table>`;
+}
+function viewPoints(f){
+  const g=filtered(true).pcount;
+  return `<p class="note">Количество связей запрос × точка при текущих фильтрах (без фильтра по точкам). Один запрос может относиться к нескольким точкам.</p><table><thead><tr><th>Точка</th><th>Запросов</th><th></th></tr></thead><tbody>`+
+  D.pointNames.map((n,i)=>`<tr><td>${esc(n)}</td><td class="n">${num(g[i])}</td><td><button class="chip" data-only="${i}">Только эта точка</button></td></tr>`).join("")+`</tbody></table>`;
+}
+function viewAbout(){return `<div class="panel"><p><b>Источник.</b> Принятые ключи исследований P01–P26, собранные из 245 выгрузок поисковой семантики. Строка — один ключ (нормализованная фраза × рынок × поисковик). Исходные оценки не суммируются между метриками, поисковиками и неизвестными рынками.</p>
+<p><b>Английская версия.</b> Исходные английские запросы оставлены как есть, остальные переведены автоматически малой языковой моделью. Перевод может содержать ошибки в названиях и аббревиатурах. Статус перевода виден в таблице и фильтре.</p>
+<p><b>Интент-группы.</b> Одинаковые по смыслу английские формулировки объединены внутри пары «кластер · намерение» по текстовой близости (порог косинусной близости 0,90). Это машинная склейка: возможны ошибки в обе стороны. Названия вузов и городов не маскируются.</p>
+<p><b>Язык исходного запроса.</b> Если источник его не задал, он определён по письменности или статистически; такие метки менее надёжны.</p>
+<p><b>Ограничения.</b> Данные отражают поисковый спрос и не доказывают готовность платить. Рынок «не задан» относится в основном к выгрузкам формата Keys. D2–D3 присвоены по формулировке запроса.</p></div>`}
+function render(){
+  tabs();renderFilters();
+  const out=document.getElementById("out");
+  if(S.view==="about"){out.innerHTML=viewAbout();return}
+  const f=filtered(S.view==="points");
+  out.innerHTML=S.view==="queries"?viewQueries(f):S.view==="groups"?viewGroups(f):viewPoints(f);
+}
+function openGroup(g){
+  const f=filtered(false), idx=[];for(let i=0;i<N;i++)if(D.g[i]===g&&f.qok[i])idx.push(i);
+  sortIdx(idx);
+  const dlg=document.getElementById("dlg");
+  dlg.innerHTML=`<h2 style="margin-top:0">${esc(D.gTitle[g])}</h2><p class="note">${num(idx.length)} запросов в группе при текущих фильтрах (показано до 400)</p><table><thead><tr><th>Оригинал</th><th>English</th><th>Язык</th><th>Рынок</th><th>Поисковик</th><th>Оценка</th></tr></thead><tbody>${idx.slice(0,400).map(i=>`<tr><td>${esc(D.orig[i])}</td><td>${esc(D.en[i])}</td><td>${esc(LANG[D.langV[D.lang[i]]]||D.langV[D.lang[i]])}</td><td>${esc(D.marketV[D.market[i]]||"не задан")}</td><td>${esc(D.engineV[D.engine[i]]||"")}</td><td class="n">${num(D.vol[i])}<br><small>${esc(METRIC[D.metricV[D.metric[i]]]||"")}</small></td></tr>`).join("")}</tbody></table><p><button class="chip" onclick="document.getElementById('dlg').close()">Закрыть</button></p>`;
+  dlg.showModal();
+}
+let timer;
+document.addEventListener("click",e=>{
+  const t=e.target.closest("button,tr[data-g]"); if(!t)return;
+  if(t.dataset.view){S.view=t.dataset.view;render();return}
+  if(t.dataset.lang){S.lang=t.dataset.lang;S.page=1;render();return}
+  if(t.dataset.reset){const k=S.view,l=S.lang,v=S.points;Object.assign(S,{market:"*",engine:"",metric:"",est:"",vmin:"",vmax:"",sort:"desc",cluster:"",intent:"",level:"",qlang:"",tr:"",words:"",page:1,gpage:1});render();return}
+  if(t.dataset.p!==undefined){const p=t.dataset.p;if(p==="all")S.points=new Set(D.pointNames.map((_,i)=>i));else if(p==="none")S.points=new Set();else{const i=Number(p);S.points.has(i)?S.points.delete(i):S.points.add(i)}S.page=1;S.gpage=1;render();return}
+  if(t.dataset.only!==undefined){S.points=new Set([Number(t.dataset.only)]);S.view="queries";S.page=1;render();return}
+  if(t.dataset.page){const [k,d]=t.dataset.page.split(":");if(k==="q")S.page+=Number(d);else S.gpage+=Number(d);render();window.scrollTo({top:0});return}
+  if(t.dataset.g!==undefined){openGroup(Number(t.dataset.g))}
+});
+document.addEventListener("input",e=>{
+  const f=e.target.dataset.f; if(!["words","vmin","vmax"].includes(f))return;
+  if(e.target.type==="number"&&!e.target.validity.valid)return;
+  S[f]=e.target.value;S.page=1;S.gpage=1;clearTimeout(timer);
+  timer=setTimeout(()=>{const pos=e.target.selectionStart;const id=e.target.id;const outEl=document.getElementById("out");const f2=S.view==="about"?null:filtered(S.view==="points");outEl.innerHTML=S.view==="queries"?viewQueries(f2):S.view==="groups"?viewGroups(f2):S.view==="points"?viewPoints(f2):viewAbout();},180);
+});
+document.addEventListener("change",e=>{
+  const f=e.target.dataset.f; if(!f||["words","vmin","vmax"].includes(f))return;
+  if(f==="sumMetric"||f==="sumEngine"){S[f]=e.target.value;S.gpage=1;render();return}
+  S[f]=e.target.value;S.page=1;S.gpage=1;render();
+  if(f!=="")document.getElementById("f-"+f)?.focus();
+});
+document.getElementById("loading").hidden=true;document.getElementById("app").hidden=false;
+render();
+})().catch(e=>{document.getElementById("loading").textContent="Ошибка загрузки данных: "+e.message});
+</script>
+</body>
+</html>
