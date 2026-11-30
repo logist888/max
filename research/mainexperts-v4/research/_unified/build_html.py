@@ -13,6 +13,7 @@ ap.add_argument("--repo", type=Path, required=True, help="research/ с P16..P26/
 ap.add_argument("--out", type=Path, required=True)
 ap.add_argument("--nonzero-only", action="store_true")
 ap.add_argument("--label", default="")
+ap.add_argument("--extras", type=Path, default=None, help="каталог с extras.json и thumbs.json")
 a = ap.parse_args()
 U = a.uni
 rd = lambda n: list(csv.DictReader((U / n).open(encoding="utf-8")))
@@ -27,6 +28,8 @@ if a.nonzero_only:
     queries = [r for r in queries if r["QUERY_ID"] in keep]
     links = [l for l in links if l["QUERY_ID"] in keep]
 qidx = {r["QUERY_ID"]: i for i, r in enumerate(queries)}
+_all = [r["QUERY_ID"] for r in csv.DictReader((U / "queries.csv").open(encoding="utf-8"))]
+qmap_old2new = {i: qidx[q] for i, q in enumerate(_all) if q in qidx}
 def dic(values):
     d = {}; return d
 def enc(col):
@@ -72,6 +75,17 @@ D["ld"] = [levels.index(l["EVIDENCE_LEVEL"]) if l["EVIDENCE_LEVEL"] in levels el
 D["label"] = a.label
 D["qid"] = [r["QUERY_ID"][:8] for r in queries]
 blob = base64.b64encode(gzip.compress(json.dumps(D, ensure_ascii=False, separators=(",", ":")).encode("utf-8"), 9)).decode()
-html = (Path(__file__).with_name("unified_template.html")).read_text(encoding="utf-8").replace("__BLOB__", blob)
+blob2 = thumbs = ""
+if a.extras:
+    ex = json.loads((a.extras / "extras.json").read_text(encoding="utf-8"))
+    pts = D["pointNames"]
+    order = [p.split(" · ")[0] for p in pts]
+    assert ex["points"] == order, (ex["points"][:3], order[:3])
+    if a.nonzero_only:
+        ex["obs"] = [o for o in ex["obs"] if o[0] in qmap_old2new]
+        ex["obs"] = [[qmap_old2new[o[0]], *o[1:]] for o in ex["obs"]]
+    blob2 = base64.b64encode(gzip.compress(json.dumps(ex, ensure_ascii=False, separators=(",", ":")).encode("utf-8"), 9)).decode()
+    thumbs = (a.extras / "thumbs.json").read_text(encoding="utf-8")
+html = (Path(__file__).with_name("unified_template.html")).read_text(encoding="utf-8").replace("__BLOB2__", blob2).replace("__THUMBS__", thumbs).replace("__BLOB__", blob)
 a.out.write_text(html, encoding="utf-8")
 print(a.out, round(a.out.stat().st_size / 1e6, 1), "MB", len(queries), "queries", len(links), "links", len(gids), "groups")
