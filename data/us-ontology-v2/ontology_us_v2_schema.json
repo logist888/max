@@ -1,0 +1,7159 @@
+{
+ "version": "2.0",
+ "date": "2026-11-30",
+ "market": "US",
+ "language": "ru",
+ "primitives": [
+  {
+   "name": "Сущность",
+   "distinguishes": "Различие между объектом и его признаками: школа, программа, экзамен, заявка, центр ухода.",
+   "loss": "Без сущности фраза «брайтон хай» и фраза «средний балл» сливаются в одну запись."
+  },
+  {
+   "name": "Предикат",
+   "distinguishes": "Тип связи или признак: предлагает, находится в, имеет стоимость, требует, подтверждает.",
+   "loss": "Без предиката цена и рейтинг одной школы неразличимы, как и вопрос о цене и вопрос об адресе."
+  },
+  {
+   "name": "Значение",
+   "distinguishes": "Содержимое признака с единицей: сумма с валютой, дата, оценка со шкалой, возраст.",
+   "loss": "Без значения нельзя проверить ответ: «стоит дорого» отличается от 24 000 USD в год."
+  },
+  {
+   "name": "Время",
+   "distinguishes": "Период действия и момент фиксации: цикл приёма, учебный год, срок действия балла.",
+   "loss": "Без времени правило приёма 2024 года подменяет правило 2026 года."
+  }
+ ],
+ "derived": [
+  {
+   "name": "Намерение",
+   "definition": "Фраза выражает ожидаемый результат. Различается по требуемому ответу, а не по словам."
+  },
+  {
+   "name": "Цель",
+   "definition": "Желаемое состояние человека: поступить, оплатить, выбрать школу. Состояние, которого ещё нет."
+  },
+  {
+   "name": "Ограничение",
+   "definition": "Проверяемое условие: бюджет, возраст, зона зачисления, срок подачи. Результат проверки: выполнено, не выполнено, неизвестно."
+  },
+  {
+   "name": "Действие",
+   "definition": "Событие с участником и возможным изменением состояния: подача заявки, запись на экзамен, зачисление ребёнка."
+  },
+  {
+   "name": "Решение пользователя",
+   "definition": "Выбор из сравниваемых вариантов с критериями. Опирается на утверждения со статусом и источником."
+  }
+ ],
+ "branches": [
+  {
+   "id": "US01",
+   "title": "Профессия и карьерный выбор",
+   "origin": "v1.1",
+   "intro": [],
+   "boundary_notes": [
+    "Если целью служит подбор специальности под выбранную роль, основной ответ в US03. Фактические результаты выпускников конкретной программы относятся к US20."
+   ],
+   "groups": [
+    {
+     "title": "Ориентация в профессиях",
+     "leaves": [
+      "US01.01",
+      "US01.02",
+      "US01.03"
+     ]
+    },
+    {
+     "title": "Профиль профессии",
+     "leaves": [
+      "US01.04",
+      "US01.05",
+      "US01.06",
+      "US01.07",
+      "US01.08"
+     ]
+    }
+   ],
+   "leaves": [
+    {
+     "id": "US01.01",
+     "title": "Пройти диагностику интересов и склонностей",
+     "spec": "Ответом служит профиль интересов с гипотезами для дальнейшего поиска.",
+     "parent": "US01",
+     "count_phrases": 768,
+     "count_observations": 3232,
+     "examples": [
+      {
+       "text": "career test",
+       "obs_id": "S19/40",
+       "volume": 39000
+      },
+      {
+       "text": "career quiz",
+       "obs_id": "S20/40",
+       "volume": 28000
+      },
+      {
+       "text": "career aptitude test",
+       "obs_id": "S15/4474",
+       "volume": 15000
+      }
+     ],
+     "v11_examples": [
+      "career assessment test",
+      "career interest inventory for students"
+     ]
+    },
+    {
+     "id": "US01.02",
+     "title": "Разобраться в карте профессиональных областей",
+     "spec": "Нужны группы профессий и пояснение логики их объединения.",
+     "parent": "US01",
+     "count_phrases": 271,
+     "count_observations": 896,
+     "examples": [
+      {
+       "text": "career paths",
+       "obs_id": "S10/2438",
+       "volume": 128000
+      },
+      {
+       "text": "career path",
+       "obs_id": "S20/2104",
+       "volume": 5400
+      },
+      {
+       "text": "career clusters",
+       "obs_id": "S13/298",
+       "volume": 4600
+      }
+     ],
+     "v11_examples": [
+      "what is a career cluster",
+      "health science career cluster"
+     ]
+    },
+    {
+     "id": "US01.03",
+     "title": "Составить план изучения профессий и карьерных целей",
+     "spec": "Нужны действия для проверки интереса и последовательность решений.",
+     "parent": "US01",
+     "count_phrases": 217,
+     "count_observations": 707,
+     "examples": [
+      {
+       "text": "career goals",
+       "obs_id": "S20/2026",
+       "volume": 11000
+      },
+      {
+       "text": "career pathways",
+       "obs_id": "S11/635",
+       "volume": 6500
+      },
+      {
+       "text": "how to choose a career",
+       "obs_id": "S19/2647",
+       "volume": 3100
+      }
+     ],
+     "v11_examples": [
+      "career exploration for high school students",
+      "career goals examples for students",
+      "sustainable careers for the future"
+     ]
+    },
+    {
+     "id": "US01.04",
+     "title": "Понять, чем занимается специалист",
+     "spec": "Нужны рабочие задачи и необходимые навыки.",
+     "parent": "US01",
+     "count_phrases": 600,
+     "count_observations": 1200,
+     "examples": [
+      {
+       "text": "what do radiologists do",
+       "obs_id": "S13/984",
+       "volume": 4000
+      },
+      {
+       "text": "what does a pediatrician do",
+       "obs_id": "S12/909",
+       "volume": 2100
+      },
+      {
+       "text": "pediatrician job description",
+       "obs_id": "S12/1320",
+       "volume": 1200
+      }
+     ],
+     "v11_examples": [
+      "what does a biologist do",
+      "what does a robotics engineer do"
+     ]
+    },
+    {
+     "id": "US01.05",
+     "title": "Построить путь к конкретной профессии",
+     "spec": "Нужна последовательность обучения, практики и профессиональных требований.",
+     "parent": "US01",
+     "count_phrases": 619,
+     "count_observations": 1012,
+     "examples": [
+      {
+       "text": "which is the proper order of a bill becoming a law after it is introduced in the senate?",
+       "obs_id": "S23/22",
+       "volume": 8400
+      },
+      {
+       "text": "sonographer schooling",
+       "obs_id": "S11/701",
+       "volume": 5900
+      },
+      {
+       "text": "how to become an ultrasound technician",
+       "obs_id": "S11/1010",
+       "volume": 4000
+      }
+     ],
+     "v11_examples": [
+      "how to become a college professor",
+      "how to become an ultrasound technician"
+     ]
+    },
+    {
+     "id": "US01.06",
+     "title": "Узнать доход в профессии",
+     "spec": "Нужны единица измерения, регион, период и статистический показатель.",
+     "parent": "US01",
+     "count_phrases": 1062,
+     "count_observations": 1817,
+     "examples": [
+      {
+       "text": "neuropsychologist salary",
+       "obs_id": "S13/1333",
+       "volume": 4800
+      },
+      {
+       "text": "how much do morticians make",
+       "obs_id": "S12/1385",
+       "volume": 4700
+      },
+      {
+       "text": "zoologist salary",
+       "obs_id": "S20/13918",
+       "volume": 3300
+      }
+     ],
+     "v11_examples": [
+      "how much does a zoologist make",
+      "how much does a coroner make"
+     ]
+    },
+    {
+     "id": "US01.07",
+     "title": "Оценить спрос на профессию",
+     "spec": "Нужны показатель занятости или прогноз и его период.",
+     "parent": "US01",
+     "count_phrases": 194,
+     "count_observations": 386,
+     "examples": [
+      {
+       "text": "lawyer job outlook",
+       "obs_id": "S19/15180",
+       "volume": 700
+      },
+      {
+       "text": "electrician job outlook",
+       "obs_id": "S13/15788",
+       "volume": 500
+      },
+      {
+       "text": "job outlook for lawyers",
+       "obs_id": "S12/12701",
+       "volume": 450
+      }
+     ],
+     "v11_examples": [
+      "job outlook for lawyers",
+      "job outlook for anesthesiologist"
+     ]
+    },
+    {
+     "id": "US01.08",
+     "title": "Найти профессии, доступные после выбранного образования",
+     "spec": "Нужна карта перехода от направления к ролям.",
+     "parent": "US01",
+     "count_phrases": 235,
+     "count_observations": 521,
+     "examples": [
+      {
+       "text": "what can you do with a psychology degree",
+       "obs_id": "S12/2179",
+       "volume": 7500
+      },
+      {
+       "text": "what jobs can you get with a psychology degree",
+       "obs_id": "S11/1307",
+       "volume": 3000
+      },
+      {
+       "text": "jobs with a psychology degree",
+       "obs_id": "S10/2015",
+       "volume": 1700
+      }
+     ],
+     "v11_examples": [
+      "what can you do with a psychology degree",
+      "what can you do with a chemistry degree"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "US02",
+   "title": "Учебное заведение и выбор колледжа",
+   "origin": "v1.1",
+   "intro": [],
+   "boundary_notes": [
+    "Если запрос задан через специальность, степень или программу, проверяют US03. Историческая доля принятых в одном заведении относится к US12. География зарубежного назначения становится главной в US18, когда меняет образовательную систему или требуемые действия."
+   ],
+   "groups": [
+    {
+     "title": "Заведение как объект",
+     "leaves": [
+      "US02.01",
+      "US02.02",
+      "US02.03"
+     ]
+    },
+    {
+     "title": "Выбор из нескольких заведений",
+     "leaves": [
+      "US02.04",
+      "US02.05",
+      "US02.06",
+      "US02.07",
+      "US02.08",
+      "US02.09"
+     ]
+    }
+   ],
+   "leaves": [
+    {
+     "id": "US02.01",
+     "title": "Открыть профиль определённого заведения",
+     "spec": "Нужна карточка с однозначной идентификацией.",
+     "parent": "US02",
+     "count_phrases": 79499,
+     "count_observations": 195797,
+     "examples": [
+      {
+       "text": "columbia",
+       "obs_id": "S74/6419",
+       "volume": 569000
+      },
+      {
+       "text": "ohio state",
+       "obs_id": "S16/131",
+       "volume": 372000
+      },
+      {
+       "text": "ucla",
+       "obs_id": "S59/3",
+       "volume": 307000
+      }
+     ],
+     "v11_examples": [
+      "brown university",
+      "grand canyon university"
+     ]
+    },
+    {
+     "id": "US02.02",
+     "title": "Найти местоположение заведения или кампуса",
+     "spec": "Нужны адрес или город выбранного кампуса и карта.",
+     "parent": "US02",
+     "count_phrases": 3009,
+     "count_observations": 6438,
+     "examples": [
+      {
+       "text": "where is brown university",
+       "obs_id": "S10/22033",
+       "volume": 29000
+      },
+      {
+       "text": "brown university location",
+       "obs_id": "S13/6317",
+       "volume": 7000
+      },
+      {
+       "text": "clemson university location",
+       "obs_id": "S59/7443",
+       "volume": 6800
+      }
+     ],
+     "v11_examples": [
+      "where is brown university",
+      "where is purdue university"
+     ]
+    },
+    {
+     "id": "US02.03",
+     "title": "Понять, как устроен определённый тип заведения",
+     "spec": "Нужен профиль типа и типичные образовательные маршруты.",
+     "parent": "US02",
+     "count_phrases": 50,
+     "count_observations": 99,
+     "examples": [
+      {
+       "text": "difference between college and university",
+       "obs_id": "S07/124",
+       "volume": 11000
+      },
+      {
+       "text": "whats the difference between college and university",
+       "obs_id": "S07/1648",
+       "volume": 1100
+      },
+      {
+       "text": "what are liberal arts colleges",
+       "obs_id": "S59/11195",
+       "volume": 450
+      }
+     ],
+     "v11_examples": [
+      "what is community college?",
+      "what is community college usa"
+     ]
+    },
+    {
+     "id": "US02.04",
+     "title": "Найти заведения по месту и типу",
+     "spec": "Нужен список по штату, городу или радиусу с параметрами типа учреждения.",
+     "parent": "US02",
+     "count_phrases": 7334,
+     "count_observations": 18119,
+     "examples": [
+      {
+       "text": "college of charleston",
+       "obs_id": "S64/2855",
+       "volume": 40000
+      },
+      {
+       "text": "colleges near me",
+       "obs_id": "S29/50",
+       "volume": 39000
+      },
+      {
+       "text": "hbcu colleges",
+       "obs_id": "S59/686",
+       "volume": 24000
+      }
+     ],
+     "v11_examples": [
+      "community colleges in nyc",
+      "public colleges near me"
+     ]
+    },
+    {
+     "id": "US02.05",
+     "title": "Посмотреть общий рейтинг или подборку заведений",
+     "spec": "Нужен ранжированный список с критерием, источником и годом.",
+     "parent": "US02",
+     "count_phrases": 7703,
+     "count_observations": 25161,
+     "examples": [
+      {
+       "text": "us news college",
+       "obs_id": "S59/2",
+       "volume": 20000
+      },
+      {
+       "text": "college rankings",
+       "obs_id": "S64/19520",
+       "volume": 20000
+      },
+      {
+       "text": "university rankings",
+       "obs_id": "S62/290",
+       "volume": 18000
+      }
+     ],
+     "v11_examples": [
+      "best colleges in the us",
+      "best colleges in texas"
+     ]
+    },
+    {
+     "id": "US02.06",
+     "title": "Составить персональный список заведений",
+     "spec": "Нужна выдача по параметрам учащегося и целям.",
+     "parent": "US02",
+     "count_phrases": 196,
+     "count_observations": 965,
+     "examples": [
+      {
+       "text": "college search",
+       "obs_id": "S11/1011",
+       "volume": 4000
+      },
+      {
+       "text": "what college should i go to",
+       "obs_id": "S19/238",
+       "volume": 3500
+      },
+      {
+       "text": "college finder",
+       "obs_id": "S20/158",
+       "volume": 2300
+      }
+     ],
+     "v11_examples": [
+      "college match quiz",
+      "college finder based on gpa and sat"
+     ]
+    },
+    {
+     "id": "US02.07",
+     "title": "Сбалансировать список по сложности поступления",
+     "spec": "Нужны группы reach, match и safety с объяснением критериев и неопределённости.",
+     "parent": "US02",
+     "count_phrases": 71,
+     "count_observations": 219,
+     "examples": [
+      {
+       "text": "safety schools",
+       "obs_id": "S15/29471",
+       "volume": 1500
+      },
+      {
+       "text": "what is considered a safety school",
+       "obs_id": "S18/448",
+       "volume": 1200
+      },
+      {
+       "text": "college list",
+       "obs_id": "S63/3246",
+       "volume": 1100
+      }
+     ],
+     "v11_examples": [
+      "reach match and safety schools",
+      "reach match safety"
+     ]
+    },
+    {
+     "id": "US02.08",
+     "title": "Сравнить выбранные заведения",
+     "spec": "Нужна таблица по одинаковым параметрам.",
+     "parent": "US02",
+     "count_phrases": 2846,
+     "count_observations": 4594,
+     "examples": [
+      {
+       "text": "ohio state vs purdue",
+       "obs_id": "S61/12952",
+       "volume": 56000
+      },
+      {
+       "text": "independent vs dependent variable",
+       "obs_id": "S26/20",
+       "volume": 37000
+      },
+      {
+       "text": "penn state vs clemson",
+       "obs_id": "S59/157",
+       "volume": 29000
+      }
+     ],
+     "v11_examples": [
+      "compare colleges",
+      "college comparison tool"
+     ]
+    },
+    {
+     "id": "US02.09",
+     "title": "Определить личные критерии выбора колледжа",
+     "spec": "Нужна процедура сравнения и расстановки приоритетов.",
+     "parent": "US02",
+     "count_phrases": 52,
+     "count_observations": 227,
+     "examples": [
+      {
+       "text": "how to choose a college major",
+       "obs_id": "S18/54",
+       "volume": 1900
+      },
+      {
+       "text": "choosing a college",
+       "obs_id": "S11/8126",
+       "volume": 350
+      },
+      {
+       "text": "what to look for in a college",
+       "obs_id": "S12/8712",
+       "volume": 250
+      }
+     ],
+     "v11_examples": [
+      "how to choose a college",
+      "college fit factors"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "US03",
+   "title": "Направление, специальность и программа",
+   "origin": "v1.1",
+   "intro": [],
+   "boundary_notes": [
+    "best online mba programs no gmat ведёт к ранжированной выдаче US03.06 с ограничениями по формату и экзаменационной политике. Разъяснение требования GMAT ведёт к US07.03. Право завершить специальность и условия поступления имеют разные проверяемые факты."
+   ],
+   "groups": [
+    {
+     "title": "Выбор специальности",
+     "leaves": [
+      "US03.01",
+      "US03.02",
+      "US03.03",
+      "US03.04"
+     ]
+    },
+    {
+     "title": "Подбор и устройство программы",
+     "leaves": [
+      "US03.05",
+      "US03.06",
+      "US03.07",
+      "US03.08"
+     ]
+    }
+   ],
+   "leaves": [
+    {
+     "id": "US03.01",
+     "title": "Посмотреть перечень специальностей",
+     "spec": "Нужен классификатор направлений с возможностью перейти к профилю каждой специальности.",
+     "parent": "US03",
+     "count_phrases": 3084,
+     "count_observations": 7806,
+     "examples": [
+      {
+       "text": "college majors",
+       "obs_id": "S12/14",
+       "volume": 16000
+      },
+      {
+       "text": "business majors",
+       "obs_id": "S20/3175",
+       "volume": 5400
+      },
+      {
+       "text": "stem majors",
+       "obs_id": "S19/3391",
+       "volume": 4600
+      }
+     ],
+     "v11_examples": [
+      "college majors list",
+      "college majors list and careers"
+     ]
+    },
+    {
+     "id": "US03.02",
+     "title": "Понять отдельную специальность",
+     "spec": "Нужны описание предметной области, её границы и отличие от соседних.",
+     "parent": "US03",
+     "count_phrases": 1214,
+     "count_observations": 3282,
+     "examples": [
+      {
+       "text": "what degree is 4 years of college",
+       "obs_id": "S13/5159",
+       "volume": 1500
+      },
+      {
+       "text": "what is a communications major",
+       "obs_id": "S13/22298",
+       "volume": 1000
+      },
+      {
+       "text": "what major is physical therapy",
+       "obs_id": "S20/6145",
+       "volume": 700
+      }
+     ],
+     "v11_examples": [
+      "what is a communications major",
+      "what is a kinesiology major"
+     ]
+    },
+    {
+     "id": "US03.03",
+     "title": "Подобрать специальность под интересы",
+     "spec": "Нужен короткий список с аргументацией.",
+     "parent": "US03",
+     "count_phrases": 116,
+     "count_observations": 319,
+     "examples": [
+      {
+       "text": "what should i major in",
+       "obs_id": "S29/126",
+       "volume": 6000
+      },
+      {
+       "text": "what major should i choose",
+       "obs_id": "S17/966",
+       "volume": 3100
+      },
+      {
+       "text": "college major quiz",
+       "obs_id": "S29/297",
+       "volume": 2800
+      }
+     ],
+     "v11_examples": [
+      "what should i major in",
+      "major quiz"
+     ]
+    },
+    {
+     "id": "US03.04",
+     "title": "Подобрать специальность под конкретную профессию",
+     "spec": "Нужны допустимые области обучения и критерии выбора между ними.",
+     "parent": "US03",
+     "count_phrases": 44,
+     "count_observations": 77,
+     "examples": [
+      {
+       "text": "what should i major in to become an ultrasound technician",
+       "obs_id": "S11/7824",
+       "volume": 350
+      },
+      {
+       "text": "what degree is needed for marketing manager",
+       "obs_id": "S20/22234",
+       "volume": 200
+      },
+      {
+       "text": "what to major in to become a doctor",
+       "obs_id": "S14/14836",
+       "volume": 200
+      }
+     ],
+     "v11_examples": [
+      "what should i major in to become an ultrasound technician"
+     ]
+    },
+    {
+     "id": "US03.05",
+     "title": "Найти программы или заведения, где изучают нужную специальность",
+     "spec": "Нужен каталог предложений по направлению, ступени и месту.",
+     "parent": "US03",
+     "count_phrases": 13770,
+     "count_observations": 28555,
+     "examples": [
+      {
+       "text": "online mba programs",
+       "obs_id": "S17/7",
+       "volume": 110000
+      },
+      {
+       "text": "bachelor degree",
+       "obs_id": "S05/21",
+       "volume": 41000
+      },
+      {
+       "text": "law school",
+       "obs_id": "S16/1426",
+       "volume": 15000
+      }
+     ],
+     "v11_examples": [
+      "what colleges offer mechanical engineering",
+      "bsn nursing programs near me",
+      "masters in statistics online"
+     ]
+    },
+    {
+     "id": "US03.06",
+     "title": "Сравнить качество или ранжировать программы в заданной области",
+     "spec": "Нужен список с сопоставимыми параметрами и методикой.",
+     "parent": "US03",
+     "count_phrases": 7508,
+     "count_observations": 21092,
+     "examples": [
+      {
+       "text": "best colleges for computer science",
+       "obs_id": "S59/5",
+       "volume": 31000
+      },
+      {
+       "text": "best law schools in the us",
+       "obs_id": "S17/5073",
+       "volume": 19000
+      },
+      {
+       "text": "best universities in usa",
+       "obs_id": "S29/17",
+       "volume": 17000
+      }
+     ],
+     "v11_examples": [
+      "best mph programs",
+      "best colleges for psychology"
+     ]
+    },
+    {
+     "id": "US03.07",
+     "title": "Понять учебное содержание",
+     "spec": "Нужны дисциплины, модули или последовательность учёбы.",
+     "parent": "US03",
+     "count_phrases": 108,
+     "count_observations": 267,
+     "examples": [
+      {
+       "text": "what classes are required in college",
+       "obs_id": "S20/4863",
+       "volume": 900
+      },
+      {
+       "text": "what do you learn in biology",
+       "obs_id": "S13/8816",
+       "volume": 800
+      },
+      {
+       "text": "what is creative curriculum for preschool",
+       "obs_id": "S44/331",
+       "volume": 70
+      }
+     ],
+     "v11_examples": [
+      "what do you study in medical school",
+      "what do you study in environmental science"
+     ]
+    },
+    {
+     "id": "US03.08",
+     "title": "Проверить условия завершения специальности",
+     "spec": "Нужны обязательные дисциплины, практики и кредиты по применимому учебному плану.",
+     "parent": "US03",
+     "count_phrases": 72,
+     "count_observations": 135,
+     "examples": [
+      {
+       "text": "general education requirements",
+       "obs_id": "S58/161",
+       "volume": 800
+      },
+      {
+       "text": "mba degree requirements",
+       "obs_id": "S18/15923",
+       "volume": 450
+      },
+      {
+       "text": "mba prerequisites",
+       "obs_id": "S18/11574",
+       "volume": 350
+      }
+     ],
+     "v11_examples": [
+      "interior design major requirements",
+      "graphic design major requirements"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "US04",
+   "title": "Ступень, степень и обозначения квалификаций",
+   "origin": "v1.1",
+   "intro": [],
+   "boundary_notes": [
+    "Associate, bachelor, master, professional degree и doctorate принадлежат справочнику квалификаций. Каждая комбинация степени и предмета уточняет программу в US03."
+   ],
+   "groups": [
+    {
+     "title": "Система и определения",
+     "leaves": [
+      "US04.01",
+      "US04.02",
+      "US04.03"
+     ]
+    },
+    {
+     "title": "Сопоставление",
+     "leaves": [
+      "US04.04",
+      "US04.05"
+     ]
+    }
+   ],
+   "leaves": [
+    {
+     "id": "US04.01",
+     "title": "Разобраться в последовательности ступеней",
+     "spec": "Нужна карта уровней и возможных переходов.",
+     "parent": "US04",
+     "count_phrases": 285,
+     "count_observations": 564,
+     "examples": [
+      {
+       "text": "college degrees in order",
+       "obs_id": "S11/789",
+       "volume": 5300
+      },
+      {
+       "text": "types of degrees",
+       "obs_id": "S20/1658",
+       "volume": 4600
+      },
+      {
+       "text": "levels of education",
+       "obs_id": "S26/206",
+       "volume": 3100
+      }
+     ],
+     "v11_examples": [
+      "what are the college degrees in order",
+      "what are the levels of degrees"
+     ]
+    },
+    {
+     "id": "US04.02",
+     "title": "Расшифровать степень или её обозначение",
+     "spec": "Нужны полное название, тип и уровень.",
+     "parent": "US04",
+     "count_phrases": 109,
+     "count_observations": 156,
+     "examples": [
+      {
+       "text": "phd",
+       "obs_id": "S03/4",
+       "volume": 116000
+      },
+      {
+       "text": "bachelor of science",
+       "obs_id": "S05/38",
+       "volume": 29000
+      },
+      {
+       "text": "bachelors",
+       "obs_id": "S05/52",
+       "volume": 12000
+      }
+     ],
+     "v11_examples": [
+      "what is a doctorate",
+      "what is a law degree called",
+      "b.a. degree"
+     ]
+    },
+    {
+     "id": "US04.03",
+     "title": "Понять роль специальности в структуре образования",
+     "spec": "Нужна связь между major, учебным планом и присваиваемой степенью.",
+     "parent": "US04",
+     "count_phrases": 126,
+     "count_observations": 244,
+     "examples": [
+      {
+       "text": "what is a major",
+       "obs_id": "S15/5786",
+       "volume": 6100
+      },
+      {
+       "text": "major meaning",
+       "obs_id": "S17/23558",
+       "volume": 3000
+      },
+      {
+       "text": "what does major mean in college",
+       "obs_id": "S13/20358",
+       "volume": 500
+      }
+     ],
+     "v11_examples": [
+      "what is a major in college",
+      "what is a college major"
+     ]
+    },
+    {
+     "id": "US04.04",
+     "title": "Сравнить две ступени образования",
+     "spec": "Нужны различия по уровню, характеру обучения и дальнейшим возможностям.",
+     "parent": "US04",
+     "count_phrases": 88,
+     "count_observations": 90,
+     "examples": [
+      {
+       "text": "masters vs doctorate",
+       "obs_id": "S66/1157",
+       "volume": 600
+      },
+      {
+       "text": "difference between doctorate and phd",
+       "obs_id": "S03/751",
+       "volume": 500
+      },
+      {
+       "text": "bachelor vs associate degree",
+       "obs_id": "S45/630",
+       "volume": 350
+      }
+     ],
+     "v11_examples": [
+      "what is the difference between associate degree and bachelor degree",
+      "bachelor vs graduate degree"
+     ]
+    },
+    {
+     "id": "US04.05",
+     "title": "Сравнить квалификации одной ступени или близкого уровня",
+     "spec": "Нужны различия по назначению и результату обучения.",
+     "parent": "US04",
+     "count_phrases": 90,
+     "count_observations": 144,
+     "examples": [
+      {
+       "text": "md or do",
+       "obs_id": "S17/2907",
+       "volume": 2500
+      },
+      {
+       "text": "md vs do doctor",
+       "obs_id": "S18/1222",
+       "volume": 1900
+      },
+      {
+       "text": "do vs md salary",
+       "obs_id": "S14/2623",
+       "volume": 1500
+      }
+     ],
+     "v11_examples": [
+      "phd vs dba",
+      "bachelor of art vs bachelor of science"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "US05",
+   "title": "Формат, темп и совместимость обучения",
+   "origin": "v1.1",
+   "intro": [],
+   "boundary_notes": [
+    "Формат очный, дистанционный или гибридный. Интенсивность полной или частичной занятости, режим занятий и длительность хранятся отдельно. Запрос hybrid mba programs означает поиск программ с фасетом формата и относится к US03.05."
+   ],
+   "groups": [
+    {
+     "title": "Механика обучения",
+     "leaves": [
+      "US05.01",
+      "US05.02"
+     ]
+    },
+    {
+     "title": "Длительность и расписание",
+     "leaves": [
+      "US05.03",
+      "US05.04"
+     ]
+    }
+   ],
+   "leaves": [
+    {
+     "id": "US05.01",
+     "title": "Оценить ограничения дистанционного обучения",
+     "spec": "Нужен разбор рисков онлайн-занятий для организации учёбы.",
+     "parent": "US05",
+     "count_phrases": 15,
+     "count_observations": 30,
+     "examples": [
+      {
+       "text": "pros and cons of online school",
+       "obs_id": "S08/9159",
+       "volume": 500
+      },
+      {
+       "text": "disadvantages of online education",
+       "obs_id": "S09/6744",
+       "volume": 60
+      },
+      {
+       "text": "advantages and disadvantages of online education",
+       "obs_id": "S08/8611",
+       "volume": 50
+      }
+     ],
+     "v11_examples": [
+      "what are the disadvantages of online classes"
+     ]
+    },
+    {
+     "id": "US05.02",
+     "title": "Сравнить онлайн- и очный учебный опыт",
+     "spec": "Нужны различия по нагрузке, взаимодействию, обязательным визитам и организации учёбы.",
+     "parent": "US05",
+     "count_phrases": 9,
+     "count_observations": 14,
+     "examples": [
+      {
+       "text": "online mba vs in person",
+       "obs_id": "S17/7009",
+       "volume": 200
+      },
+      {
+       "text": "online vs in person mba",
+       "obs_id": "S14/22506",
+       "volume": 150
+      },
+      {
+       "text": "in-person vs online learning statistics",
+       "obs_id": "S26/9156",
+       "volume": 70
+      }
+     ],
+     "v11_examples": [
+      "online vs in person mba",
+      "online mba vs traditional mba"
+     ]
+    },
+    {
+     "id": "US05.03",
+     "title": "Оценить длительность обучения",
+     "spec": "Нужны интервал, условия отсчёта и допущения.",
+     "parent": "US05",
+     "count_phrases": 397,
+     "count_observations": 687,
+     "examples": [
+      {
+       "text": "how long is law school",
+       "obs_id": "S16/277",
+       "volume": 37000
+      },
+      {
+       "text": "how many years is law school",
+       "obs_id": "S16/1019",
+       "volume": 9400
+      },
+      {
+       "text": "law school length",
+       "obs_id": "S17/7102",
+       "volume": 800
+      }
+     ],
+     "v11_examples": [
+      "how long does it take to get an mba",
+      "how long does a part time mba take"
+     ]
+    },
+    {
+     "id": "US05.04",
+     "title": "Найти маршрут, совместимый с работой или ограниченным графиком",
+     "spec": "Нужны варианты с нагрузкой, доступным темпом и требованиями к присутствию.",
+     "parent": "US05",
+     "count_phrases": 217,
+     "count_observations": 374,
+     "examples": [
+      {
+       "text": "competency based masters",
+       "obs_id": "S66/934",
+       "volume": 2000
+      },
+      {
+       "text": "1 year phd programs online no dissertation",
+       "obs_id": "S66/5333",
+       "volume": 1700
+      },
+      {
+       "text": "executive mba programs",
+       "obs_id": "S06/98",
+       "volume": 1600
+      }
+     ],
+     "v11_examples": [
+      "accelerated degree programs for working adults",
+      "online part time mba programs"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "US06",
+   "title": "Школьная успеваемость и академический профиль",
+   "origin": "v1.1",
+   "intro": [],
+   "boundary_notes": [
+    "Разграничение. Оценка соответствия GPA конкретному вузу относится к условиям допуска. Официальная отправка транскрипта относится к подаче документов. Название формы, выбранная шкала, период, профиль программы и вид заявителя уточняют ответ."
+   ],
+   "groups": [
+    {
+     "title": "Оценки и способ их представления",
+     "leaves": [
+      "US06.01",
+      "US06.02",
+      "US06.03",
+      "US06.04"
+     ]
+    },
+    {
+     "title": "Школьная запись и состав учебного плана",
+     "leaves": [
+      "US06.05",
+      "US06.06",
+      "US06.07"
+     ]
+    }
+   ],
+   "leaves": [
+    {
+     "id": "US06.01",
+     "title": "Разобраться в шкале и весах GPA",
+     "spec": "Результат — определение шкалы, правил взвешивания и пределов значения.",
+     "parent": "US06",
+     "count_phrases": 4334,
+     "count_observations": 13230,
+     "examples": [
+      {
+       "text": "gpa",
+       "obs_id": "S16/646",
+       "volume": 85000
+      },
+      {
+       "text": "gpa scale",
+       "obs_id": "S12/12",
+       "volume": 37000
+      },
+      {
+       "text": "gpa meaning",
+       "obs_id": "S13/6814",
+       "volume": 11000
+      }
+     ],
+     "v11_examples": [
+      "gpa scale",
+      "what is a weighted gpa"
+     ]
+    },
+    {
+     "id": "US06.02",
+     "title": "Рассчитать свой GPA по оценкам",
+     "spec": "Результат — средний балл с указанием шкалы, весов и исходных курсов.",
+     "parent": "US06",
+     "count_phrases": 348,
+     "count_observations": 885,
+     "examples": [
+      {
+       "text": "how to calculate gpa high school",
+       "obs_id": "S11/1071",
+       "volume": 3700
+      },
+      {
+       "text": "gpa calculator 4.0 scale",
+       "obs_id": "S14/2788",
+       "volume": 1400
+      },
+      {
+       "text": "how do i find my gpa",
+       "obs_id": "S12/3839",
+       "volume": 1200
+      }
+     ],
+     "v11_examples": [
+      "how to calculate weighted gpa",
+      "how to calculate unweighted gpa"
+     ]
+    },
+    {
+     "id": "US06.03",
+     "title": "Перевести оценки или GPA в другую шкалу",
+     "spec": "Результат — таблица или процедура пересчёта с указанием исходной и целевой шкал.",
+     "parent": "US06",
+     "count_phrases": 232,
+     "count_observations": 634,
+     "examples": [
+      {
+       "text": "gpa chart",
+       "obs_id": "S20/3381",
+       "volume": 4000
+      },
+      {
+       "text": "gpa converter",
+       "obs_id": "S11/1155",
+       "volume": 3400
+      },
+      {
+       "text": "college grading scale",
+       "obs_id": "S19/5014",
+       "volume": 2700
+      }
+     ],
+     "v11_examples": [
+      "gpa conversion chart"
+     ]
+    },
+    {
+     "id": "US06.04",
+     "title": "Заполнить поле GPA или ранга в анкете",
+     "spec": "Результат — значение, которое следует взять из школьной записи, и выбор поля формы.",
+     "parent": "US06",
+     "count_phrases": 13,
+     "count_observations": 79,
+     "examples": [
+      {
+       "text": "gpa scale reporting",
+       "obs_id": "S12/177",
+       "volume": 7200
+      },
+      {
+       "text": "what is gpa scale reporting",
+       "obs_id": "S18/672",
+       "volume": 2700
+      },
+      {
+       "text": "what does gpa scale reporting mean",
+       "obs_id": "S12/458",
+       "volume": 1100
+      }
+     ],
+     "v11_examples": [
+      "what is gpa scale reporting",
+      "what is class rank reporting"
+     ]
+    },
+    {
+     "id": "US06.05",
+     "title": "Понять содержание школьного транскрипта и выбрать нужный вид документа",
+     "spec": "Результат — состав записи и различие официальной и неофициальной копий.",
+     "parent": "US06",
+     "count_phrases": 87,
+     "count_observations": 126,
+     "examples": [
+      {
+       "text": "what is a high school transcript",
+       "obs_id": "S19/4577",
+       "volume": 1300
+      },
+      {
+       "text": "what are transcripts",
+       "obs_id": "S20/20249",
+       "volume": 1100
+      },
+      {
+       "text": "transcript of records",
+       "obs_id": "S04/4809",
+       "volume": 400
+      }
+     ],
+     "v11_examples": [
+      "what does a high school transcript include",
+      "what is an unofficial high school transcript"
+     ]
+    },
+    {
+     "id": "US06.06",
+     "title": "Узнать место ученика в школьном выпуске",
+     "spec": "Результат — объяснение ранга, группы сравнения и способ получения значения.",
+     "parent": "US06",
+     "count_phrases": 68,
+     "count_observations": 113,
+     "examples": [
+      {
+       "text": "class rank reporting",
+       "obs_id": "S20/706",
+       "volume": 4000
+      },
+      {
+       "text": "what is class rank reporting",
+       "obs_id": "S19/4028",
+       "volume": 1600
+      },
+      {
+       "text": "what does class rank reporting mean",
+       "obs_id": "S19/1960",
+       "volume": 1300
+      }
+     ],
+     "v11_examples": [
+      "what is class rank in high school",
+      "how to find class rank"
+     ]
+    },
+    {
+     "id": "US06.07",
+     "title": "Проверить требования к школьным предметам и плану обучения",
+     "spec": "Результат — список требуемых предметов или единиц обучения с областью применения.",
+     "parent": "US06",
+     "count_phrases": 16,
+     "count_observations": 33,
+     "examples": [
+      {
+       "text": "what classes should i take in high school",
+       "obs_id": "S12/10077",
+       "volume": 250
+      },
+      {
+       "text": "what are high school credits",
+       "obs_id": "S26/23860",
+       "volume": 200
+      },
+      {
+       "text": "ncaa course list",
+       "obs_id": "S20/27452",
+       "volume": 100
+      }
+     ],
+     "v11_examples": [
+      "high school course requirements for college",
+      "ncaa high school course requirements"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "US07",
+   "title": "Выбор и организация экзамена",
+   "origin": "v1.1",
+   "intro": [],
+   "boundary_notes": [
+    "Разграничение. test optional colleges in florida запрашивает список вузов по условию, поэтому основной объект ответа — каталог вузов, а статус экзамена выступает фильтром. Дата публикации балла относится к US09, интенсивность подготовки — к US08. Год экзамена остаётся параметром сессии."
+   ],
+   "groups": [
+    {
+     "title": "Назначение и параметры экзамена",
+     "leaves": [
+      "US07.01",
+      "US07.02",
+      "US07.03",
+      "US07.04"
+     ]
+    },
+    {
+     "title": "Запись и условия сдачи",
+     "leaves": [
+      "US07.05",
+      "US07.06",
+      "US07.07",
+      "US07.08",
+      "US07.09",
+      "US07.10",
+      "US07.11",
+      "US07.12",
+      "US07.13",
+      "US07.14"
+     ]
+    }
+   ],
+   "leaves": [
+    {
+     "id": "US07.01",
+     "title": "Понять, для чего нужен экзамен",
+     "spec": "Результат — карточка экзамена, уровень обучения и сценарии использования.",
+     "parent": "US07",
+     "count_phrases": 441,
+     "count_observations": 1353,
+     "examples": [
+      {
+       "text": "sat",
+       "obs_id": "S19/4",
+       "volume": 318000
+      },
+      {
+       "text": "act",
+       "obs_id": "S17/4",
+       "volume": 210000
+      },
+      {
+       "text": "act test",
+       "obs_id": "S14/21",
+       "volume": 105000
+      }
+     ],
+     "v11_examples": [
+      "what is the sat",
+      "what is the lsat"
+     ]
+    },
+    {
+     "id": "US07.02",
+     "title": "Выбрать между экзаменами",
+     "spec": "Результат — сравнение альтернатив по критериям кандидата.",
+     "parent": "US07",
+     "count_phrases": 284,
+     "count_observations": 1106,
+     "examples": [
+      {
+       "text": "act vs sat",
+       "obs_id": "S10/19493",
+       "volume": 14000
+      },
+      {
+       "text": "sat vs act",
+       "obs_id": "S19/3187",
+       "volume": 5000
+      },
+      {
+       "text": "gmat vs gre",
+       "obs_id": "S14/1448",
+       "volume": 3100
+      }
+     ],
+     "v11_examples": [
+      "act vs sat",
+      "should i take the sat or act"
+     ]
+    },
+    {
+     "id": "US07.03",
+     "title": "Проверить, нужен ли экзамен для поступления",
+     "spec": "Результат — политика вуза или программы с привязкой к набору, аудитории и допустимым альтернативам.",
+     "parent": "US07",
+     "count_phrases": 756,
+     "count_observations": 1735,
+     "examples": [
+      {
+       "text": "test optional colleges",
+       "obs_id": "S29/1434",
+       "volume": 1400
+      },
+      {
+       "text": "online mba programs no gmat",
+       "obs_id": "S17/1108",
+       "volume": 1300
+      },
+      {
+       "text": "does stanford require sat",
+       "obs_id": "S12/2867",
+       "volume": 1200
+      }
+     ],
+     "v11_examples": [
+      "is cornell test optional",
+      "does stanford require sat"
+     ]
+    },
+    {
+     "id": "US07.04",
+     "title": "Узнать формат экзамена",
+     "spec": "Результат — структура, разделы и продолжительность для соответствующей версии.",
+     "parent": "US07",
+     "count_phrases": 986,
+     "count_observations": 2837,
+     "examples": [
+      {
+       "text": "sat question bank",
+       "obs_id": "S19/14",
+       "volume": 33000
+      },
+      {
+       "text": "digital sat",
+       "obs_id": "S17/58",
+       "volume": 22000
+      },
+      {
+       "text": "how long is the sat",
+       "obs_id": "S14/386",
+       "volume": 15000
+      }
+     ],
+     "v11_examples": [
+      "digital sat format",
+      "how long is the gre"
+     ]
+    },
+    {
+     "id": "US07.05",
+     "title": "Найти дату и крайний срок регистрации на экзамен",
+     "spec": "Результат — календарь сессий с типом срока.",
+     "parent": "US07",
+     "count_phrases": 755,
+     "count_observations": 2484,
+     "examples": [
+      {
+       "text": "ap exam schedule",
+       "obs_id": "S18/307",
+       "volume": 26000
+      },
+      {
+       "text": "sat dates 2026",
+       "obs_id": "S17/120",
+       "volume": 24000
+      },
+      {
+       "text": "act test dates 2026",
+       "obs_id": "S16/48",
+       "volume": 23000
+      }
+     ],
+     "v11_examples": [
+      "act test dates 2026",
+      "sat registration deadline"
+     ]
+    },
+    {
+     "id": "US07.06",
+     "title": "Зарегистрироваться на экзамен",
+     "spec": "Результат — процедура записи, обязательные сведения и подтверждение.",
+     "parent": "US07",
+     "count_phrases": 217,
+     "count_observations": 560,
+     "examples": [
+      {
+       "text": "sat registration",
+       "obs_id": "S17/106",
+       "volume": 13000
+      },
+      {
+       "text": "act registration",
+       "obs_id": "S18/18221",
+       "volume": 9200
+      },
+      {
+       "text": "sat sign up",
+       "obs_id": "S20/63",
+       "volume": 4300
+      }
+     ],
+     "v11_examples": [
+      "sat registration"
+     ]
+    },
+    {
+     "id": "US07.07",
+     "title": "Узнать стоимость сдачи",
+     "spec": "Результат — сбор организатора за выбранную операцию.",
+     "parent": "US07",
+     "count_phrases": 77,
+     "count_observations": 150,
+     "examples": [
+      {
+       "text": "lsat cost",
+       "obs_id": "S14/2435",
+       "volume": 1700
+      },
+      {
+       "text": "mcat cost",
+       "obs_id": "S14/2696",
+       "volume": 1500
+      },
+      {
+       "text": "sat cost",
+       "obs_id": "S20/1034",
+       "volume": 1200
+      }
+     ],
+     "v11_examples": [
+      "lsat cost"
+     ]
+    },
+    {
+     "id": "US07.08",
+     "title": "Уточнить требования дня сдачи",
+     "spec": "Результат — перечень условий допуска и нужных вещей.",
+     "parent": "US07",
+     "count_phrases": 103,
+     "count_observations": 214,
+     "examples": [
+      {
+       "text": "test day",
+       "obs_id": "S19/2119",
+       "volume": 2100
+      },
+      {
+       "text": "what to bring to sat",
+       "obs_id": "S19/292",
+       "volume": 1100
+      },
+      {
+       "text": "can you use a calculator on the sat",
+       "obs_id": "S20/5229",
+       "volume": 450
+      }
+     ],
+     "v11_examples": [
+      "what to bring to the sat"
+     ]
+    },
+    {
+     "id": "US07.09",
+     "title": "Найти центр сдачи",
+     "spec": "Результат — список с доступным местом, датой и расстоянием.",
+     "parent": "US07",
+     "count_phrases": 83,
+     "count_observations": 160,
+     "examples": [
+      {
+       "text": "act test centers",
+       "obs_id": "S08/380",
+       "volume": 400
+      },
+      {
+       "text": "sat test locations",
+       "obs_id": "S19/1131",
+       "volume": 350
+      },
+      {
+       "text": "mcat testing centers",
+       "obs_id": "S16/7345",
+       "volume": 300
+      }
+     ],
+     "v11_examples": [
+      "sat test centers near me"
+     ]
+    },
+    {
+     "id": "US07.10",
+     "title": "Перенести запись",
+     "spec": "Результат — порядок переноса и новая допустимая дата.",
+     "parent": "US07",
+     "count_phrases": 17,
+     "count_observations": 48,
+     "examples": [
+      {
+       "text": "how to reschedule sat",
+       "obs_id": "S20/6275",
+       "volume": 90
+      },
+      {
+       "text": "reschedule sat",
+       "obs_id": "S19/5214",
+       "volume": 80
+      },
+      {
+       "text": "can i reschedule my sat",
+       "obs_id": "S20/18105",
+       "volume": 50
+      }
+     ],
+     "v11_examples": [
+      "how to reschedule sat"
+     ]
+    },
+    {
+     "id": "US07.11",
+     "title": "Отменить запись",
+     "spec": "Результат — порядок отказа с применимыми сроками и сборами.",
+     "parent": "US07",
+     "count_phrases": 59,
+     "count_observations": 113,
+     "examples": [
+      {
+       "text": "how to cancel sat registration",
+       "obs_id": "S19/663",
+       "volume": 450
+      },
+      {
+       "text": "cancel sat registration",
+       "obs_id": "S19/1280",
+       "volume": 150
+      },
+      {
+       "text": "can you cancel sat registration",
+       "obs_id": "S19/2352",
+       "volume": 150
+      }
+     ],
+     "v11_examples": [
+      "sat cancellation"
+     ]
+    },
+    {
+     "id": "US07.12",
+     "title": "Проверить возможность повторной сдачи",
+     "spec": "Результат — ограничения числа попыток, интервала или периода.",
+     "parent": "US07",
+     "count_phrases": 107,
+     "count_observations": 343,
+     "examples": [
+      {
+       "text": "how many times can you take the lsat",
+       "obs_id": "S16/778",
+       "volume": 3000
+      },
+      {
+       "text": "can you retake the sat",
+       "obs_id": "S10/2654",
+       "volume": 1100
+      },
+      {
+       "text": "sat retake",
+       "obs_id": "S19/2052",
+       "volume": 400
+      }
+     ],
+     "v11_examples": [
+      "how many times can you take the sat"
+     ]
+    },
+    {
+     "id": "US07.13",
+     "title": "Проверить право на освобождение от экзаменационного сбора",
+     "spec": "Результат — условия льготы и порядок оформления.",
+     "parent": "US07",
+     "count_phrases": 10,
+     "count_observations": 20,
+     "examples": [
+      {
+       "text": "sat fee waiver",
+       "obs_id": "S19/903",
+       "volume": 350
+      },
+      {
+       "text": "fee waiver sat",
+       "obs_id": "S11/19885",
+       "volume": 100
+      },
+      {
+       "text": "ap fee waiver",
+       "obs_id": "S19/6816",
+       "volume": 70
+      }
+     ],
+     "v11_examples": [
+      "sat fee waiver eligibility"
+     ]
+    },
+    {
+     "id": "US07.14",
+     "title": "Оформить специальные условия сдачи",
+     "spec": "Результат — процесс запроса accommodations с ответственными и сроками.",
+     "parent": "US07",
+     "count_phrases": 42,
+     "count_observations": 78,
+     "examples": [
+      {
+       "text": "504 accommodations",
+       "obs_id": "S20/15241",
+       "volume": 2700
+      },
+      {
+       "text": "adhd accommodations",
+       "obs_id": "S20/11965",
+       "volume": 1300
+      },
+      {
+       "text": "testing accommodations",
+       "obs_id": "S19/14478",
+       "volume": 700
+      }
+     ],
+     "v11_examples": [
+      "sat accommodations"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "US08",
+   "title": "Подготовка к экзамену",
+   "origin": "v1.1",
+   "intro": [],
+   "boundary_notes": [
+    "Разграничение. Название экзамена, предмет, номер варианта, PDF, язык и доступность бесплатно уточняют результат. Запрос номера варианта с answers ищет ключ или разбор. Запрос одного названия платформы может вести на внешний ресурс и не подтверждает потребность в отдельной странице подготовки."
+   ],
+   "groups": [
+    {
+     "title": "Самостоятельная подготовка",
+     "leaves": [
+      "US08.01",
+      "US08.02",
+      "US08.03",
+      "US08.04"
+     ]
+    },
+    {
+     "title": "Подготовка с преподавателем",
+     "leaves": [
+      "US08.05",
+      "US08.06",
+      "US08.07"
+     ]
+    }
+   ],
+   "leaves": [
+    {
+     "id": "US08.01",
+     "title": "Получить полный тренировочный вариант",
+     "spec": "Результат — комплект заданий, имитирующий экзамен, с параметрами версии и времени.",
+     "parent": "US08",
+     "count_phrases": 1901,
+     "count_observations": 4815,
+     "examples": [
+      {
+       "text": "sat practice test",
+       "obs_id": "S20/11",
+       "volume": 41000
+      },
+      {
+       "text": "act practice test",
+       "obs_id": "S18/9353",
+       "volume": 26000
+      },
+      {
+       "text": "psat practice test",
+       "obs_id": "S14/229",
+       "volume": 23000
+      }
+     ],
+     "v11_examples": [
+      "sat practice test",
+      "act practice test free"
+     ]
+    },
+    {
+     "id": "US08.02",
+     "title": "Найти задания по теме или банк вопросов",
+     "spec": "Результат — набор упражнений для выбранного раздела, темы или навыка.",
+     "parent": "US08",
+     "count_phrases": 859,
+     "count_observations": 1817,
+     "examples": [
+      {
+       "text": "sat practice questions",
+       "obs_id": "S20/46",
+       "volume": 8500
+      },
+      {
+       "text": "lsat practice questions",
+       "obs_id": "S08/3",
+       "volume": 4500
+      },
+      {
+       "text": "mcat practice questions",
+       "obs_id": "S08/8",
+       "volume": 3900
+      }
+     ],
+     "v11_examples": [
+      "sat question bank",
+      "mcat practice questions"
+     ]
+    },
+    {
+     "id": "US08.03",
+     "title": "Найти учебные материалы и разборы",
+     "spec": "Результат — учебник, памятка, ключ ответов или разбор конкретного варианта.",
+     "parent": "US08",
+     "count_phrases": 488,
+     "count_observations": 1094,
+     "examples": [
+      {
+       "text": "ap stats formula sheet",
+       "obs_id": "S16/21247",
+       "volume": 11000
+      },
+      {
+       "text": "ap physics 1 equation sheet",
+       "obs_id": "S20/81",
+       "volume": 6200
+      },
+      {
+       "text": "ap chem equation sheet",
+       "obs_id": "S19/160",
+       "volume": 3700
+      }
+     ],
+     "v11_examples": [
+      "sat prep book",
+      "sat practice test 7 answers"
+     ]
+    },
+    {
+     "id": "US08.04",
+     "title": "Оценить исходный уровень",
+     "spec": "Результат — диагностика пробелов и базовая оценка по разделам.",
+     "parent": "US08",
+     "count_phrases": 23,
+     "count_observations": 76,
+     "examples": [
+      {
+       "text": "lsat diagnostic test",
+       "obs_id": "S18/301",
+       "volume": 3200
+      },
+      {
+       "text": "mcat diagnostic test",
+       "obs_id": "S14/2662",
+       "volume": 1500
+      },
+      {
+       "text": "gmat diagnostic test",
+       "obs_id": "S14/5809",
+       "volume": 600
+      }
+     ],
+     "v11_examples": [
+      "lsat diagnostic test"
+     ]
+    },
+    {
+     "id": "US08.05",
+     "title": "Подобрать подготовительный курс",
+     "spec": "Результат — список программ занятий с форматом, продолжительностью и стоимостью.",
+     "parent": "US08",
+     "count_phrases": 644,
+     "count_observations": 1849,
+     "examples": [
+      {
+       "text": "sat prep courses",
+       "obs_id": "S19/16541",
+       "volume": 4900
+      },
+      {
+       "text": "lsat prep courses",
+       "obs_id": "S14/1759",
+       "volume": 2500
+      },
+      {
+       "text": "test prep",
+       "obs_id": "S09/12525",
+       "volume": 2400
+      }
+     ],
+     "v11_examples": [
+      "sat prep courses",
+      "lsat prep courses"
+     ]
+    },
+    {
+     "id": "US08.06",
+     "title": "Найти преподавателя для индивидуальной подготовки",
+     "spec": "Результат — список специалистов с нужной специализацией и условиями занятий.",
+     "parent": "US08",
+     "count_phrases": 981,
+     "count_observations": 2896,
+     "examples": [
+      {
+       "text": "organic chemistry tutor",
+       "obs_id": "S14/381",
+       "volume": 15000
+      },
+      {
+       "text": "math tutoring",
+       "obs_id": "S17/349",
+       "volume": 4600
+      },
+      {
+       "text": "online math tutoring",
+       "obs_id": "S17/1089",
+       "volume": 3000
+      }
+     ],
+     "v11_examples": [
+      "sat tutoring",
+      "mcat tutor"
+     ]
+    },
+    {
+     "id": "US08.07",
+     "title": "Составить календарь подготовки",
+     "spec": "Результат — расписание занятий с учётом срока, исходного уровня и цели.",
+     "parent": "US08",
+     "count_phrases": 327,
+     "count_observations": 863,
+     "examples": [
+      {
+       "text": "gre study guide",
+       "obs_id": "S15/29776",
+       "volume": 2900
+      },
+      {
+       "text": "how to study for the act",
+       "obs_id": "S16/1409",
+       "volume": 2900
+      },
+      {
+       "text": "mcat study guide",
+       "obs_id": "S17/1364",
+       "volume": 1800
+      }
+     ],
+     "v11_examples": [
+      "mcat study plan",
+      "mcat study schedule"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "US09",
+   "title": "Результаты экзамена и передача баллов",
+   "origin": "v1.1",
+   "intro": [],
+   "boundary_notes": [
+    "Разграничение. Распределение баллов и средний балл зачисленных описывают разные группы. Если в запросе есть конкретный вуз и нужна характеристика его набора, следует показать статистику соответствующей когорты. act vs sat scores ведёт к сопоставлению шкал, а act vs sat — к выбору экзамена."
+   ],
+   "groups": [
+    {
+     "title": "Получение и интерпретация",
+     "leaves": [
+      "US09.01",
+      "US09.02",
+      "US09.03",
+      "US09.04",
+      "US09.05"
+     ]
+    },
+    {
+     "title": "Использование результата",
+     "leaves": [
+      "US09.06",
+      "US09.07",
+      "US09.08"
+     ]
+    }
+   ],
+   "leaves": [
+    {
+     "id": "US09.01",
+     "title": "Узнать дату публикации результата",
+     "spec": "Результат — календарная дата или срок для конкретной сессии.",
+     "parent": "US09",
+     "count_phrases": 557,
+     "count_observations": 1007,
+     "examples": [
+      {
+       "text": "when do ap scores come out",
+       "obs_id": "S19/404",
+       "volume": 17000
+      },
+      {
+       "text": "what time do sat scores come out",
+       "obs_id": "S19/127",
+       "volume": 3700
+      },
+      {
+       "text": "when are ap scores released 2026",
+       "obs_id": "S19/9449",
+       "volume": 2500
+      }
+     ],
+     "v11_examples": [
+      "sat score release dates"
+     ]
+    },
+    {
+     "id": "US09.02",
+     "title": "Понять шкалу баллов экзамена",
+     "spec": "Результат — границы, шаг измерения и структура итогового балла.",
+     "parent": "US09",
+     "count_phrases": 2353,
+     "count_observations": 6260,
+     "examples": [
+      {
+       "text": "sat scores",
+       "obs_id": "S20/13",
+       "volume": 39000
+      },
+      {
+       "text": "act scores",
+       "obs_id": "S16/47",
+       "volume": 36000
+      },
+      {
+       "text": "ap scores",
+       "obs_id": "S16/68",
+       "volume": 26000
+      }
+     ],
+     "v11_examples": [
+      "sat score range",
+      "lsat score range"
+     ]
+    },
+    {
+     "id": "US09.03",
+     "title": "Сопоставить свой результат с распределением или ориентиром",
+     "spec": "Результат — процентиль, распределение либо справочный диапазон с указанием группы сравнения.",
+     "parent": "US09",
+     "count_phrases": 2232,
+     "count_observations": 5570,
+     "examples": [
+      {
+       "text": "average sat score",
+       "obs_id": "S19/34",
+       "volume": 21000
+      },
+      {
+       "text": "average act score",
+       "obs_id": "S14/401",
+       "volume": 15000
+      },
+      {
+       "text": "what is a good sat score",
+       "obs_id": "S19/28",
+       "volume": 14000
+      }
+     ],
+     "v11_examples": [
+      "sat score percentiles",
+      "what is a good sat score"
+     ]
+    },
+    {
+     "id": "US09.04",
+     "title": "Перевести результат между разными экзаменами",
+     "spec": "Результат — таблица или инструмент сопоставления шкал.",
+     "parent": "US09",
+     "count_phrases": 72,
+     "count_observations": 296,
+     "examples": [
+      {
+       "text": "act to sat conversion",
+       "obs_id": "S16/784",
+       "volume": 4800
+      },
+      {
+       "text": "sat to act conversion",
+       "obs_id": "S18/585",
+       "volume": 3400
+      },
+      {
+       "text": "act vs sat scores",
+       "obs_id": "S18/648",
+       "volume": 1200
+      }
+     ],
+     "v11_examples": [
+      "act to sat conversion",
+      "sat to act conversion"
+     ]
+    },
+    {
+     "id": "US09.05",
+     "title": "Рассчитать объединённый результат нескольких попыток",
+     "spec": "Результат — правило superscore и расчёт по компонентам для конкретного экзамена и получателя.",
+     "parent": "US09",
+     "count_phrases": 142,
+     "count_observations": 425,
+     "examples": [
+      {
+       "text": "act superscore",
+       "obs_id": "S14/4336",
+       "volume": 900
+      },
+      {
+       "text": "sat superscore",
+       "obs_id": "S19/827",
+       "volume": 800
+      },
+      {
+       "text": "superscore sat",
+       "obs_id": "S20/1453",
+       "volume": 700
+      }
+     ],
+     "v11_examples": [
+      "act superscore",
+      "sat superscore"
+     ]
+    },
+    {
+     "id": "US09.06",
+     "title": "Проверить срок допустимости результата",
+     "spec": "Результат — период действия балла у организатора или получателя с привязкой к экзамену.",
+     "parent": "US09",
+     "count_phrases": 35,
+     "count_observations": 80,
+     "examples": [
+      {
+       "text": "how long are lsat scores valid",
+       "obs_id": "S17/9494",
+       "volume": 500
+      },
+      {
+       "text": "do sat scores expire",
+       "obs_id": "S19/6645",
+       "volume": 150
+      },
+      {
+       "text": "do lsat scores expire",
+       "obs_id": "S17/17200",
+       "volume": 90
+      }
+     ],
+     "v11_examples": [
+      "how long are gre scores valid",
+      "how long are lsat scores valid"
+     ]
+    },
+    {
+     "id": "US09.07",
+     "title": "Отправить баллы в учебное заведение",
+     "spec": "Результат — канал отправки, получатель и сроки доставки.",
+     "parent": "US09",
+     "count_phrases": 134,
+     "count_observations": 377,
+     "examples": [
+      {
+       "text": "send sat scores",
+       "obs_id": "S17/955",
+       "volume": 3600
+      },
+      {
+       "text": "how to send sat scores to colleges",
+       "obs_id": "S19/106",
+       "volume": 2300
+      },
+      {
+       "text": "sat score send",
+       "obs_id": "S20/215",
+       "volume": 1200
+      }
+     ],
+     "v11_examples": [
+      "how to send sat scores to colleges",
+      "how long does it take to send sat scores"
+     ]
+    },
+    {
+     "id": "US09.08",
+     "title": "Получить личный результат",
+     "spec": "Результат — отчёт о баллах и порядок доступа к нему.",
+     "parent": "US09",
+     "count_phrases": 281,
+     "count_observations": 485,
+     "examples": [
+      {
+       "text": "how to check ap scores",
+       "obs_id": "S19/55",
+       "volume": 1800
+      },
+      {
+       "text": "how long does it take to get sat scores",
+       "obs_id": "S20/1142",
+       "volume": 1500
+      },
+      {
+       "text": "my ap scores",
+       "obs_id": "S20/155",
+       "volume": 1400
+      }
+     ],
+     "v11_examples": [
+      "sat score report"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "US10",
+   "title": "Опережающее обучение, зачёт и распределение по уровню",
+   "origin": "v1.1",
+   "intro": [],
+   "boundary_notes": [
+    "Разграничение. ap exam schedule и clep registration используют US07, accuplacer practice test использует US08, when do ap scores come out использует US09. ACCUPLACER относится к US10, когда нужен уровень размещения, и к US09, когда спрашивают о получении или шкале баллов. AP, IB, CLEP и dual enrollment хранить как разные механизмы признания или типы образовательного маршрута там, где они подтверждены запросами и требованиями учреждения. Для отдельных сценариев IB нужна собственная опора на данные."
+   ],
+   "groups": [
+    {
+     "title": "Школьный и ранний университетский маршрут",
+     "leaves": [
+      "US10.01",
+      "US10.02",
+      "US10.03"
+     ]
+    },
+    {
+     "title": "Признание результата",
+     "leaves": [
+      "US10.04",
+      "US10.05",
+      "US10.06"
+     ]
+    }
+   ],
+   "leaves": [
+    {
+     "id": "US10.01",
+     "title": "Разобраться в формате опережающего обучения",
+     "spec": "Результат — описание маршрута, требований и вида результата.",
+     "parent": "US10",
+     "count_phrases": 1197,
+     "count_observations": 2610,
+     "examples": [
+      {
+       "text": "dual enrollment",
+       "obs_id": "S48/9",
+       "volume": 24000
+      },
+      {
+       "text": "ap classes",
+       "obs_id": "S16/393",
+       "volume": 18000
+      },
+      {
+       "text": "what is ap",
+       "obs_id": "S19/676",
+       "volume": 5900
+      }
+     ],
+     "v11_examples": [
+      "ap classes in high school",
+      "what is an ap class"
+     ]
+    },
+    {
+     "id": "US10.02",
+     "title": "Выбрать дисциплины и нагрузку на опережающем маршруте",
+     "spec": "Результат — варианты предметов и числа курсов для конкретного класса и цели.",
+     "parent": "US10",
+     "count_phrases": 85,
+     "count_observations": 263,
+     "examples": [
+      {
+       "text": "what are ap classes in high school",
+       "obs_id": "S20/1082",
+       "volume": 2100
+      },
+      {
+       "text": "ap classes in high school",
+       "obs_id": "S14/2667",
+       "volume": 1500
+      },
+      {
+       "text": "how many ap classes are there",
+       "obs_id": "S17/1881",
+       "volume": 1100
+      }
+     ],
+     "v11_examples": [
+      "what ap classes should i take in 10th grade",
+      "how many ap classes should i take in 11th grade"
+     ]
+    },
+    {
+     "id": "US10.03",
+     "title": "Сравнить способы получить университетские кредиты до поступления",
+     "spec": "Результат — сопоставление AP и dual enrollment по способу получения и правилам признания.",
+     "parent": "US10",
+     "count_phrases": 16,
+     "count_observations": 33,
+     "examples": [
+      {
+       "text": "difference between ap and honors",
+       "obs_id": "S11/6409",
+       "volume": 450
+      },
+      {
+       "text": "ap vs dual enrollment",
+       "obs_id": "S20/10462",
+       "volume": 350
+      },
+      {
+       "text": "what is the difference between ap and honors",
+       "obs_id": "S19/12836",
+       "volume": 250
+      }
+     ],
+     "v11_examples": [
+      "ap vs dual enrollment"
+     ]
+    },
+    {
+     "id": "US10.04",
+     "title": "Проверить зачёт экзамена или курса у конкретного вуза",
+     "spec": "Результат — правило сопоставления экзамена, результата и числа кредитов или заменяемого курса.",
+     "parent": "US10",
+     "count_phrases": 271,
+     "count_observations": 551,
+     "examples": [
+      {
+       "text": "ap credit",
+       "obs_id": "S19/616",
+       "volume": 1000
+      },
+      {
+       "text": "do ap classes count as college credit",
+       "obs_id": "S19/2286",
+       "volume": 800
+      },
+      {
+       "text": "ap credits",
+       "obs_id": "S14/9333",
+       "volume": 350
+      }
+     ],
+     "v11_examples": [
+      "purdue ap credit transfer",
+      "credit by exam"
+     ]
+    },
+    {
+     "id": "US10.05",
+     "title": "Понять распределение по уровню курса после диагностического теста",
+     "spec": "Результат — схема размещения или правила интерпретации результата в учебном заведении.",
+     "parent": "US10",
+     "count_phrases": 215,
+     "count_observations": 433,
+     "examples": [
+      {
+       "text": "accuplacer test voucher",
+       "obs_id": "S19/3935",
+       "volume": 3400
+      },
+      {
+       "text": "placement test",
+       "obs_id": "S19/2878",
+       "volume": 1900
+      },
+      {
+       "text": "tsia2 accuplacer",
+       "obs_id": "S19/1049",
+       "volume": 1100
+      }
+     ],
+     "v11_examples": [
+      "college placement test",
+      "accuplacer scores meaning"
+     ]
+    },
+    {
+     "id": "US10.06",
+     "title": "Проверить, даёт ли результат академическое отличие",
+     "spec": "Результат — вид награды, требования и способ её документирования.",
+     "parent": "US10",
+     "count_phrases": 266,
+     "count_observations": 471,
+     "examples": [
+      {
+       "text": "ap seminar",
+       "obs_id": "S19/29",
+       "volume": 15000
+      },
+      {
+       "text": "ap scholar with distinction",
+       "obs_id": "S20/51",
+       "volume": 8600
+      },
+      {
+       "text": "what is ap seminar",
+       "obs_id": "S20/190",
+       "volume": 5500
+      }
+     ],
+     "v11_examples": [
+      "ap scholar requirements",
+      "ap scholar with distinction"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "US11",
+   "title": "Подготовка пакета и оценочных материалов",
+   "origin": "v1.1",
+   "intro": [
+    "Ветка отвечает на вопрос о составе заявки и подготовке конкретного материала. Для подачи готовой заявки см. US12, для подготовки к стандартизированному экзамену см. US08."
+   ],
+   "boundary_notes": [],
+   "groups": [
+    {
+     "title": "Состав пакета и учебные документы",
+     "leaves": [
+      "US11.01",
+      "US11.02"
+     ]
+    },
+    {
+     "title": "Письменные материалы",
+     "leaves": [
+      "US11.03",
+      "US11.04",
+      "US11.05"
+     ]
+    },
+    {
+     "title": "Рекомендации и оценивание кандидата",
+     "leaves": [
+      "US11.06",
+      "US11.07",
+      "US11.08",
+      "US11.09",
+      "US11.10"
+     ]
+    }
+   ],
+   "leaves": [
+    {
+     "id": "US11.01",
+     "title": "Собрать обязательные компоненты заявки",
+     "spec": "Ответом служит список документов и действий для выбранной программы, категории кандидата и раунда.",
+     "parent": "US11",
+     "count_phrases": 730,
+     "count_observations": 1498,
+     "examples": [
+      {
+       "text": "how to get into medical school",
+       "obs_id": "S17/1229",
+       "volume": 3300
+      },
+      {
+       "text": "admission requirements",
+       "obs_id": "S13/8172",
+       "volume": 1900
+      },
+      {
+       "text": "stanford admission requirements",
+       "obs_id": "S68/1677",
+       "volume": 600
+      }
+     ],
+     "v11_examples": [
+      "college application requirements",
+      "law school application checklist"
+     ]
+    },
+    {
+     "id": "US11.02",
+     "title": "Определить, какую выписку об успеваемости предоставить",
+     "spec": "Ответ фиксирует вид документа и допустимый статус копии.",
+     "parent": "US11",
+     "count_phrases": 12,
+     "count_observations": 13,
+     "examples": [
+      {
+       "text": "what is an official transcript high school",
+       "obs_id": "S20/16148",
+       "volume": 50
+      },
+      {
+       "text": "cmu transcript request",
+       "obs_id": "S76/12627",
+       "volume": 40
+      },
+      {
+       "text": "avila university transcript request",
+       "obs_id": "S61/20800",
+       "volume": 30
+      }
+     ],
+     "v11_examples": [
+      "official high school transcript"
+     ]
+    },
+    {
+     "id": "US11.03",
+     "title": "Найти тему и требования к вступительному эссе",
+     "spec": "Ответ содержит формулировку задания и ограничения, привязанные к конкретной заявке.",
+     "parent": "US11",
+     "count_phrases": 59,
+     "count_observations": 117,
+     "examples": [
+      {
+       "text": "how long does an essay have to be",
+       "obs_id": "S13/20555",
+       "volume": 500
+      },
+      {
+       "text": "ap lang argument essay prompts",
+       "obs_id": "S19/4725",
+       "volume": 350
+      },
+      {
+       "text": "commonapp essay prompts",
+       "obs_id": "S16/7990",
+       "volume": 300
+      }
+     ],
+     "v11_examples": [
+      "common app essay prompts",
+      "how long should a college application essay be"
+     ]
+    },
+    {
+     "id": "US11.04",
+     "title": "Подготовить вступительное эссе",
+     "spec": "Ответ даёт план, рекомендации по написанию или правке текста с учётом заданной темы.",
+     "parent": "US11",
+     "count_phrases": 605,
+     "count_observations": 1274,
+     "examples": [
+      {
+       "text": "essay examples",
+       "obs_id": "S20/1222",
+       "volume": 7000
+      },
+      {
+       "text": "college essay",
+       "obs_id": "S18/326",
+       "volume": 6000
+      },
+      {
+       "text": "how to write a college essay",
+       "obs_id": "S14/983",
+       "volume": 5200
+      }
+     ],
+     "v11_examples": [
+      "how to write a college application essay",
+      "college application essay format"
+     ]
+    },
+    {
+     "id": "US11.05",
+     "title": "Подготовить заявление о целях обучения",
+     "spec": "Ответ охватывает академические или исследовательские цели и их связь с программой.",
+     "parent": "US11",
+     "count_phrases": 264,
+     "count_observations": 380,
+     "examples": [
+      {
+       "text": "how to write a statement of purpose",
+       "obs_id": "S18/250",
+       "volume": 3000
+      },
+      {
+       "text": "purpose statement examples",
+       "obs_id": "S06/1192",
+       "volume": 2700
+      },
+      {
+       "text": "research statement",
+       "obs_id": "S76/3547",
+       "volume": 2500
+      }
+     ],
+     "v11_examples": [
+      "how to write a statement of purpose",
+      "statement of purpose graduate school"
+     ]
+    },
+    {
+     "id": "US11.06",
+     "title": "Определить состав и число рекомендаций",
+     "spec": "Ответ фиксирует запрашиваемое число писем и допустимых авторов для соответствующей заявки.",
+     "parent": "US11",
+     "count_phrases": 13,
+     "count_observations": 24,
+     "examples": [
+      {
+       "text": "how many letters of recommendation for college",
+       "obs_id": "S20/666",
+       "volume": 2600
+      },
+      {
+       "text": "who should write my letter of recommendation",
+       "obs_id": "S07/5989",
+       "volume": 30
+      }
+     ],
+     "v11_examples": [
+      "how many letters of recommendation for college",
+      "medical school letter of recommendation"
+     ]
+    },
+    {
+     "id": "US11.07",
+     "title": "Получить рекомендательное письмо",
+     "spec": "Ответ задаёт порядок запроса и согласования его отправки.",
+     "parent": "US11",
+     "count_phrases": 18,
+     "count_observations": 44,
+     "examples": [
+      {
+       "text": "how to get a letter of recommendation",
+       "obs_id": "S20/19420",
+       "volume": 300
+      },
+      {
+       "text": "who should i ask for letters of recommendation",
+       "obs_id": "S13/21083",
+       "volume": 80
+      },
+      {
+       "text": "request letter of recommendation",
+       "obs_id": "S11/25889",
+       "volume": 80
+      }
+     ],
+     "v11_examples": [
+      "how to get a letter of recommendation"
+     ]
+    },
+    {
+     "id": "US11.08",
+     "title": "Подготовить вступительное портфолио",
+     "spec": "Ответ определяет состав работ и правила их представления. Предметная проверка AP и портфолио для AP относятся к соответствующему экзамену.",
+     "parent": "US11",
+     "count_phrases": 24,
+     "count_observations": 42,
+     "examples": [
+      {
+       "text": "ap art portfolio",
+       "obs_id": "S19/945",
+       "volume": 1000
+      },
+      {
+       "text": "ap studio art portfolio",
+       "obs_id": "S19/5067",
+       "volume": 250
+      },
+      {
+       "text": "college portfolio",
+       "obs_id": "S19/5443",
+       "volume": 250
+      }
+     ],
+     "v11_examples": [
+      "college portfolio",
+      "how to make a college portfolio"
+     ]
+    },
+    {
+     "id": "US11.09",
+     "title": "Написать рекомендательное письмо",
+     "spec": "Ответ задаёт содержательные требования и формат письма для автора.",
+     "parent": "US11",
+     "count_phrases": 24,
+     "count_observations": 55,
+     "examples": [
+      {
+       "text": "recommendation letter for college",
+       "obs_id": "S13/7303",
+       "volume": 1000
+      },
+      {
+       "text": "what should a letter of recommendation include",
+       "obs_id": "S10/21386",
+       "volume": 300
+      },
+      {
+       "text": "how to write a letter of recommendation for yourself",
+       "obs_id": "S09/5497",
+       "volume": 100
+      }
+     ],
+     "v11_examples": [
+      "what should a letter of recommendation include",
+      "what should a letter of recommendation look like"
+     ]
+    },
+    {
+     "id": "US11.10",
+     "title": "Подготовиться к вступительному интервью",
+     "spec": "Ответ содержит темы, типовые вопросы и рекомендации по формату конкретного интервью.",
+     "parent": "US11",
+     "count_phrases": 64,
+     "count_observations": 160,
+     "examples": [
+      {
+       "text": "medical school interview questions",
+       "obs_id": "S18/35",
+       "volume": 1700
+      },
+      {
+       "text": "med school interview questions",
+       "obs_id": "S18/37",
+       "volume": 1000
+      },
+      {
+       "text": "college interview tips",
+       "obs_id": "S15/10415",
+       "volume": 400
+      }
+     ],
+     "v11_examples": [
+      "how to prepare for a college interview",
+      "medical school interview questions"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "US12",
+   "title": "Подача заявки и решение о приёме",
+   "origin": "v1.1",
+   "intro": [
+    "Ветка ведёт от выбора раунда до интерпретации решения. Дедлайн подачи, дата решения и последний день подтверждения места относятся к разным событиям."
+   ],
+   "boundary_notes": [],
+   "groups": [
+    {
+     "title": "Порядок подачи и календарь",
+     "leaves": [
+      "US12.01",
+      "US12.02",
+      "US12.03",
+      "US12.04",
+      "US12.05"
+     ]
+    },
+    {
+     "title": "Решение и справочные показатели",
+     "leaves": [
+      "US12.06",
+      "US12.07",
+      "US12.08",
+      "US12.09",
+      "US12.10",
+      "US12.11"
+     ]
+    }
+   ],
+   "leaves": [
+    {
+     "id": "US12.01",
+     "title": "Выбрать режим подачи",
+     "spec": "Ответ сравнивает Early Action, Early Decision, Regular Decision и rolling admission по правилам и обязательствам. Название режима задаёт вариант ответа внутри одной группы.",
+     "parent": "US12",
+     "count_phrases": 669,
+     "count_observations": 1750,
+     "examples": [
+      {
+       "text": "early action vs early decision",
+       "obs_id": "S14/389",
+       "volume": 15000
+      },
+      {
+       "text": "early decision vs early action",
+       "obs_id": "S14/581",
+       "volume": 9600
+      },
+      {
+       "text": "what is rolling admission",
+       "obs_id": "S18/94",
+       "volume": 7500
+      }
+     ],
+     "v11_examples": [
+      "early action vs early decision",
+      "what is rolling admission"
+     ]
+    },
+    {
+     "id": "US12.02",
+     "title": "Узнать, когда открывается подача",
+     "spec": "Ответ возвращает дату начала приёма заявок для выбранного набора.",
+     "parent": "US12",
+     "count_phrases": 84,
+     "count_observations": 264,
+     "examples": [
+      {
+       "text": "when do college applications open",
+       "obs_id": "S11/1916",
+       "volume": 1900
+      },
+      {
+       "text": "when does common app open",
+       "obs_id": "S14/4096",
+       "volume": 900
+      },
+      {
+       "text": "when to apply for college",
+       "obs_id": "S10/11983",
+       "volume": 600
+      }
+     ],
+     "v11_examples": [
+      "when do college applications open",
+      "when do med school applications open"
+     ]
+    },
+    {
+     "id": "US12.03",
+     "title": "Найти крайний срок подачи",
+     "spec": "Ответ возвращает дату закрытия для программы, раунда и набора.",
+     "parent": "US12",
+     "count_phrases": 522,
+     "count_observations": 1143,
+     "examples": [
+      {
+       "text": "college application deadlines",
+       "obs_id": "S11/702",
+       "volume": 5900
+      },
+      {
+       "text": "when are college applications due",
+       "obs_id": "S13/45",
+       "volume": 4100
+      },
+      {
+       "text": "coastal carolina application deadline",
+       "obs_id": "S59/6001",
+       "volume": 1400
+      }
+     ],
+     "v11_examples": [
+      "college application deadlines for fall 2027",
+      "when are regular decision applications due"
+     ]
+    },
+    {
+     "id": "US12.04",
+     "title": "Подать заявку через нужный канал",
+     "spec": "Ответ ведёт по шагам от формы до подтверждения отправки и может включать ссылку на систему подачи.",
+     "parent": "US12",
+     "count_phrases": 792,
+     "count_observations": 1746,
+     "examples": [
+      {
+       "text": "apply",
+       "obs_id": "S57/9",
+       "volume": 33000
+      },
+      {
+       "text": "cal state apply",
+       "obs_id": "S56/2",
+       "volume": 25000
+      },
+      {
+       "text": "applytexas",
+       "obs_id": "S57/2",
+       "volume": 23000
+      }
+     ],
+     "v11_examples": [
+      "how to apply for college",
+      "how to submit common app application"
+     ]
+    },
+    {
+     "id": "US12.05",
+     "title": "Определить, как получить освобождение от сбора за подачу",
+     "spec": "Ответ охватывает право на освобождение и способ его оформления. Для сбора за экзамен применяется экзаменационная ветка.",
+     "parent": "US12",
+     "count_phrases": 23,
+     "count_observations": 36,
+     "examples": [
+      {
+       "text": "free application colleges",
+       "obs_id": "S32/1766",
+       "volume": 350
+      },
+      {
+       "text": "college free application",
+       "obs_id": "S57/97",
+       "volume": 150
+      },
+      {
+       "text": "fee waivers for college applications",
+       "obs_id": "S56/1638",
+       "volume": 150
+      }
+     ],
+     "v11_examples": [
+      "college application fee waiver",
+      "common app fee waiver"
+     ]
+    },
+    {
+     "id": "US12.06",
+     "title": "Найти дату публикации решения",
+     "spec": "Ответ возвращает календарь решения для соответствующих набора и раунда.",
+     "parent": "US12",
+     "count_phrases": 134,
+     "count_observations": 161,
+     "examples": [
+      {
+       "text": "uf early action decision date",
+       "obs_id": "S59/7755",
+       "volume": 1800
+      },
+      {
+       "text": "northeastern early action decision date",
+       "obs_id": "S59/10980",
+       "volume": 1300
+      },
+      {
+       "text": "early decision dates 2025",
+       "obs_id": "S11/4782",
+       "volume": 600
+      }
+     ],
+     "v11_examples": [
+      "early decision release dates",
+      "when do you hear back from grad schools"
+     ]
+    },
+    {
+     "id": "US12.07",
+     "title": "Проверить факт приёма",
+     "spec": "Ответ объясняет, где искать решение и как распознать уведомление о приёме.",
+     "parent": "US12",
+     "count_phrases": 104,
+     "count_observations": 142,
+     "examples": [
+      {
+       "text": "what school district am i in",
+       "obs_id": "S27/1259",
+       "volume": 17000
+      },
+      {
+       "text": "college acceptance letter",
+       "obs_id": "S09/539",
+       "volume": 2300
+      },
+      {
+       "text": "which school district am i in",
+       "obs_id": "S28/67",
+       "volume": 2200
+      }
+     ],
+     "v11_examples": [
+      "how do i know if i got accepted into a college"
+     ]
+    },
+    {
+     "id": "US12.08",
+     "title": "Разобраться с листом ожидания",
+     "spec": "Ответ объясняет состояние waitlist и действия, которыми кандидат может подтвердить интерес.",
+     "parent": "US12",
+     "count_phrases": 100,
+     "count_observations": 167,
+     "examples": [
+      {
+       "text": "waitlisted meaning",
+       "obs_id": "S13/17112",
+       "volume": 1000
+      },
+      {
+       "text": "what does waitlisted mean",
+       "obs_id": "S12/8512",
+       "volume": 900
+      },
+      {
+       "text": "college waitlist",
+       "obs_id": "S10/128",
+       "volume": 250
+      }
+     ],
+     "v11_examples": [
+      "how do college waitlists work",
+      "how to get off college waitlist"
+     ]
+    },
+    {
+     "id": "US12.09",
+     "title": "Разобраться с отложенным решением",
+     "spec": "Ответ объясняет перенос рассмотрения заявки и различие состояний deferred и waitlisted. Перенос начала учёбы после приёма относится к US13.05.",
+     "parent": "US12",
+     "count_phrases": 22,
+     "count_observations": 46,
+     "examples": [
+      {
+       "text": "deferred meaning college",
+       "obs_id": "S13/2735",
+       "volume": 1500
+      },
+      {
+       "text": "deferred college",
+       "obs_id": "S11/8220",
+       "volume": 350
+      },
+      {
+       "text": "what does it mean to get deferred from a college",
+       "obs_id": "S11/8262",
+       "volume": 350
+      }
+     ],
+     "v11_examples": [
+      "deferred meaning college",
+      "college admissions deferred vs waitlist"
+     ]
+    },
+    {
+     "id": "US12.10",
+     "title": "Проверить историческую долю принятых",
+     "spec": "Ответ даёт показатель для конкретного учреждения или выборки с годом, категорией и источником. Подбор нескольких вузов по селективности относится к US02.",
+     "parent": "US12",
+     "count_phrases": 11353,
+     "count_observations": 57906,
+     "examples": [
+      {
+       "text": "ucla acceptance rate",
+       "obs_id": "S59/747",
+       "volume": 52000
+      },
+      {
+       "text": "nyu acceptance rate",
+       "obs_id": "S59/202",
+       "volume": 46000
+      },
+      {
+       "text": "usc acceptance rate",
+       "obs_id": "S59/272",
+       "volume": 45000
+      }
+     ],
+     "v11_examples": [
+      "harvard acceptance rate",
+      "purdue acceptance rate"
+     ]
+    },
+    {
+     "id": "US12.11",
+     "title": "Узнать сумму сбора за подачу заявки",
+     "spec": "Ответ содержит ставку и условия её применения для выбранного приёмного цикла.",
+     "parent": "US12",
+     "count_phrases": 130,
+     "count_observations": 197,
+     "examples": [
+      {
+       "text": "colleges with no application fee",
+       "obs_id": "S29/118",
+       "volume": 1600
+      },
+      {
+       "text": "common app fee waiver",
+       "obs_id": "S20/8299",
+       "volume": 1300
+      },
+      {
+       "text": "college application fee waiver",
+       "obs_id": "S11/4721",
+       "volume": 600
+      }
+     ],
+     "v11_examples": [
+      "princeton application fee",
+      "famu application fee"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "US13",
+   "title": "Перевод и начало учёбы",
+   "origin": "v1.1",
+   "intro": [
+    "Для перевода предметом становится переход между организациями. После приёма предметом становится место в конкретном наборе и переход к обучению."
+   ],
+   "boundary_notes": [],
+   "groups": [
+    {
+     "title": "Перевод между организациями",
+     "leaves": [
+      "US13.01",
+      "US13.02"
+     ]
+    },
+    {
+     "title": "Подтверждение места и вход в обучение",
+     "leaves": [
+      "US13.03",
+      "US13.04",
+      "US13.05",
+      "US13.06"
+     ]
+    }
+   ],
+   "leaves": [
+    {
+     "id": "US13.01",
+     "title": "Разобраться, как перевестись в другой колледж",
+     "spec": "Ответ описывает порядок перехода и требования к кандидату на перевод. Переход из community college задаёт исходный тип учреждения.",
+     "parent": "US13",
+     "count_phrases": 170,
+     "count_observations": 277,
+     "examples": [
+      {
+       "text": "transferring",
+       "obs_id": "S16/2401",
+       "volume": 7600
+      },
+      {
+       "text": "how to transfer colleges",
+       "obs_id": "S15/26827",
+       "volume": 1800
+      },
+      {
+       "text": "college transfer",
+       "obs_id": "S14/6262",
+       "volume": 600
+      }
+     ],
+     "v11_examples": [
+      "how to transfer colleges",
+      "transferring from community college to university"
+     ]
+    },
+    {
+     "id": "US13.02",
+     "title": "Определить применимость ранее полученных зачётных единиц",
+     "spec": "Ответ зависит от срока, пройденных дисциплин и правил принимающего учреждения. Для зачёта результата AP, CLEP или аналогичного экзамена см. US10.",
+     "parent": "US13",
+     "count_phrases": 19,
+     "count_observations": 20,
+     "examples": [
+      {
+       "text": "do transfer credits count towards gpa",
+       "obs_id": "S45/2024",
+       "volume": 150
+      },
+      {
+       "text": "csu transfer credits",
+       "obs_id": "S56/2580",
+       "volume": 90
+      },
+      {
+       "text": "how long are transfer credits good for",
+       "obs_id": "S09/3934",
+       "volume": 40
+      }
+     ],
+     "v11_examples": [
+      "how long are transfer credits good for"
+     ]
+    },
+    {
+     "id": "US13.03",
+     "title": "Узнать крайний срок и условия подтверждения места",
+     "spec": "Ответ фиксирует срок ответа на предложение и связанные обязательства.",
+     "parent": "US13",
+     "count_phrases": 14,
+     "count_observations": 29,
+     "examples": [
+      {
+       "text": "national decision day",
+       "obs_id": "S20/24640",
+       "volume": 900
+      },
+      {
+       "text": "national college decision day",
+       "obs_id": "S19/11370",
+       "volume": 500
+      },
+      {
+       "text": "when do you have to decide on a college",
+       "obs_id": "S13/26346",
+       "volume": 150
+      }
+     ],
+     "v11_examples": [
+      "when do you have to accept a college offer",
+      "can you commit to two colleges"
+     ]
+    },
+    {
+     "id": "US13.04",
+     "title": "Пройти зачисление после получения предложения",
+     "spec": "Ответ задаёт оставшиеся шаги и состояние завершения зачисления.",
+     "parent": "US13",
+     "count_phrases": 15,
+     "count_observations": 24,
+     "examples": [
+      {
+       "text": "matriculation rate",
+       "obs_id": "S26/22294",
+       "volume": 90
+      },
+      {
+       "text": "how do i know if i got accepted into a college",
+       "obs_id": "S11/27398",
+       "volume": 80
+      },
+      {
+       "text": "how to enroll in college",
+       "obs_id": "S11/28119",
+       "volume": 70
+      }
+     ],
+     "v11_examples": [
+      "how to enroll in college",
+      "i got accepted to college now what"
+     ]
+    },
+    {
+     "id": "US13.05",
+     "title": "Перенести начало учёбы после приёма",
+     "spec": "Ответ определяет возможность отложенного старта и действие, необходимое для запроса переноса.",
+     "parent": "US13",
+     "count_phrases": 4,
+     "count_observations": 10,
+     "examples": [
+      {
+       "text": "defer enrollment meaning",
+       "obs_id": "S20/22558",
+       "volume": 50
+      },
+      {
+       "text": "what does defer enrollment mean",
+       "obs_id": "S17/22624",
+       "volume": 20
+      }
+     ],
+     "v11_examples": [
+      "defer enrollment meaning",
+      "if you get accepted to a college can you go later"
+     ]
+    },
+    {
+     "id": "US13.06",
+     "title": "Пройти вводную встречу и адаптацию первокурсника",
+     "spec": "Ответ объясняет назначение orientation и что ожидается от участника.",
+     "parent": "US13",
+     "count_phrases": 11,
+     "count_observations": 16,
+     "examples": [
+      {
+       "text": "college orientation",
+       "obs_id": "S19/23562",
+       "volume": 700
+      },
+      {
+       "text": "what is orientation in school",
+       "obs_id": "S20/7485",
+       "volume": 450
+      },
+      {
+       "text": "college freshman orientation",
+       "obs_id": "S09/7838",
+       "volume": 30
+      }
+     ],
+     "v11_examples": [
+      "college orientation",
+      "what is freshman orientation"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "US14",
+   "title": "Стоимость обучения и проживания",
+   "origin": "v1.1",
+   "intro": [],
+   "boundary_notes": [],
+   "groups": [
+    {
+     "title": "Опубликованные цены и сопоставление",
+     "leaves": [
+      "US14.01",
+      "US14.02",
+      "US14.03"
+     ]
+    },
+    {
+     "title": "Полная и индивидуальная стоимость",
+     "leaves": [
+      "US14.04",
+      "US14.05",
+      "US14.06"
+     ]
+    }
+   ],
+   "leaves": [
+    {
+     "id": "US14.01",
+     "title": "Узнать ставку за обучение и обязательные сборы",
+     "spec": "В ответе отдельные строки для tuition и fees с вузом, программой, периодом и единицей начисления.",
+     "parent": "US14",
+     "count_phrases": 9889,
+     "count_observations": 26026,
+     "examples": [
+      {
+       "text": "penn state tuition",
+       "obs_id": "S59/18228",
+       "volume": 12000
+      },
+      {
+       "text": "high point university cost",
+       "obs_id": "S59/1621",
+       "volume": 6100
+      },
+      {
+       "text": "what is tuition",
+       "obs_id": "S19/4357",
+       "volume": 6000
+      }
+     ],
+     "v11_examples": [
+      "north carolina state university undergraduate tuition and fees",
+      "masters tuition"
+     ]
+    },
+    {
+     "id": "US14.02",
+     "title": "Сопоставить цену со средним уровнем",
+     "spec": "Дать ориентир по сопоставимой группе и единице измерения, например за учебный год в определённом секторе.",
+     "parent": "US14",
+     "count_phrases": 158,
+     "count_observations": 264,
+     "examples": [
+      {
+       "text": "average college tuition",
+       "obs_id": "S19/2603",
+       "volume": 4700
+      },
+      {
+       "text": "average cost of college",
+       "obs_id": "S26/7990",
+       "volume": 3700
+      },
+      {
+       "text": "cost of college",
+       "obs_id": "S19/8803",
+       "volume": 1900
+      }
+     ],
+     "v11_examples": [
+      "average college tuition",
+      "average medical school tuition"
+     ]
+    },
+    {
+     "id": "US14.03",
+     "title": "Проверить ставку для своей категории резидентства",
+     "spec": "Показать ставки in-state и out-of-state в одном периоде и основание их применения. Статус кандидата требует отдельного подтверждения.",
+     "parent": "US14",
+     "count_phrases": 2532,
+     "count_observations": 7914,
+     "examples": [
+      {
+       "text": "penn state out of state tuition",
+       "obs_id": "S59/2150",
+       "volume": 4500
+      },
+      {
+       "text": "clemson out of state acceptance rate",
+       "obs_id": "S10/26655",
+       "volume": 3200
+      },
+      {
+       "text": "purdue out of state tuition",
+       "obs_id": "S63/2583",
+       "volume": 3000
+      }
+     ],
+     "v11_examples": [
+      "rutgers in state tuition",
+      "penn state out of state tuition"
+     ]
+    },
+    {
+     "id": "US14.04",
+     "title": "Узнать бюджет Cost of Attendance",
+     "spec": "Показать опубликованную вузом совокупную оценку, период, прямые начисления и предполагаемые расходы.",
+     "parent": "US14",
+     "count_phrases": 794,
+     "count_observations": 2130,
+     "examples": [
+      {
+       "text": "uc berkeley cost of attendance",
+       "obs_id": "S64/23530",
+       "volume": 1200
+      },
+      {
+       "text": "purdue cost of attendance",
+       "obs_id": "S11/3073",
+       "volume": 1100
+      },
+      {
+       "text": "stanford cost of attendance",
+       "obs_id": "S59/17126",
+       "volume": 900
+      }
+     ],
+     "v11_examples": [
+      "purdue cost of attendance",
+      "stanford cost of attendance"
+     ]
+    },
+    {
+     "id": "US14.05",
+     "title": "Разобрать расходы на жильё и питание",
+     "spec": "Объяснить состав room and board, связывая оценку с вариантом проживания и планом питания.",
+     "parent": "US14",
+     "count_phrases": 645,
+     "count_observations": 1166,
+     "examples": [
+      {
+       "text": "what is room and board",
+       "obs_id": "S19/6656",
+       "volume": 2700
+      },
+      {
+       "text": "at an educational institution, the cost of room and board includes",
+       "obs_id": "S19/3743",
+       "volume": 2400
+      },
+      {
+       "text": "unc chapel hill tuition and room and board",
+       "obs_id": "S59/9541",
+       "volume": 500
+      }
+     ],
+     "v11_examples": [
+      "what is room and board"
+     ]
+    },
+    {
+     "id": "US14.06",
+     "title": "Оценить чистую цену после грантов и стипендий",
+     "spec": "Разъяснить различие опубликованной и чистой цены, дать калькулятор с вводом данных домохозяйства и отметить предварительный характер результата.",
+     "parent": "US14",
+     "count_phrases": 749,
+     "count_observations": 1536,
+     "examples": [
+      {
+       "text": "most affordable cities in the us",
+       "obs_id": "S32/4333",
+       "volume": 2800
+      },
+      {
+       "text": "net price calculator",
+       "obs_id": "S20/493",
+       "volume": 2400
+      },
+      {
+       "text": "net cost",
+       "obs_id": "S19/27394",
+       "volume": 2300
+      }
+     ],
+     "v11_examples": [
+      "sticker price vs net price",
+      "net price calculator"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "US15",
+   "title": "Гранты и стипендии",
+   "origin": "v1.1",
+   "intro": [],
+   "boundary_notes": [],
+   "groups": [
+    {
+     "title": "Механизм и поиск",
+     "leaves": [
+      "US15.01",
+      "US15.02",
+      "US15.03",
+      "US15.04"
+     ]
+    },
+    {
+     "title": "Право на выплату и оформление",
+     "leaves": [
+      "US15.05",
+      "US15.06",
+      "US15.07",
+      "US15.08"
+     ]
+    }
+   ],
+   "leaves": [
+    {
+     "id": "US15.01",
+     "title": "Разобраться в видах безвозвратной поддержки",
+     "spec": "Сопоставить grant и scholarship, а также основания присуждения за достижения и по финансовой нуждаемости.",
+     "parent": "US15",
+     "count_phrases": 83,
+     "count_observations": 186,
+     "examples": [
+      {
+       "text": "merit based meaning",
+       "obs_id": "S15/8538",
+       "volume": 2100
+      },
+      {
+       "text": "explain how grants are different from scholarships.",
+       "obs_id": "S11/2982",
+       "volume": 1100
+      },
+      {
+       "text": "grant vs scholarship",
+       "obs_id": "S20/13536",
+       "volume": 800
+      }
+     ],
+     "v11_examples": [
+      "explain how grants are different from scholarships.",
+      "merit based scholarships for college students",
+      "need-based scholarships"
+     ]
+    },
+    {
+     "id": "US15.02",
+     "title": "Найти подходящие программы поддержки",
+     "spec": "Выдать список с фильтрами по уровню, специальности, профилю кандидата, месту обучения и циклу конкурса.",
+     "parent": "US15",
+     "count_phrases": 4307,
+     "count_observations": 10687,
+     "examples": [
+      {
+       "text": "scholarships",
+       "obs_id": "S11/6",
+       "volume": 230000
+      },
+      {
+       "text": "scholarship",
+       "obs_id": "S12/20",
+       "volume": 60000
+      },
+      {
+       "text": "scholarships for college",
+       "obs_id": "S13/28",
+       "volume": 29000
+      }
+     ],
+     "v11_examples": [
+      "scholarship finder",
+      "trade school scholarships",
+      "phd scholarships"
+     ]
+    },
+    {
+     "id": "US15.03",
+     "title": "Изучить конкретную программу поддержки",
+     "spec": "Дать карточку с организатором, видом выплаты, суммой или диапазоном и сроком действия.",
+     "parent": "US15",
+     "count_phrases": 271,
+     "count_observations": 606,
+     "examples": [
+      {
+       "text": "questbridge",
+       "obs_id": "S27/48",
+       "volume": 17000
+      },
+      {
+       "text": "national merit scholarship",
+       "obs_id": "S13/271",
+       "volume": 16000
+      },
+      {
+       "text": "what is a pell grant",
+       "obs_id": "S11/395",
+       "volume": 11000
+      }
+     ],
+     "v11_examples": [
+      "national merit scholarship",
+      "what is a pell grant",
+      "hrsa nurse corps scholarship program"
+     ]
+    },
+    {
+     "id": "US15.04",
+     "title": "Разобраться в моделях поддержки магистрантов и докторантов",
+     "spec": "Сопоставить assistantship и fellowship по способу назначения, выплатам и обязанностям, если они предусмотрены.",
+     "parent": "US15",
+     "count_phrases": 105,
+     "count_observations": 143,
+     "examples": [
+      {
+       "text": "atlas fellowship",
+       "obs_id": "S20/9092",
+       "volume": 400
+      },
+      {
+       "text": "graduate teaching assistant",
+       "obs_id": "S17/19865",
+       "volume": 300
+      },
+      {
+       "text": "fellowships for graduate students",
+       "obs_id": "S66/393",
+       "volume": 300
+      }
+     ],
+     "v11_examples": [
+      "what is an assistantship",
+      "teaching assistantship",
+      "mcknight doctoral fellowship"
+     ]
+    },
+    {
+     "id": "US15.05",
+     "title": "Проверить соответствие условиям поддержки",
+     "spec": "Ответ сопоставляет профиль кандидата с правилами конкурса.",
+     "parent": "US15",
+     "count_phrases": 99,
+     "count_observations": 247,
+     "examples": [
+      {
+       "text": "bright futures scholarship requirements",
+       "obs_id": "S12/5177",
+       "volume": 2500
+      },
+      {
+       "text": "national merit scholarship requirements",
+       "obs_id": "S20/2446",
+       "volume": 1800
+      },
+      {
+       "text": "pell eligible",
+       "obs_id": "S20/9365",
+       "volume": 1300
+      }
+     ],
+     "v11_examples": [
+      "bright futures scholarship requirements",
+      "federal pell grant requirements"
+     ]
+    },
+    {
+     "id": "US15.06",
+     "title": "Подготовить и подать заявку на стипендию",
+     "spec": "Дать последовательность действий и список материалов по правилам организатора, включая эссе, когда оно требуется.",
+     "parent": "US15",
+     "count_phrases": 220,
+     "count_observations": 776,
+     "examples": [
+      {
+       "text": "how to get a scholarship",
+       "obs_id": "S14/264",
+       "volume": 21000
+      },
+      {
+       "text": "apply for scholarships",
+       "obs_id": "S13/803",
+       "volume": 2900
+      },
+      {
+       "text": "scholarship applications",
+       "obs_id": "S13/1058",
+       "volume": 1800
+      }
+     ],
+     "v11_examples": [
+      "how to apply for scholarships",
+      "college scholarship essay"
+     ]
+    },
+    {
+     "id": "US15.07",
+     "title": "Найти срок подачи",
+     "spec": "Ответ содержит дату, цикл конкурса, этап и источник.",
+     "parent": "US15",
+     "count_phrases": 16,
+     "count_observations": 29,
+     "examples": [
+      {
+       "text": "scholarship deadlines",
+       "obs_id": "S13/15019",
+       "volume": 300
+      },
+      {
+       "text": "dell scholarship deadline",
+       "obs_id": "S11/11543",
+       "volume": 200
+      },
+      {
+       "text": "jack kent cooke scholarship deadline",
+       "obs_id": "S13/25321",
+       "volume": 150
+      }
+     ],
+     "v11_examples": [
+      "scholarship deadlines",
+      "dell scholarship deadline"
+     ]
+    },
+    {
+     "id": "US15.08",
+     "title": "Оценить сумму и покрытие конкретной меры поддержки",
+     "spec": "Ответ различает размер выплаты, покрываемые расходы и период оплаты.",
+     "parent": "US15",
+     "count_phrases": 22,
+     "count_observations": 40,
+     "examples": [
+      {
+       "text": "pell grant calculator",
+       "obs_id": "S13/3563",
+       "volume": 1100
+      },
+      {
+       "text": "does a full ride scholarship cover all 4 years",
+       "obs_id": "S12/3391",
+       "volume": 250
+      },
+      {
+       "text": "can you get a full ride scholarship for marching band",
+       "obs_id": "S13/25370",
+       "volume": 90
+      }
+     ],
+     "v11_examples": [
+      "pell grant calculator",
+      "does a full ride scholarship cover all 4 years"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "US16",
+   "title": "Оформление финансовой помощи",
+   "origin": "v1.1",
+   "intro": [],
+   "boundary_notes": [],
+   "groups": [
+    {
+     "title": "Выбор процедуры и подача",
+     "leaves": [
+      "US16.01",
+      "US16.02",
+      "US16.03",
+      "US16.04",
+      "US16.05"
+     ]
+    },
+    {
+     "title": "Оценка и результат",
+     "leaves": [
+      "US16.06",
+      "US16.07",
+      "US16.08",
+      "US16.09",
+      "US16.10",
+      "US16.11"
+     ]
+    }
+   ],
+   "leaves": [
+    {
+     "id": "US16.01",
+     "title": "Понять, как устроена финансовая помощь",
+     "spec": "Объяснить состав aid package и путь от формы до предложения вуза.",
+     "parent": "US16",
+     "count_phrases": 1178,
+     "count_observations": 1732,
+     "examples": [
+      {
+       "text": "what is financial aid",
+       "obs_id": "S13/1426",
+       "volume": 6800
+      },
+      {
+       "text": "financial aid definition",
+       "obs_id": "S20/27281",
+       "volume": 3600
+      },
+      {
+       "text": "college financial aid",
+       "obs_id": "S20/5076",
+       "volume": 2400
+      }
+     ],
+     "v11_examples": [
+      "what is financial aid",
+      "how does financial aid work"
+     ]
+    },
+    {
+     "id": "US16.02",
+     "title": "Подготовить, заполнить и отправить FAFSA",
+     "spec": "Показать получение доступа, необходимые сведения, заполнение и отправку формы.",
+     "parent": "US16",
+     "count_phrases": 471,
+     "count_observations": 915,
+     "examples": [
+      {
+       "text": "fafsa application",
+       "obs_id": "S12/730",
+       "volume": 57000
+      },
+      {
+       "text": "fsa id",
+       "obs_id": "S12/145",
+       "volume": 27000
+      },
+      {
+       "text": "fafsa form",
+       "obs_id": "S20/293",
+       "volume": 15000
+      }
+     ],
+     "v11_examples": [
+      "fafsa id",
+      "how to fill out fafsa",
+      "how to submit fafsa"
+     ]
+    },
+    {
+     "id": "US16.03",
+     "title": "Установить, кто вправе подавать FAFSA и чьи данные нужны",
+     "spec": "Проверить категорию заявителя и статус dependency для конкретного цикла.",
+     "parent": "US16",
+     "count_phrases": 10,
+     "count_observations": 19,
+     "examples": [
+      {
+       "text": "fafsa independent student",
+       "obs_id": "S17/7583",
+       "volume": 1700
+      },
+      {
+       "text": "independent student fafsa",
+       "obs_id": "S14/5754",
+       "volume": 600
+      },
+      {
+       "text": "fafsa eligible non citizen",
+       "obs_id": "S15/25271",
+       "volume": 250
+      }
+     ],
+     "v11_examples": [
+      "fafsa independent student",
+      "eligible non citizen fafsa"
+     ]
+    },
+    {
+     "id": "US16.04",
+     "title": "Проверить календарь FAFSA",
+     "spec": "Дать дату открытия и применимые сроки федерального, штатного и институционального уровня по заданному году.",
+     "parent": "US16",
+     "count_phrases": 26,
+     "count_observations": 48,
+     "examples": [
+      {
+       "text": "when does fafsa open",
+       "obs_id": "S11/500",
+       "volume": 8500
+      },
+      {
+       "text": "fafsa deadline 2025",
+       "obs_id": "S14/761",
+       "volume": 7000
+      },
+      {
+       "text": "fafsa application deadline",
+       "obs_id": "S14/2790",
+       "volume": 1400
+      }
+     ],
+     "v11_examples": [
+      "when does fafsa open",
+      "fafsa deadline 2025"
+     ]
+    },
+    {
+     "id": "US16.05",
+     "title": "Определить, нужен ли CSS Profile",
+     "spec": "Ответ связывает тип анкеты с порядком оформления помощи и требованиями заведения.",
+     "parent": "US16",
+     "count_phrases": 80,
+     "count_observations": 162,
+     "examples": [
+      {
+       "text": "css profile schools",
+       "obs_id": "S20/184",
+       "volume": 1900
+      },
+      {
+       "text": "when is css profile due",
+       "obs_id": "S19/1424",
+       "volume": 1000
+      },
+      {
+       "text": "what is css profile for college",
+       "obs_id": "S20/1170",
+       "volume": 700
+      }
+     ],
+     "v11_examples": [
+      "css profile vs fafsa",
+      "css profile schools"
+     ]
+    },
+    {
+     "id": "US16.06",
+     "title": "Рассчитать или прочитать Student Aid Index",
+     "spec": "Объяснить индекс и предварительную оценку помощи. Отобразить индекс, оценку и присуждённую сумму отдельными полями.",
+     "parent": "US16",
+     "count_phrases": 47,
+     "count_observations": 119,
+     "examples": [
+      {
+       "text": "efc calculator",
+       "obs_id": "S09/807",
+       "volume": 3700
+      },
+      {
+       "text": "expected family contribution",
+       "obs_id": "S13/2362",
+       "volume": 3200
+      },
+      {
+       "text": "estimated student aid index",
+       "obs_id": "S13/947",
+       "volume": 3100
+      }
+     ],
+     "v11_examples": [
+      "student aid index calculator",
+      "estimated student aid index"
+     ]
+    },
+    {
+     "id": "US16.07",
+     "title": "Пройти проверку после подачи FAFSA",
+     "spec": "Показать, какие сведения, сроки и действия запрашивает организация для verification.",
+     "parent": "US16",
+     "count_phrases": 12,
+     "count_observations": 20,
+     "examples": [
+      {
+       "text": "fafsa verification",
+       "obs_id": "S11/7930",
+       "volume": 350
+      },
+      {
+       "text": "what is fafsa verification",
+       "obs_id": "S10/4867",
+       "volume": 40
+      },
+      {
+       "text": "verification fafsa",
+       "obs_id": "S10/17381",
+       "volume": 20
+      }
+     ],
+     "v11_examples": [
+      "fafsa verification",
+      "fafsa verification documents"
+     ]
+    },
+    {
+     "id": "US16.08",
+     "title": "Найти и прочитать предложение о помощи",
+     "spec": "Ответ показывает, где получить aid offer и как читать суммы по типам поддержки, периодам и условиям.",
+     "parent": "US16",
+     "count_phrases": 11,
+     "count_observations": 25,
+     "examples": [
+      {
+       "text": "financial aid offer",
+       "obs_id": "S11/4830",
+       "volume": 600
+      },
+      {
+       "text": "how to find financial aid award letter",
+       "obs_id": "S11/19358",
+       "volume": 100
+      },
+      {
+       "text": "who sends award letters",
+       "obs_id": "S11/24237",
+       "volume": 90
+      }
+     ],
+     "v11_examples": [
+      "financial aid offer",
+      "how to find financial aid award letter"
+     ]
+    },
+    {
+     "id": "US16.09",
+     "title": "Заполнить и подать CSS Profile",
+     "spec": "Ответ содержит порядок заполнения, необходимые сведения и получателей.",
+     "parent": "US16",
+     "count_phrases": 78,
+     "count_observations": 150,
+     "examples": [
+      {
+       "text": "css profile",
+       "obs_id": "S19/5",
+       "volume": 64000
+      },
+      {
+       "text": "what is css profile",
+       "obs_id": "S19/270",
+       "volume": 2400
+      },
+      {
+       "text": "what schools require css profile",
+       "obs_id": "S19/135",
+       "volume": 500
+      }
+     ],
+     "v11_examples": [
+      "how to fill out css profile",
+      "css profile application"
+     ]
+    },
+    {
+     "id": "US16.10",
+     "title": "Проверить срок подачи CSS Profile",
+     "spec": "Ответ даёт дату с привязкой к заведению и циклу.",
+     "parent": "US16",
+     "count_phrases": 4,
+     "count_observations": 7,
+     "examples": [
+      {
+       "text": "css profile deadline",
+       "obs_id": "S20/287",
+       "volume": 2600
+      },
+      {
+       "text": "when is the css profile deadline",
+       "obs_id": "S20/19602",
+       "volume": 50
+      },
+      {
+       "text": "carnegie mellon css profile deadline",
+       "obs_id": "S76/6966",
+       "volume": 10
+      }
+     ],
+     "v11_examples": [
+      "css profile deadline"
+     ]
+    },
+    {
+     "id": "US16.11",
+     "title": "Проверить право на освобождение от сбора CSS Profile",
+     "spec": "Ответ содержит условия льготы.",
+     "parent": "US16",
+     "count_phrases": 1,
+     "count_observations": 2,
+     "examples": [
+      {
+       "text": "css profile fee waiver",
+       "obs_id": "S19/1231",
+       "volume": 150
+      }
+     ],
+     "v11_examples": [
+      "css profile fee waiver"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "US17",
+   "title": "Оплата, накопления и учебные займы",
+   "origin": "v1.1",
+   "intro": [],
+   "boundary_notes": [],
+   "groups": [
+    {
+     "title": "План оплаты",
+     "leaves": [
+      "US17.01",
+      "US17.02"
+     ]
+    },
+    {
+     "title": "Договор займа",
+     "leaves": [
+      "US17.03",
+      "US17.04",
+      "US17.05",
+      "US17.06"
+     ]
+    }
+   ],
+   "leaves": [
+    {
+     "id": "US17.01",
+     "title": "Составить план оплаты",
+     "spec": "Ответ связывает непокрытую сумму с доступными источниками и последовательностью платежей.",
+     "parent": "US17",
+     "count_phrases": 33,
+     "count_observations": 95,
+     "examples": [
+      {
+       "text": "paying for college",
+       "obs_id": "S14/1416",
+       "volume": 3200
+      },
+      {
+       "text": "how to pay for college",
+       "obs_id": "S12/964",
+       "volume": 3200
+      },
+      {
+       "text": "ways to pay for college",
+       "obs_id": "S11/1687",
+       "volume": 2200
+      }
+     ],
+     "v11_examples": [
+      "how to pay for college"
+     ]
+    },
+    {
+     "id": "US17.02",
+     "title": "Подобрать способ заранее накопить на учёбу",
+     "spec": "Сопоставить план 529 и другие варианты накопления по горизонту и условиям использования.",
+     "parent": "US17",
+     "count_phrases": 51,
+     "count_observations": 107,
+     "examples": [
+      {
+       "text": "529 plan",
+       "obs_id": "S08/2",
+       "volume": 79000
+      },
+      {
+       "text": "what is a 529",
+       "obs_id": "S08/235",
+       "volume": 6600
+      },
+      {
+       "text": "college savings plan",
+       "obs_id": "S08/2529",
+       "volume": 1900
+      }
+     ],
+     "v11_examples": [
+      "529 plan",
+      "college savings accounts"
+     ]
+    },
+    {
+     "id": "US17.03",
+     "title": "Сравнить варианты учебного займа",
+     "spec": "Показать кредитора, заёмщика, вид займа и параметры договора.",
+     "parent": "US17",
+     "count_phrases": 303,
+     "count_observations": 563,
+     "examples": [
+      {
+       "text": "federal student loans",
+       "obs_id": "S19/2887",
+       "volume": 52000
+      },
+      {
+       "text": "federal loans",
+       "obs_id": "S19/1185",
+       "volume": 8100
+      },
+      {
+       "text": "average student loan debt",
+       "obs_id": "S26/6526",
+       "volume": 8000
+      }
+     ],
+     "v11_examples": [
+      "federal student loans",
+      "what are private student loans",
+      "parent plus loans vs private loans"
+     ]
+    },
+    {
+     "id": "US17.04",
+     "title": "Оформить выбранный заём",
+     "spec": "Дать шаги, документы и точки подтверждения по конкретному варианту.",
+     "parent": "US17",
+     "count_phrases": 18,
+     "count_observations": 67,
+     "examples": [
+      {
+       "text": "how to take out a student loan",
+       "obs_id": "S11/2445",
+       "volume": 1400
+      },
+      {
+       "text": "student loan application process",
+       "obs_id": "S09/1697",
+       "volume": 100
+      }
+     ],
+     "v11_examples": [
+      "student loan application process",
+      "how to take out student loans"
+     ]
+    },
+    {
+     "id": "US17.05",
+     "title": "Проверить условия списания действующего займа",
+     "spec": "Ответ показывает критерии программы и проверяемые параметры долга и заёмщика.",
+     "parent": "US17",
+     "count_phrases": 19,
+     "count_observations": 26,
+     "examples": [
+      {
+       "text": "income driven repayment plan student loans",
+       "obs_id": "S26/1871",
+       "volume": 800
+      },
+      {
+       "text": "income based student loan repayment",
+       "obs_id": "S26/1553",
+       "volume": 700
+      },
+      {
+       "text": "idr repayment plan",
+       "obs_id": "S26/5051",
+       "volume": 450
+      }
+     ],
+     "v11_examples": [
+      "title 1 teacher loan forgiveness",
+      "federal student loan forgiveness for teachers"
+     ]
+    },
+    {
+     "id": "US17.06",
+     "title": "Проверить срок оплаты начисления за обучение",
+     "spec": "Ответ содержит дату, вид платежа и применимый учебный период.",
+     "parent": "US17",
+     "count_phrases": 9,
+     "count_observations": 13,
+     "examples": [
+      {
+       "text": "when do you pay for college tuition",
+       "obs_id": "S13/15209",
+       "volume": 90
+      },
+      {
+       "text": "when is college tuition due",
+       "obs_id": "S13/19259",
+       "volume": 60
+      },
+      {
+       "text": "usf tuition payment",
+       "obs_id": "S61/27066",
+       "volume": 30
+      }
+     ],
+     "v11_examples": [
+      "when do you pay for college tuition"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "US18",
+   "title": "Международный образовательный маршрут",
+   "origin": "v1.1",
+   "intro": [
+    "В этой ветви страна назначения меняет правила и шаги. США в паспорте запроса означают поисковый рынок. Целевая страна, статус кандидата и язык программы задаются отдельно. Обычный список вузов по стране относится к географическому подбору. Стоимость и финансирование международной программы сохраняют финансовый интент."
+   ],
+   "boundary_notes": [
+    "Язык обучения входит в подбор международного маршрута, например study in germany in english. Устройство языкового экзамена, подготовка и результаты относятся к экзаменационным ветвям. Прямого подтверждения спроса на отдельный вопрос о принятии конкретного языкового теста вузом в этой выборке недостаточно."
+   ],
+   "groups": [
+    {
+     "title": "Маршрут и поступление",
+     "leaves": [
+      "US18.01",
+      "US18.02",
+      "US18.03"
+     ]
+    },
+    {
+     "title": "Признание документов и статус",
+     "leaves": [
+      "US18.04",
+      "US18.05",
+      "US18.06"
+     ]
+    }
+   ],
+   "leaves": [
+    {
+     "id": "US18.01",
+     "title": "Спланировать поступление в США в статусе иностранного абитуриента",
+     "spec": "Ответ — маршрут с развилками по уровню, программе и статусу кандидата.",
+     "parent": "US18",
+     "count_phrases": 367,
+     "count_observations": 530,
+     "examples": [
+      {
+       "text": "international students in usa",
+       "obs_id": "S50/375",
+       "volume": 700
+      },
+      {
+       "text": "what is an international student",
+       "obs_id": "S50/613",
+       "volume": 600
+      },
+      {
+       "text": "international student meaning",
+       "obs_id": "S50/1506",
+       "volume": 350
+      }
+     ],
+     "v11_examples": [
+      "study in usa for international students",
+      "how to study in usa"
+     ]
+    },
+    {
+     "id": "US18.02",
+     "title": "Выбрать программу или страну для обучения за рубежом",
+     "spec": "Ответ — сравнение маршрутов за пределами США с учётом уровня и международной доступности.",
+     "parent": "US18",
+     "count_phrases": 456,
+     "count_observations": 567,
+     "examples": [
+      {
+       "text": "study abroad programs",
+       "obs_id": "S59/8887",
+       "volume": 123000
+      },
+      {
+       "text": "phd in germany",
+       "obs_id": "S03/151",
+       "volume": 1300
+      },
+      {
+       "text": "what are study abroad programs",
+       "obs_id": "S17/2486",
+       "volume": 1300
+      }
+     ],
+     "v11_examples": [
+      "how to choose where to study abroad",
+      "best places to study abroad in europe"
+     ]
+    },
+    {
+     "id": "US18.03",
+     "title": "Подать заявку на зарубежную программу",
+     "spec": "Ответ — порядок действий и список заявочных требований, привязанные к принимающей программе и набору.",
+     "parent": "US18",
+     "count_phrases": 1,
+     "count_observations": 2,
+     "examples": [
+      {
+       "text": "optimist international essay contest",
+       "obs_id": "S08/3963",
+       "volume": 200
+      }
+     ],
+     "v11_examples": [
+      "how to apply for study abroad"
+     ]
+    },
+    {
+     "id": "US18.04",
+     "title": "Разобраться с оценкой зарубежного образования",
+     "spec": "Ответ — варианты оценки квалификации и способ подтвердить, какую организацию и какой отчёт принимает выбранный вуз.",
+     "parent": "US18",
+     "count_phrases": 47,
+     "count_observations": 53,
+     "examples": [
+      {
+       "text": "wes evaluation",
+       "obs_id": "S04/369",
+       "volume": 2600
+      },
+      {
+       "text": "wes credential evaluation",
+       "obs_id": "S04/1621",
+       "volume": 800
+      },
+      {
+       "text": "wes degree evaluation",
+       "obs_id": "S04/9611",
+       "volume": 250
+      }
+     ],
+     "v11_examples": [
+      "wes credential evaluation"
+     ]
+    },
+    {
+     "id": "US18.05",
+     "title": "Определить визовый маршрут для обучения",
+     "spec": "Ответ — карта видов разрешений и переход к официальным условиям выбранной страны.",
+     "parent": "US18",
+     "count_phrases": 70,
+     "count_observations": 107,
+     "examples": [
+      {
+       "text": "us student visa",
+       "obs_id": "S07/6389",
+       "volume": 600
+      },
+      {
+       "text": "belgium student visa",
+       "obs_id": "S04/5891",
+       "volume": 150
+      },
+      {
+       "text": "usa student visa requirements",
+       "obs_id": "S49/1118",
+       "volume": 100
+      }
+     ],
+     "v11_examples": [
+      "us student visa",
+      "netherlands student visa"
+     ]
+    },
+    {
+     "id": "US18.06",
+     "title": "Проверить возможность практики при международном статусе",
+     "spec": "Ответ — какие условия нужно сверить по статусу, этапу обучения и виду практики.",
+     "parent": "US18",
+     "count_phrases": 68,
+     "count_observations": 69,
+     "examples": [
+      {
+       "text": "cpt vs opt",
+       "obs_id": "S07/433",
+       "volume": 1300
+      },
+      {
+       "text": "opt/cpt",
+       "obs_id": "S07/5659",
+       "volume": 700
+      },
+      {
+       "text": "pre completion opt",
+       "obs_id": "S76/9241",
+       "volume": 700
+      }
+     ],
+     "v11_examples": [
+      "cpt vs opt",
+      "can international students do internships in usa"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "US19",
+   "title": "Кампус и студенческая жизнь",
+   "origin": "v1.1",
+   "intro": [
+    "Ветвь описывает физическую среду, повседневные условия и доступ к поддержке. Сравнение по одному явно заданному условию ведёт к профильному ответу этой ветви. Сравнение вузов сразу по нескольким характеристикам ведёт к общему сравнению."
+   ],
+   "boundary_notes": [],
+   "groups": [
+    {
+     "title": "Посещение и среда",
+     "leaves": [
+      "US19.01",
+      "US19.02",
+      "US19.03"
+     ]
+    },
+    {
+     "title": "Жильё и питание",
+     "leaves": [
+      "US19.04",
+      "US19.05",
+      "US19.06"
+     ]
+    },
+    {
+     "title": "Службы поддержки",
+     "leaves": [
+      "US19.07"
+     ]
+    }
+   ],
+   "leaves": [
+    {
+     "id": "US19.01",
+     "title": "Организовать посещение кампуса",
+     "spec": "Ответ — варианты посещения, включая дистанционное, и порядок записи.",
+     "parent": "US19",
+     "count_phrases": 135,
+     "count_observations": 217,
+     "examples": [
+      {
+       "text": "college visits",
+       "obs_id": "S17/4829",
+       "volume": 800
+      },
+      {
+       "text": "college tour",
+       "obs_id": "S09/1686",
+       "volume": 800
+      },
+      {
+       "text": "virtual college tours",
+       "obs_id": "S14/6221",
+       "volume": 600
+      }
+     ],
+     "v11_examples": [
+      "how to schedule college visits",
+      "virtual campus tours"
+     ]
+    },
+    {
+     "id": "US19.02",
+     "title": "Подготовиться к посещению кампуса",
+     "spec": "Ответ — список вопросов для встречи и критериев для осмотра.",
+     "parent": "US19",
+     "count_phrases": 67,
+     "count_observations": 194,
+     "examples": [
+      {
+       "text": "questions to ask on a college tour",
+       "obs_id": "S15/2564",
+       "volume": 450
+      },
+      {
+       "text": "college visit checklist",
+       "obs_id": "S14/10047",
+       "volume": 350
+      },
+      {
+       "text": "college tour questions",
+       "obs_id": "S18/4304",
+       "volume": 80
+      }
+     ],
+     "v11_examples": [
+      "questions to ask on college visits"
+     ]
+    },
+    {
+     "id": "US19.03",
+     "title": "Оценить студенческую жизнь",
+     "spec": "Ответ — профиль среды с описанием активности и сравнимыми характеристиками.",
+     "parent": "US19",
+     "count_phrases": 1910,
+     "count_observations": 3841,
+     "examples": [
+      {
+       "text": "top party schools in the us",
+       "obs_id": "S32/10",
+       "volume": 4900
+      },
+      {
+       "text": "what is school community service?",
+       "obs_id": "S26/160",
+       "volume": 3700
+      },
+      {
+       "text": "how to manage school activities?",
+       "obs_id": "S15/19815",
+       "volume": 3500
+      }
+     ],
+     "v11_examples": [
+      "clemson student life",
+      "colleges with the best student life"
+     ]
+    },
+    {
+     "id": "US19.04",
+     "title": "Проверить наличие и устройство общежитий",
+     "spec": "Ответ — варианты проживания, характеристики комнат и база сравнения.",
+     "parent": "US19",
+     "count_phrases": 662,
+     "count_observations": 1106,
+     "examples": [
+      {
+       "text": "roommate",
+       "obs_id": "S20/1114",
+       "volume": 18000
+      },
+      {
+       "text": "dorm",
+       "obs_id": "S11/380",
+       "volume": 11000
+      },
+      {
+       "text": "dorm room",
+       "obs_id": "S19/3420",
+       "volume": 6900
+      }
+     ],
+     "v11_examples": [
+      "does st petersburg college have dorms",
+      "best college dorms"
+     ]
+    },
+    {
+     "id": "US19.05",
+     "title": "Собраться к заселению",
+     "spec": "Ответ — список вещей и действий для подготовки к переезду.",
+     "parent": "US19",
+     "count_phrases": 32,
+     "count_observations": 60,
+     "examples": [
+      {
+       "text": "college packing list",
+       "obs_id": "S20/1016",
+       "volume": 4400
+      },
+      {
+       "text": "dorm checklist",
+       "obs_id": "S19/10206",
+       "volume": 1000
+      },
+      {
+       "text": "dorm room checklist",
+       "obs_id": "S19/16804",
+       "volume": 900
+      }
+     ],
+     "v11_examples": [
+      "college move in checklist",
+      "what to bring to college dorm checklist"
+     ]
+    },
+    {
+     "id": "US19.06",
+     "title": "Оценить питание в кампусе",
+     "spec": "Ответ — варианты питания и критерии сравнения столовых.",
+     "parent": "US19",
+     "count_phrases": 56,
+     "count_observations": 191,
+     "examples": [
+      {
+       "text": "college food",
+       "obs_id": "S17/20499",
+       "volume": 700
+      },
+      {
+       "text": "best college food",
+       "obs_id": "S18/143",
+       "volume": 500
+      },
+      {
+       "text": "colleges with the best food",
+       "obs_id": "S29/5893",
+       "volume": 300
+      }
+     ],
+     "v11_examples": [
+      "college dining hall food",
+      "best college dining halls"
+     ]
+    },
+    {
+     "id": "US19.07",
+     "title": "Найти студенческие службы и помощь",
+     "spec": "Ответ — список служб по типам запроса и способы обращения.",
+     "parent": "US19",
+     "count_phrases": 153,
+     "count_observations": 274,
+     "examples": [
+      {
+       "text": "student writing",
+       "obs_id": "S76/19185",
+       "volume": 1700
+      },
+      {
+       "text": "mental health in schools",
+       "obs_id": "S26/652",
+       "volume": 1600
+      },
+      {
+       "text": "college counseling",
+       "obs_id": "S20/9521",
+       "volume": 1300
+      }
+     ],
+     "v11_examples": [
+      "what is student services",
+      "college mental health services"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "US20",
+   "title": "Ход обучения и результаты выпускников",
+   "origin": "v1.1",
+   "intro": [
+    "Результаты относятся к конкретной программе или вузу, когорте и горизонту измерения. Профессиональная типизация и зарплата по профессии относятся к профориентации. Зарплата выпускников и трудоустройство после конкретной программы входят в эту ветвь."
+   ],
+   "boundary_notes": [],
+   "groups": [
+    {
+     "title": "Прохождение обучения",
+     "leaves": [
+      "US20.01",
+      "US20.02"
+     ]
+    },
+    {
+     "title": "Практика и переход к работе",
+     "leaves": [
+      "US20.03",
+      "US20.04",
+      "US20.05",
+      "US20.06",
+      "US20.07"
+     ]
+    }
+   ],
+   "leaves": [
+    {
+     "id": "US20.01",
+     "title": "Проверить долю продолжающих обучение",
+     "spec": "Ответ — показатель удержания с исходной когортой и периодом измерения.",
+     "parent": "US20",
+     "count_phrases": 279,
+     "count_observations": 381,
+     "examples": [
+      {
+       "text": "retention rate definition",
+       "obs_id": "S26/18029",
+       "volume": 400
+      },
+      {
+       "text": "retention rates",
+       "obs_id": "S26/4436",
+       "volume": 300
+      },
+      {
+       "text": "what is a retention rate in college",
+       "obs_id": "S65/29456",
+       "volume": 200
+      }
+     ],
+     "v11_examples": [
+      "howard university retention rate",
+      "georgetown retention rate"
+     ]
+    },
+    {
+     "id": "US20.02",
+     "title": "Проверить долю завершивших обучение",
+     "spec": "Ответ — показатель выпуска с исходной когортой и сроком, в который оценивалось завершение.",
+     "parent": "US20",
+     "count_phrases": 1834,
+     "count_observations": 4900,
+     "examples": [
+      {
+       "text": "harvard graduation rate",
+       "obs_id": "S62/1598",
+       "volume": 3100
+      },
+      {
+       "text": "graduation rate",
+       "obs_id": "S26/394",
+       "volume": 1400
+      },
+      {
+       "text": "langston university graduation rate",
+       "obs_id": "S59/707",
+       "volume": 1300
+      }
+     ],
+     "v11_examples": [
+      "asu graduation rate",
+      "ucsd 4 year graduation rate"
+     ]
+    },
+    {
+     "id": "US20.03",
+     "title": "Выбрать формат практического опыта",
+     "spec": "Ответ — различия между видами практики, их учебной ролью и ожидаемым результатом.",
+     "parent": "US20",
+     "count_phrases": 3,
+     "count_observations": 3,
+     "examples": [
+      {
+       "text": "difference between externship and internship",
+       "obs_id": "S04/13000",
+       "volume": 600
+      },
+      {
+       "text": "what's the difference between an externship and an internship",
+       "obs_id": "S04/17426",
+       "volume": 100
+      }
+     ],
+     "v11_examples": [
+      "difference between externship and internship"
+     ]
+    },
+    {
+     "id": "US20.04",
+     "title": "Найти практику в ходе обучения",
+     "spec": "Ответ — список возможностей с условиями участия.",
+     "parent": "US20",
+     "count_phrases": 54,
+     "count_observations": 73,
+     "examples": [
+      {
+       "text": "what is an internship in high school",
+       "obs_id": "S42/6150",
+       "volume": 250
+      },
+      {
+       "text": "best internships",
+       "obs_id": "S14/16190",
+       "volume": 200
+      },
+      {
+       "text": "how to get an internship in high school",
+       "obs_id": "S42/7309",
+       "volume": 200
+      }
+     ],
+     "v11_examples": [
+      "best internships for college students",
+      "co op programs for college students"
+     ]
+    },
+    {
+     "id": "US20.05",
+     "title": "Проверить результаты трудоустройства",
+     "spec": "Ответ — показатели перехода к работе с когортой, датой и методом измерения.",
+     "parent": "US20",
+     "count_phrases": 191,
+     "count_observations": 286,
+     "examples": [
+      {
+       "text": "average starting salary out of college",
+       "obs_id": "S52/74",
+       "volume": 1700
+      },
+      {
+       "text": "average college graduate salary",
+       "obs_id": "S52/216",
+       "volume": 500
+      },
+      {
+       "text": "career success high school",
+       "obs_id": "S33/24591",
+       "volume": 300
+      }
+     ],
+     "v11_examples": [
+      "colby college job outcomes",
+      "colleges with best job placement rates"
+     ]
+    },
+    {
+     "id": "US20.06",
+     "title": "Оценить сообщество выпускников",
+     "spec": "Ответ — характеристики сообщества и способы доступа к нему.",
+     "parent": "US20",
+     "count_phrases": 213,
+     "count_observations": 295,
+     "examples": [
+      {
+       "text": "princeton university notable alumni",
+       "obs_id": "S71/2915",
+       "volume": 1400
+      },
+      {
+       "text": "largest alumni bases in us",
+       "obs_id": "S14/5928",
+       "volume": 600
+      },
+      {
+       "text": "carnegie mellon university notable alumni",
+       "obs_id": "S76/21280",
+       "volume": 500
+      }
+     ],
+     "v11_examples": [
+      "what is an alumni network",
+      "colleges with the best alumni networks"
+     ]
+    },
+    {
+     "id": "US20.07",
+     "title": "Оценить окупаемость обучения",
+     "spec": "Ответ — сопоставление расходов и ожидаемых результатов с заданным периодом и допущениями.",
+     "parent": "US20",
+     "count_phrases": 148,
+     "count_observations": 279,
+     "examples": [
+      {
+       "text": "is college worth it",
+       "obs_id": "S19/975",
+       "volume": 7200
+      },
+      {
+       "text": "how much is each question worth on the sat",
+       "obs_id": "S19/2708",
+       "volume": 500
+      },
+      {
+       "text": "is fort worth texas safe",
+       "obs_id": "S29/22372",
+       "volume": 500
+      }
+     ],
+     "v11_examples": [
+      "college roi",
+      "mba return on investment"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "US21",
+   "title": "Короткие программы и альтернативные маршруты",
+   "origin": "v1.1",
+   "intro": [
+    "Ветвь покрывает задачи, для которых слушатель ищет отдельный результат помимо степени или рассматривает паузу перед продолжением учёбы. Формат онлайн и расписание остаются фильтрами. Bootcamp для конкретного вступительного теста относится к подготовке к этому тесту."
+   ],
+   "boundary_notes": [],
+   "groups": [
+    {
+     "title": "Обучение ради навыка или квалификации",
+     "leaves": [
+      "US21.01",
+      "US21.02",
+      "US21.03",
+      "US21.04"
+     ]
+    },
+    {
+     "title": "Подготовительный или переходный период",
+     "leaves": [
+      "US21.05",
+      "US21.06",
+      "US21.07"
+     ]
+    }
+   ],
+   "leaves": [
+    {
+     "id": "US21.01",
+     "title": "Найти отдельный короткий курс",
+     "spec": "Ответ — подбор по навыку, продолжительности и результату.",
+     "parent": "US21",
+     "count_phrases": 634,
+     "count_observations": 920,
+     "examples": [
+      {
+       "text": "it courses in college",
+       "obs_id": "S20/2731",
+       "volume": 2400
+      },
+      {
+       "text": "online classes for non students",
+       "obs_id": "S72/139",
+       "volume": 1300
+      },
+      {
+       "text": "college courses for high school students",
+       "obs_id": "S48/33",
+       "volume": 1200
+      }
+     ],
+     "v11_examples": [
+      "fashion design short course",
+      "accounting short courses"
+     ]
+    },
+    {
+     "id": "US21.02",
+     "title": "Выбрать интенсив по профессии",
+     "spec": "Ответ — подбор bootcamp по исходному уровню, графику и объёму практики.",
+     "parent": "US21",
+     "count_phrases": 212,
+     "count_observations": 488,
+     "examples": [
+      {
+       "text": "bootcamp",
+       "obs_id": "S14/162",
+       "volume": 32000
+      },
+      {
+       "text": "springboard",
+       "obs_id": "S20/233",
+       "volume": 23000
+      },
+      {
+       "text": "best coding bootcamps 2025",
+       "obs_id": "S16/641",
+       "volume": 4300
+      }
+     ],
+     "v11_examples": [
+      "best coding bootcamps",
+      "coding bootcamp for beginners"
+     ]
+    },
+    {
+     "id": "US21.03",
+     "title": "Выбрать программу с сертификатом",
+     "spec": "Ответ — подбор certificate program с типом подтверждения и назначением квалификации.",
+     "parent": "US21",
+     "count_phrases": 383,
+     "count_observations": 425,
+     "examples": [
+      {
+       "text": "michigan teacher certification",
+       "obs_id": "S47/40",
+       "volume": 700
+      },
+      {
+       "text": "ein certificate",
+       "obs_id": "S22/289",
+       "volume": 600
+      },
+      {
+       "text": "microcredential",
+       "obs_id": "S58/108",
+       "volume": 450
+      }
+     ],
+     "v11_examples": [
+      "sonography certificate programs near me",
+      "ivy tech certificate programs"
+     ]
+    },
+    {
+     "id": "US21.04",
+     "title": "Найти учебное заведение для прикладной профессии",
+     "spec": "Ответ — подбор trade school с учётом профессии и доступных образовательных маршрутов.",
+     "parent": "US21",
+     "count_phrases": 1725,
+     "count_observations": 2418,
+     "examples": [
+      {
+       "text": "trade schools",
+       "obs_id": "S58/3",
+       "volume": 27000
+      },
+      {
+       "text": "vocational school",
+       "obs_id": "S26/59",
+       "volume": 18000
+      },
+      {
+       "text": "clover park technical college",
+       "obs_id": "S29/180",
+       "volume": 13000
+      }
+     ],
+     "v11_examples": [
+      "nursing trade schools",
+      "trade schools for construction management"
+     ]
+    },
+    {
+     "id": "US21.05",
+     "title": "Найти летнюю подготовительную программу",
+     "spec": "Ответ — подбор программ по возрасту, профилю и срокам.",
+     "parent": "US21",
+     "count_phrases": 198,
+     "count_observations": 218,
+     "examples": [
+      {
+       "text": "ap summer institute",
+       "obs_id": "S20/3033",
+       "volume": 450
+      },
+      {
+       "text": "princeton summer program high school",
+       "obs_id": "S71/1260",
+       "volume": 300
+      },
+      {
+       "text": "pre-college summer programs",
+       "obs_id": "S08/1089",
+       "volume": 300
+      }
+     ],
+     "v11_examples": [
+      "pre-college summer programs",
+      "summer school for high school students"
+     ]
+    },
+    {
+     "id": "US21.06",
+     "title": "Решить, как провести перерыв в образовании",
+     "spec": "Ответ — варианты действий и план для конкретного перехода.",
+     "parent": "US21",
+     "count_phrases": 59,
+     "count_observations": 102,
+     "examples": [
+      {
+       "text": "gap year",
+       "obs_id": "S18/623",
+       "volume": 8500
+      },
+      {
+       "text": "what is a gap year",
+       "obs_id": "S16/5404",
+       "volume": 6000
+      },
+      {
+       "text": "whats a gap year",
+       "obs_id": "S17/8123",
+       "volume": 1100
+      }
+     ],
+     "v11_examples": [
+      "what is a gap year",
+      "what to do during gap year before medical school"
+     ]
+    },
+    {
+     "id": "US21.07",
+     "title": "Найти организованную программу на период перерыва",
+     "spec": "Ответ — список программ с условиями участия, длительностью и целями.",
+     "parent": "US21",
+     "count_phrases": 5,
+     "count_observations": 14,
+     "examples": [
+      {
+       "text": "gap year program",
+       "obs_id": "S17/17108",
+       "volume": 300
+      },
+      {
+       "text": "what is a gap year program",
+       "obs_id": "S15/6367",
+       "volume": 70
+      },
+      {
+       "text": "what are gap year programs",
+       "obs_id": "S15/21901",
+       "volume": 30
+      }
+     ],
+     "v11_examples": [
+      "gap year program"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "US22",
+   "title": "Аккредитация и признание обучения",
+   "origin": "v1.1",
+   "intro": [],
+   "boundary_notes": [
+    "У аккредитации отдельно хранятся объект, организация, юрисдикция, область действия и дата проверки. Базовый список с аккредитацией строится в US22.03, когда признание является главной задачей. Ранжирование с требованием аккредитации попадает в US03.06 как выдача с фильтром."
+   ],
+   "groups": [
+    {
+     "title": "Проверка статуса",
+     "leaves": [
+      "US22.01",
+      "US22.02",
+      "US22.03"
+     ]
+    }
+   ],
+   "leaves": [
+    {
+     "id": "US22.01",
+     "title": "Понять значение конкретной аккредитации",
+     "spec": "Нужны организация, область действия и значение статуса.",
+     "parent": "US22",
+     "count_phrases": 963,
+     "count_observations": 1197,
+     "examples": [
+      {
+       "text": "acics",
+       "obs_id": "S55/2596",
+       "volume": 32000
+      },
+      {
+       "text": "accreditation",
+       "obs_id": "S55/19",
+       "volume": 21000
+      },
+      {
+       "text": "accredited",
+       "obs_id": "S54/15",
+       "volume": 18000
+      }
+     ],
+     "v11_examples": [
+      "aba accreditation",
+      "what is aba accredited law school"
+     ]
+    },
+    {
+     "id": "US22.02",
+     "title": "Проверить аккредитацию конкретного заведения или программы",
+     "spec": "Нужна запись реестра с областью действия и датой.",
+     "parent": "US22",
+     "count_phrases": 465,
+     "count_observations": 625,
+     "examples": [
+      {
+       "text": "is wgu accredited",
+       "obs_id": "S55/47",
+       "volume": 3800
+      },
+      {
+       "text": "is liberty university accredited",
+       "obs_id": "S55/56",
+       "volume": 2200
+      },
+      {
+       "text": "is grand canyon university accredited",
+       "obs_id": "S59/7922",
+       "volume": 1900
+      }
+     ],
+     "v11_examples": [
+      "is hillsdale college accredited",
+      "is ross medical school accredited"
+     ]
+    },
+    {
+     "id": "US22.03",
+     "title": "Найти обучение с определённым признанием",
+     "spec": "Нужен список программ или учреждений по проверенному статусу.",
+     "parent": "US22",
+     "count_phrases": 301,
+     "count_observations": 580,
+     "examples": [
+      {
+       "text": "cacrep accredited programs",
+       "obs_id": "S55/2435",
+       "volume": 2300
+      },
+      {
+       "text": "accredited online high schools",
+       "obs_id": "S31/24049",
+       "volume": 1300
+      },
+      {
+       "text": "abet accredited schools",
+       "obs_id": "S59/7085",
+       "volume": 1100
+      }
+     ],
+     "v11_examples": [
+      "us accredited colleges",
+      "aacsb accredited online mba programs"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "US23",
+   "title": "Допуск к поступлению и профиль набора",
+   "origin": "v1.1",
+   "intro": [],
+   "boundary_notes": [
+    "Требование к экзамену относится к US07.03, а список документов к US11.01. Для семантически неявных запросов вроде «какой GPA нужен» ответ показывает рядом подтверждённый обязательный минимум и статистический ориентир с их источниками. Процент принятых относится к US12.10. Если принимающая сторона публикует несколько когорт, их сохраняют отдельно. 4. Сущности, связи и проверяемые факты Поисковая формулировка описывает намерение. Вопрос о минимальном GPA связывает конкретную программу, цикл приёма и показатель школьной успеваемости. Для ответа нужна опубликованная запись о правиле. Тип ответа, справочники и факты хранятся отдельно, чтобы изменение правил приёма не меняло дерево намерений."
+   ],
+   "groups": [
+    {
+     "title": "Критерии допуска",
+     "leaves": [
+      "US23.01",
+      "US23.02",
+      "US23.03"
+     ]
+    },
+    {
+     "title": "Профиль оценки и сравнение",
+     "leaves": [
+      "US23.04",
+      "US23.05"
+     ]
+    }
+   ],
+   "leaves": [
+    {
+     "id": "US23.01",
+     "title": "Проверить требование к GPA",
+     "spec": "Нужны правило приёмной кампании, шкала и наличие обязательного минимума.",
+     "parent": "US23",
+     "count_phrases": 2160,
+     "count_observations": 5277,
+     "examples": [
+      {
+       "text": "gpa to letter grade",
+       "obs_id": "S20/3488",
+       "volume": 2900
+      },
+      {
+       "text": "what gpa is an a-",
+       "obs_id": "S11/1919",
+       "volume": 1900
+      },
+      {
+       "text": "gpa requirements",
+       "obs_id": "S18/21676",
+       "volume": 1900
+      }
+     ],
+     "v11_examples": [
+      "minimum gpa for med school",
+      "penn state gpa requirements"
+     ]
+    },
+    {
+     "id": "US23.02",
+     "title": "Проверить требование к предыдущей ступени",
+     "spec": "Нужны допустимые степени и условия альтернативного маршрута.",
+     "parent": "US23",
+     "count_phrases": 126,
+     "count_observations": 171,
+     "examples": [
+      {
+       "text": "do you need a masters to get a phd",
+       "obs_id": "S04/545",
+       "volume": 2200
+      },
+      {
+       "text": "can you get a phd without a masters",
+       "obs_id": "S04/829",
+       "volume": 1100
+      },
+      {
+       "text": "phd without dissertation",
+       "obs_id": "S66/549",
+       "volume": 1000
+      }
+     ],
+     "v11_examples": [
+      "can you get a phd without a masters"
+     ]
+    },
+    {
+     "id": "US23.03",
+     "title": "Проверить правила допуска для студента-спортсмена",
+     "spec": "Нужны тип соревнований, категория кандидата и отдельные условия участия.",
+     "parent": "US23",
+     "count_phrases": 33,
+     "count_observations": 55,
+     "examples": [
+      {
+       "text": "ncaa eligibility center",
+       "obs_id": "S20/1910",
+       "volume": 28000
+      },
+      {
+       "text": "ncaa clearinghouse",
+       "obs_id": "S19/21762",
+       "volume": 4200
+      },
+      {
+       "text": "ncaa requirements",
+       "obs_id": "S08/7932",
+       "volume": 600
+      }
+     ],
+     "v11_examples": [
+      "ncaa eligibility requirements",
+      "how does ncaa eligibility work"
+     ]
+    },
+    {
+     "id": "US23.04",
+     "title": "Посмотреть профиль ранее принятых или зачисленных",
+     "spec": "Нужны статистика GPA или баллов с названием когорты, годом и методикой расчёта.",
+     "parent": "US23",
+     "count_phrases": 4696,
+     "count_observations": 12057,
+     "examples": [
+      {
+       "text": "average gpa",
+       "obs_id": "S17/1471",
+       "volume": 8800
+      },
+      {
+       "text": "college board ap scores",
+       "obs_id": "S19/517",
+       "volume": 6900
+      },
+      {
+       "text": "what is the average gpa",
+       "obs_id": "S10/23728",
+       "volume": 5000
+      }
+     ],
+     "v11_examples": [
+      "average gpa for medical school",
+      "princeton class profile"
+     ]
+    },
+    {
+     "id": "US23.05",
+     "title": "Понять, как оценивают заявку в целом",
+     "spec": "Нужны критерии рассмотрения и их место в процедуре.",
+     "parent": "US23",
+     "count_phrases": 360,
+     "count_observations": 761,
+     "examples": [
+      {
+       "text": "extracurricular",
+       "obs_id": "S11/238",
+       "volume": 18000
+      },
+      {
+       "text": "college resume",
+       "obs_id": "S14/566",
+       "volume": 9800
+      },
+      {
+       "text": "extracurriculars",
+       "obs_id": "S10/23466",
+       "volume": 7300
+      }
+     ],
+     "v11_examples": [
+      "holistic admissions",
+      "extracurricular activities for college"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "US24",
+   "title": "Школа K-12: выбор и профиль школы",
+   "origin": "v2.0",
+   "intro": [
+    "Ветвь описывает выбор школы до колледжа и сведения о ней. Название школы с типом и уровнем задаёт объект, а пользователь хочет получить карточку, отзывы, рейтинг, показатели или подборку. Колледж и университет относятся к US02."
+   ],
+   "boundary_notes": [
+    "Разграничение. Запрос с названием школы без других слов открывает карточку US24.01. Стоимость частной школы относится к US24.09, а не к US14, потому что у неё другие плательщик и помощь. Подготовка к вступительному тесту частной школы относится к экзаменам US07–US08, а приём в частную школу — к US25.03. Погодные, спортивные и фотографические запросы с названием школы уходят вне дерева."
+   ],
+   "groups": [
+    {
+     "title": "Школа как объект",
+     "leaves": [
+      "US24.01",
+      "US24.02",
+      "US24.03",
+      "US24.10",
+      "US24.11"
+     ]
+    },
+    {
+     "title": "Выбор из нескольких школ",
+     "leaves": [
+      "US24.04",
+      "US24.05",
+      "US24.06",
+      "US24.07",
+      "US24.08",
+      "US24.09",
+      "US24.12"
+     ]
+    }
+   ],
+   "leaves": [
+    {
+     "id": "US24.01",
+     "title": "Открыть профиль определённой школы.",
+     "spec": "Нужна карточка с однозначной идентификацией, уровнем, типом и местом.",
+     "parent": "US24",
+     "count_phrases": 87730,
+     "count_observations": 123819,
+     "examples": [
+      {
+       "text": "img academy",
+       "obs_id": "S29/7815",
+       "volume": 72000
+      },
+      {
+       "text": "acellus academy",
+       "obs_id": "S29/241",
+       "volume": 34000
+      },
+      {
+       "text": "centennial high school",
+       "obs_id": "S29/2458",
+       "volume": 32000
+      }
+     ],
+     "v11_examples": []
+    },
+    {
+     "id": "US24.02",
+     "title": "Узнать репутацию школы по отзывам.",
+     "spec": "Нужны отзывы родителей и учеников с датой, автором-категорией и источником.",
+     "parent": "US24",
+     "count_phrases": 9327,
+     "count_observations": 24559,
+     "examples": [
+      {
+       "text": "felbry college school of nursing reviews",
+       "obs_id": "S13/1948",
+       "volume": 3100
+      },
+      {
+       "text": "acellus academy reviews",
+       "obs_id": "S32/485",
+       "volume": 3100
+      },
+      {
+       "text": "westwood middle school reviews",
+       "obs_id": "S28/17",
+       "volume": 2700
+      }
+     ],
+     "v11_examples": []
+    },
+    {
+     "id": "US24.03",
+     "title": "Оценить рейтинг определённой школы.",
+     "spec": "Нужны оценка, критерий, источник и год.",
+     "parent": "US24",
+     "count_phrases": 3658,
+     "count_observations": 8452,
+     "examples": [
+      {
+       "text": "grade school",
+       "obs_id": "S27/2364",
+       "volume": 9800
+      },
+      {
+       "text": "great school",
+       "obs_id": "S27/4",
+       "volume": 7500
+      },
+      {
+       "text": "great mills high school",
+       "obs_id": "S42/20",
+       "volume": 6800
+      }
+     ],
+     "v11_examples": []
+    },
+    {
+     "id": "US24.04",
+     "title": "Найти школы по месту и типу.",
+     "spec": "Нужен список по городу, штату или радиусу с параметрами типа и уровня.",
+     "parent": "US24",
+     "count_phrases": 5869,
+     "count_observations": 9270,
+     "examples": [
+      {
+       "text": "schools near me",
+       "obs_id": "S27/5",
+       "volume": 108000
+      },
+      {
+       "text": "elementary school near me",
+       "obs_id": "S27/21",
+       "volume": 53000
+      },
+      {
+       "text": "elementary schools near me",
+       "obs_id": "S27/21901",
+       "volume": 27000
+      }
+     ],
+     "v11_examples": []
+    },
+    {
+     "id": "US24.05",
+     "title": "Посмотреть подборку лучших школ.",
+     "spec": "Нужен ранжированный список с критерием, источником и годом.",
+     "parent": "US24",
+     "count_phrases": 5646,
+     "count_observations": 15109,
+     "examples": [
+      {
+       "text": "school ratings",
+       "obs_id": "S42/3377",
+       "volume": 7400
+      },
+      {
+       "text": "uc schools ranked",
+       "obs_id": "S63/2003",
+       "volume": 3700
+      },
+      {
+       "text": "school rankings",
+       "obs_id": "S28/52",
+       "volume": 2700
+      }
+     ],
+     "v11_examples": []
+    },
+    {
+     "id": "US24.06",
+     "title": "Определить школьный округ и зону зачисления.",
+     "spec": "Нужны границы по адресу и правило прикрепления к школе.",
+     "parent": "US24",
+     "count_phrases": 3442,
+     "count_observations": 5630,
+     "examples": [
+      {
+       "text": "fulton county schools",
+       "obs_id": "S29/117",
+       "volume": 18000
+      },
+      {
+       "text": "chicago public schools",
+       "obs_id": "S42/232",
+       "volume": 15000
+      },
+      {
+       "text": "horry county schools",
+       "obs_id": "S32/67",
+       "volume": 15000
+      }
+     ],
+     "v11_examples": []
+    },
+    {
+     "id": "US24.07",
+     "title": "Понять тип школы.",
+     "spec": "Нужен профиль типа: публичная, чартерная, магнитная, частная, религиозная, независимая, специализированная.",
+     "parent": "US24",
+     "count_phrases": 2059,
+     "count_observations": 3201,
+     "examples": [
+      {
+       "text": "private school",
+       "obs_id": "S37/4",
+       "volume": 17000
+      },
+      {
+       "text": "charter schools",
+       "obs_id": "S24/70",
+       "volume": 9600
+      },
+      {
+       "text": "all saints catholic school",
+       "obs_id": "S38/139",
+       "volume": 4300
+      }
+     ],
+     "v11_examples": []
+    },
+    {
+     "id": "US24.08",
+     "title": "Найти школу-интернат или военную школу.",
+     "spec": "Нужен каталог с возрастом, условиями проживания и стоимостью.",
+     "parent": "US24",
+     "count_phrases": 2419,
+     "count_observations": 3155,
+     "examples": [
+      {
+       "text": "boarding school",
+       "obs_id": "S32/294",
+       "volume": 34000
+      },
+      {
+       "text": "military school",
+       "obs_id": "S40/2",
+       "volume": 24000
+      },
+      {
+       "text": "boarding schools",
+       "obs_id": "S32/565",
+       "volume": 4600
+      }
+     ],
+     "v11_examples": []
+    },
+    {
+     "id": "US24.09",
+     "title": "Узнать стоимость частной школы.",
+     "spec": "Нужны плата за обучение, сборы, период начисления и возможная помощь.",
+     "parent": "US24",
+     "count_phrases": 1393,
+     "count_observations": 2268,
+     "examples": [
+      {
+       "text": "img academy tuition",
+       "obs_id": "S40/4",
+       "volume": 7800
+      },
+      {
+       "text": "how much is private school",
+       "obs_id": "S38/29",
+       "volume": 1800
+      },
+      {
+       "text": "sierra canyon school tuition",
+       "obs_id": "S29/17037",
+       "volume": 1600
+      }
+     ],
+     "v11_examples": []
+    },
+    {
+     "id": "US24.10",
+     "title": "Проверить показатели школы.",
+     "spec": "Нужны численность, состав учащихся, размер класса, соотношение учителей и учеников, выпуск, с когортой и годом.",
+     "parent": "US24",
+     "count_phrases": 673,
+     "count_observations": 1112,
+     "examples": [
+      {
+       "text": "school grades",
+       "obs_id": "S27/57",
+       "volume": 5400
+      },
+      {
+       "text": "high school grades",
+       "obs_id": "S27/9312",
+       "volume": 3800
+      },
+      {
+       "text": "middle school grades",
+       "obs_id": "S29/776",
+       "volume": 2400
+      }
+     ],
+     "v11_examples": []
+    },
+    {
+     "id": "US24.11",
+     "title": "Найти адрес и контакты школы.",
+     "spec": "Нужны адрес, телефон, сайт и администрация.",
+     "parent": "US24",
+     "count_phrases": 372,
+     "count_observations": 446,
+     "examples": [
+      {
+       "text": "what school will my child attend by address",
+       "obs_id": "S29/5710",
+       "volume": 8100
+      },
+      {
+       "text": "what elementary school is my address",
+       "obs_id": "S29/1205",
+       "volume": 3100
+      },
+      {
+       "text": "foundry.academy headquarters phone number usa",
+       "obs_id": "S29/8280",
+       "volume": 1600
+      }
+     ],
+     "v11_examples": []
+    },
+    {
+     "id": "US24.12",
+     "title": "Сравнить школы.",
+     "spec": "Нужна таблица по одинаковым параметрам.",
+     "parent": "US24",
+     "count_phrases": 84,
+     "count_observations": 107,
+     "examples": [
+      {
+       "text": "public vs private school",
+       "obs_id": "S26/2231",
+       "volume": 1000
+      },
+      {
+       "text": "private vs public school",
+       "obs_id": "S26/1194",
+       "volume": 800
+      },
+      {
+       "text": "compare schools",
+       "obs_id": "S31/580",
+       "volume": 500
+      }
+     ],
+     "v11_examples": []
+    }
+   ]
+  },
+  {
+   "id": "US25",
+   "title": "Зачисление в школу K-12",
+   "origin": "v2.0",
+   "intro": [
+    "Ветвь ведёт от выбора школы к зачислению ребёнка. Возраст ребёнка, место жительства и тип школы задают применимые правила."
+   ],
+   "boundary_notes": [
+    "Разграничение. Зачисление в колледж относится к US13. Допуск абитуриента вуза и сроки подачи — к US12 и US23."
+   ],
+   "groups": [
+    {
+     "title": "Приём и возраст",
+     "leaves": [
+      "US25.01",
+      "US25.02",
+      "US25.03",
+      "US25.04"
+     ]
+    },
+    {
+     "title": "Расписание года",
+     "leaves": [
+      "US25.05"
+     ]
+    }
+   ],
+   "leaves": [
+    {
+     "id": "US25.01",
+     "title": "Записать ребёнка в школу.",
+     "spec": "Нужны шаги регистрации, документы и сроки для округа.",
+     "parent": "US25",
+     "count_phrases": 6,
+     "count_observations": 6,
+     "examples": [
+      {
+       "text": "kindergarten requirements",
+       "obs_id": "S26/2799",
+       "volume": 300
+      },
+      {
+       "text": "when do you enroll in kindergarten",
+       "obs_id": "S26/18863",
+       "volume": 20
+      },
+      {
+       "text": "colorado kindergarten requirements",
+       "obs_id": "S26/8851",
+       "volume": 10
+      }
+     ],
+     "v11_examples": []
+    },
+    {
+     "id": "US25.02",
+     "title": "Определить возраст и класс ребёнка.",
+     "spec": "Нужны возрастная граница, соответствие класса возрасту и дата отсечения.",
+     "parent": "US25",
+     "count_phrases": 348,
+     "count_observations": 561,
+     "examples": [
+      {
+       "text": "kindergarten age",
+       "obs_id": "S26/166",
+       "volume": 8500
+      },
+      {
+       "text": "what age do kids start kindergarten",
+       "obs_id": "S26/296",
+       "volume": 3200
+      },
+      {
+       "text": "school age",
+       "obs_id": "S24/289",
+       "volume": 2400
+      }
+     ],
+     "v11_examples": []
+    },
+    {
+     "id": "US25.03",
+     "title": "Поступить в частную школу.",
+     "spec": "Нужны заявка, вступительный тест, собеседование, сроки и помощь.",
+     "parent": "US25",
+     "count_phrases": 19,
+     "count_observations": 41,
+     "examples": [
+      {
+       "text": "private school entrance exam",
+       "obs_id": "S37/6403",
+       "volume": 100
+      },
+      {
+       "text": "sat high school",
+       "obs_id": "S20/6340",
+       "volume": 100
+      },
+      {
+       "text": "independent school entrance exam",
+       "obs_id": "S17/16606",
+       "volume": 100
+      }
+     ],
+     "v11_examples": []
+    },
+    {
+     "id": "US25.04",
+     "title": "Сменить школу или выбрать вне зоны прикрепления.",
+     "spec": "Нужны правила перевода, открытого зачисления, лотереи или ваучера.",
+     "parent": "US25",
+     "count_phrases": 29,
+     "count_observations": 31,
+     "examples": [
+      {
+       "text": "what are school vouchers",
+       "obs_id": "S37/15217",
+       "volume": 500
+      },
+      {
+       "text": "private school vouchers",
+       "obs_id": "S37/20888",
+       "volume": 350
+      },
+      {
+       "text": "what is school choice",
+       "obs_id": "S26/2645",
+       "volume": 350
+      }
+     ],
+     "v11_examples": []
+    },
+    {
+     "id": "US25.05",
+     "title": "Узнать школьный календарь и режим дня.",
+     "spec": "Нужны даты начала и конца года, каникулы, часы занятий для округа или школы.",
+     "parent": "US25",
+     "count_phrases": 308,
+     "count_observations": 318,
+     "examples": [
+      {
+       "text": "how many days are in a school year",
+       "obs_id": "S26/32",
+       "volume": 13000
+      },
+      {
+       "text": "what time does school start",
+       "obs_id": "S26/2138",
+       "volume": 1800
+      },
+      {
+       "text": "how long is a school day",
+       "obs_id": "S26/1480",
+       "volume": 1400
+      }
+     ],
+     "v11_examples": []
+    }
+   ]
+  },
+  {
+   "id": "US26",
+   "title": "Школьное обучение: программа, формат и поддержка",
+   "origin": "v2.0",
+   "intro": [
+    "Ветвь охватывает содержание и условия школьного обучения до получения аттестата. Подготовка к выпускным экзаменам колледжа относится к US07–US10."
+   ],
+   "boundary_notes": [
+    "Разграничение. Курсы AP, IB и двойное зачисление остаются в US10. Совместимость школьной программы с требованиями вуза — в US06.07."
+   ],
+   "groups": [
+    {
+     "title": "Программа и требования",
+     "leaves": [
+      "US26.01",
+      "US26.02",
+      "US26.06"
+     ]
+    },
+    {
+     "title": "Формат и поддержка",
+     "leaves": [
+      "US26.03",
+      "US26.04",
+      "US26.05"
+     ]
+    }
+   ],
+   "leaves": [
+    {
+     "id": "US26.01",
+     "title": "Понять учебную программу школы.",
+     "spec": "Нужны предметы, стандарты, учебники и профильные направления по классу.",
+     "parent": "US26",
+     "count_phrases": 556,
+     "count_observations": 807,
+     "examples": [
+      {
+       "text": "waldorf school",
+       "obs_id": "S37/9303",
+       "volume": 7500
+      },
+      {
+       "text": "stem school",
+       "obs_id": "S42/256",
+       "volume": 5700
+      },
+      {
+       "text": "founders classical academy",
+       "obs_id": "S29/3567",
+       "volume": 3100
+      }
+     ],
+     "v11_examples": []
+    },
+    {
+     "id": "US26.02",
+     "title": "Проверить требования к аттестату.",
+     "spec": "Нужны обязательные предметы и число кредитов для штата или округа.",
+     "parent": "US26",
+     "count_phrases": 67,
+     "count_observations": 73,
+     "examples": [
+      {
+       "text": "how many credits do you need to graduate high school",
+       "obs_id": "S26/352",
+       "volume": 3100
+      },
+      {
+       "text": "graduate high school",
+       "obs_id": "S26/3811",
+       "volume": 1600
+      },
+      {
+       "text": "what credits do you need to graduate high school",
+       "obs_id": "S26/1978",
+       "volume": 200
+      }
+     ],
+     "v11_examples": []
+    },
+    {
+     "id": "US26.03",
+     "title": "Выбрать домашнее или онлайн-обучение.",
+     "spec": "Нужны варианты, правила штата, стоимость и признание аттестата.",
+     "parent": "US26",
+     "count_phrases": 541,
+     "count_observations": 855,
+     "examples": [
+      {
+       "text": "k12 online school",
+       "obs_id": "S29/133",
+       "volume": 18000
+      },
+      {
+       "text": "online school programs",
+       "obs_id": "S29/3353",
+       "volume": 7100
+      },
+      {
+       "text": "american online school",
+       "obs_id": "S29/3336",
+       "volume": 3900
+      }
+     ],
+     "v11_examples": []
+    },
+    {
+     "id": "US26.04",
+     "title": "Подобрать школу или поддержку при особых образовательных потребностях.",
+     "spec": "Нужны виды помощи, порядок оформления плана и подходящие школы.",
+     "parent": "US26",
+     "count_phrases": 208,
+     "count_observations": 269,
+     "examples": [
+      {
+       "text": "orlando gifted academy",
+       "obs_id": "S27/23324",
+       "volume": 1200
+      },
+      {
+       "text": "schools for kids with adhd",
+       "obs_id": "S37/364",
+       "volume": 600
+      },
+      {
+       "text": "knox gifted academy",
+       "obs_id": "S39/2670",
+       "volume": 450
+      }
+     ],
+     "v11_examples": []
+    },
+    {
+     "id": "US26.05",
+     "title": "Получить аттестат другим путём.",
+     "spec": "Нужны эквивалентный экзамен или альтернативная программа, условия допуска и стоимость.",
+     "parent": "US26",
+     "count_phrases": 78,
+     "count_observations": 107,
+     "examples": [
+      {
+       "text": "alternative school",
+       "obs_id": "S29/7268",
+       "volume": 6700
+      },
+      {
+       "text": "columbus alternative high school",
+       "obs_id": "S42/4033",
+       "volume": 800
+      },
+      {
+       "text": "gary adult high school",
+       "obs_id": "S27/11622",
+       "volume": 500
+      }
+     ],
+     "v11_examples": []
+    },
+    {
+     "id": "US26.06",
+     "title": "Понять школьные тесты штата.",
+     "spec": "Нужны перечень тестов, классы, шкала и использование результатов.",
+     "parent": "US26",
+     "count_phrases": 20,
+     "count_observations": 26,
+     "examples": [
+      {
+       "text": "regents school of austin",
+       "obs_id": "S29/4355",
+       "volume": 1100
+      },
+      {
+       "text": "school test scores by state",
+       "obs_id": "S26/5979",
+       "volume": 60
+      },
+      {
+       "text": "mlk jr high school test scores",
+       "obs_id": "S42/11731",
+       "volume": 60
+      }
+     ],
+     "v11_examples": []
+    }
+   ]
+  },
+  {
+   "id": "US27",
+   "title": "Дошкольное образование и уход за ребёнком: выбор",
+   "origin": "v2.0",
+   "intro": [
+    "Ветвь описывает выбор детского сада, центра ухода и программы до школы. Методические материалы для воспитателей сюда не входят."
+   ],
+   "boundary_notes": [
+    "Разграничение. Содержание детского развития, занятия, игры и поведение детей относятся к методике и уходят вне дерева (OUT.TEACH). Профиль детского центра отличается от профиля школы тем, что у центра есть лицензия на уход, а у школы — зона зачисления."
+   ],
+   "groups": [
+    {
+     "title": "Центр как объект",
+     "leaves": [
+      "US27.01",
+      "US27.02",
+      "US27.06"
+     ]
+    },
+    {
+     "title": "Тип, возраст и условия",
+     "leaves": [
+      "US27.03",
+      "US27.07",
+      "US27.08"
+     ]
+    },
+    {
+     "title": "Деньги",
+     "leaves": [
+      "US27.04",
+      "US27.05"
+     ]
+    }
+   ],
+   "leaves": [
+    {
+     "id": "US27.01",
+     "title": "Открыть профиль определённого детского сада или центра.",
+     "spec": "Нужна карточка с адресом, возрастом детей, программой и лицензией.",
+     "parent": "US27",
+     "count_phrases": 30436,
+     "count_observations": 33679,
+     "examples": [
+      {
+       "text": "kindergarten",
+       "obs_id": "S26/139",
+       "volume": 99000
+      },
+      {
+       "text": "daycare",
+       "obs_id": "S24/9",
+       "volume": 55000
+      },
+      {
+       "text": "kindercare",
+       "obs_id": "S24/25817",
+       "volume": 44000
+      }
+     ],
+     "v11_examples": []
+    },
+    {
+     "id": "US27.02",
+     "title": "Найти центр по месту и условиям.",
+     "spec": "Нужен список по району и параметрам: возраст, часы работы, наличие мест.",
+     "parent": "US27",
+     "count_phrases": 4197,
+     "count_observations": 4940,
+     "examples": [
+      {
+       "text": "daycares near me",
+       "obs_id": "S24/2",
+       "volume": 35000
+      },
+      {
+       "text": "day care near me",
+       "obs_id": "S24/24",
+       "volume": 33000
+      },
+      {
+       "text": "drop in daycare near me",
+       "obs_id": "S24/3",
+       "volume": 27000
+      }
+     ],
+     "v11_examples": []
+    },
+    {
+     "id": "US27.03",
+     "title": "Выбрать тип ухода и педагогический подход.",
+     "spec": "Нужно сопоставление центра, домашнего ухода, няни и подходов вроде Montessori.",
+     "parent": "US27",
+     "count_phrases": 709,
+     "count_observations": 861,
+     "examples": [
+      {
+       "text": "how to evaluate daycare reviews",
+       "obs_id": "S22/21",
+       "volume": 3300
+      },
+      {
+       "text": "in home daycare near me",
+       "obs_id": "S22/23",
+       "volume": 2800
+      },
+      {
+       "text": "what is montessori school",
+       "obs_id": "S25/602",
+       "volume": 1700
+      }
+     ],
+     "v11_examples": []
+    },
+    {
+     "id": "US27.04",
+     "title": "Узнать стоимость ухода.",
+     "spec": "Нужны плата, период начисления, возраст ребёнка и регион.",
+     "parent": "US27",
+     "count_phrases": 1045,
+     "count_observations": 1209,
+     "examples": [
+      {
+       "text": "how much does daycare cost",
+       "obs_id": "S24/195",
+       "volume": 2300
+      },
+      {
+       "text": "daycare cost",
+       "obs_id": "S25/70",
+       "volume": 1900
+      },
+      {
+       "text": "daycare prices",
+       "obs_id": "S22/163",
+       "volume": 1600
+      }
+     ],
+     "v11_examples": []
+    },
+    {
+     "id": "US27.05",
+     "title": "Найти субсидии и помощь с оплатой.",
+     "spec": "Нужны программа помощи, критерий права, размер и способ подачи.",
+     "parent": "US27",
+     "count_phrases": 1441,
+     "count_observations": 1711,
+     "examples": [
+      {
+       "text": "head start",
+       "obs_id": "S21/2404",
+       "volume": 6300
+      },
+      {
+       "text": "military child care",
+       "obs_id": "S21/485",
+       "volume": 5400
+      },
+      {
+       "text": "child care aware",
+       "obs_id": "S22/3",
+       "volume": 3100
+      }
+     ],
+     "v11_examples": []
+    },
+    {
+     "id": "US27.06",
+     "title": "Проверить лицензию и безопасность центра.",
+     "spec": "Нужны реестр лицензий, результаты проверок и нормативы.",
+     "parent": "US27",
+     "count_phrases": 684,
+     "count_observations": 927,
+     "examples": [
+      {
+       "text": "how to ensure child safety at home",
+       "obs_id": "S21/3",
+       "volume": 3200
+      },
+      {
+       "text": "child safety in the home",
+       "obs_id": "S21/155",
+       "volume": 2200
+      },
+      {
+       "text": "child care licensing",
+       "obs_id": "S21/38",
+       "volume": 1500
+      }
+     ],
+     "v11_examples": []
+    },
+    {
+     "id": "US27.07",
+     "title": "Определить возраст и готовность к садику или школе.",
+     "spec": "Нужны возрастная граница, признаки готовности и срок начала.",
+     "parent": "US27",
+     "count_phrases": 330,
+     "count_observations": 391,
+     "examples": [
+      {
+       "text": "preschool age range",
+       "obs_id": "S21/406",
+       "volume": 2800
+      },
+      {
+       "text": "what is tk",
+       "obs_id": "S24/185",
+       "volume": 2200
+      },
+      {
+       "text": "tk meaning",
+       "obs_id": "S24/2376",
+       "volume": 1700
+      }
+     ],
+     "v11_examples": []
+    },
+    {
+     "id": "US27.08",
+     "title": "Найти программу до и после занятий и летний лагерь.",
+     "spec": "Нужен список по возрасту, часам и стоимости.",
+     "parent": "US27",
+     "count_phrases": 310,
+     "count_observations": 321,
+     "examples": [
+      {
+       "text": "after school programs",
+       "obs_id": "S21/16",
+       "volume": 3700
+      },
+      {
+       "text": "ymca daycare",
+       "obs_id": "S24/3208",
+       "volume": 1400
+      },
+      {
+       "text": "ymca roxborough",
+       "obs_id": "S25/13454",
+       "volume": 1300
+      }
+     ],
+     "v11_examples": []
+    }
+   ]
+  },
+  {
+   "id": "US28",
+   "title": "Педагогическая профессия и детский центр",
+   "origin": "v2.0",
+   "intro": [
+    "Ветвь о том, как стать педагогом или воспитателем и как открыть детский центр. Общий профиль профессии и доход — в US01."
+   ],
+   "boundary_notes": [
+    "Разграничение. Сколько зарабатывает учитель — US01.06. Какой степени хватит для профессии — US01.05."
+   ],
+   "groups": [
+    {
+     "title": "Квалификация и дело",
+     "leaves": [
+      "US28.01",
+      "US28.02",
+      "US28.03"
+     ]
+    }
+   ],
+   "leaves": [
+    {
+     "id": "US28.01",
+     "title": "Получить квалификацию педагога или воспитателя.",
+     "spec": "Нужны диплом, сертификат, экзамен и срок получения.",
+     "parent": "US28",
+     "count_phrases": 258,
+     "count_observations": 297,
+     "examples": [
+      {
+       "text": "early childhood education jobs",
+       "obs_id": "S24/3936",
+       "volume": 2900
+      },
+      {
+       "text": "california teaching credential",
+       "obs_id": "S56/56",
+       "volume": 2700
+      },
+      {
+       "text": "teaching credential",
+       "obs_id": "S56/113",
+       "volume": 1200
+      }
+     ],
+     "v11_examples": []
+    },
+    {
+     "id": "US28.02",
+     "title": "Открыть детский центр или стать частным воспитателем.",
+     "spec": "Нужны лицензия, нормативы, страхование и расходы.",
+     "parent": "US28",
+     "count_phrases": 662,
+     "count_observations": 812,
+     "examples": [
+      {
+       "text": "daycare franchise",
+       "obs_id": "S25/21",
+       "volume": 2200
+      },
+      {
+       "text": "how to start a daycare",
+       "obs_id": "S22/29",
+       "volume": 2100
+      },
+      {
+       "text": "daycare business",
+       "obs_id": "S22/45",
+       "volume": 1100
+      }
+     ],
+     "v11_examples": []
+    },
+    {
+     "id": "US28.03",
+     "title": "Найти работу в школе или детском центре.",
+     "spec": "Нужны вакансии по должности и региону, требования и условия.",
+     "parent": "US28",
+     "count_phrases": 283,
+     "count_observations": 285,
+     "examples": [
+      {
+       "text": "daycare jobs near me",
+       "obs_id": "S24/7",
+       "volume": 19000
+      },
+      {
+       "text": "childcare jobs near me",
+       "obs_id": "S24/13456",
+       "volume": 11000
+      },
+      {
+       "text": "daycare hiring near me",
+       "obs_id": "S24/27",
+       "volume": 6900
+      }
+     ],
+     "v11_examples": []
+    }
+   ]
+  }
+ ],
+ "outcomes": [
+  {
+   "id": "NAV",
+   "title": "Вход в сервис",
+   "definition": "Явный вход в личный кабинет, портал или сервис учебного заведения либо поисковой платформы.",
+   "result": "Ссылка на подтверждённый сервис",
+   "count_phrases": 1554,
+   "count_observations": 2025
+  },
+  {
+   "id": "OUT.PLACE",
+   "title": "Место жительства и справка о территории",
+   "definition": "Запрос о жизни в городе, безопасности района, населении, почтовом индексе. Образовательной задачи нет.",
+   "result": "Исключение из предметной модели",
+   "count_phrases": 30503,
+   "count_observations": 55220
+  },
+  {
+   "id": "OUT.SPORT",
+   "title": "Спорт и болельщицкий контент",
+   "definition": "Команды, матчи, составы, талисманы и расписание игр заведения.",
+   "result": "Исключение из предметной модели",
+   "count_phrases": 796,
+   "count_observations": 981
+  },
+  {
+   "id": "OUT.BRAND",
+   "title": "Символика, фото и логотипы",
+   "definition": "Логотипы, цвета, фотографии, форма и сувениры заведения.",
+   "result": "Исключение из предметной модели",
+   "count_phrases": 5993,
+   "count_observations": 7206
+  },
+  {
+   "id": "OUT.ADMIN",
+   "title": "Государственные и налоговые процедуры",
+   "definition": "Налоговый номер, документы, пособия и вакцины без связи с выбором образования.",
+   "result": "Исключение из предметной модели",
+   "count_phrases": 905,
+   "count_observations": 911
+  },
+  {
+   "id": "OUT.TEACH",
+   "title": "Методика и материалы для педагога",
+   "definition": "Занятия, игры, оценка развития и управление поведением детей, материалы для воспитателей.",
+   "result": "Исключение из предметной модели",
+   "count_phrases": 13064,
+   "count_observations": 14294
+  },
+  {
+   "id": "OUT.GEN",
+   "title": "Общий справочный и медийный контент",
+   "definition": "Фраза без образовательной лексики: определения, наука, люди, новости, культура.",
+   "result": "Исключение из предметной модели",
+   "count_phrases": 51858,
+   "count_observations": 58887
+  },
+  {
+   "id": "UNK",
+   "title": "Не определено правилами",
+   "definition": "Фраза содержит образовательную лексику, но ни одно правило не сработало. Ждёт ручной разметки или нового правила.",
+   "result": "Очередь на разметку",
+   "count_phrases": 19984,
+   "count_observations": 33823
+  }
+ ],
+ "entities": [
+  {
+   "family": "Спрос",
+   "types": "Поисковая фраза, наблюдение, выгрузка, поисковый рынок",
+   "distinguish": "У фразы несколько наблюдений. Наблюдение ссылается на файл и строку."
+  },
+  {
+   "family": "Выбор",
+   "types": "Намерение, уточнение, сценарий, решение пользователя",
+   "distinguish": "Намерение задаёт искомый результат. Сценарий задаёт контекст и последовательность действий."
+  },
+  {
+   "family": "Участники",
+   "types": "Кандидат, заявитель, домохозяйство, родитель и ребёнок, рекомендатель, организатор экзамена, оператор поддержки",
+   "distinguish": "Заявителя определяет процесс. Гражданство, резидентство и финансовая зависимость хранятся отдельно."
+  },
+  {
+   "family": "Организация и место",
+   "types": "Учебное заведение, кампус, подразделение, школьный округ, географическая единица",
+   "distinguish": "У организации могут быть кампусы с разными услугами. Штат кандидата и место учёбы задаются отдельно."
+  },
+  {
+   "family": "Образовательное предложение",
+   "types": "Ступень, тип квалификации, направление, специальность, курс, программа, учебный план, набор",
+   "distinguish": "Специальность описывает область, программа задаёт предложение поставщика, учебный план определяет состав обучения."
+  },
+  {
+   "family": "Режим обучения",
+   "types": "Формат, темп, график, длительность, язык",
+   "distinguish": "Онлайн сочетается с полной или частичной нагрузкой. Требования к присутствию фиксируются у предложения."
+  },
+  {
+   "family": "Карьера",
+   "types": "Профессиональная область, профессия, рабочая задача, навык, маршрут, показатель рынка труда",
+   "distinguish": "Для дохода и занятости указывают территорию и период."
+  },
+  {
+   "family": "Школьная успеваемость",
+   "types": "Курс школы, оценка, шкала GPA, школьная запись, транскрипт, ранг",
+   "distinguish": "GPA вычисляется из оценок и правил. Ранг привязан к группе сравнения."
+  },
+  {
+   "family": "Экзамен",
+   "types": "Вид экзамена, версия, сессия, центр, регистрация, попытка, материал подготовки, шкала, балл, отправка результата",
+   "distinguish": "Сессия задаёт дату и место. Попытка принадлежит кандидату. Балл привязан к шкале и версии экзамена."
+  },
+  {
+   "family": "Допуск и подача",
+   "types": "Правило допуска, приёмный цикл, раунд, крайний срок, заявка, требование к приложению, документ, оценочное событие",
+   "distinguish": "У правила есть область и период действия. Тема эссе и текст эссе имеют собственные версии."
+  },
+  {
+   "family": "Отбор и переход",
+   "types": "Решение о приёме, предложение места, подтверждение, зачисление, перенос старта, перевод",
+   "distinguish": "Приём фиксируется решением. Зачисление фиксирует наступившее состояние."
+  },
+  {
+   "family": "Кредиты и признание",
+   "types": "Правило зачёта, кредит, оценка квалификации, решение о зачёте, аккредитация",
+   "distinguish": "У признания есть выдающая и принимающая стороны, объект, основание и период действия."
+  },
+  {
+   "family": "Стоимость",
+   "types": "Начисление, ставка, сбор, оценка расходов, расчёт чистой цены, платёж",
+   "distinguish": "Сумма имеет валюту, период, единицу начисления и происхождение."
+  },
+  {
+   "family": "Поддержка",
+   "types": "Мера поддержки, форма, критерий права, индекс, предложение помощи, назначенная выплата",
+   "distinguish": "FAFSA и CSS Profile моделируются как виды процедур и анкет."
+  },
+  {
+   "family": "Финансирование",
+   "types": "Накопительный план, договор займа, обязательство, график оплаты, мера списания",
+   "distinguish": "У займа указывают заёмщика, кредитора и условия."
+  },
+  {
+   "family": "Международный маршрут",
+   "types": "Статус кандидата, юрисдикция, документ об образовании, процедура признания, разрешение",
+   "distinguish": "Статус относится к человеку и юрисдикции. Применимость правил зависит от страны и периода."
+  },
+  {
+   "family": "Студенческий опыт",
+   "types": "Визит, общежитие, вариант размещения, план питания, служба, практика",
+   "distinguish": "Услуга относится к кампусу или поставщику. Практика имеет сроки и условия участия."
+  },
+  {
+   "family": "Итоги",
+   "types": "Когорта, показатель, наблюдение результата, методика",
+   "distinguish": "Для удержания, выпуска, занятости и заработка указывают определения, знаменатели и горизонты."
+  },
+  {
+   "family": "Школа K-12 (новое)",
+   "types": "Школа, уровень (начальная, средняя, старшая), тип (публичная, чартерная, магнитная, частная, религиозная), школьный округ, зона зачисления, показатель школы",
+   "distinguish": "Уровень и тип — независимые измерения. Зона зачисления относится к адресу ребёнка и округу."
+  },
+  {
+   "family": "Зачисление в школу (новое)",
+   "types": "Класс, возрастная граница, регистрация, лотерея, перевод, календарь",
+   "distinguish": "Класс определяется по возрасту и дате отсечения округа."
+  },
+  {
+   "family": "Дошкольный уход (новое)",
+   "types": "Центр ухода, лицензия, возрастная группа, педагогический подход, ставка, субсидия",
+   "distinguish": "У центра лицензия и нормативы. У школы — зона зачисления."
+  },
+  {
+   "family": "Педагог (новое)",
+   "types": "Квалификация, сертификат, лицензия на уход, вакансия",
+   "distinguish": "Квалификация относится к человеку, лицензия — к центру или программе."
+  }
+ ],
+ "relations": [
+  {
+   "source": "Наблюдение",
+   "relation": "подтверждает присутствие",
+   "target": "Поисковая фраза",
+   "constraint": "Обязательны рынок, тип геосреза и строка."
+  },
+  {
+   "source": "Поисковая фраза",
+   "relation": "выражает",
+   "target": "Намерение",
+   "constraint": "Одно основное при однозначном ответе. Дополнительные связи допустимы."
+  },
+  {
+   "source": "Заведение",
+   "relation": "управляет",
+   "target": "Кампус",
+   "constraint": "Кампус имеет собственные географию и услуги."
+  },
+  {
+   "source": "Заведение",
+   "relation": "предлагает",
+   "target": "Программа",
+   "constraint": "Предложение идентифицируется поставщиком, версией и набором."
+  },
+  {
+   "source": "Программа",
+   "relation": "реализует",
+   "target": "Учебный план",
+   "constraint": "Редакции отслеживаются по датам и наборам."
+  },
+  {
+   "source": "Программа",
+   "relation": "ведёт к",
+   "target": "Тип квалификации",
+   "constraint": "Связь может отсутствовать у курса или программы без степени."
+  },
+  {
+   "source": "Специальность",
+   "relation": "открывает маршрут к",
+   "target": "Профессия",
+   "constraint": "Характер связи и её обоснование указывают отдельно."
+  },
+  {
+   "source": "Правило допуска",
+   "relation": "применяется к",
+   "target": "Программа или заведение",
+   "constraint": "Указывают цикл, категорию кандидата, исключения."
+  },
+  {
+   "source": "Правило допуска",
+   "relation": "требует",
+   "target": "Ступень, документ, экзамен или условие",
+   "constraint": "Указывают вид требования и официальную публикацию."
+  },
+  {
+   "source": "Сессия",
+   "relation": "проводится в",
+   "target": "Экзаменационный центр",
+   "constraint": "Доступность мест относится к определённой дате."
+  },
+  {
+   "source": "Попытка",
+   "relation": "имеет результат",
+   "target": "Балл",
+   "constraint": "Балл привязан к шкале, разделу и версии экзамена."
+  },
+  {
+   "source": "Правило зачёта",
+   "relation": "засчитывает",
+   "target": "Курс, экзамен или кредит",
+   "constraint": "Результат зависит от принимающей стороны."
+  },
+  {
+   "source": "Кандидат",
+   "relation": "подаёт",
+   "target": "Заявка",
+   "constraint": "У заявки есть цикл, раунд и получатель."
+  },
+  {
+   "source": "Заявка",
+   "relation": "получает",
+   "target": "Решение о приёме",
+   "constraint": "История состояний хранится с датами."
+  },
+  {
+   "source": "Кандидат",
+   "relation": "подтверждает",
+   "target": "Предложение места",
+   "constraint": "Подтверждение и зачисление являются отдельными событиями."
+  },
+  {
+   "source": "Поставщик",
+   "relation": "публикует",
+   "target": "Начисление или оценка расходов",
+   "constraint": "У величины есть категория оплаты, период и единица начисления."
+  },
+  {
+   "source": "Мера поддержки",
+   "relation": "покрывает",
+   "target": "Класс расходов",
+   "constraint": "Размер и срок покрытия относятся к условиям назначения."
+  },
+  {
+   "source": "Аккредитующая организация",
+   "relation": "подтверждает статус",
+   "target": "Заведение или программа",
+   "constraint": "Указывают юрисдикцию, область действия и дату проверки."
+  },
+  {
+   "source": "Организация или программа",
+   "relation": "публикует показатель по",
+   "target": "Когорта",
+   "constraint": "Обязательны методика, период и источник."
+  },
+  {
+   "source": "Школа",
+   "relation": "находится в",
+   "target": "Школьный округ",
+   "constraint": "Округ задаёт правила зачисления и календарь."
+  },
+  {
+   "source": "Школьный округ",
+   "relation": "определяет",
+   "target": "Зона зачисления",
+   "constraint": "Зона применима к адресу ребёнка и классу."
+  },
+  {
+   "source": "Ребёнок",
+   "relation": "прикрепляется к",
+   "target": "Школа",
+   "constraint": "Прикрепление определяется адресом, а не названием школы."
+  },
+  {
+   "source": "Школа",
+   "relation": "публикует показатель",
+   "target": "Когорта школы",
+   "constraint": "Обязательны методика, год и источник."
+  },
+  {
+   "source": "Центр ухода",
+   "relation": "имеет",
+   "target": "Лицензия",
+   "constraint": "У лицензии есть орган, статус и дата проверки."
+  },
+  {
+   "source": "Программа помощи",
+   "relation": "покрывает",
+   "target": "Ставка центра ухода",
+   "constraint": "Покрытие зависит от дохода, возраста ребёнка и региона."
+  }
+ ],
+ "fields": [
+  {
+   "field": "География рынка",
+   "value": "Код US",
+   "stored_with": "Файл, тип геосреза и строка"
+  },
+  {
+   "field": "Страна назначения",
+   "value": "Код страны или неизвестное значение",
+   "stored_with": "Штат и город при наличии"
+  },
+  {
+   "field": "Резидентство для оплаты",
+   "value": "Категория применимого правила",
+   "stored_with": "Штат, период и основание"
+  },
+  {
+   "field": "Режим подачи",
+   "value": "Категория раунда",
+   "stored_with": "Получатель и приёмный цикл"
+  },
+  {
+   "field": "Дата",
+   "value": "Дата или интервал",
+   "stored_with": "Тип события и часовой пояс при наличии"
+  },
+  {
+   "field": "Денежная величина",
+   "value": "Значение и валюта",
+   "stored_with": "Вид суммы, период, единица начисления"
+  },
+  {
+   "field": "Оценка",
+   "value": "Значение и ссылка на шкалу",
+   "stored_with": "Компонент, вычисление, источник"
+  },
+  {
+   "field": "Показатель результата",
+   "value": "Вид и значение",
+   "stored_with": "Числитель, знаменатель, когорта, период, методика"
+  },
+  {
+   "field": "Статус",
+   "value": "Значение из перечня своего процесса",
+   "stored_with": "Дата наступления и подтверждение"
+  },
+  {
+   "field": "Требование",
+   "value": "Тип, оператор и значение",
+   "stored_with": "К кому и когда применяется, исключения"
+  },
+  {
+   "field": "Признак «неизвестно»",
+   "value": "Допустимое пустое значение",
+   "stored_with": "Причина пробела и дата следующей проверки"
+  },
+  {
+   "field": "Класс и возраст (новое)",
+   "value": "Класс и возраст на дату отсечения округа",
+   "stored_with": "Округ, учебный год"
+  },
+  {
+   "field": "Тип и уровень школы (новое)",
+   "value": "Два независимых значения из перечней",
+   "stored_with": "Источник классификации"
+  },
+  {
+   "field": "Адрес ребёнка (новое)",
+   "value": "Адрес и зона зачисления",
+   "stored_with": "Округ, дата проверки"
+  }
+ ],
+ "lifecycles": [
+  {
+   "object": "Заявка",
+   "sequence": "Черновик → подана → рассматривается → решение",
+   "branches": "Запрос материалов, отложенное рассмотрение, лист ожидания или закрытие."
+  },
+  {
+   "object": "Место в наборе",
+   "sequence": "Предложено → подтверждено → зачислен",
+   "branches": "Отказ, истечение срока или одобренный перенос старта."
+  },
+  {
+   "object": "Экзамен",
+   "sequence": "Запланирован → зарегистрирован → сдан → балл опубликован → отправлен",
+   "branches": "Перенос, отмена, новая попытка, отдельное решение о зачёте кредитов."
+  },
+  {
+   "object": "Помощь и оплата",
+   "sequence": "Анкета → проверка → предложение → решения по позициям → расчёт остатка",
+   "branches": "Позиции гранта, займа и других видов помощи имеют отдельные условия."
+  },
+  {
+   "object": "Подбор",
+   "sequence": "Запрос → уточнение → список → сравнение → выбор",
+   "branches": "Пользователь может изменить цель, предмет, территорию или ценовой предел."
+  },
+  {
+   "object": "Зачисление в школу (новое)",
+   "sequence": "Адрес и возраст → определена зона и класс → регистрация → зачислен",
+   "branches": "Открытое зачисление, лотерея, перевод, отказ по зоне."
+  },
+  {
+   "object": "Выбор центра ухода (новое)",
+   "sequence": "Запрос → список → проверка лицензии → контакт → место → договор",
+   "branches": "Лист ожидания, отказ по возрасту, субсидия меняет итоговую цену."
+  }
+ ],
+ "transitions": [
+  {
+   "state": "Список вариантов составлен (человек)",
+   "event": "Человек сравнил варианты",
+   "condition": "У каждого варианта известны допуск и цена: выполнено / не выполнено / неизвестно",
+   "next": "Короткий список; при «неизвестно» — запрос недостающего сведения",
+   "status": "hypothesis"
+  },
+  {
+   "state": "Экзамен запланирован (кандидат)",
+   "event": "Запись на сессию",
+   "condition": "Дата и место доступны на выбранной сессии",
+   "next": "Зарегистрирован; иначе поиск другой даты или центра",
+   "status": "hypothesis"
+  },
+  {
+   "state": "Балл опубликован (попытка)",
+   "event": "Отправка результата получателю",
+   "condition": "Срок действия балла и политика получателя допускают его",
+   "next": "Отправлен; при истёкшем сроке возврат к повторной сдаче",
+   "status": "hypothesis"
+  },
+  {
+   "state": "Заявка подана (заявка)",
+   "event": "Решение организации",
+   "condition": "Решение: принят / отложен / лист ожидания / отказ",
+   "next": "Подтверждение места, ожидание или возврат к подбору",
+   "status": "hypothesis"
+  },
+  {
+   "state": "Предложение места получено (кандидат)",
+   "event": "Подтверждение места",
+   "condition": "Срок ответа не истёк; депозит внесён",
+   "next": "Место подтверждено; иначе предложение теряет силу",
+   "status": "hypothesis"
+  },
+  {
+   "state": "Предложение помощи получено (домохозяйство)",
+   "event": "Расчёт чистой цены",
+   "condition": "Остаток укладывается в бюджет: выполнено / не выполнено / неизвестно",
+   "next": "Принятие; поиск дополнительной помощи; возврат к выбору",
+   "status": "hypothesis"
+  },
+  {
+   "state": "Школа выбрана (семья)",
+   "event": "Проверка адреса",
+   "condition": "Адрес входит в зону зачисления школы",
+   "next": "Регистрация; иначе заявка на открытое зачисление или другая школа",
+   "status": "hypothesis"
+  },
+  {
+   "state": "Центр найден (родитель)",
+   "event": "Проверка лицензии",
+   "condition": "Лицензия действует и нарушений нет: выполнено / не выполнено / неизвестно",
+   "next": "Контакт с центром; иначе центр исключается из списка",
+   "status": "hypothesis"
+  }
+ ],
+ "checks": {
+  "файлов": 76,
+  "строк в выгрузках": 1183586,
+  "допущено (US)": 964897,
+  "исключено": 218689,
+  "сверка: всего = допущено + исключено": true,
+  "наблюдений в разметке": 964897,
+  "наблюдений = допущено": true,
+  "ID наблюдений уникальны": true,
+  "уникальных формулировок": 501242,
+  "сумма назначений по листьям и исходам = уникальные": true,
+  "все коды существуют в дереве": true,
+  "листьев в дереве": 203,
+  "листьев без формулировок": [],
+  "листьев без примеров": [],
+  "ветвей": 28,
+  "родитель у каждого листа один": true,
+  "групп": 57,
+  "формулировок без правила (UNK)": 19984
+ },
+ "control_sample": {
+  "n": 250,
+  "unk": 15,
+  "evaluated": 235,
+  "strict": 0.7021276595744681,
+  "soft": 0.7872340425531915,
+  "wilson95": [
+   0.640786036199666,
+   0.7569671190295738
+  ]
+ }
+}

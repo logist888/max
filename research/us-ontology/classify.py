@@ -62,7 +62,7 @@ _TAIL = [
 ]
 TAIL = [(l, re.compile(p), f"TAIL:{l}#{i}") for i, (l, p) in enumerate(_TAIL)]
 
-COLL_SCHOOL = re.compile(r"\b(medical|law|nursing|dental|pharmacy|veterinar\w+|business|graduate|doctoral|seminary|film|culinary|cosmetology|beauty|driving|flight|art|music) school\b")
+COLL_SCHOOL = re.compile(r"\b(med|trade|technical|vocational|hair|truck|welding|medical|law|nursing|dental|pharmacy|veterinar\w+|business|graduate|doctoral|seminary|film|culinary|cosmetology|beauty|driving|flight|art|music) school\b")
 
 CENTER_NOUN = re.compile(r"\b(day ?care|child ?care|childcare|pre-?school|learning (center|academy)|academy|nursery|montessori|kindercare|child development (center|centre)|pre-?k|children'?s (center|academy|house)|kids? (academy|club|korner|care|zone|world))\b")
 
@@ -73,6 +73,7 @@ def classify(args):
     kw, url, src = args
     if not kw:
         return ("UNK", "empty", "low")
+    if re.search(r"\b[a-z0-9-]+\.(edu|com|org|gov|net)\b|\bemail$|\b(student|school|campus|university) email\b", kw): return ("NAV", "NAV_SITE", "high")
     if X.NAV_RE.search(kw):
         return ("NAV", "NAV", "high")
     if NAV_BRAND.match(kw):
@@ -87,8 +88,9 @@ def classify(args):
             if leaf in ("US24.04", "US24.05", "US24.07"): continue
             if rx.search(kw): return (leaf, rid + "@school", "high")
         return ("US24.01", "SCHOOL_NAME", "medium")
-    if X.CHILD_WORDS.search(kw) and not X.COLLEGE_WORDS.search(kw):
+    if X.CHILD_WORDS.search(kw) and not X.COLLEGE_WORDS.search(kw) and not re.search(r"\b(salary|salaries|wages?|pay)\b", kw):
         for leaf, rx, rid in CH:
+            if leaf == "US27.01": continue
             if rx.search(kw): return (leaf, rid, "high")
         if X.OUT_TEACH.search(kw): return ("OUT.TEACH", "OUT_TEACH@child", "medium")
         if tokens(kw) <= 6 and not QWORDS.match(kw) and CENTER_NOUN.search(kw): return ("US27.01", "CHILD_ENTITY", "medium")
@@ -100,7 +102,7 @@ def classify(args):
             if rx.search(kw): return (leaf, rid, "high" if K12LEVEL.search(kw) else "medium")
     for leaf, rx, rid in CB:
         if rx.search(kw): return (leaf, rid, "high")
-    if SCHOOLISH.search(kw):
+    if SCHOOLISH.search(kw) and not COLL_SCHOOL.search(kw):
         for leaf, rx, rid in K:
             if rx.search(kw): return (leaf, rid, "medium")
     for leaf, rx, rid in CH:
@@ -112,6 +114,8 @@ def classify(args):
     if X.OUT_TEACH.search(kw): return ("OUT.TEACH", "OUT_TEACH", "medium")
     if INSTITUTION.search(kw) and tokens(kw) <= 8 and not QWORDS.match(kw): return ("US02.01", "INSTITUTION", "medium")
     if BRANDS.search(kw) and tokens(kw) <= 4: return ("US02.01", "BRAND", "medium")
+    for leaf, rx, rid in TAIL:
+        if rx.search(kw): return (leaf, rid, "low")
     u = url or ""
     if PLACE_URL.search(u): return ("OUT.PLACE", "URL_PLACE", "low")
     if K12_URL.search(u) and tokens(kw) <= 7 and not QWORDS.match(kw): return ("US24.01", "URL_K12", "low")
