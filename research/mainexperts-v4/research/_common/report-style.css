@@ -1,0 +1,21 @@
+@page { size:A4; margin:15mm 15mm 16mm; @bottom-left {content:"MainExperts · исследование маршрута";font:8pt "Noto Sans";color:#536B84} @bottom-right {content:counter(page);font:8pt "Noto Sans";color:#536B84} }
+html {font:9.35pt/1.48 "Golos Text","Noto Sans","Noto Sans CJK SC","Noto Sans Arabic",sans-serif;color:#20354B;}
+body{margin:0;}
+h1{font-size:26pt;line-height:1.12;margin:0 0 13pt;padding-top:15pt;border-top:3pt solid #2B69A5;color:#113557;letter-spacing:-.025em;}
+h2{font-size:16pt;line-height:1.18;color:#113557;border-bottom:.6pt solid #cadeef;padding-bottom:4pt;margin:16pt 0 6pt;break-after:avoid;}
+h3{font-size:12pt;line-height:1.26;color:#1D5487;margin:11pt 0 4pt;break-after:avoid;}
+h4{font-size:10.7pt;color:#1D5487;margin:9pt 0 3pt;break-after:avoid;}
+p{orphans:2;widows:2;margin:6pt 0;overflow-wrap:anywhere;}
+ol,ul{padding-left:17pt;margin:5pt 0;}
+li{margin:4pt 0;}
+table{border-collapse:collapse;width:100%;font-size:8pt;line-height:1.29;margin:7pt 0 10pt;}
+thead{display:table-header-group;}
+th,td{padding:4pt 5pt;border-bottom:.55pt solid #D5E3F0;vertical-align:top;overflow-wrap:anywhere;}
+th{min-width:12mm;background:#DDEBF8;color:#123658;text-align:left;}
+tbody tr:nth-child(even){background:#F2F7FB;}
+tr{break-inside:avoid;}
+figure{margin:6pt 0 10pt;break-inside:avoid;padding:0;}
+figure img{width:100%;max-height:118mm;object-fit:contain;object-position:top left;border:1px solid #D5E3F0;}
+figcaption{font-size:8pt;color:#516980;}
+code{font-family:"Noto Sans Mono",monospace;font-size:.9em;}
+a{color:#21598E;text-decoration:none;}

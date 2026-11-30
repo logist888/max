@@ -1,0 +1,307 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>MainExperts · Сквозная семантика P01–P26</title>
+<style>
+:root{--bg:#f8f8f8;--ink:#101010;--mut:#6b6b6b;--gold:#c0a870;--card:#fff;--line:#e3e0d8;--ok:#2f6b3a}
+@media (prefers-color-scheme:dark){:root{--bg:#141414;--ink:#f1efe9;--mut:#9a968c;--card:#1d1d1d;--line:#2e2c27}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.45 "Segoe UI",system-ui,sans-serif}
+header{background:#101010;color:#f8f8f8;padding:14px 20px}header h1{margin:0;font-size:18px;font-weight:600}header p{margin:4px 0 0;color:#c0a870;font-size:12.5px}
+main{padding:14px 20px;max-width:1500px;margin:0 auto}
+nav{display:flex;gap:6px;margin:0 0 10px;flex-wrap:wrap}
+nav button,.chip{border:1px solid var(--line);background:var(--card);color:var(--ink);padding:6px 12px;border-radius:6px;cursor:pointer;font:inherit}
+nav button.on,.chip.on{background:#101010;color:#c0a870;border-color:#101010}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:12px;margin-bottom:10px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:8px}
+.field label{display:block;font-size:11.5px;color:var(--mut);margin-bottom:2px}
+.field input,.field select{width:100%;padding:5px 7px;border:1px solid var(--line);border-radius:5px;background:var(--bg);color:var(--ink);font:inherit}
+.field.wide{grid-column:span 2}
+.points{display:flex;flex-wrap:wrap;gap:5px;margin-bottom:8px}.chip{padding:3px 8px;font-size:12px}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:6px;overflow:hidden}.seg button{border:0;border-radius:0;padding:6px 12px;background:var(--card);color:var(--ink);cursor:pointer;font:inherit}.seg button.on{background:#101010;color:#c0a870}
+table{width:100%;border-collapse:collapse;background:var(--card);font-size:13px}th,td{padding:6px 8px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{position:sticky;top:0;background:var(--card);font-size:12px;color:var(--mut);cursor:default}td.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+tr.click{cursor:pointer}tr.click:hover{background:rgba(192,168,112,.12)}
+small{color:var(--mut)}.badge{display:inline-block;padding:0 6px;border-radius:9px;border:1px solid var(--line);font-size:11px;margin-right:3px}
+.head{display:flex;justify-content:space-between;align-items:center;margin:8px 0;color:var(--mut);font-size:12.5px;gap:10px;flex-wrap:wrap}
+.pager button{border:1px solid var(--line);background:var(--card);color:var(--ink);padding:4px 10px;border-radius:5px;cursor:pointer}
+dialog{width:min(1100px,94vw);max-height:88vh;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink);padding:16px}
+dialog::backdrop{background:rgba(0,0,0,.45)}
+.gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:10px}.gallery figure{margin:0;background:var(--card);border:1px solid var(--line);border-radius:8px;overflow:hidden;cursor:pointer}.gallery img{width:100%;height:150px;object-fit:cover;object-position:top;display:block;background:#ddd}.gallery figcaption{padding:6px 8px;font-size:12px}
+.note{color:var(--mut);font-size:12px;margin:6px 0}
+#loading{padding:40px;text-align:center;color:var(--mut)}
+</style>
+</head>
+<body>
+<header><h1>MainExperts · сквозная семантика P01–P26</h1><p id="sub">Загрузка данных…</p></header>
+<main>
+<div id="loading">Распаковка данных…</div>
+<div id="app" hidden>
+<nav id="tabs"></nav>
+<div class="panel" id="filters"></div>
+<div id="out"></div>
+</div>
+</main>
+<dialog id="dlg"></dialog>
+<script id="blob" type="text/plain">__BLOB__</script>
+<script id="blob2" type="text/plain">__BLOB2__</script>
+<script id="thumbs" type="text/plain">__THUMBS__</script>
+<script>
+(async function(){
+const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const b64=document.getElementById("blob").textContent.trim();
+const bin=Uint8Array.from(atob(b64),c=>c.charCodeAt(0));
+const ds=new Blob([bin]).stream().pipeThrough(new DecompressionStream("gzip"));
+const D=JSON.parse(await new Response(ds).text());
+const X=await (async()=>{const t=document.getElementById("blob2").textContent.trim();if(!t)return null;const u=Uint8Array.from(atob(t),c=>c.charCodeAt(0));return JSON.parse(await new Response(new Blob([u]).stream().pipeThrough(new DecompressionStream("gzip"))).text())})();
+let THUMBS=null;const thumb=i=>{if(!THUMBS){THUMBS=JSON.parse(document.getElementById("thumbs").textContent)}return THUMBS[i]?"data:image/jpeg;base64,"+THUMBS[i]:""};
+const N=D.orig.length, NL=D.lq.length;
+const METRIC={keys_exact:"Keys: точная оценка (рынок не задан)",ahrefs_volume:"Ahrefs: рыночная оценка",ahrefs_top_location_volume:"Ahrefs: ведущий рынок",vendor_unspecified:"Методика не указана","":"—"};
+const TR={original_english:"исходно английский",translated:"переведён",not_translated:"не переведён"};
+const LANG={ru:"русский",en:"английский",es:"испанский",fr:"французский",de:"немецкий",it:"итальянский",zh:"китайский",ar:"арабский",pt:"португальский",nl:"нидерландский",id:"индонезийский",tr:"турецкий",vi:"вьетнамский",ja:"японский",ko:"корейский",pl:"польский",und:"не определён"};
+const num=v=>v==null?"—":Number(v).toLocaleString("ru-RU");
+const S={view:"overview",lang:"orig",points:new Set(D.pointNames.map((_,i)=>i)),market:"*",engine:"",metric:"",est:"",vmin:"",vmax:"",sort:"desc",cluster:"",intent:"",level:"",qlang:"",tr:"",words:"",page:1,sumMetric:"ahrefs_volume",sumEngine:"Google",gpage:1,xw:"",xstatus:"",xmon:"",xscope:"",xver:"",xp:1};
+const lowO=new Array(N),lowE=new Array(N);
+const lowTxt=(i,en)=>en?(lowE[i]??=D.en[i].toLowerCase()):(lowO[i]??=D.orig[i].toLowerCase());
+const PER=100;
+document.getElementById("sub").textContent=`${num(N)} уникальных запросов · ${num(NL)} связей запрос × точка · ${D.gTitle.length.toLocaleString("ru-RU")} интент-групп · ${D.pointNames.length} точек`+(D.label?` · ${D.label}`:"");
+// ---- фильтрация
+function filtered(ignorePoints){
+  const ok=new Uint8Array(N);
+  const en=S.lang==="en";
+  const w=S.words.trim().toLowerCase();
+  const min=S.vmin===""?null:Number(S.vmin), max=S.vmax===""?null:Number(S.vmax);
+  const mk=S.market==="*"?-2:D.marketV.indexOf(S.market), eg=S.engine===""?-2:D.engineV.indexOf(S.engine), me=S.metric===""?-2:D.metricV.indexOf(S.metric);
+  const ql=S.qlang===""?-2:D.langV.indexOf(S.qlang), tr=S.tr===""?-2:D.trV.indexOf(S.tr);
+  const hasW=!!w;
+  for(let i=0;i<N;i++){
+    if(mk!==-2&&D.market[i]!==mk)continue;
+    if(eg!==-2&&D.engine[i]!==eg)continue;
+    if(me!==-2&&D.metric[i]!==me)continue;
+    if(ql!==-2&&D.lang[i]!==ql)continue;
+    if(tr!==-2&&D.tr[i]!==tr)continue;
+    const v=D.vol[i];
+    if(S.est==="present"&&v===null)continue;
+    if(S.est==="missing"&&v!==null)continue;
+    if(min!==null&&(v===null||v<min))continue;
+    if(max!==null&&(v===null||v>max))continue;
+    if(hasW&&!lowTxt(i,en).includes(w)&&!(en?false:lowTxt(i,true).includes(w)))continue;
+    ok[i]=1;
+  }
+  const cl=S.cluster===""?-1:Number(S.cluster), it=S.intent===""?-1:Number(S.intent), lv=S.level===""?-1:Number(S.level);
+  const qok=new Uint8Array(N); const pcount=new Int32Array(D.pointNames.length);
+  for(let k=0;k<NL;k++){
+    const q=D.lq[k]; if(!ok[q])continue;
+    if(cl>=0&&D.lc[k]!==cl)continue; if(it>=0&&D.li[k]!==it)continue; if(lv>=0&&D.ld[k]!==lv)continue;
+    pcount[D.lp[k]]++;
+    if(!ignorePoints&&!S.points.has(D.lp[k]))continue;
+    qok[q]=1;
+  }
+  return {qok,pcount};
+}
+function sel(id,label,opts,val,wide){return `<div class="field${wide?" wide":""}"><label for="f-${id}">${label}</label><select id="f-${id}" data-f="${id}">${opts.map(([v,t])=>`<option value="${esc(v)}"${String(v)===String(val)?" selected":""}>${esc(t)}</option>`).join("")}</select></div>`}
+function inp(id,label,val,ph,type="text"){return `<div class="field"><label for="f-${id}">${label}</label><input id="f-${id}" data-f="${id}" type="${type}" ${type==="number"?'min="0" step="any"':""} placeholder="${ph||""}" value="${esc(val)}"></div>`}
+function renderFilters(){
+  const marketOpts=[["*","Все рынки"],...D.marketV.map(v=>[v,v===""?"Рынок не задан":v])];
+  const el=document.getElementById("filters");
+  const chips=D.pointNames.map((n,i)=>`<button class="chip${S.points.has(i)?" on":""}" data-p="${i}" title="${esc(n)}">${esc(n.split(" · ")[0])}</button>`).join("");
+  if(S.view==="about"){el.hidden=true;return}
+  el.hidden=false;
+  if(!["queries","groups"].includes(S.view)){
+    const opt=(vals,all)=>[["",all],...[...new Set(vals)].filter(Boolean).sort().map(v=>[v,v])];
+    let extra="";
+    if(S.view==="projects")extra=sel("xstatus","Статус",opt(X.projects.map(r=>r[4]),"Все"),S.xstatus,true);
+    if(S.view==="routes")extra=sel("xmon","Механизм монетизации",opt(X.routes.map(r=>r[13]),"Все"),S.xmon,true)+sel("xscope","Связь с корпусом",opt(X.routes.map(r=>r[5]),"Все"),S.xscope)+sel("xver","Проверка",opt(X.routes.map(r=>r[14]),"Все"),S.xver);
+    if(S.view==="sources")extra=sel("xstatus","Статус выгрузки",opt(X.sources.map(r=>r[3]),"Все"),S.xstatus);
+    el.innerHTML=`<div class="points"><button class="chip" data-p="all">Все точки</button><button class="chip" data-p="none">Снять все</button>${chips}</div><div class="grid">${S.view==="overview"?"":inp("xw","Поиск",S.xw,"название, домен, текст")}${extra}</div>`+(S.view==="overview"?"<p class=\"note\">Итоги исследований по точкам. Фильтры запросов (рынок, язык, оценка и другие) действуют на вкладках «Запросы» и «Интент-группы».</p>":"");
+    return;
+  }
+  el.innerHTML=`<div class="points"><button class="chip" data-p="all">Все точки</button><button class="chip" data-p="none">Снять все</button>${chips}</div>
+  <div class="head" style="margin-top:0"><div><span class="seg" role="group" aria-label="Язык запросов"><button data-lang="orig" class="${S.lang==="orig"?"on":""}">Оригинал</button><button data-lang="en" class="${S.lang==="en"?"on":""}">English</button></span> <small>English: исходные английские запросы и переводы остальных</small></div><button class="chip" data-reset="1">Сбросить фильтры</button></div>
+  <div class="grid">${inp("words","Поиск по тексту",S.words,S.lang==="en"?"e.g. student visa":"например, общежитие")}
+  ${sel("market","Рынок",marketOpts,S.market)}
+  ${sel("engine","Поисковик",[["","Все"],...D.engineV.filter(Boolean).map(v=>[v,v])],S.engine)}
+  ${sel("metric","Тип оценки",[["","Все"],...D.metricV.filter(Boolean).map(v=>[v,METRIC[v]||v])],S.metric,true)}
+  ${sel("est","Наличие оценки",[["","Все"],["present","Есть оценка"],["missing","Без оценки"]],S.est)}
+  ${inp("vmin","Частотность от",S.vmin,"Любая","number")}${inp("vmax","Частотность до",S.vmax,"Любая","number")}
+  ${sel("sort","Сортировка по оценке",[["","Исходный порядок"],["desc","Сначала высокие"],["asc","Сначала низкие"]],S.sort,true)}
+  ${sel("cluster","Кластер",[["","Все"],...D.clusters.map((c,i)=>[i,c[0]+" · "+c[1]])],S.cluster,true)}
+  ${sel("intent","Намерение",[["","Все"],...D.intents.map((c,i)=>[i,c[0]+" · "+c[1]])],S.intent)}
+  ${sel("level","Доказательность",[["","Все"],[0,"D1 · справка"],[1,"D2 · инструмент или действие"],[2,"D3 · платная помощь"]],S.level)}
+  ${sel("qlang","Язык исходного запроса",[["","Все"],...D.langV.map(v=>[v,LANG[v]||v])],S.qlang)}
+  ${sel("tr","Статус перевода",[["","Все"],...D.trV.map(v=>[v,TR[v]||v])],S.tr)}</div>`;
+}
+function tabs(){
+  const t=[["overview","Обзор"],["queries","Запросы"],["groups","Интент-группы"],["projects","Проекты"],["routes","Маршруты"],["gallery","Скриншоты"],["sources","Источники"],["about","О данных"]];
+  document.getElementById("tabs").innerHTML=t.map(([k,n])=>`<button data-view="${k}" class="${S.view===k?"on":""}">${n}</button>`).join("");
+}
+function pager(total,page,key){
+  const pages=Math.max(1,Math.ceil(total/PER));
+  return `<span class="pager"><button data-page="${key}:-1" ${page<=1?"disabled":""}>Назад</button> ${page} / ${pages} <button data-page="${key}:1" ${page>=pages?"disabled":""}>Далее</button></span>`;
+}
+function sortIdx(arr){
+  if(S.sort){const d=S.sort==="asc"?1:-1;arr.sort((a,b)=>{const x=D.vol[a],y=D.vol[b];if(x===null)return y===null?0:1;if(y===null)return -1;return d*(x-y)})}
+  return arr;
+}
+function viewQueries(f){
+  const idx=[];for(let i=0;i<N;i++)if(f.qok[i])idx.push(i);
+  sortIdx(idx);
+  const en=S.lang==="en",start=(S.page-1)*PER,rows=idx.slice(start,start+PER);
+  const bad=S.vmin!==""&&S.vmax!==""&&Number(S.vmin)>Number(S.vmax);
+  return `<div class="head"><span role="status">Совпадений · ${num(idx.length)}</span>${pager(idx.length,S.page,"q")}</div>`+(bad?`<div class="panel">Минимальная частотность должна быть не выше максимальной.</div>`:"")+
+  `<table><thead><tr><th>${en?"Запрос (English)":"Запрос (оригинал)"}</th><th>${en?"Оригинал":"English"}</th><th>Язык</th><th>Рынок</th><th>Поисковик</th><th>Оценка</th><th>Группа</th></tr></thead><tbody>`+
+  rows.map(i=>`<tr class="click" data-q="${i}"><td>${esc(en?(D.en[i]||"—"):D.orig[i])}</td><td><small>${esc(en?D.orig[i]:(D.en[i]||"—"))}</small></td><td>${esc(LANG[D.langV[D.lang[i]]]||D.langV[D.lang[i]])}<br><small>${esc(TR[D.trV[D.tr[i]]]||"")}</small></td><td>${esc(D.marketV[D.market[i]]||"не задан")}</td><td>${esc(D.engineV[D.engine[i]]||"—")}</td><td class="n">${num(D.vol[i])}<br><small>${esc(METRIC[D.metricV[D.metric[i]]]||"")}</small></td><td><small>${D.g[i]>=0?esc(D.gTitle[D.g[i]]):"—"}</small></td></tr>`).join("")+`</tbody></table>`;
+}
+function groupAgg(f){
+  const gm=new Map(), mi=D.metricV.indexOf(S.sumMetric), ei=D.engineV.indexOf(S.sumEngine);
+  for(let i=0;i<N;i++){
+    if(!f.qok[i]||D.g[i]<0)continue;
+    let e=gm.get(D.g[i]); if(!e){e={g:D.g[i],n:0,sum:0,withSum:0,langs:new Set(),markets:new Set(),pts:new Set(),total:0};gm.set(D.g[i],e)}
+    e.n++;e.langs.add(D.lang[i]);if(D.marketV[D.market[i]])e.markets.add(D.market[i]);
+    const v=D.vol[i]; if(v!==null)e.total++;
+    if(v!==null&&D.metric[i]===mi&&D.engine[i]===ei){e.sum+=v;e.withSum++}
+  }
+  for(let k=0;k<NL;k++){const q=D.lq[k];if(!f.qok[q]||!S.points.has(D.lp[k])||D.g[q]<0)continue;gm.get(D.g[q])?.pts.add(D.lp[k])}
+  return [...gm.values()];
+}
+function viewGroups(f){
+  const rows=groupAgg(f);
+  rows.sort((a,b)=>S.sort==="asc"?a.sum-b.sum:b.sum-a.sum);
+  const start=(S.gpage-1)*PER, page=rows.slice(start,start+PER);
+  const ctl=`<div class="panel"><div class="grid">${sel("sumMetric","Метрика для суммы",D.metricV.filter(Boolean).map(v=>[v,METRIC[v]||v]),S.sumMetric,true)}${sel("sumEngine","Поисковик для суммы",D.engineV.filter(Boolean).map(v=>[v,v]),S.sumEngine)}</div>
+  <p class="note">Сумма считается только по запросам выбранной метрики и поисковика. Разные метрики, поисковики и неопределённые рынки не складываются. Одинаковые по смыслу запросы разных языков одной группы суммируются: для Ahrefs это размер рынка по разным формулировкам.</p></div>`;
+  return ctl+`<div class="head"><span role="status">Групп · ${num(rows.length)}</span>${pager(rows.length,S.gpage,"g")}</div>
+  <table><thead><tr><th>Интент-группа (English)</th><th>Точки</th><th>Запросов</th><th>Языков</th><th>Рынков</th><th>Сумма оценок</th></tr></thead><tbody>`+
+  page.map(e=>`<tr class="click" data-g="${e.g}"><td>${esc(D.gTitle[e.g])}</td><td><small>${[...e.pts].sort((a,b)=>a-b).map(p=>D.pointNames[p].split(" · ")[0]).join(", ")}</small></td><td class="n">${num(e.n)}</td><td class="n">${e.langs.size}</td><td class="n">${e.markets.size}</td><td class="n">${e.withSum?num(e.sum):"—"}<br><small>${e.withSum} из ${e.n} с этой метрикой</small></td></tr>`).join("")+`</tbody></table>`;
+}
+function viewPoints(f){
+  const g=filtered(true).pcount;
+  return `<p class="note">Количество связей запрос × точка при текущих фильтрах (без фильтра по точкам). Один запрос может относиться к нескольким точкам.</p><table><thead><tr><th>Точка</th><th>Запросов</th><th></th></tr></thead><tbody>`+
+  D.pointNames.map((n,i)=>`<tr><td>${esc(n)}</td><td class="n">${num(g[i])}</td><td><button class="chip" data-only="${i}">Только эта точка</button></td></tr>`).join("")+`</tbody></table>`;
+}
+function viewAbout(){return `<div class="panel"><p><b>Вкладки.</b> «Обзор» — итоги по точкам; «Запросы» и «Интент-группы» — сквозная семантика с переводом; «Проекты», «Маршруты», «Скриншоты», «Источники» — материалы отчётов точек. В карточке запроса видны связи с точками и исходные наблюдения (до 300 строк). Скриншоты показаны уменьшенными копиями (ширина 640 px), оригиналы лежат в архивах доказательств точек.</p>
+<p><b>Источник.</b> Принятые ключи исследований P01–P26, собранные из 245 выгрузок поисковой семантики. Строка — один ключ (нормализованная фраза × рынок × поисковик). Исходные оценки не суммируются между метриками, поисковиками и неизвестными рынками.</p>
+<p><b>Английская версия.</b> Исходные английские запросы оставлены как есть, остальные переведены автоматически малой языковой моделью. Перевод может содержать ошибки в названиях и аббревиатурах. Статус перевода виден в таблице и фильтре.</p>
+<p><b>Интент-группы.</b> Одинаковые по смыслу английские формулировки объединены внутри пары «кластер · намерение» по текстовой близости (порог косинусной близости 0,90). Это машинная склейка: возможны ошибки в обе стороны. Названия вузов и городов не маскируются.</p>
+<p><b>Язык исходного запроса.</b> Если источник его не задал, он определён по письменности или статистически; такие метки менее надёжны.</p>
+<p><b>Ограничения.</b> Данные отражают поисковый спрос и не доказывают готовность платить. Рынок «не задан» относится в основном к выгрузкам формата Keys. D2–D3 присвоены по формулировке запроса.</p></div>`}
+function body(){
+  if(S.view==="about")return viewAbout();
+  if(S.view==="overview")return viewOverview();
+  if(S.view==="projects")return viewProjects();
+  if(S.view==="routes")return viewRoutes();
+  if(S.view==="gallery")return viewGallery();
+  if(S.view==="sources")return viewSources();
+  const f=filtered(false);
+  return S.view==="queries"?viewQueries(f):viewGroups(f);
+}
+const ptShort=i=>D.pointNames[i].split(" · ")[0];
+const hit=(arr,w)=>!w||arr.some(v=>String(v||"").toLowerCase().includes(w));
+function tbl(heads,rows,note){return `<table><thead><tr>${heads.map(h=>`<th>${h}</th>`).join("")}</tr></thead><tbody>${rows.join("")}</tbody></table>`+(note||"")}
+function pg(total,key){const pages=Math.max(1,Math.ceil(total/PER));return `<div class="head"><span role="status">Записей · ${num(total)}</span><span class="pager"><button data-page="x:-1" ${S.xp<=1?"disabled":""}>Назад</button> ${S.xp} / ${pages} <button data-page="x:1" ${S.xp>=pages?"disabled":""}>Далее</button></span></div>`}
+function viewOverview(){
+  const rows=D.pointNames.map((n,i)=>{const p=X.points[i],st=X.stats[p]||{},d=st.by_d||{};if(!S.points.has(i))return "";
+    return `<tr><td>${esc(n)}</td><td class="n">${num(st.candidates?(d.D1||0)+(d.D2||0)+(d.D3||0):null)}</td><td class="n">${num(d.D1)} / ${num(d.D2)} / ${num(d.D3)}</td><td class="n">${num(st.included_observations)}</td><td class="n">${num(st.project_rows_included)} / ${num(st.project_rows_total)}</td><td class="n">${num(st.paths)}</td><td class="n">${num(st.steps)}</td><td class="n">${num(st.screenshots)}</td><td class="n">${num(st.reader_readable)} / ${num(st.reader_attempts)}</td><td><button class="chip" data-only="${i}">Только эта точка</button></td></tr>`});
+  return `<p class="note">Итоги исследований по точкам. Принятые ключи: D1 / D2 / D3. Один запрос может относиться к нескольким точкам, поэтому суммы по точкам больше числа уникальных запросов (${num(N)}).</p>`+tbl(["Точка","Принятые ключи","D1 / D2 / D3","Наблюдения","Проекты с ключами / в реестре","Маршруты","Шаги","Скриншоты","Страниц прочитано / просмотрено",""],rows);
+}
+function viewProjects(){
+  const w=S.xw.trim().toLowerCase();
+  let rows=X.projects.filter(r=>S.points.has(r[0])&&(!S.xstatus||r[4]===S.xstatus)&&hit([r[2],r[3],r[1]],w));
+  rows.sort((a,b)=>b[8]-a[8]||b[7]-a[7]);
+  const total=rows.length,page=rows.slice((S.xp-1)*PER,S.xp*PER);
+  return pg(total)+tbl(["Точка","Проект","Домен","Статус","Выгрузок","Ключей","Наблюдений","Маршрутов","Кадров"],page.map(r=>`<tr><td>${ptShort(r[0])}</td><td>${esc(r[2])}</td><td>${esc(r[3])}</td><td><small>${esc(r[4])}</small></td><td class="n">${num(r[5])}</td><td class="n">${num(r[8])}</td><td class="n">${num(r[7])}</td><td class="n">${num(r[9])}</td><td class="n">${num(r[10])}</td></tr>`));
+}
+function viewRoutes(){
+  const w=S.xw.trim().toLowerCase();
+  let rows=X.routes.map((r,i)=>[r,i]).filter(([r])=>S.points.has(r[0])&&(!S.xmon||r[13]===S.xmon)&&(!S.xscope||r[5]===S.xscope)&&(!S.xver||r[14]===S.xver)&&hit([r[1],r[2],r[3],r[8],r[9],r[10],r[11],r[12]],w));
+  rows.sort((a,b)=>b[0][17]-a[0][17]);
+  const total=rows.length,page=rows.slice((S.xp-1)*PER,S.xp*PER);
+  return pg(total)+tbl(["Точка","Маршрут","Проект","Регион","CTA","Бесплатный результат","Предложение и цена","Механизм","Ключи"],page.map(([r,i])=>`<tr class="click" data-route="${i}"><td>${ptShort(r[0])}</td><td><small>${esc(r[1])}</small></td><td>${esc(r[2])}<br><small>${esc(r[3])}</small></td><td>${esc(r[4])}</td><td>${esc(r[8])}<br><small>${esc(r[9])}</small></td><td><small>${esc(r[10].slice(0,160))}</small></td><td><small>${esc(r[11].slice(0,120))}${r[12]?"<br><b>"+esc(r[12].slice(0,60))+"</b>":""}</small></td><td><small>${esc(r[13])}</small></td><td class="n">${num(r[17])}</td></tr>`));
+}
+function viewGallery(){
+  const w=S.xw.trim().toLowerCase();
+  const rows=X.shots.map((r,i)=>[r,i]).filter(([r])=>S.points.has(r[0])&&hit([r[1],r[2],r[4],r[8]],w));
+  const total=rows.length,page=rows.slice((S.xp-1)*24,S.xp*24);
+  const pages=Math.max(1,Math.ceil(total/24));
+  return `<div class="head"><span role="status">Скриншотов · ${num(total)}</span><span class="pager"><button data-page="x:-1" ${S.xp<=1?"disabled":""}>Назад</button> ${S.xp} / ${pages} <button data-page="x:1" ${S.xp>=pages?"disabled":""}>Далее</button></span></div><div class="gallery">`+page.map(([r,i])=>`<figure data-shot="${i}"><img loading="lazy" alt="${esc(r[8])}" src="${thumb(r[9])}"><figcaption><b>${ptShort(r[0])}</b> · ${esc(r[2])}<br><small>${esc(r[8].slice(0,110))}</small></figcaption></figure>`).join("")+`</div>`;
+}
+function viewSources(){
+  const w=S.xw.trim().toLowerCase();
+  let rows=X.sources.filter(r=>S.points.has(r[0])&&(!S.xstatus||r[3]===S.xstatus)&&hit([X.srcs[r[1]][1],X.srcs[r[1]][3],X.srcs[r[1]][2]],w));
+  rows.sort((a,b)=>b[4]-a[4]);
+  const total=rows.length,page=rows.slice((S.xp-1)*PER,S.xp*PER);
+  return pg(total)+tbl(["Точка","Файл выгрузки","Папка","Домен","Статус","Строк","Ключей","Наблюдений"],page.map(r=>{const s=X.srcs[r[1]];return `<tr><td>${ptShort(r[0])}</td><td>${s[4]?`<a href="${esc(s[4])}" target="_blank" rel="noopener">${esc(s[1])}</a>`:esc(s[1])}</td><td>${esc(s[2])}</td><td>${esc(s[3])}</td><td><small>${esc(r[3])}</small></td><td class="n">${num(r[2])}</td><td class="n">${num(r[4])}</td><td class="n">${num(r[5])}</td></tr>`}));
+}
+function openRoute(i){
+  const r=X.routes[i],st=X.steps.filter(x=>x[0]===r[0]&&x[1]===r[1]),sh=X.shots.filter(x=>x[0]===r[0]&&x[2]===r[1]);
+  const link=u=>u&&/^https?:/.test(u)?`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(u.slice(0,90))}</a>`:esc(u||"—");
+  const f=(k,v)=>`<tr><th style="width:190px">${k}</th><td>${v||"—"}</td></tr>`;
+  const dlg=document.getElementById("dlg");
+  dlg.innerHTML=`<h2 style="margin-top:0">${esc(r[2])} · ${esc(r[1])}</h2><table>${f("Точка",esc(D.pointNames[r[0]]))}${f("Домен",esc(r[3]))}${f("Регион",esc(r[4]))}${f("Связь с корпусом",esc(r[5]))}${f("Кластеры",esc(r[19]))}${f("Посадочная",link(r[6]))}${f("Следующий адрес",link(r[7]))}${f("CTA",esc(r[8])+(r[9]?" — "+esc(r[9]):""))}${f("Бесплатный результат",esc(r[10]))}${f("Предложение",esc(r[11]))}${f("Цена",esc(r[12]))}${f("Механизм",esc(r[13]))}${f("Проверка",esc(r[14]))}${f("Граница проверки",esc(r[15]))}${f("Источники",r[16].split("|").map(x=>link(x.trim())).join("<br>"))}${f("Связанных ключей",num(r[17]))}</table>`+
+  (st.length?`<h3>Шаги</h3>`+tbl(["№","Элемент","Действие","Результат","Цена","Проверка"],st.map(x=>`<tr><td>${x[2]}</td><td>${esc(x[4])}</td><td>${esc(x[5])}</td><td><small>${esc(x[7])}</small></td><td>${esc(x[8])}</td><td><small>${esc(x[9])}</small></td></tr>`)):"")+
+  (sh.length?`<h3>Скриншоты</h3><div class="gallery">${sh.map(x=>`<figure><img alt="${esc(x[8])}" src="${thumb(x[9])}"><figcaption><small>${esc(x[8])}</small></figcaption></figure>`).join("")}</div>`:"")+
+  `<p><button class="chip" onclick="document.getElementById('dlg').close()">Закрыть</button></p>`;
+  dlg.showModal();
+}
+function openShot(i){
+  const r=X.shots[i],dlg=document.getElementById("dlg");
+  dlg.innerHTML=`<h2 style="margin-top:0">${esc(r[1])}</h2><p>${esc(r[8])}</p><p><small>${esc(D.pointNames[r[0]])} · маршрут ${esc(r[2])} · ${esc(r[6])} · ${esc(r[7])} · ${esc(r[5])}</small></p><p>${r[4]?`<a href="${esc(r[4])}" target="_blank" rel="noopener">${esc(r[4])}</a>`:""}</p><img style="max-width:100%" alt="${esc(r[8])}" src="${thumb(r[9])}"><p class="note">Показана уменьшенная копия; оригиналы лежат в архиве доказательств точки.</p><p><button class="chip" onclick="document.getElementById('dlg').close()">Закрыть</button></p>`;
+  dlg.showModal();
+}
+let OBSQ=null;
+function openQuery(i){
+  if(!OBSQ){OBSQ=new Map();for(let k=0;k<X.obs.length;k++){const q=X.obs[k][0];let a=OBSQ.get(q);if(!a){a=[];OBSQ.set(q,a)}a.push(k)}}
+  const ks=OBSQ.get(i)||[],links=[];for(let k=0;k<NL;k++)if(D.lq[k]===i)links.push(k);
+  const dlg=document.getElementById("dlg");
+  dlg.innerHTML=`<h2 style="margin-top:0">${esc(D.orig[i])}</h2><p>${esc(D.en[i]||"")}</p><p class="note">Группа: ${D.g[i]>=0?esc(D.gTitle[D.g[i]]):"—"} · ${esc(D.marketV[D.market[i]]||"рынок не задан")} · ${esc(D.engineV[D.engine[i]]||"")} · оценка ${num(D.vol[i])} (${esc(METRIC[D.metricV[D.metric[i]]]||"")})</p>
+  <h3>Связи с точками</h3>${tbl(["Точка","Кластер","Намерение","D"],links.map(k=>`<tr><td>${esc(D.pointNames[D.lp[k]])}</td><td>${esc(D.clusters[D.lc[k]].join(" · "))}</td><td>${esc(D.intents[D.li[k]].join(" · "))}</td><td>D${D.ld[k]+1}</td></tr>`))}
+  <h3>Исходные наблюдения (${ks.length})</h3>${tbl(["Точка","Файл выгрузки","Лист","Строка","Проект","Посадочная"],ks.slice(0,300).map(k=>{const o=X.obs[k],s=o[2]>=0?X.srcs[o[2]]:["","","","",""],u=X.urls[o[5]];return `<tr><td>${ptShort(o[1])}</td><td><small>${esc(s[1])}</small></td><td>${esc(o[3])}</td><td class="n">${o[4]}</td><td><small>${esc(o[6])}</small></td><td><small>${u?`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(u.slice(0,80))}</a>`:"—"}</small></td></tr>`}))}${ks.length>300?"<p class=note>Показаны первые 300.</p>":""}
+  <p><button class="chip" onclick="document.getElementById('dlg').close()">Закрыть</button></p>`;
+  dlg.showModal();
+}
+function render(){
+  tabs();renderFilters();
+  const out=document.getElementById("out");
+  out.innerHTML=body();
+}
+function openGroup(g){
+  const f=filtered(false), idx=[];for(let i=0;i<N;i++)if(D.g[i]===g&&f.qok[i])idx.push(i);
+  sortIdx(idx);
+  const dlg=document.getElementById("dlg");
+  dlg.innerHTML=`<h2 style="margin-top:0">${esc(D.gTitle[g])}</h2><p class="note">${num(idx.length)} запросов в группе при текущих фильтрах (показано до 400)</p><table><thead><tr><th>Оригинал</th><th>English</th><th>Язык</th><th>Рынок</th><th>Поисковик</th><th>Оценка</th></tr></thead><tbody>${idx.slice(0,400).map(i=>`<tr><td>${esc(D.orig[i])}</td><td>${esc(D.en[i])}</td><td>${esc(LANG[D.langV[D.lang[i]]]||D.langV[D.lang[i]])}</td><td>${esc(D.marketV[D.market[i]]||"не задан")}</td><td>${esc(D.engineV[D.engine[i]]||"")}</td><td class="n">${num(D.vol[i])}<br><small>${esc(METRIC[D.metricV[D.metric[i]]]||"")}</small></td></tr>`).join("")}</tbody></table><p><button class="chip" onclick="document.getElementById('dlg').close()">Закрыть</button></p>`;
+  dlg.showModal();
+}
+let timer;
+document.addEventListener("click",e=>{
+  const t=e.target.closest("button,tr[data-g],tr[data-route],tr[data-q],figure[data-shot]"); if(!t)return;
+  if(e.target.closest("a"))return;
+  if(t.dataset.route!==undefined){openRoute(Number(t.dataset.route));return}
+  if(t.dataset.shot!==undefined){openShot(Number(t.dataset.shot));return}
+  if(t.dataset.q!==undefined){openQuery(Number(t.dataset.q));return}
+  if(t.dataset.view){S.view=t.dataset.view;S.xp=1;S.xw="";S.xstatus="";render();return}
+  if(t.dataset.lang){S.lang=t.dataset.lang;S.page=1;render();return}
+  if(t.dataset.reset){const k=S.view,l=S.lang,v=S.points;Object.assign(S,{market:"*",engine:"",metric:"",est:"",vmin:"",vmax:"",sort:"desc",cluster:"",intent:"",level:"",qlang:"",tr:"",words:"",page:1,gpage:1});render();return}
+  if(t.dataset.p!==undefined){const p=t.dataset.p;if(p==="all")S.points=new Set(D.pointNames.map((_,i)=>i));else if(p==="none")S.points=new Set();else{const i=Number(p);S.points.has(i)?S.points.delete(i):S.points.add(i)}S.page=1;S.gpage=1;S.xp=1;render();return}
+  if(t.dataset.only!==undefined){S.points=new Set([Number(t.dataset.only)]);S.view="queries";S.page=1;S.xp=1;render();return}
+  if(t.dataset.page){const [k,d]=t.dataset.page.split(":");if(k==="q")S.page+=Number(d);else if(k==="x")S.xp+=Number(d);else S.gpage+=Number(d);render();window.scrollTo({top:0});return}
+  if(t.dataset.g!==undefined){openGroup(Number(t.dataset.g))}
+});
+document.addEventListener("input",e=>{
+  const f=e.target.dataset.f; if(!["words","vmin","vmax","xw"].includes(f))return;
+  if(e.target.type==="number"&&!e.target.validity.valid)return;
+  S[f]=e.target.value;S.page=1;S.gpage=1;S.xp=1;clearTimeout(timer);
+  timer=setTimeout(()=>{document.getElementById("out").innerHTML=body();},180);
+});
+document.addEventListener("change",e=>{
+  const f=e.target.dataset.f; if(!f||["words","vmin","vmax","xw"].includes(f))return;
+  if(f==="sumMetric"||f==="sumEngine"){S[f]=e.target.value;S.gpage=1;render();return}
+  S[f]=e.target.value;S.page=1;S.gpage=1;S.xp=1;render();
+  if(f!=="")document.getElementById("f-"+f)?.focus();
+});
+document.getElementById("loading").hidden=true;document.getElementById("app").hidden=false;
+render();
+})().catch(e=>{document.getElementById("loading").textContent="Ошибка загрузки данных: "+e.message});
+</script>
+</body>
+</html>
