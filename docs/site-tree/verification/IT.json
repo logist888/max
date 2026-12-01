@@ -1,0 +1,142 @@
+[
+ {
+  "code": "IT-Q02.04",
+  "node_ok": true,
+  "verdict": "wrong_q",
+  "better_q": "Q02.01",
+  "comment": "Узел — устройство секторов AFAM/SSML (системы, титулы); это рамка сектора, а не место одной ступени"
+ },
+ {
+  "code": "IT-Q02.05",
+  "node_ok": true,
+  "verdict": "agree",
+  "better_q": null,
+  "comment": "Различие формальных послевузовских ступеней (master I/II, dottorato, specializzazione) — их место в рамке"
+ },
+ {
+  "code": "IT-Q05.05",
+  "node_ok": true,
+  "verdict": "agree",
+  "better_q": null,
+  "comment": "Признанный уровень языка и сертификат — проверка языкового критерия допуска; записей в источнике 0"
+ },
+ {
+  "code": "IT-Q11.02",
+  "node_ok": true,
+  "verdict": "agree",
+  "better_q": null,
+  "comment": "Erasmus и мобильность; Q16.13 — миграционная допустимость обмена, не сам обмен; листа нет"
+ },
+ {
+  "code": "IT-Q13.01",
+  "node_ok": true,
+  "verdict": "should_be_null",
+  "better_q": null,
+  "comment": "Объект узла — портал D11.4 (Universitaly, CISIA, emagister), а не организация; карточка организации не та сущность"
+ },
+ {
+  "code": "IT-Q02.02",
+  "node_ok": true,
+  "verdict": "wrong_q",
+  "better_q": "Q02.02",
+  "comment": "«Как устроены» IeFP/IFTS/ITS — прежде всего место траекторий в рамке; переходы (Q02.05) лишь часть узла"
+ },
+ {
+  "code": "IT-Q12.01",
+  "node_ok": true,
+  "verdict": "wrong_q",
+  "better_q": "Q19.06",
+  "comment": "Примеры — sbocchi (куда ведёт маршрут), а не показатель выпускников с методикой; Q07.03b вторично"
+ },
+ {
+  "code": "IT-Q11.03",
+  "node_ok": true,
+  "verdict": "agree",
+  "better_q": null,
+  "comment": "Примеры PCTO/tirocinio: сколько часов обязательно — условие плана; поиск места Q19.04 вторичен"
+ },
+ {
+  "code": "IT-Q03.04",
+  "node_ok": true,
+  "verdict": "agree",
+  "better_q": null,
+  "comment": "Censis и classifica università — позиция в конкретном рейтинге"
+ },
+ {
+  "code": "IT-Q07.01",
+  "node_ok": true,
+  "verdict": "agree",
+  "better_q": null,
+  "comment": "Кто и как оценивает иностранный диплом — выбор органа и процедуры признания"
+ },
+ {
+  "code": "IT-Q08.02",
+  "node_ok": true,
+  "verdict": "agree",
+  "better_q": null,
+  "comment": "Borsa di studio, DSU, MAECI — поиск финансового инструмента; подача — Q15.04 вторично"
+ },
+ {
+  "code": "IT-Q04.01",
+  "node_ok": true,
+  "verdict": "unsure",
+  "better_q": null,
+  "comment": "Indirizzi liceo — школьные программы; Q04.x01 — вузовский подбор по интересам, интересов в примерах нет"
+ },
+ {
+  "code": "IT-Q01.01",
+  "node_ok": true,
+  "verdict": "wrong_q",
+  "better_q": "Q01.05",
+  "comment": "Примеры «che liceo fare per diventare medico/psicologo» — связь желаемой роли с обучением, не формулировка цели"
+ },
+ {
+  "code": "IT-Q05.01",
+  "node_ok": true,
+  "verdict": "agree",
+  "better_q": null,
+  "comment": "TOLC/CEnT-S как экзамен CISIA — карточка испытания; примеры-симуляции тянут к Q20.03, но узел шире"
+ },
+ {
+  "code": "IT-Q09.01",
+  "node_ok": true,
+  "verdict": "agree",
+  "better_q": null,
+  "comment": "Виза по учёбе: вид обращения и процедура; перечень документов — Q16.03 вторично"
+ },
+ {
+  "code": "IT-Q11.01",
+  "node_ok": true,
+  "verdict": "agree",
+  "better_q": null,
+  "comment": "Trasferimento, passaggio, смена школы — порядок перевода"
+ },
+ {
+  "code": "IT-Q03.05",
+  "node_ok": true,
+  "verdict": "agree",
+  "better_q": null,
+  "comment": "Recensioni конкретных школ, вузов, центров — отзывы об объекте"
+ },
+ {
+  "code": "IT-Q08.01",
+  "node_ok": true,
+  "verdict": "agree",
+  "better_q": null,
+  "comment": "Tasse, tuition, «costi» курсов — тариф обучения"
+ },
+ {
+  "code": "IT-Q06.03",
+  "node_ok": true,
+  "verdict": "agree",
+  "better_q": null,
+  "comment": "«study in italy» для иностранцев — маршрут поступления иностранного абитуриента"
+ },
+ {
+  "code": "IT-Q10.03",
+  "node_ok": true,
+  "verdict": "agree",
+  "better_q": null,
+  "comment": "DSA/BES и образовательные адаптации — специальные условия обучения; экзаменационная часть Q10.12"
+ }
+]

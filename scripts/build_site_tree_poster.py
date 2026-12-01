@@ -104,9 +104,11 @@ def draw_panel(doc, st, x0, ytop, root_title, root_sub):
                     col, row = i % K, i // K
                     lx = gx + col * (LW + GAPC); ly = g[2] - (row + 1) * SLOT + 1.2
                     dashed = not P.IDX[leaf["type"]]
-                    doc.node(lx, ly, LW, SLOT - 2.4, leaf["name"], None, s[0], dashed=dashed, code=leaf["code"] + ("·д" if leaf["origin"] == "us-added" else ""), size=8, codew=(49 if leaf["origin"] == "us-added" else 38))
-                    if leaf["us"]:
-                        c.setFillColor(HexColor("#b8860b")); c.circle(lx + LW - 6, ly + SLOT - 2.4 - 4.2, 2.3, stroke=0, fill=1)
+                    doc.node(lx, ly, LW, SLOT - 2.4, leaf["name"], None, s[0], dashed=dashed, code=leaf["code"] + {"us-added": "·д", "country-added": "·к"}.get(leaf["origin"], ""), size=8, codew=(49 if leaf["origin"] in ("us-added", "country-added") else 38))
+                    if leaf["ncountries"]:
+                        cx, cy = lx + LW - 8.5, ly + (SLOT - 2.4) / 2
+                        c.setFillColor(HexColor("#b8860b")); c.circle(cx, cy, 5.2, stroke=0, fill=1)
+                        c.setFillColor(HexColor("#ffffff")); c.setFont("FB", 6.6); c.drawCentredString(cx, cy - 2.2, str(leaf["ncountries"]))
     return y
 
 def main():
@@ -119,15 +121,15 @@ def main():
     c = doc.c; c.setTitle("Единая карта сайта MainExperts · на одном листе"); c.setAuthor("MainExperts")
     c.setFillColor(P.BG); c.rect(0, 0, Wp, Hp, stroke=0, fill=1); c.doForm("dots")
     doc.n = 1
-    nl = len(LV); ng = sum(1 for x in LV.values() if x["origin"] == "global"); nus = sum(1 for x in LV.values() if x["us"])
+    nl = len(LV); ng = sum(1 for x in LV.values() if x["origin"] == "global"); nus = sum(1 for x in LV.values() if x["countries"])
     xx = 60; c.setFillColor(P.MUT)
     for ch in "MAINEXPERTS / ЕДИНАЯ ОНТОЛОГИЧЕСКАЯ КАРТА САЙТА":
         c.setFont("FB", 17); c.drawString(xx, Hp - 62, ch); xx += P.SW(ch, "FB", 17) + 2.4
     c.setFillColor(P.INK); c.setFont("FB", 58); c.drawString(60, Hp - 140, "Единая карта сайта MainExperts по онтологии образовательного выбора")
     c.setFillColor(P.MUT); c.setFont("F", 22)
-    c.drawString(62, Hp - 185, f"Одно дерево: 10 разделов, {len(BR)} ветвей (22 глобальные и 5 новых), {nl} страниц-листьев. Золотая точка у листа — есть данные онтологии США ({nus} листьев).")
+    c.drawString(62, Hp - 185, f"Одно дерево: 10 разделов, {len(BR)} ветвей (22 глобальные и 5 новых), {nl} страниц-листьев. Золотой кружок у листа — число национальных онтологий, где есть его узел ({nus} листьев).")
     c.setFont("F", 17)
-    c.drawString(62, Hp - 215, f"Лист — неделимая страница. Сплошная рамка — в индекс после проверки содержания и источника, пунктир — рабочий экран вне индекса. Метка «д» у кода — дополнение из онтологии США. Из {nl} листьев: {ng} глобальных, {sum(1 for x in LV.values() if x['origin']=='us-added')} дополнений, {sum(1 for x in LV.values() if x['origin']=='us-branch')} в новых ветвях.")
+    c.drawString(62, Hp - 215, f"Лист — неделимая страница. Сплошная рамка — в индекс после проверки содержания и источника, пунктир — рабочий экран вне индекса. Метки у кода: «д» — дополнение из онтологии США, «к» — из национальных онтологий. Из {nl} листьев: {ng} глобальных, {sum(1 for x in LV.values() if x['origin']=='us-added')} дополнений США, {sum(1 for x in LV.values() if x['origin']=='country-added')} дополнений стран, {sum(1 for x in LV.values() if x['origin']=='us-branch')} в новых ветвях.")
     lx = Wp - 60 - strip; ly = Hp - 70
     c.setFillColor(P.INK); c.setFont("FB", 14); c.drawString(lx, ly, "Разделы")
     for i, sec in enumerate(B.SECTIONS):
@@ -147,11 +149,12 @@ def main():
         return y - 14
     y = block("Шаблоны сущностей", [(e[2], e[1], e[0]) for e in B.ENTITIES], "grey", y)
     y = block("Кабинет · вне индекса", [(a[1], a[0], None) for a in B.ACCOUNT], "gold", y)
-    y = block("Профили стран", [(h[1], f"/{h[0]}/", "сведён" if h[0] == "us" else ("карта" if h[0] in ("uk", "fr") else None)) for h in B.COUNTRY_HUBS], "choose", y)
+    cm = json.load(open(os.path.join(B.D, "unified.json"), encoding="utf8"))["countries"]
+    y = block("Национальные онтологии", [(m["name"], f"{m['nodes']} узл. · с парой {m['mapped']} · новых {m['added']}", m["cc"]) for m in cm.values()], "choose", y)
     c.setStrokeColor(P.LINE); c.setLineWidth(1); c.line(60, 52, Wp - 60, 52)
     c.setFillColor(P.MUT); c.setFont("F", 14)
-    c.drawString(60, 28, "Источники: глобальная онтология v2.0 (26.11.2026), онтология США v2.0 (30.11.2026). Названия, адреса, типы страниц и сопоставление листьев — выбор сборки, ручной проверки нет. Листья UK, Франции и других стран не раскрыты.")
-    c.drawRightString(Wp - 60, 28, "Версия 2.0 · 01.12.2026")
+    c.drawString(60, 28, "Источники: глобальная онтология v2.0 (26.11.2026), онтология США v2.0 (30.11.2026), национальные онтологии 13 стран (23–26.11.2026). Названия, адреса, типы страниц и сопоставление — выбор сборки; выборка сопоставлений стран проверена независимо, полной ручной проверки нет.")
+    c.drawRightString(Wp - 60, 28, "Версия 3.0 · 01.12.2026")
     doc.save()
     mm = lambda p: p / 72 * 25.4
     from pypdf import PdfReader, PdfWriter, Transformation, PageObject

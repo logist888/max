@@ -39,7 +39,7 @@ PAL = {  # заливка, рамка, акцент
 }
 PALTAB = {k: tuple(HexColor(x) for x in v) for k, v in PAL.items()}
 SEC_ORDER = [s[0] for s in B.SECTIONS]
-VERSION = "Версия 2.0 · 01.12.2026"
+VERSION = "Версия 3.0 · 01.12.2026"
 
 BR, LV = B.load()
 IDX = {t: v[2] for t, v in B.TYPES.items()}
@@ -238,19 +238,19 @@ def sect_branch_pages(doc):
 
 def branch_page(doc, b):
     sec = b["section"]; sname = next(s[1] for s in B.SECTIONS if s[0] == sec)
-    nl = sum(len(g["leaves"]) for g in b["groups"]); nus = sum(1 for g in b["groups"] for k in g["leaves"] if LV[k]["us"])
+    nl = sum(len(g["leaves"]) for g in b["groups"]); nus = sum(1 for g in b["groups"] for k in g["leaves"] if LV[k]["countries"])
     height = max(H, 176 + nl * 27)
     new = " · новая ветвь (предложение v2.1)" if b["new"] else ""
-    doc.page(b["name"], f"Ветвь {b['code']} · раздел «{sname}» · {nl} страниц-листьев, из них с данными США: {nus}{new} · пунктир — рабочий экран вне индекса",
-             foot="Лист — неделимая страница ветви. Метка «д» у кода — дополнение из онтологии США. Элементы ответа, источники и условия — в реестре.", height=height)
+    doc.page(b["name"], f"Ветвь {b['code']} · раздел «{sname}» · {nl} страниц-листьев, из них с данными национальных онтологий: {nus}{new} · пунктир — рабочий экран вне индекса",
+             foot="Лист — неделимая страница ветви. Метки у кода: «д» — дополнение из онтологии США, «к» — из национальной онтологии. Элементы ответа, источники и условия — в реестре.", height=height)
     ph = doc.ph
     r = N(b["name"], B.burl(b), sec, size=15)
     for g in b["groups"]:
         gn = r.add(N(g["name"], None, sec, size=12.5))
         for k in g["leaves"]:
             x = LV[k]; sub = x["url"].replace(B.burl(b), "…/")
-            if x["us"]: sub += f"   США {x['phrases_us']}"
-            lab = x["code"] + ("·д" if x["origin"] == "us-added" else "")
+            if x["countries"]: sub += f"   стран {x['ncountries']}" + (f" · США {x['phrases_us']}" if x["us"] else "")
+            lab = x["code"] + {"us-added": "·д", "country-added": "·к"}.get(x["origin"], "")
             gn.add(N(x["name"], sub, sec, code=lab, tag=x["type"], dashed=not IDX[x["type"]]))
     cols = [(40, 185), (305, 215), (600, 515)]
     slot = layout(r, cols, ph - 118, 58, 40)
@@ -310,31 +310,92 @@ def page_flows(doc):
                 doc.c.setFillColor(MUT); doc.c.setFont("M", 6.8); doc.c.drawString(bx, by - 11, f"{c} · {x['type']}")
                 if i < n - 1: doc.edge(bx + bw, by + bh / 2, bx + bw + gap, by + bh / 2, None, dashed=True)
 
-def page_countries(doc):
-    doc.page("Профили стран", "Единое дерево — слой правил. Страна добавляет локальные правила, источники и данные к тем же страницам", foot="Данные США встроены в листья. UK и Франция подключены по присланным картам, остальные профили ещё не раскрыты.")
+COUNTRIES = json.load(open(os.path.join(B.D, "unified.json"), encoding="utf8"))["countries"]
+ORDER = list(B.U.COUNTRY_RU)
+
+def country_branches(cc):
+    """локальная ветвь -> множество ветвей единого дерева; по свидетельствам листьев."""
+    if cc == "US":
+        ut = json.load(open(os.path.join(B.D, "us-tree.json"), encoding="utf8")); mp = json.load(open(os.path.join(B.D, "us-to-q.json"), encoding="utf8"))
+        loc = {b["code"]: b["name"] for b in ut}; link = collections.defaultdict(collections.Counter)
+        for b in ut:
+            for g in b["groups"]:
+                for l in g["leaves"]:
+                    m = mp.get(l["code"]); qb = (m["branch"] if m else B.U.NEW_BRANCH[b["code"]])
+                    link[b["code"]][qb] += 1
+        return loc, link
+    d = json.load(open(os.path.join(B.D, "countries", cc + ".json"), encoding="utf8"))
+    loc = {x["code"]: x["name"] for x in d["branches"]}; bc = {n["code"]: n["branch_code"] for n in d["nodes"]}
+    link = collections.defaultdict(collections.Counter)
+    for x in LV.values():
+        for e in x["countries"]:
+            if e["cc"] == cc and e["code"] in bc: link[bc[e["code"]]][x["branch"]] += 1
+    for n in d["nodes"]:
+        if n["branch_code"] not in loc: loc[n["branch_code"]] = n["branch_code"]
+    return loc, link
+
+def page_countries_overview(doc):
+    doc.page("Национальные онтологии", "14 стран сведены в единое дерево: узлы страны стали свидетельствами листьев либо новыми листьями. Метка — число узлов источника",
+             foot="Узлы извлечены из PDF национальных онтологий на Drive; сопоставление модельное, выборка проверена независимо. Страницы стран — далее.")
     r = N("Страны", "/countries/", "root", size=17)
-    for h in B.COUNTRY_HUBS:
-        pal = "study" if h[0] == "us" else ("choose" if h[0] in ("uk", "fr") else "grey")
-        r.add(N(h[1], f"/{h[0]}/", pal, tag="сведён" if h[0] == "us" else ("карта" if h[0] in ("uk", "fr") else None)))
-    cols = [(40, 160), (310, 240), (650, 465)]
-    slot = layout(r, cols, H - 122, 60, 34)
-    for n in r.ch: doc.edge(cols[0][0] + cols[0][1], r.yc, cols[1][0], n.yc, "Профиль" if n is r.ch[0] else None)
+    for cc in ORDER:
+        m = COUNTRIES[cc]
+        sub = f"/{cc.lower()}/ · с парой {m['mapped']}, новых {m['added']}"
+        r.add(N(m["name"], sub, "study" if cc == "US" else "choose", tag=str(m["nodes"])))
+    cols = [(40, 160), (310, 300), (700, 415)]
+    slot = layout(r, cols, H - 122, 60, 36)
+    for n in r.ch: doc.edge(cols[0][0] + cols[0][1], r.yc, cols[1][0], n.yc, "Онтология" if n is r.ch[0] else None)
     doc.node(cols[0][0], r.yc - 34, cols[0][1], 68, r.title, r.sub, "root", size=16)
-    for n, h in zip(r.ch, B.COUNTRY_HUBS):
+    for n, cc in zip(r.ch, ORDER):
+        m = COUNTRIES[cc]; rv = m["review"]
         doc.node(cols[1][0], n.yc - (slot - 4) / 2, cols[1][1], slot - 4, n.title, n.sub, n.pal, tag=n.kw["tag"])
         doc.edge(cols[1][0] + cols[1][1], n.yc, cols[2][0], n.yc, None, dashed=True)
-        txt = h[3] if len(h[3]) < 150 else h[3][:147] + "…"
-        doc.node(cols[2][0], n.yc - (slot - 4) / 2, cols[2][1], slot - 4, txt, None, "grey", size=9, bold=False)
+        txt = "число фраз выборки США" if cc == "US" else f"проверено {rv.get('verified', 0) + rv.get('corrected', 0) + rv.get('unsure', 0)}, исправлено {rv.get('corrected', 0)}; {m['granularity']}"
+        doc.node(cols[2][0], n.yc - (slot - 4) / 2, cols[2][1], slot - 4, txt, None, "grey", size=9.5, bold=False)
+
+def page_country(doc, cc):
+    m = COUNTRIES[cc]; loc, link = country_branches(cc)
+    lcodes = [c for c in loc if link.get(c)] or list(loc)
+    ubr = sorted({qb for c in lcodes for qb in link.get(c, {})}, key=lambda c: [x for x in B.SECTIONS for k in x[3]].index(next(x for x in B.SECTIONS if c in x[3])) * 100 + next(x for x in B.SECTIONS if c in x[3])[3].index(c))
+    rows = max(len(lcodes), len(ubr)); sp = m["specifics"]
+    height = max(H, 122 + rows * 27 + (260 if sp else 70))
+    doc.page(f"{m['name']} · национальная онтология", f"Файл Drive: {m['source_file']} · версия {m['source_version']} · узлов {m['nodes']}, с парой {m['mapped']}, новых листьев {m['added']}",
+             foot="Слева ветви онтологии страны, справа ветви единого дерева, в которые ложатся её узлы. Список узлов и особенности — в реестре.", height=height)
+    top = doc.ph - 122; bot = 260 if sp else 70
+    n1 = len(lcodes); n2 = len(ubr)
+    s1 = min(40, (top - bot) / max(n1, 1)); s2 = min(40, (top - bot) / max(n2, 1))
+    y1 = {c: top - s1 * (i + 0.5) - ((top - bot) - s1 * n1) / 2 for i, c in enumerate(lcodes)}
+    y2 = {c: top - s2 * (i + 0.5) - ((top - bot) - s2 * n2) / 2 for i, c in enumerate(ubr)}
+    xr, wr = 40, 150; xl, wl = 270, 330; xu, wu = 740, 375
+    yr = (top + bot) / 2
+    for c in lcodes: doc.edge(xr + wr, yr, xl, y1[c])
+    for c in lcodes:
+        for qb in link.get(c, {}): doc.edge(xl + wl, y1[c], xu, y2[qb], None, dashed=False, color=HexColor("#9fb3ae"))
+    doc.node(xr, yr - 44, wr, 88, m["name"], f"{cc} · {m['nodes']} узл.", "study" if cc == "US" else "choose", size=15)
+    for c in lcodes:
+        doc.node(xl, y1[c] - (s1 - 4) / 2, wl, s1 - 4, loc[c], None, "grey", code=c, tag=str(sum(link.get(c, {}).values())) if link.get(c) else None, size=9.5, codew=44)
+    bd = {b["code"]: b for b in BR}
+    for c in ubr:
+        b = bd[c]
+        doc.node(xu, y2[c] - (s2 - 4) / 2, wu, s2 - 4, b["name"], None, b["section"], code=c, size=10, codew=34)
+    if sp:
+        y = 205; doc.c.setFillColor(INK); doc.c.setFont("FB", 12); doc.c.drawString(40, y + 24, "Особенности страны, названные в источнике")
+        cw = (W - 80 - 30) / 2
+        for i, it in enumerate(sp):
+            col, row = i % 2, i // 2; x = 40 + col * (cw + 30); yy = y - row * 40
+            doc.c.setFillColor(INK); doc.c.setFont("FB", 9.5); doc.c.drawString(x, yy, it["title"][:70])
+            ls = wrap(it["text"], "F", 9, cw); doc.c.setFillColor(MUT); doc.c.setFont("F", 9)
+            for j, l in enumerate(ls[:2]): doc.c.drawString(x, yy - 12 - j * 11, l)
 
 def page_rules(doc):
     doc.page("Правила чтения карты", "На схемах — страницы, группы, листья и переходы. Подробности листьев — в реестре после схем", foot="Реестр: код, адрес, тип, элементы ответа каждой страницы — далее.")
     blocks = [
         ("Лист и страница", "Лист онтологии возвращает один тип проверяемого результата на одном носителе, поэтому ему соответствует одна страница или один рабочий экран. Ниже листа лежат элементы ответа и экземпляры сущностей."),
-        ("Страна внутри дерева", "Данные США встроены в листья: число фраз, запросы, уверенность сопоставления. Лист без пары в глобальной онтологии добавлен как дополнение (метка «д»), школьные и дошкольные ветви — как новые."),
+        ("Страна внутри дерева", "Узлы национальных онтологий 14 стран встроены в листья: число узлов, фраз США, уверенность и статус проверки. Лист без пары добавлен как дополнение («д» — из США, «к» — из национальных онтологий), школьные и дошкольные ветви — как новые."),
         ("Сплошная и пунктирная рамка", "Сплошная рамка — страница в индекс после проверки содержания и источника (каталог, карточка, справка, выход). Пунктир — рабочий экран вне индекса: проверка, расчёт, сравнение, процедура, план, состояние дела."),
         ("Типы страниц", "CAT каталог · CARD карточка · GUIDE справка · HAND выход к оператору · REG проверка в реестре · CHECK проверка по профилю человека · CALC расчёт · CMP сравнение · FLOW процедура · PLAN план · TRACK состояние дела."),
         ("Внешние действия", "Подачу заявки, решение, разрешение на пребывание, признание документа и платёж выполняют официальные операторы. Портал показывает условия, проверенный статус и переход; он не подтверждает результат вместо оператора."),
-        ("Статус знания", "Коды, формулировки и число фраз США взяты из онтологий. Разделы, адреса, типы, элементы ответа и сопоставление листьев — выбор сборки, проверены автоматически на полноту и уникальность; ручной проверки нет. Число фраз — видимость, не спрос."),
+        ("Статус знания", "Коды, формулировки и число фраз США взяты из онтологий. Разделы, адреса, типы, элементы ответа и сопоставление — выбор сборки; выборка сопоставлений стран проверена независимо (спорных около 2 % при высокой уверенности, около 20 % при средней), полной ручной проверки нет. Число фраз — видимость, не спрос."),
     ]
     cw = (W - 80 - 40) / 2; y0 = H - 150
     for i, (t, txt) in enumerate(blocks):
@@ -366,7 +427,9 @@ def main():
     doc = Doc(vis)
     page_main(doc); sect_branch_pages(doc)
     for b in BR: branch_page(doc, b)
-    page_entities(doc); page_account(doc); page_flows(doc); page_countries(doc); page_rules(doc); page_registry_divider(doc)
+    page_entities(doc); page_account(doc); page_flows(doc); page_countries_overview(doc)
+    for cc in ORDER: page_country(doc, cc)
+    page_rules(doc); page_registry_divider(doc)
     doc.save()
     env = dict(os.environ, DOC_FOOTER="MainExperts · Единая карта сайта по онтологии · реестр · проект структуры")
     subprocess.run([sys.executable, os.path.join(ROOT, "scripts/build_doc_pdf.py"), os.path.join(ROOT, "docs/33-derevo-sajta.md"), reg, "ЕДИНАЯ КАРТА САЙТА"], check=True, env=env, capture_output=True)

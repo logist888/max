@@ -1,0 +1,205 @@
+[
+ {
+  "code": "CH-004",
+  "node_ok": true,
+  "verdict": "should_be_null",
+  "better_q": null,
+  "comment": "Итог ступени в карте системы (CH01), а Q04.06 — результат конкретной программы; объект другой"
+ },
+ {
+  "code": "CH-008",
+  "node_ok": true,
+  "verdict": "wrong_q",
+  "better_q": "Q21.04",
+  "comment": "BIZ — тип консультационного центра в ветви CH02; пользователь ищет консультацию, не карточку организации"
+ },
+ {
+  "code": "CH-009",
+  "node_ok": true,
+  "verdict": "wrong_q",
+  "better_q": "Q03.01",
+  "comment": "Центры консультаций — организации с ролью «центр консультаций»; филиал не подразделение в смысле Q03.02"
+ },
+ {
+  "code": "CH-013",
+  "node_ok": true,
+  "verdict": "wrong_q",
+  "better_q": "Q19.01",
+  "comment": "Компетенции — звено описания профессии (CH03); Q19.01 даёт вид работ и требуемые компетенции"
+ },
+ {
+  "code": "CH-015",
+  "node_ok": true,
+  "verdict": "wrong_q",
+  "better_q": "Q19.01",
+  "comment": "Условия работы — часть карточки профессии CH03, не статистика труда и дохода"
+ },
+ {
+  "code": "CH-029",
+  "node_ok": true,
+  "verdict": "agree",
+  "better_q": null,
+  "comment": "Lehrvertrag завершает цепочку заявки CH05 и оформляет участие в ученичестве"
+ },
+ {
+  "code": "CH-030",
+  "node_ok": true,
+  "verdict": "agree",
+  "better_q": null,
+  "comment": "Резюме и письмо к подаче на Lehrstelle — подготовка требуемого документа по процедуре"
+ },
+ {
+  "code": "CH-037",
+  "node_ok": true,
+  "verdict": "wrong_q",
+  "better_q": "Q01.05",
+  "comment": "«Профессия + HF» — переход от желаемой профессии к обучению HF, а не от обучения к работе"
+ },
+ {
+  "code": "CH-044",
+  "node_ok": true,
+  "verdict": "should_be_null",
+  "better_q": null,
+  "comment": "Предметная область — уровень классификатора каталога CH08; подбора по интересам в источнике нет"
+ },
+ {
+  "code": "CH-045",
+  "node_ok": true,
+  "verdict": "unsure",
+  "better_q": null,
+  "comment": "Направление — звено каталога CH08; связь с подбором под интересы источник не подтверждает"
+ },
+ {
+  "code": "CH-051",
+  "node_ok": true,
+  "verdict": "should_be_null",
+  "better_q": null,
+  "comment": "Weiterbildung — сегмент предложения (CAS/DAS/MAS), а не общесистемная норма обучения взрослых"
+ },
+ {
+  "code": "CH-062",
+  "node_ok": true,
+  "verdict": "agree",
+  "better_q": null,
+  "comment": "Процедура без Numerus clausus — отдельная ветвь допуска в медицину по swissuniversities"
+ },
+ {
+  "code": "CH-063",
+  "node_ok": true,
+  "verdict": "agree",
+  "better_q": null,
+  "comment": "Документ — входной материал дела о признании CH11"
+ },
+ {
+  "code": "CH-065",
+  "node_ok": true,
+  "verdict": "agree",
+  "better_q": null,
+  "comment": "Ответственный орган — часть выбора процедуры признания; Q13.04 возвращает компетентный орган"
+ },
+ {
+  "code": "CH-001",
+  "node_ok": true,
+  "verdict": "agree",
+  "better_q": null,
+  "comment": "Карта системы CH01 соответствует рамке системы образования"
+ },
+ {
+  "code": "CH-069",
+  "node_ok": true,
+  "verdict": "agree",
+  "better_q": null,
+  "comment": "Стипендия перечислена в CH12 как финансовый инструмент"
+ },
+ {
+  "code": "CH-012",
+  "node_ok": true,
+  "verdict": "agree",
+  "better_q": null,
+  "comment": "Задачи профессии — содержание профессии в CH03"
+ },
+ {
+  "code": "CH-050",
+  "node_ok": true,
+  "verdict": "wrong_q",
+  "better_q": "Q06.02a",
+  "comment": "В CH08 поиск по предмету, месту и типу — подбор программ каталога, не организаций"
+ },
+ {
+  "code": "CH-067",
+  "node_ok": true,
+  "verdict": "agree",
+  "better_q": null,
+  "comment": "CH11: допуск к учёбе и право работать проверяются отдельно — область действия признания"
+ },
+ {
+  "code": "CH-026",
+  "node_ok": true,
+  "verdict": "agree",
+  "better_q": null,
+  "comment": "Schnupperlehre — проба профессии с местом и сроком; источник относит её к CH05"
+ },
+ {
+  "code": "CH-038",
+  "node_ok": true,
+  "verdict": "agree",
+  "better_q": null,
+  "comment": "CH07: тип UH/FH/PH — тип учебного заведения"
+ },
+ {
+  "code": "CH-058",
+  "node_ok": true,
+  "verdict": "agree",
+  "better_q": null,
+  "comment": "CH10 перечисляет документы среди требований поступления"
+ },
+ {
+  "code": "CH-080",
+  "node_ok": true,
+  "verdict": "agree",
+  "better_q": null,
+  "comment": "CH15: практика — один из форматов первого профессионального опыта"
+ },
+ {
+  "code": "CH-025",
+  "node_ok": true,
+  "verdict": "agree",
+  "better_q": null,
+  "comment": "EBA и EFZ — присуждаемые квалификации Berufslehre"
+ },
+ {
+  "code": "CH-041",
+  "node_ok": true,
+  "verdict": "agree",
+  "better_q": null,
+  "comment": "CH07: кампус — площадка организации"
+ },
+ {
+  "code": "CH-074",
+  "node_ok": true,
+  "verdict": "agree",
+  "better_q": null,
+  "comment": "CH13: жильё во время учёбы — варианты проживания"
+ },
+ {
+  "code": "CH-039",
+  "node_ok": true,
+  "verdict": "agree",
+  "better_q": null,
+  "comment": "CH07: организация — карточка вуза"
+ },
+ {
+  "code": "CH-047",
+  "node_ok": true,
+  "verdict": "agree",
+  "better_q": null,
+  "comment": "CH08: квалификация программы — присуждаемый результат"
+ },
+ {
+  "code": "CH-040",
+  "node_ok": true,
+  "verdict": "agree",
+  "better_q": null,
+  "comment": "CH07: подразделение организации"
+ }
+]
