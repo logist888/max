@@ -98,7 +98,7 @@ class Doc:
         c.drawRightString(W - 40, 24, f"{VERSION} · стр. {self.n}")
 
     # узел
-    def node(self, x, y, w, h, title, sub=None, pal="grey", dashed=False, tag=None, code=None, size=None, bold=True):
+    def node(self, x, y, w, h, title, sub=None, pal="grey", dashed=False, tag=None, code=None, size=None, bold=True, codew=40):
         c = self.c; fill, edge, acc = PALTAB[pal]
         c.setFillColor(HexColor("#b9c4bd")); c.roundRect(x + 1.5, y - 1.5, w, h, 5, stroke=0, fill=1)
         c.setFillColor(fill); c.setStrokeColor(edge); c.setLineWidth(1)
@@ -106,7 +106,7 @@ class Doc:
         c.roundRect(x, y, w, h, 5, stroke=1, fill=1); c.setDash()
         left = x + 9; right = x + w - 8
         if code:
-            c.setFillColor(acc); c.setFont("MB", 6.8); c.drawString(left, y + h / 2 - 2.4, code); left += 40
+            c.setFillColor(acc); c.setFont("MB", 6.8); c.drawString(left, y + h / 2 - 2.4, code); left += codew
         if tag:
             tw = SW(tag, "MB", 6) + 8
             c.setFillColor(acc); c.roundRect(right - tw, y + h / 2 - 5, tw, 10, 3, stroke=0, fill=1)
