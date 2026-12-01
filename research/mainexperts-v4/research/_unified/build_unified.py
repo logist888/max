@@ -11,11 +11,20 @@ a.out.mkdir(parents=True, exist_ok=True)
 q = {}          # query_id -> запись
 links = []      # запрос × точка
 KEEP = ["QUERY_ID","QUERY_RAW","QUERY_NORMALIZED","LANGUAGE","SEARCH_MARKET","SEARCH_ENGINE","VOLUME","CPC","KD","VOLUME_METRIC","SOURCE_REGION"]
-for code, path in files.items():
-    for r in csv.DictReader(open(path, encoding="utf-8-sig", newline="")):
+seen_links = set()
+def _rows():
+    for code, paths in files.items():
+        for path in (paths if isinstance(paths, list) else [paths]):
+            for r in csv.DictReader(open(path, encoding="utf-8-sig", newline="")):
+                yield code, r
+for code, r in _rows():
+    if True:
         qid = r["QUERY_ID"]
         if qid not in q:
             q[qid] = {k: r.get(k, "") for k in KEEP}
+        key = (qid, code, r.get("CLUSTER_BASE_ID",""), r.get("INTENT_ID",""))
+        if key in seen_links: continue
+        seen_links.add(key)
         links.append({"QUERY_ID": qid, "POINT": code, "CLUSTER": r.get("CLUSTER_BASE_ID",""), "CLUSTER_ID": r.get("CLUSTER_ID",""),
                       "INTENT_ID": r.get("INTENT_ID",""), "EVIDENCE_LEVEL": r.get("EVIDENCE_LEVEL",""), "TASK_ID": r.get("TASK_ID","")})
 # язык по письменности, если не задан
