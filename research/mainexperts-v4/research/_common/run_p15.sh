@@ -13,5 +13,5 @@ python3 $R/P15/assemble.py $W $W/rel
 python3 $R/_common/deliver.py $W/rel $W/out --point $R/P15/point.json
 rm -rf $W/interactive; cp -r $R/P15/interactive $W/interactive
 python3 $W/interactive/build.py $W/rel $W/out/mainexperts-p15-interactive.html
-rm -rf $W/method; mkdir -p $W/method; cp $R/P15/*.py $R/P15/rules.tsv $R/P15/point.json $R/_common/*.py $R/_common/report-style.css $W/method/; cp -r $W/interactive $W/method/interactive
+rm -rf $W/method; mkdir -p $W/method; mkdir -p $W/method/common; cp $R/P15/*.py $R/P15/rules.tsv $R/P15/point.json $W/method/; cp $R/_common/*.py $R/_common/report-style.css $W/method/common/; cp -r $W/interactive $W/method/interactive
 python3 $R/_common/finish.py P15 $W/rel $W/out --method $W/method
