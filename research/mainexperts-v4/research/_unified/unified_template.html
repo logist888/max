@@ -281,11 +281,11 @@ function openShot(i){
 let OBSQ=null;
 function openQuery(i){
   if(!OBSQ){OBSQ=new Map();for(let k=0;k<X.obs.length;k++){const q=X.obs[k][0];let a=OBSQ.get(q);if(!a){a=[];OBSQ.set(q,a)}a.push(k)}}
-  const ks=OBSQ.get(i)||[],links=[];for(let k=0;k<NL;k++)if(D.lq[k]===i)links.push(k);
+  const seenObs=new Set(),ks=OBSQ.get(i)||[],links=[];for(let k=0;k<NL;k++)if(D.lq[k]===i)links.push(k);
   const dlg=document.getElementById("dlg");
   dlg.innerHTML=`<h2 style="margin-top:0">${esc(D.orig[i])}</h2><p>${esc(D.en[i]||"")}</p><p class="note">Группа: ${D.g[i]>=0?esc(D.gTitle[D.g[i]]):"—"} · ${esc(D.marketV[D.market[i]]||"рынок не задан")} · ${esc(D.engineV[D.engine[i]]||"")} · оценка ${num(D.vol[i])} (${esc(METRIC[D.metricV[D.metric[i]]]||"")})</p>
   <h3>Связи с точками</h3>${tbl(["Точка","Кластер","Намерение","D"],links.map(k=>`<tr><td>${esc(D.pointNames[D.lp[k]])}</td><td>${esc(D.clusters[D.lc[k]].join(" · "))}</td><td>${esc(D.intents[D.li[k]].join(" · "))}</td><td>${D.ld[k]>=0?"D"+(D.ld[k]+1):"не оценивалась"}</td></tr>`))}
-  <h3>Исходные наблюдения (${ks.length})</h3>${tbl(["Точка","Файл выгрузки","Лист","Строка","Проект","Посадочная"],ks.slice(0,300).map(k=>{const o=X.obs[k],s=o[2]>=0?X.srcs[o[2]]:["","","","",""],u=X.urls[o[5]];return `<tr><td>${ptShort(o[1])}</td><td><small>${esc(s[1])}</small></td><td>${esc(o[3])}</td><td class="n">${o[4]}</td><td><small>${esc(o[6])}</small></td><td><small>${u?`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(u.slice(0,80))}</a>`:"—"}</small></td></tr>`}))}${ks.length>300?"<p class=note>Показаны первые 300.</p>":""}
+  <h3>Исходные наблюдения (${ks.length})</h3>${tbl(["Точка","Файл выгрузки","Лист","Строка","Проект","Посадочная"],ks.filter((k,j,arr)=>{const o=X.obs[k],key=o[2]+"|"+o[3]+"|"+o[4];if(seenObs.has(key))return false;seenObs.add(key);return true}).slice(0,300).map(k=>{const o=X.obs[k],s=o[2]>=0?X.srcs[o[2]]:["","","","",""],u=X.urls[o[5]];return `<tr><td>${o[1]>=0?ptShort(o[1]):"—"}</td><td><small>${esc(s[1])}</small></td><td>${esc(o[3])}</td><td class="n">${o[4]}</td><td><small>${esc(o[6])}</small></td><td><small>${u?`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(u.slice(0,80))}</a>`:"—"}</small></td></tr>`}))}${ks.length>300?"<p class=note>Показаны первые 300.</p>":""}
   <p><button class="chip" onclick="document.getElementById('dlg').close()">Закрыть</button></p>`;
   dlg.showModal();
 }

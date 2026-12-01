@@ -14,6 +14,7 @@ ap.add_argument("--out", type=Path, required=True)
 ap.add_argument("--thumb", type=int, default=640)
 ap.add_argument("--delta-out", type=Path, default=None)
 ap.add_argument("--inventory", type=Path, default=None)
+ap.add_argument("--us-obs", type=Path, default=None)
 a = ap.parse_args()
 dirs = {k: Path(v) for k, v in json.loads(a.dirs.read_text()).items()}
 points = sorted(dirs)
@@ -92,6 +93,19 @@ if a.delta_out and a.inventory:
         for sid, (ks, n) in per_src.items():
             X["sources"].append([pi, src_idx[sid], 0, "processed (новая выгрузка США)", len(ks), n])
         print("delta obs", p, len(per_src), "files", flush=True)
+if a.us_obs and a.inventory:
+    inv = {r["id"]: r for r in json.loads(a.inventory.read_text(encoding="utf-8"))}
+    n = 0
+    for o in csv.DictReader(a.us_obs.open(encoding="utf-8", newline="")):
+        q = qid.get(o["query_id"])
+        if q is None: continue
+        sid = o["source_id"]
+        if sid not in src_idx:
+            v = inv.get(sid, {}); src_idx[sid] = len(X["srcs"]); X["srcs"].append([sid, v.get("title", ""), v.get("region", "US"), o.get("nominal_domain", ""), v.get("url", "")])
+        u = o["target_url"] or ""
+        if u not in url_idx: url_idx[u] = len(X["urls"]); X["urls"].append(u)
+        X["obs"].append([q, -1, src_idx[sid], o["sheet"], i0(o["row_no"]), url_idx[u], ""]); n += 1
+    print("US ontology obs", n, flush=True)
 a.out.mkdir(parents=True, exist_ok=True)
 (a.out / "extras.json").write_text(json.dumps(X, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
 (a.out / "thumbs.json").write_text(json.dumps(thumbs), encoding="utf-8")
