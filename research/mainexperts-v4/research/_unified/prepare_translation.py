@@ -7,6 +7,7 @@ ap = argparse.ArgumentParser()
 ap.add_argument("uni", type=Path)
 ap.add_argument("--batch", type=int, default=400)
 ap.add_argument("--nonzero-only", action="store_true")
+ap.add_argument("--no-batches", action="store_true", help="только определить язык, не создавать пакеты")
 a = ap.parse_args()
 rows = list(csv.DictReader((a.uni / "queries.csv").open(encoding="utf-8")))
 det = LanguageDetectorBuilder.from_languages(L.ENGLISH, L.SPANISH, L.FRENCH, L.GERMAN, L.ITALIAN, L.PORTUGUESE, L.DUTCH, L.TURKISH, L.INDONESIAN, L.VIETNAMESE, L.POLISH).build()
@@ -22,6 +23,8 @@ for r in rows:
     t = r["QUERY_NORMALIZED"]; v = float(r["VOLUME"] or 0)
     e = texts.setdefault(t, {"lang": r["LANGUAGE_FINAL"], "vol": 0.0})
     e["vol"] = max(e["vol"], v)
+if a.no_batches:
+    print("language detection done", len(texts)); raise SystemExit
 need = [(t, e) for t, e in texts.items() if e["lang"] != "en" and (e["vol"] > 0 or not a.nonzero_only)]
 need.sort(key=lambda x: -x[1]["vol"])
 bdir = a.uni / "batches"; bdir.mkdir(exist_ok=True)
