@@ -26,7 +26,7 @@ for code, r in _rows():
         if key in seen_links: continue
         seen_links.add(key)
         links.append({"QUERY_ID": qid, "POINT": code, "CLUSTER": r.get("CLUSTER_BASE_ID",""), "CLUSTER_ID": r.get("CLUSTER_ID",""),
-                      "INTENT_ID": r.get("INTENT_ID",""), "EVIDENCE_LEVEL": r.get("EVIDENCE_LEVEL",""), "TASK_ID": r.get("TASK_ID","")})
+                      "INTENT_ID": r.get("INTENT_ID",""), "EVIDENCE_LEVEL": r.get("EVIDENCE_LEVEL",""), "TASK_ID": r.get("TASK_ID",""), "LINK_SRC": r.get("LINK_SRC") or "lexical", "ROLE": r.get("ROLE",""), "CONF": r.get("CONF","")})
 # язык по письменности, если не задан
 def script_lang(t):
     if re.search(r"[؀-ۿ]", t): return "ar"

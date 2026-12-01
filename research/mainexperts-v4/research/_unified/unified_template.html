@@ -64,7 +64,7 @@ const METRIC={keys_exact:"Keys: точная оценка (рынок не за�
 const TR={original_english:"исходно английский",translated:"переведён",unchanged_term:"оставлен без изменений (имя или термин)",not_translated:"не переведён"};
 const LANG={ru:"русский",en:"английский",es:"испанский",fr:"французский",de:"немецкий",it:"итальянский",zh:"китайский",ar:"арабский",pt:"португальский",nl:"нидерландский",id:"индонезийский",tr:"турецкий",vi:"вьетнамский",ja:"японский",ko:"корейский",pl:"польский",und:"не определён",hi:"хинди",th:"тайский",uk:"украинский",kk:"казахский",fa:"персидский",he:"иврит",bn:"бенгальский",ms:"малайский",ro:"румынский",cs:"чешский",sv:"шведский",da:"датский",fi:"финский",el:"греческий",hu:"венгерский",no:"норвежский"};
 const num=v=>v==null?"—":Number(v).toLocaleString("ru-RU");
-const S={view:"overview",lang:"orig",points:new Set(D.pointNames.map((_,i)=>i)),market:"*",engine:"",metric:"",est:"",vmin:"",vmax:"",sort:"desc",cluster:"",intent:"",level:"",qlang:"",tr:"",words:"",page:1,sumMetric:"ahrefs_volume",sumEngine:"Google",gpage:1,xw:"",xstatus:"",xmon:"",xscope:"",xver:"",xp:1};
+const S={view:"overview",lang:"orig",points:new Set(D.pointNames.map((_,i)=>i)),market:"*",engine:"",metric:"",est:"",vmin:"",vmax:"",sort:"desc",cluster:"",intent:"",level:"",qlang:"",tr:"",words:"",page:1,sumMetric:"ahrefs_volume",sumEngine:"Google",gpage:1,lsrc:"",lrole:"",xw:"",xstatus:"",xmon:"",xscope:"",xver:"",xp:1};
 const lowO=new Array(N),lowE=new Array(N);
 const lowTxt=(i,en)=>en?(lowE[i]??=D.en[i].toLowerCase()):(lowO[i]??=D.orig[i].toLowerCase());
 const PER=100;
@@ -94,11 +94,11 @@ function filtered(ignorePoints){
     if(hasW&&!lowTxt(i,false).includes(w)&&!lowTxt(i,true).includes(w))continue;
     ok[i]=1;
   }
-  const cl=S.cluster===""?-1:Number(S.cluster), it=S.intent===""?-1:Number(S.intent), lv=S.level===""?-1:Number(S.level);
+  const cl=S.cluster===""?-1:Number(S.cluster), it=S.intent===""?-1:Number(S.intent), lv=S.level===""?-1:Number(S.level), ls=S.lsrc===""?-1:Number(S.lsrc), lr=S.lrole===""?-1:Number(S.lrole);
   const qok=new Uint8Array(N); const pcount=new Int32Array(D.pointNames.length);
   for(let k=0;k<NL;k++){
     const q=D.lq[k]; if(!ok[q])continue;
-    if(cl>=0&&D.lc[k]!==cl)continue; if(it>=0&&D.li[k]!==it)continue; if(lv>=0&&D.ld[k]!==lv)continue;
+    if(cl>=0&&D.lc[k]!==cl)continue; if(it>=0&&D.li[k]!==it)continue; if(lv>=0&&D.ld[k]!==lv)continue; if(ls>=0&&D.ls[k]!==ls)continue; if(lr>=0&&D.lr[k]!==lr)continue;
     pcount[D.lp[k]]++;
     if(!ignorePoints&&!S.points.has(D.lp[k]))continue;
     qok[q]=1;
@@ -133,6 +133,8 @@ function renderFilters(){
   ${sel("sort","Сортировка по оценке",[["","Исходный порядок"],["desc","Сначала высокие"],["asc","Сначала низкие"]],S.sort,true)}
   ${sel("cluster","Кластер",[["","Все"],...D.clusters.map((c,i)=>[i,c[0]+" · "+c[1]])],S.cluster,true)}
   ${sel("intent","Намерение",[["","Все"],...D.intents.map((c,i)=>[i,c[0]+" · "+c[1]])],S.intent)}
+  ${sel("lsrc","Источник связи с точкой",[["","Все"],[0,"Лексические правила точки"],[1,"Онтология США v2.0"]],S.lsrc)}
+  ${sel("lrole","Роль листа онтологии",[["","Все"],[1,"Основная (main)"],[2,"Смежная (secondary)"]],S.lrole)}
   ${sel("level","Доказательность",[["","Все"],[0,"D1 · справка"],[1,"D2 · инструмент или действие"],[2,"D3 · платная помощь"]],S.level)}
   ${sel("qlang","Язык исходного запроса",[["","Все"],...D.langV.map(v=>[v,LANG[v]||v]).sort((a,b)=>a[1].localeCompare(b[1],"ru"))],S.qlang)}
   ${sel("tr","Статус перевода",[["","Все"],...D.trV.map(v=>[v,TR[v]||v])],S.tr)}</div>`;
@@ -170,7 +172,7 @@ function groupAgg(f){
     if(v!==null&&D.metric[i]===mi&&D.engine[i]===ei){e.sum+=v;e.withSum++}
   }
   const cl=S.cluster===""?-1:Number(S.cluster), it=S.intent===""?-1:Number(S.intent), lv=S.level===""?-1:Number(S.level);
-  for(let k=0;k<NL;k++){const q=D.lq[k];if(!f.qok[q]||!S.points.has(D.lp[k])||D.g[q]<0)continue;if(cl>=0&&D.lc[k]!==cl)continue;if(it>=0&&D.li[k]!==it)continue;if(lv>=0&&D.ld[k]!==lv)continue;gm.get(D.g[q])?.pts.add(D.lp[k])}
+  for(let k=0;k<NL;k++){const q=D.lq[k];if(!f.qok[q]||!S.points.has(D.lp[k])||D.g[q]<0)continue;if(cl>=0&&D.lc[k]!==cl)continue;if(it>=0&&D.li[k]!==it)continue;if(lv>=0&&D.ld[k]!==lv)continue;if(S.lsrc!==""&&D.ls[k]!==Number(S.lsrc))continue;if(S.lrole!==""&&D.lr[k]!==Number(S.lrole))continue;gm.get(D.g[q])?.pts.add(D.lp[k])}
   return [...gm.values()];
 }
 function viewGroups(f){
@@ -221,7 +223,15 @@ function viewOverview(){
   const rows=D.pointNames.map((n,i)=>{if(!S.points.has(i))return "";const p=X.points[i],st=X.stats[p]||{};
     const pj=X.projects.filter(r=>r[0]===i),withKeys=pj.filter(r=>r[8]>0).length;
     return `<tr><td>${esc(n)}</td><td class="n">${num(keys[i].size)}</td><td class="n">${num(dd[i][0])} / ${num(dd[i][1])} / ${num(dd[i][2])}</td><td class="n">${num(withKeys)} / ${num(pj.length)}</td><td class="n">${num(cnt(X.routes,i))}</td><td class="n">${num(cnt(X.steps,i))}</td><td class="n">${num(cnt(X.shots,i))}</td><td class="n">${st.reader_attempts?num(st.reader_readable)+" / "+num(st.reader_attempts):"не фиксировалось"}</td><td><button class="chip" data-only="${i}">Только эта точка</button></td></tr>`});
-  return `<p class="note">Итоги исследований по точкам. Принятые ключи: D1 / D2 / D3 (связей запрос × точка). Один запрос может относиться к нескольким точкам, поэтому суммы по точкам больше числа уникальных запросов (${num(N)}). Фильтры запросов (рынок, язык, оценка и другие) действуют на вкладках «Запросы» и «Интент-группы».</p>`+tbl(["Точка","Принятые ключи","D1 / D2 / D3","Проекты с ключами / в реестре","Маршруты","Шаги","Скриншоты","Страниц прочитано / просмотрено",""],rows);
+  return `<p class="note">Итоги исследований по точкам. Принятые ключи: D1 / D2 / D3 (связей запрос × точка). Один запрос может относиться к нескольким точкам, поэтому суммы по точкам больше числа уникальных запросов (${num(N)}). Фильтры запросов (рынок, язык, оценка и другие) действуют на вкладках «Запросы» и «Интент-группы».</p>`+tbl(["Точка","Принятые ключи","D1 / D2 / D3","Проекты с ключами / в реестре","Маршруты","Шаги","Скриншоты","Страниц прочитано / просмотрено",""],rows)+usOntologyBlock();
+}
+function usOntologyBlock(){
+  if(!D.usBranches||!D.usBranches.length)return "";
+  const idx=new Map(D.clusters.map((c,i)=>[c[0],i]));
+  const byB=new Map(D.usBranches.map(b=>[b[0],{qs:new Set(),pts:new Set()}]));
+  for(let k=0;k<NL;k++){if(D.ls[k]!==1)continue;const code=D.clusters[D.lc[k]][0];const e=byB.get(code.slice(0,4));if(!e)continue;e.qs.add(D.lq[k]);e.pts.add(D.lp[k])}
+  const rows=D.usBranches.map(b=>{const e=byB.get(b[0]);return `<tr><td>${esc(b[0])}</td><td>${esc(b[1])}</td><td class="n">${num(b[2])}</td><td class="n">${num(e.qs.size)}</td><td><small>${[...e.pts].sort((a,b)=>a-b).map(ptShort).join(", ")||"—"}</small></td></tr>`});
+  return `<h3>Онтология образовательного выбора США v2.0 · ветви и точки P</h3><p class="note">Фразы онтологии отнесены к точкам P по сопоставлению листьев (два независимых прохода и арбитраж). Показаны ветви, число фраз в онтологии, число запросов США в этом файле, связанных с точками, и затронутые точки. Фильтр «Источник связи» на вкладке «Запросы» отделяет эти связи от лексических правил точек.</p>`+tbl(["Ветвь","Название","Фраз в онтологии","Запросов, связанных с P","Точки"],rows);
 }
 function viewProjects(){
   const w=S.xw.trim().toLowerCase();
@@ -274,7 +284,7 @@ function openQuery(i){
   const ks=OBSQ.get(i)||[],links=[];for(let k=0;k<NL;k++)if(D.lq[k]===i)links.push(k);
   const dlg=document.getElementById("dlg");
   dlg.innerHTML=`<h2 style="margin-top:0">${esc(D.orig[i])}</h2><p>${esc(D.en[i]||"")}</p><p class="note">Группа: ${D.g[i]>=0?esc(D.gTitle[D.g[i]]):"—"} · ${esc(D.marketV[D.market[i]]||"рынок не задан")} · ${esc(D.engineV[D.engine[i]]||"")} · оценка ${num(D.vol[i])} (${esc(METRIC[D.metricV[D.metric[i]]]||"")})</p>
-  <h3>Связи с точками</h3>${tbl(["Точка","Кластер","Намерение","D"],links.map(k=>`<tr><td>${esc(D.pointNames[D.lp[k]])}</td><td>${esc(D.clusters[D.lc[k]].join(" · "))}</td><td>${esc(D.intents[D.li[k]].join(" · "))}</td><td>D${D.ld[k]+1}</td></tr>`))}
+  <h3>Связи с точками</h3>${tbl(["Точка","Кластер","Намерение","D"],links.map(k=>`<tr><td>${esc(D.pointNames[D.lp[k]])}</td><td>${esc(D.clusters[D.lc[k]].join(" · "))}</td><td>${esc(D.intents[D.li[k]].join(" · "))}</td><td>${D.ld[k]>=0?"D"+(D.ld[k]+1):"не оценивалась"}</td></tr>`))}
   <h3>Исходные наблюдения (${ks.length})</h3>${tbl(["Точка","Файл выгрузки","Лист","Строка","Проект","Посадочная"],ks.slice(0,300).map(k=>{const o=X.obs[k],s=o[2]>=0?X.srcs[o[2]]:["","","","",""],u=X.urls[o[5]];return `<tr><td>${ptShort(o[1])}</td><td><small>${esc(s[1])}</small></td><td>${esc(o[3])}</td><td class="n">${o[4]}</td><td><small>${esc(o[6])}</small></td><td><small>${u?`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(u.slice(0,80))}</a>`:"—"}</small></td></tr>`}))}${ks.length>300?"<p class=note>Показаны первые 300.</p>":""}
   <p><button class="chip" onclick="document.getElementById('dlg').close()">Закрыть</button></p>`;
   dlg.showModal();
@@ -301,7 +311,7 @@ document.addEventListener("click",e=>{
   if(t.dataset.q!==undefined){openQuery(Number(t.dataset.q));return}
   if(t.dataset.view){S.view=t.dataset.view;S.xp=1;S.xw="";S.xstatus="";render();return}
   if(t.dataset.lang){S.lang=t.dataset.lang;S.page=1;render();return}
-  if(t.dataset.reset){const k=S.view,l=S.lang,v=S.points;Object.assign(S,{market:"*",engine:"",metric:"",est:"",vmin:"",vmax:"",sort:"desc",cluster:"",intent:"",level:"",qlang:"",tr:"",words:"",page:1,gpage:1,xp:1,xw:"",xstatus:"",xmon:"",xscope:"",xver:"",lang:"orig",sumMetric:"ahrefs_volume",sumEngine:"Google",points:new Set(D.pointNames.map((_,i)=>i))});render();return}
+  if(t.dataset.reset){const k=S.view,l=S.lang,v=S.points;Object.assign(S,{lsrc:"",lrole:"",market:"*",engine:"",metric:"",est:"",vmin:"",vmax:"",sort:"desc",cluster:"",intent:"",level:"",qlang:"",tr:"",words:"",page:1,gpage:1,xp:1,xw:"",xstatus:"",xmon:"",xscope:"",xver:"",lang:"orig",sumMetric:"ahrefs_volume",sumEngine:"Google",points:new Set(D.pointNames.map((_,i)=>i))});render();return}
   if(t.dataset.p!==undefined){const p=t.dataset.p;if(p==="all")S.points=new Set(D.pointNames.map((_,i)=>i));else if(p==="none")S.points=new Set();else{const i=Number(p);S.points.has(i)?S.points.delete(i):S.points.add(i)}S.page=1;S.gpage=1;S.xp=1;render();return}
   if(t.dataset.only!==undefined){S.points=new Set([Number(t.dataset.only)]);S.view="queries";S.page=1;S.xp=1;render();return}
   if(t.dataset.page){const [k,d]=t.dataset.page.split(":");if(k==="q")S.page+=Number(d);else if(k==="x")S.xp+=Number(d);else S.gpage+=Number(d);render();window.scrollTo({top:0});return}

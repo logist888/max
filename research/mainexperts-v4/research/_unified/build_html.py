@@ -13,6 +13,7 @@ ap.add_argument("--repo", type=Path, required=True, help="research/ с P16..P26/
 ap.add_argument("--out", type=Path, required=True)
 ap.add_argument("--nonzero-only", action="store_true")
 ap.add_argument("--label", default="")
+ap.add_argument("--us-schema", type=Path, default=None)
 ap.add_argument("--extras", type=Path, default=None, help="каталог с extras.json и thumbs.json")
 a = ap.parse_args()
 U = a.uni
@@ -41,9 +42,13 @@ for p in sorted(a.repo.glob("P*/spec.json")):
     for k, v in json.loads(p.read_text(encoding="utf-8"))["families"].items(): cname.setdefault(k, v[1])
 for p in sorted(a.repo.glob("P*/")):
     pass
-INTENTS = {"I01": "Узнать и разобраться", "I02": "Найти варианты", "I03": "Сопоставить варианты", "I04": "Проверить соответствие", "I05": "Получить персональную оценку",
+INTENTS = {"": "не задано (онтология США)", "I01": "Узнать и разобраться", "I02": "Найти варианты", "I03": "Сопоставить варианты", "I04": "Проверить соответствие", "I05": "Получить персональную оценку",
            "I06": "Выполнить расчёт", "I07": "Получить инструмент", "I08": "Получить документ или готовый результат", "I09": "Найти специалиста", "I10": "Узнать цену услуги",
            "I11": "Заказать или оплатить", "I12": "Найти конкретную организацию", "I13": "Отслеживать изменения", "I14": "Продолжить начатое действие", "I15": "Подать заявку или совершить действие"}
+if a.us_schema:
+    _sch = json.loads(a.us_schema.read_text(encoding="utf-8"))
+    for _b in _sch["branches"]:
+        for _l in _b["leaves"]: cname[_l["id"]] = _l["title"]
 points = sorted({l["POINT"] for l in links})
 pidx = {p: i for i, p in enumerate(points)}
 D = {}
@@ -73,6 +78,9 @@ D["lp"] = [pidx[l["POINT"]] for l in links]
 D["lc"] = [ci[l["CLUSTER"]] for l in links]
 D["li"] = [ii[l["INTENT_ID"]] for l in links]
 D["ld"] = [levels.index(l["EVIDENCE_LEVEL"]) if l["EVIDENCE_LEVEL"] in levels else -1 for l in links]
+D["ls"] = [0 if l.get("LINK_SRC", "lexical") == "lexical" else 1 for l in links]
+D["lr"] = [{"": 0, "main": 1, "secondary": 2}.get(l.get("ROLE", ""), 0) for l in links]
+D["usBranches"] = [[_b["id"], _b["title"], sum(x["count_phrases"] for x in _b["leaves"])] for _b in _sch["branches"]] if a.us_schema else []
 D["label"] = a.label
 D["qid"] = [r["QUERY_ID"][:8] for r in queries]
 blob = base64.b64encode(gzip.compress(json.dumps(D, ensure_ascii=False, separators=(",", ":")).encode("utf-8"), 9)).decode()
