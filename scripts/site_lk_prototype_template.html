@@ -2,9 +2,9 @@
 <html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>MainExperts: прототип ЛК по онтологии</title>
 <style>
-:root{--navy:#14213d;--blue:#2b4eac;--light:#eaf0fd;--band:#f3f6fe;--line:#d8e1f4;--mut:#5b6b8c;--ink:#1b2a4a;--red:#e4572e;--green:#2f8f6a;--A:#7f95c4;--B:#2b4eac;--C:#7b5cc4;--D:#4a5570;--E:#2f8f6a}
+:root{--navy:#101010;--blue:#9a7b2e;--gold:#c0a870;--light:#f3eddc;--band:#f8f8f8;--line:#e4dccb;--mut:#6b6b6b;--ink:#1a1a1a;--red:#c0462a;--green:#2f7d5b;--A:#9a9a9a;--B:#a8883f;--C:#6f5f9a;--D:#4a4a4a;--E:#2f7d5b}
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}html,body{margin:0;height:100%}
-body{font-family:Inter,system-ui,"Segoe UI",Roboto,Arial,sans-serif;color:var(--ink);background:#e9eef9;font-size:14px}
+body{font-family:Inter,system-ui,"Segoe UI",Roboto,Arial,sans-serif;color:var(--ink);background:#ececec;font-size:14px}
 #app{display:flex;gap:20px;justify-content:center;align-items:flex-start;padding:16px;min-height:100%}
 .side{width:300px;flex:0 0 300px;background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px;max-height:calc(100vh - 32px);overflow:auto;font-size:12.5px}
 .side h2{font-size:15px;margin:0 0 4px;color:var(--navy)}.side h3{font-size:11px;text-transform:uppercase;letter-spacing:.05em;color:var(--blue);margin:14px 0 5px}
@@ -12,12 +12,12 @@ body{font-family:Inter,system-ui,"Segoe UI",Roboto,Arial,sans-serif;color:var(--
 .seg{display:flex;flex-wrap:wrap;gap:4px}.seg button,.mini{border:1px solid var(--line);background:#fff;border-radius:6px;padding:3px 8px;cursor:pointer;font:inherit;color:var(--ink)}.seg button[aria-pressed=true]{background:var(--blue);color:#fff;border-color:var(--blue)}
 .seg.st button{font-size:11.5px;padding:3px 6px}
 select.sel{width:100%;border:1px solid var(--line);border-radius:6px;padding:5px;font:inherit}
-.phone{width:390px;height:800px;flex:0 0 390px;background:#fff;border:10px solid #0d1630;border-radius:36px;overflow:hidden;position:relative;display:flex;flex-direction:column;box-shadow:0 10px 40px rgba(20,33,61,.25)}
+.phone{width:390px;height:800px;flex:0 0 390px;background:#fff;border:10px solid #101010;border-radius:36px;overflow:hidden;position:relative;display:flex;flex-direction:column;box-shadow:0 10px 40px rgba(0,0,0,.3)}
 .top{display:flex;align-items:center;gap:8px;padding:10px 12px;background:var(--navy);color:#fff;min-height:54px}
-.top .ttl{font-weight:700;flex:1;font-size:15px;line-height:1.15}.top .ttl small{display:block;font-weight:400;font-size:11px;color:#c9d3ec}
+.top .ttl{font-weight:700;flex:1;font-size:15px;line-height:1.15}.top .ttl small{display:block;font-weight:400;font-size:11px;color:#cdc4aa}
 .ib{width:34px;height:34px;border-radius:50%;border:0;background:rgba(255,255,255,.14);color:#fff;cursor:pointer;font:inherit;position:relative;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:700}
 .ib .bd{position:absolute;top:-3px;right:-3px;background:var(--red);color:#fff;border-radius:9px;min-width:16px;height:16px;font-size:10px;line-height:16px;text-align:center;padding:0 3px}
-.av{width:34px;height:34px;border-radius:50%;background:#9bb3e8;color:var(--navy);font-weight:800;display:flex;align-items:center;justify-content:center;font-size:12px;cursor:pointer}
+.av{width:34px;height:34px;border-radius:50%;background:var(--gold);color:#101010;font-weight:800;display:flex;align-items:center;justify-content:center;font-size:12px;cursor:pointer}
 .body{flex:1;overflow:auto;background:var(--band);padding:10px 12px 14px}
 .nav{display:flex;border-top:1px solid var(--line);background:#fff;min-height:58px}
 .nav button{flex:1;border:0;background:#fff;color:var(--mut);cursor:pointer;font:inherit;font-size:11px;padding:6px 2px;display:flex;flex-direction:column;align-items:center;gap:3px;position:relative}
@@ -26,14 +26,14 @@ select.sel{width:100%;border:1px solid var(--line);border-radius:6px;padding:5px
 .nav .bd{position:absolute;top:2px;right:22%;background:var(--red);color:#fff;border-radius:9px;min-width:16px;height:16px;font-size:10px;line-height:16px;text-align:center}
 .card{background:#fff;border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin-bottom:10px}
 .card h4{margin:0 0 4px;font-size:14px;color:var(--navy)}.card p{margin:3px 0;color:var(--mut);font-size:12.5px}
-.btn{border:0;background:var(--blue);color:#fff;border-radius:9px;padding:9px 12px;font:inherit;font-weight:700;cursor:pointer;width:100%;margin-top:6px}
-.btn.sec{background:#fff;color:var(--blue);border:1px solid var(--blue)}.btn.dis{background:#c9d3ec;cursor:not-allowed}.btn.sm{width:auto;padding:6px 10px;margin:0}
+.btn{border:0;background:var(--gold);color:#101010;border-radius:9px;padding:9px 12px;font:inherit;font-weight:700;cursor:pointer;width:100%;margin-top:6px}
+.btn.sec{background:#fff;color:#101010;border:1px solid var(--gold)}.btn.dis{background:#ddd;color:#888;cursor:not-allowed}.btn.sm{width:auto;padding:6px 10px;margin:0}
 .chip{display:inline-block;color:#fff;font-size:10px;font-weight:700;border-radius:4px;padding:0 5px;margin:0 2px 0 0}.cA{background:var(--A)}.cB{background:var(--B)}.cC{background:var(--C)}.cD{background:var(--D)}.cE{background:var(--E)}
 .search{display:flex;align-items:center;gap:8px;background:#fff;border:1px solid var(--line);border-radius:12px;padding:8px 10px;color:var(--mut);margin-bottom:10px;cursor:pointer}
 .who{display:inline-flex;align-items:center;gap:6px;background:#fff;border:1px solid var(--line);border-radius:16px;padding:3px 10px;font-size:12px;margin-bottom:10px;cursor:pointer}
-.banner{border-radius:14px;padding:14px;color:#fff;background:linear-gradient(135deg,#14213d,#2b4eac);margin-bottom:6px;min-height:118px}
-.banner h4{margin:0 0 4px;font-size:16px;line-height:1.2}.banner p{margin:0 0 8px;color:#dbe5ff;font-size:12.5px}.banner .btn{background:#fff;color:var(--navy);width:auto;padding:7px 12px;margin:0}
-.dots{display:flex;gap:5px;justify-content:center;margin-bottom:10px}.dots i{width:7px;height:7px;border-radius:50%;background:#c9d3ec;cursor:pointer}.dots i.on{background:var(--blue)}
+.banner{border-radius:14px;padding:14px;color:#fff;background:linear-gradient(135deg,#101010,#4a3f26);margin-bottom:6px;min-height:118px}
+.banner h4{margin:0 0 4px;font-size:16px;line-height:1.2}.banner p{margin:0 0 8px;color:#e6dfc9;font-size:12.5px}.banner .btn{background:var(--gold);color:#101010;width:auto;padding:7px 12px;margin:0}
+.dots{display:flex;gap:5px;justify-content:center;margin-bottom:10px}.dots i{width:7px;height:7px;border-radius:50%;background:#d9d2bf;cursor:pointer}.dots i.on{background:var(--gold)}
 .grid{display:grid;grid-template-columns:repeat(4,1fr);gap:7px;margin-bottom:10px}
 .tile{background:#fff;border:1px solid var(--line);border-radius:12px;padding:8px 2px;text-align:center;cursor:pointer;font-size:11px;line-height:1.15;min-height:78px;display:flex;flex-direction:column;align-items:center;gap:5px}
 .tile .ic{width:34px;height:34px;border-radius:10px;color:#fff;font-weight:800;font-size:13px;display:flex;align-items:center;justify-content:center}
@@ -46,12 +46,12 @@ select.sel{width:100%;border:1px solid var(--line);border-radius:6px;padding:5px
 .gp{width:9px;height:9px;border-radius:50%;margin-top:5px;flex:0 0 9px}
 .h2{font-size:13px;font-weight:800;color:var(--navy);margin:6px 2px 6px}
 .tag{display:inline-block;background:#fff4d6;color:#8a6612;border:1px solid #ecd48c;border-radius:4px;font-size:10px;font-weight:700;padding:0 4px;margin-left:4px}.tag.g{background:#e7f3ea;color:#1f6e3a;border-color:#b9dcc4}
-.toast{position:absolute;left:12px;right:12px;bottom:70px;background:#0d1630;color:#fff;border-radius:10px;padding:9px 12px;font-size:12.5px;z-index:9}
-.prog{height:6px;background:#e1e8f7;border-radius:3px;margin:6px 0}.prog i{display:block;height:100%;background:var(--blue);border-radius:3px}
+.toast{position:absolute;left:12px;right:12px;bottom:70px;background:#101010;color:#fff;border-radius:10px;padding:9px 12px;font-size:12.5px;z-index:9}
+.prog{height:6px;background:#e1e8f7;border-radius:3px;margin:6px 0}.prog i{display:block;height:100%;background:var(--gold);border-radius:3px}
 .fld{width:100%;border:1px solid var(--line);border-radius:9px;padding:8px;font:inherit;margin-top:4px;background:#fff}
 .mod{position:absolute;inset:0;background:rgba(13,22,48,.55);z-index:8;display:flex;align-items:flex-end}.mod .sheet{background:#fff;border-radius:18px 18px 0 0;padding:14px;width:100%;max-height:80%;overflow:auto}
 .brw{border:1px solid var(--line);border-radius:10px;overflow:hidden;background:#fff}.brw .u{background:#eef1f8;padding:6px 10px;font-size:11.5px;color:var(--mut)}.brw .c{padding:12px;min-height:220px}
-.vid{display:grid;grid-template-columns:1fr 1fr;gap:6px}.vid div{background:#0d1630;color:#c9d3ec;border-radius:8px;min-height:80px;display:flex;align-items:center;justify-content:center;font-size:12px}
+.vid{display:grid;grid-template-columns:1fr 1fr;gap:6px}.vid div{background:#1a1a1a;color:#cdc4aa;border-radius:8px;min-height:80px;display:flex;align-items:center;justify-content:center;font-size:12px}
 .board{background:#fff;border:1px dashed var(--blue);border-radius:8px;min-height:120px;margin-top:6px;padding:8px;color:var(--mut);font-size:12px}
 .ont .it{padding:5px 0;border-bottom:1px solid var(--line)}.ont .it:last-child{border-bottom:0}.ont b{color:var(--navy)}
 .rel{display:inline-block;border:1px solid var(--line);border-radius:5px;padding:0 5px;margin:0 3px 3px 0;font-size:11.5px;background:#fff}
@@ -59,10 +59,12 @@ select.sel{width:100%;border:1px solid var(--line);border-radius:6px;padding:5px
 .pc{background:#fff;border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin-bottom:8px;cursor:pointer}.pc:hover{border-color:var(--blue)}.pc b{display:block;color:var(--navy);font-size:13.5px}.pc small{color:var(--mut);font-size:11.5px;display:block;margin-top:2px}
 .pc .r{display:flex;gap:6px;align-items:center;margin-top:5px;flex-wrap:wrap}.dl{font-size:11px;font-weight:700;border-radius:5px;padding:1px 6px;background:#e7f3ea;color:#1f6e3a}.dl.hot{background:#fde5de;color:#b3401f}
 .fgrp{margin-bottom:8px}.fgrp label{display:block;font-size:12px;color:var(--mut)}.fgrp .fld{margin-top:2px}.err{color:#b3401f;font-size:12px;margin:2px 0}
-.step{display:flex;gap:4px;margin-bottom:8px}.step i{flex:1;height:5px;border-radius:3px;background:#e1e8f7}.step i.on{background:var(--blue)}
+.step{display:flex;gap:4px;margin-bottom:8px}.step i{flex:1;height:5px;border-radius:3px;background:#e1e8f7}.step i.on{background:var(--gold)}
 .ck{display:flex;gap:8px;align-items:flex-start;padding:6px 0;border-bottom:1px solid var(--line);font-size:13px}.ck:last-child{border-bottom:0}.ck input{margin-top:3px}
 .ok{color:#1f6e3a;font-weight:700}.bad{color:#b3401f;font-weight:700}
 .cmpt{width:100%;border-collapse:collapse;font-size:11.5px;background:#fff}.cmpt td,.cmpt th{border:1px solid var(--line);padding:4px 6px;vertical-align:top;text-align:left}.cmpt th{background:var(--light)}
+body.user .side{display:none}body.user #app{padding:12px;justify-content:center}body.user .sys,body.user .chip,body.user .tag,body.user .gp{display:none!important}
+#ub{position:fixed;right:14px;top:12px;z-index:50;background:#101010;color:#c0a870;border:1px solid #c0a870;border-radius:20px;padding:7px 14px;font:inherit;font-weight:700;cursor:pointer;font-size:12.5px}
 @media (max-width:1060px){#app{flex-direction:column;align-items:center}.side{width:410px;flex:auto;max-height:none}}
 </style></head>
 <body><div id="app">
@@ -74,7 +76,7 @@ select.sel{width:100%;border:1px solid var(--line);border-radius:6px;padding:5px
 const D = __DATA__;
 const $ = s => document.querySelector(s), esc = s => String(s == null ? '' : s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const SV = Object.fromEntries(D.services.map(s => [s.id, s])), ST = Object.fromEntries(D.states.map(s => [s.id, s]));
-const COL = ['#3b2867', '#0c4852', '#7a3b12', '#30491f', '#143f72', '#0f3d3b', '#6b2a3a', '#2b2013', '#1f4d6b', '#5c2532', '#3d4a1c', '#4a3a8c', '#24557a', '#6b4a12'];
+const COL = ['#101010', '#2b2b2b', '#4a3f26', '#6b5a2e', '#3a3a3a', '#8a7338', '#1f1f1f', '#574a2a', '#333333', '#7a6630', '#262626', '#5e5030', '#444444', '#9a7b2e'];
 const txc = t => `<span class="chip c${t[0]}" title="${esc((D.tx[t] || {}).name || '')}">${t}</span>`;
 const GAPC = {none: '#2b4eac', lk_partial: '#9bb3e8', lk_missing: '#e4572e'};
 const MARKETS = {RU_YA: 'РФ (Яндекс)', RU_G: 'РФ (Google)', CIS: 'СНГ без РФ', MENA: 'MENA', US: 'США'};
@@ -128,14 +130,14 @@ function homeGuest() {
 }
 function homeTeen() {
   setMeta(['V28', 'V01'], ['A2'], 'TEEN', 'Подросток: офферов нет (R5), запрос покупки уходит родителю');
-  return `<div class="banner" style="background:linear-gradient(135deg,#2f8f6a,#14213d)"><h4>Привет, Алекс</h4><p>Тест, твои варианты, баллы</p></div><div class="card todo"><h4>Тест на интересы</h4><p>Осталось 2 части из 3. Результат увидит родитель.</p>${bar(2, 3)}<button class="btn" data-go='["SV01",0,"screening"]'>Продолжить</button></div><div class="card"><h4>Мои варианты</h4><p>Избранное семьи: 3 программы</p><button class="btn sec" data-a="wantTeen">Хочу этот курс</button></div><div class="wid"><div><b>40</b>Баллы</div><div><b>2</b>Занятия</div></div>`;
+  return `<div class="banner" style="background:linear-gradient(135deg,#2f7d5b,#101010)"><h4>Привет, Алекс</h4><p>Тест, твои варианты, баллы</p></div><div class="card todo"><h4>Тест на интересы</h4><p>Осталось 2 части из 3. Результат увидит родитель.</p>${bar(2, 3)}<button class="btn" data-go='["SV01",0,"screening"]'>Продолжить</button></div><div class="card"><h4>Мои варианты</h4><p>Избранное семьи: 3 программы</p><button class="btn sec" data-a="wantTeen">Хочу этот курс</button></div><div class="wid"><div><b>40</b>Баллы</div><div><b>2</b>Занятия</div></div>`;
 }
 // ---------- Активность, Корзина, Профиль
 function activity() {
   setMeta(['V15', 'V36'], ['A3', 'E1'], 'R0', 'F-84 «Нужно ваше действие», F-85 «В работе»');
   const t = S.params.tab || 0; const tabs = ['Нужно действие', 'В работе', 'Готово'];
-  const todo = [...S.apps.filter(a => a.status === 'Условный оффер').map(a => ['Решить по офферу: ' + PG[a.pid].title, 'SV03', 1]), ...S.apps.filter(a => a.status === 'Черновик').map(a => ['Завершить заявку: ' + PG[a.pid].title, 'SV03', 1]), ['Подтвердить доступ эксперта к отчёту Алекса', 'SV06', 1], ['Выбрать получателя пакета', 'SV08', 1]];
-  const work = [...S.apps.map(a => [PG[a.pid].title + ': ' + a.status, S.prof.name, Math.max(STAT.indexOf(a.status), 0), STAT.length - 1, 'SV03', 1]), ['Профориентация: тесты и разбор', 'Алекс', 3, 5, 'SV01', 0], ['Математика: пакет из 8 занятий', 'Мая', 8 - S.lessons.math.left, 8, 'SV05', 1]];
+  const todo = [...S.apps.filter(a => a.status === 'Условный оффер' || a.status === 'Место предложено').map(a => ['Решить по офферу: ' + appTitle(a), 'SV03', 1]), ...S.apps.filter(a => a.status === 'Черновик').map(a => ['Завершить заявку: ' + appTitle(a), 'SV03', 1]), ['Подтвердить доступ эксперта к отчёту Алекса', 'SV06', 1], ['Выбрать получателя пакета', 'SV08', 1]];
+  const work = [...S.apps.map(a => [appTitle(a) + ': ' + a.status, S.prof.name, Math.max(statsOf(a).indexOf(a.status), 0), statsOf(a).length - 1, 'SV03', 1]), ['Профориентация: тесты и разбор', 'Алекс', 3, 5, 'SV01', 0], ['Математика: пакет из 8 занятий', 'Мая', 8 - S.lessons.math.left, 8, 'SV05', 1]];
   let h = `<div class="seg" style="margin-bottom:8px">${tabs.map((x, i) => `<button class="mini" ${i === t ? 'style="background:var(--blue);color:#fff"' : ''} data-atab="${i}">${x}</button>`).join('')}</div>`;
   if (t === 0) h += `<div class="lst">${todo.map(x => `<div class="it" data-go='${JSON.stringify([x[1], x[2], null])}'><span class="gp" style="background:var(--red)"></span><div class="t"><b>${esc(x[0])}</b><small>${esc(SV[x[1]].name)}</small></div></div>`).join('')}</div>`;
   if (t === 1) h += work.map(x => `<div class="card" data-go='${JSON.stringify([x[4], x[5], null])}' style="cursor:pointer"><h4>${esc(x[0])}</h4><p>${esc(x[1])} · ${esc(SV[x[4]].name)} · ${x[2]} из ${x[3]}</p>${bar(x[2], x[3])}</div>`).join('');
@@ -181,7 +183,7 @@ const SPECIAL = {
   'SV05:0': () => `<div class="h2">Каталог: длинные и короткие</div><div class="lst">${[['Математика', 'урок или пакет из 8 занятий'], ['Английский', 'разговорный, IELTS'], ['Программирование', 'Python с нуля'], ['Рисование', 'кружок 11–15 лет'], ['Выступления', '12–17 лет'], ['Подготовка к экзамену', 'длинная программа от года']].map((x, i) => `<div class="it" data-lesson="${i}"><div class="t"><b>${x[0]}</b><small>${x[1]}</small></div>${txc('B4')}</div>`).join('')}</div><p class="mut" style="color:var(--mut)">Услуга называется «урок математики», а не урок с конкретным учителем (F-72). Примеры и состав условные.</p>`,
   'SV05:1': () => `<div class="card"><h4>Математика, пакет из 8 занятий</h4><p>Мая · осталось ${S.lessons.math.left} из 8 · статус: ${S.lessons.math.state}</p>${bar(8 - S.lessons.math.left, 8)}<button class="btn sec" data-screen="pack">Управлять пакетом</button><button class="btn sec" data-screen="avail">Моё свободное время</button></div>`,
   'SV06:0': () => `<div class="card todo"><h4>Что вы хотите решить?</h4><p>Опишите задачу своими словами. Каталог экспертов закрытый: подбор из 3 вариантов или «за меня».</p><button class="btn" data-screen="ask">Описать запрос</button></div>`,
-  'SV06:1': () => `<div class="lst"><div class="it" data-screen="meetDetail"><div class="t"><b>Знакомство с экспертом, 20 минут</b><small>${S.expState >= 1 ? 'Состоялась · есть предложение' : 'Запись подтверждена на завтра'}</small></div>${txc('B2')}</div></div>${S.expState >= 1 ? '<div class="card todo"><h4>Предложение эксперта</h4><p>Три шага из разговора, соберите в корзину.</p><button class="btn" data-screen="offer">Открыть предложение</button></div>' : ''}`,
+  'SV06:1': () => `<div class="lst"><div class="it" data-screen="meetDetail"><div class="t"><b>Знакомство с экспертом, 20 минут</b><small>${(S.expState >= 1 || S.offerSent) ? 'Состоялась · есть предложение' : 'Запись подтверждена на завтра'}</small></div>${txc('B2')}</div></div>${(S.expState >= 1 || S.offerSent) ? '<div class="card todo"><h4>Предложение эксперта</h4><p>Три шага из разговора, соберите в корзину.</p><button class="btn" data-screen="offer">Открыть предложение</button></div>' : ''}`,
   'SV07:1': () => `<div class="card"><h4>Мои записи</h4><p>Бронь на встречу клуба и экскурсию; условия брони и получатель платежа видны в карточке.</p></div>`,
   'SV08:0': () => `<div class="lst">${[['Пакет профориентации', 'Тесты, отчёт, разбор с экспертом', ['B3'], 'B3'], ['Поступление «под ключ»', 'От подбора до зачисления; лист ожидания', ['B3'], 'B3'], ['Разбор результатов с экспертом', 'Консультация и заключение', ['B2'], 'B2'], ['Перевод и заверение документов', 'Услуга партнёра', ['C3'], 'C3']].map((x, i) => `<div class="it" data-pkg="${i}"><div class="t"><b>${x[0]}</b><small>${x[1]}</small></div>${x[2].map(txc).join('')}</div>`).join('')}</div><p style="color:var(--mut)">Цены не утверждены. Платёж партнёру идёт не через корзину.</p>`,
   'SV08:1': () => `<div class="card"><h4>Мои пакеты</h4><p>Остаток услуг можно перенести между детьми (F-86).</p><button class="btn sec" data-a="transfer">Перенести остаток услуг</button></div>`,
@@ -223,7 +225,7 @@ function leafPage(id) {
     if (t === 'A2') acts.push(`<button class="btn" data-screen="screening">Пройти анкету или скрининг</button>`);
     if (t === 'A1') acts.push(`<button class="btn sec" data-a="join">Войти в клуб</button>`);
     if (t === 'A4') acts.push(`<button class="btn sec" data-a="interest" data-sv="${S.world}">Сообщить, когда появится</button>`);
-    if (t === 'B2' || t === 'B3' || t === 'B4') acts.push(`<button class="btn" data-a="cart" data-id="${l.id}" data-tx="${t}">В корзину: ${esc((D.tx[t] || {}).name)}</button>`);
+    if (t === 'B2' || t === 'B3' || t === 'B4') acts.push(`<button class="btn" data-a="cart" data-id="${l.id}" data-tx="${t}">В корзину: ${esc((D.tx[t] || {}).name)} · ${gbp(TXP[t] || 50)}</button>`);
     if (t === 'C1' || t === 'C2' || t === 'C3') acts.push(`<button class="btn sec" data-a="partner" data-id="${l.id}" data-tx="${t}">Передать партнёру (согласие на передачу данных)</button>`);
   });
   const d1 = l.tx.includes('D1') ? `<p><span class="chip cD">D1</span> Платёж организации или государству: оформляется у оператора, не через корзину MainExperts.</p>` : '';
@@ -232,7 +234,7 @@ function leafPage(id) {
 function screening() {
   const Q = ['Что ребёнку интересно делать в свободное время?', 'Что получается лучше всего?', 'Как он учится: один или в группе?', 'Нравятся ли точные науки?', 'Нравится ли творчество?', 'Нравится ли помогать людям?', 'Любит ли работать руками?', 'Хочет ли руководить проектами?'];
   setMeta(['V01'], ['A2', 'A3', 'A1'], 'SV01', 'Скрининг: без входа для гостя, согласие родителя до вопросов, результат не диагноз, «не знаю» учитывается');
-  if (S.qs.done) return `<div class="card todo"><h4>Результат: два направления для знакомства</h4><p>1. Технологии и данные · 2. Дизайн и коммуникации. Это направления для знакомства, не диагноз и не оценка способностей.</p><button class="btn" data-a="saveScr">Сохранить результат</button><button class="btn sec" data-go='["SV01",0,"route"]'>Добавить в маршрут</button><button class="btn sec" data-go='["SV06",0,"ask"]'>Обсудить с экспертом (платно, цена уточняется)</button></div>`;
+  if (S.qs.done) return `<div class="card todo"><h4>Результат: два направления для знакомства</h4><p>1. Технологии и данные · 2. Дизайн и коммуникации. Это направления для знакомства, не диагноз и не оценка способностей.</p><button class="btn" data-a="saveScr">Сохранить результат</button><button class="btn sec" data-go='["SV01",0,"route"]'>Добавить в маршрут</button><button class="btn sec" data-go='["SV06",0,"ask"]'>Обсудить с экспертом (знакомство бесплатно)</button></div>`;
   if (!S.qs.consent) return `<div class="card"><h4>Перед вопросами</h4><p>Собираем ответы о ребёнке, чтобы подобрать направления. Данные видит только семья. Версия текста согласия 1.</p><button class="btn" data-a="consent">Согласен(а)</button></div>`;
   const i = S.scr; return `<div class="card"><p>Вопрос ${i + 1} из ${Q.length}</p>${bar(i, Q.length)}<h4>${Q[i]}</h4>${['Да', 'Скорее да', 'Скорее нет', 'Не знаю'].map(a => `<button class="btn sec" data-a="ans">${a}</button>`).join('')}</div>`;
 }
@@ -251,7 +253,7 @@ function bookScreen() {
 }
 function offerScreen() {
   setMeta(['V35'], ['B2', 'B3', 'B4'], 'SV06', 'F-68 оффер-корзина эксперта: после встречи эксперт наполняет, семья выбирает');
-  const items = [['Психолог для подростка: 3 встречи', 'SV06', ['B2']], ['Пробные уроки математики', 'SV05', ['B4']], ['Тесты и разбор', 'SV01', ['B3']]];
+  const items = offerItems();
   return `<div class="card todo"><h4>Предложение эксперта</h4><p>Эксперт услышал три задачи и предлагает шаги. Выберите нужные.</p></div><div class="lst">${items.map((x, i) => `<div class="it"><div class="t"><b>${x[0]}</b><small>${SV[x[1]].name} · цена уточняется</small></div><div>${x[2].map(txc).join('')}<br><button class="mini" data-offeradd="${i}">в корзину</button></div></div>`).join('')}</div><button class="btn" data-a="offerAll">Добавить всё в корзину</button>`;
 }
 function packScreen() {
@@ -291,7 +293,7 @@ function topHtml() {
   if (S.world === 'root') ttl = ({home: 'MainExperts', activity: 'Активность', cart: 'Корзина', profile: 'Профиль', family: 'Семья'})[S.root] || 'MainExperts';
   else { const sv = SV[S.world]; ttl = sv.name; sub = sv.tabs[S.tab].name; }
   const back_ = S.hist.length || S.screen || S.params.sub;
-  return `${back_ ? '<button class="ib" data-a="back">←</button>' : '<div class="av" data-a="profile">МС</div>'}<div class="ttl">${esc(ttl)}${sub ? `<small>${esc(sub)}</small>` : '<small>' + MARKETS[S.market] + '</small>'}</div><button class="ib" data-a="search">?</button><button class="ib" data-a="bell">!<span class="bd">${S.role === 'parent' ? 2 : 0}</span></button>`;
+  return `${back_ ? '<button class="ib" data-a="back">←</button>' : '<div class="av" data-a="profile">МС</div>'}<div class="ttl">${esc(ttl)}${sub ? `<small>${esc(sub)}</small>` : '<small class="sys">' + MARKETS[S.market] + '</small>'}</div><button class="ib" data-a="search">?</button><button class="ib" data-a="bell">!<span class="bd">${S.role === 'parent' ? 2 : 0}</span></button>`;
 }
 function navHtml() {
   const g = (l, c, cur, a) => `<button ${cur ? 'aria-current="page"' : ''} ${a}><span class="gl">${c}</span><span>${l}</span></button>`;
@@ -304,6 +306,7 @@ function navHtml() {
   return h + sv.tabs.map((t, i) => `<button ${S.tab === i ? 'aria-current="page"' : ''} data-tab="${i}"><span class="gl">${i + 1}</span><span>${esc(t.name)}</span></button>`).join('') + `<button data-a="cartgo"><span class="gl">К</span><span>Корзина</span>${S.cart.length ? `<i class="bd">${S.cart.length}</i>` : ''}</button>`;
 }
 function bodyHtml() {
+  if (S.world === 'root' && S.screen) return screen();
   if (S.world === 'root') {
     if (S.root === 'home') return S.role === 'guest' ? homeGuest() : S.role === 'teen' ? homeTeen() : homeParent();
     if (S.root === 'activity') return activity();
@@ -325,14 +328,14 @@ function ontHtml() {
   return h;
 }
 function leftHtml() {
-  return `<h2>Прототип ЛК по онтологии</h2><p>Меню, сервисы и страницы собраны из онтологии: ${D.stats.leaves} страниц карты, ${Object.keys(D.values).length} ценностей, ${D.services.length} сервисов. Нажимайте в телефоне. Справа видно, к каким узлам относится экран.</p>
-  <h3>Смотреть как</h3><div class="seg">${[['parent', 'Родитель'], ['teen', 'Подросток'], ['guest', 'Гость']].map(x => `<button data-role="${x[0]}" aria-pressed="${S.role === x[0]}">${x[1]}</button>`).join('')}</div>
+  return `<label style="display:block;margin-bottom:8px;font-weight:700"><input type="checkbox" data-x="user" ${S.user ? 'checked' : ''}> Режим пользователя: скрыть всё системное</label><h2>Прототип ЛК по онтологии</h2><p>Меню, сервисы и страницы собраны из онтологии: ${D.stats.leaves} страниц карты, ${Object.keys(D.values).length} ценностей, ${D.services.length} сервисов. Нажимайте в телефоне. Справа видно, к каким узлам относится экран.</p>
+  <h3>Смотреть как</h3><div class="seg">${[['parent', 'Родитель'], ['teen', 'Подросток'], ['expert', 'Эксперт'], ['guest', 'Гость']].map(x => `<button data-role="${x[0]}" aria-pressed="${S.role === x[0]}">${x[1]}</button>`).join('')}</div>
   <h3>Рынок: порядок плиток и вес</h3><div class="seg">${Object.entries(MARKETS).map(([k, n]) => `<button data-mkt="${k}" aria-pressed="${S.market === k}">${n}</button>`).join('')}</div><label style="display:block;margin-top:5px"><input type="checkbox" data-w ${S.showW ? 'checked' : ''}> показывать вес сервиса (% объёма запросов рынка)</label>
   <h3>Состояние клиента (витрина главной)</h3><select class="sel" data-state>${D.states.map(s => `<option value="${s.id}" ${S.st === s.id ? 'selected' : ''}>${s.id} · ${esc(s.name)}</option>`).join('')}</select>
   <label style="display:block;margin-top:5px"><input type="checkbox" data-near ${S.near ? 'checked' : ''}> ближайший срок меньше 14 дней (правило R1)</label>
   <h3>Нижнее меню корня</h3><div class="seg">${[['B', 'Главная · Активность · Корзина · Профиль'], ['A', 'Главная · Активность · Корзина · Семья']].map(x => `<button data-nv="${x[0]}" aria-pressed="${S.navVar === x[0]}">${x[1]}</button>`).join('')}</div>
   <h3>Быстрый переход</h3><div class="seg">${D.services.map(s => `<button class="mini" data-sv="${s.id}">${esc(s.name)}</button>`).join('')}</div>
-  <h3>Ограничения</h3><p>Цены, лимиты и баллы не утверждены. Числа в «Бюджете маршрута» условные. Страницы-кандидаты из корпуса не проверены вручную. Это проект, не утверждённая архитектура. Сторона эксперта в прототипе показана только через предложение эксперта.</p>`;
+  <h3>Ограничения</h3><p>Цены в фунтах придуманы для прототипа и не утверждены; лимиты и баллы тоже. Страницы-кандидаты из корпуса не проверены вручную. Это проект, не утверждённая архитектура. Сторона эксперта в прототипе показана только через предложение эксперта.</p>`;
 }
 function render() {
   $('#T').innerHTML = topHtml(); $('#B').innerHTML = bodyHtml(); $('#N').innerHTML = navHtml(); $('#L').innerHTML = leftHtml(); $('#R').innerHTML = ontHtml();
@@ -347,7 +350,7 @@ document.addEventListener('click', ev => {
   const t = ev.target.closest('[data-a],[data-go],[data-sv],[data-root],[data-tab],[data-leaf],[data-screen],[data-role],[data-mkt],[data-nv],[data-slide],[data-atab],[data-rm],[data-closemod],[data-lesson],[data-pkg],[data-offeradd],[data-e],[data-slot],[data-mk],[data-tariff],[data-x]'); if (!t) return;
   const d = t.dataset;
   if (d.closemod !== undefined) { if (t.classList.contains('mod') && ev.target !== t) return; S.modal = null; S.mform = null; return render(); }
-  if (d.role) { S.role = d.role; S.world = 'root'; S.root = 'home'; S.hist = []; S.screen = null; return render(); }
+  if (d.role) { S.role = d.role; S.world = 'root'; S.root = d.role === 'expert' ? 'ehome' : 'home'; S.hist = []; S.screen = null; return render(); }
   if (d.mkt) { S.market = d.mkt; return render(); }
   if (d.nv) { S.navVar = d.nv; return render(); }
   if (d.slide !== undefined) { S.slide = +d.slide; return render(); }
@@ -361,7 +364,7 @@ document.addEventListener('click', ev => {
   if (d.screen) { return go(S.world === 'root' ? 'SV01' : S.world, S.tab, d.screen, {i: +d.i || 0}); }
   if (d.lesson !== undefined) return go('SV05', 0, 'lesson', {i: +d.lesson});
   if (d.pkg !== undefined) return go('SV08', 0, 'pkg', {i: +d.pkg});
-  if (d.offeradd !== undefined) { const it = [['Психолог для подростка: 3 встречи', 'SV06', ['B2']], ['Пробные уроки математики', 'SV05', ['B4']], ['Тесты и разбор', 'SV01', ['B3']]][+d.offeradd]; return addCart({id: 'o' + d.offeradd, title: it[0], svc: it[1], tx: it[2]}); }
+  if (d.offeradd !== undefined) { const it = offerItems()[+d.offeradd]; return addCart({id: 'o' + d.offeradd, title: it[0], svc: it[1], tx: it[2], price: it[3]}); }
   if (d.slot) { const i = S.sched.indexOf(d.slot); i >= 0 ? S.sched.splice(i, 1) : S.sched.push(d.slot); return render(); }
   if (d.mk) { S.params = {...S.params, mk: d.mk}; return render(); }
   if (d.tariff) { return say(`Тариф «${d.tariff}»: оформление подписки отдельно от корзины (K3), цена уточняется`); }
@@ -378,8 +381,8 @@ document.addEventListener('click', ev => {
     partner: () => { const l = findLeaf(d.id); S.transfers.push({title: l.name, tx: [d.tx], payee: 'уполномоченный партнёр'}); say('Передано партнёру с согласием; платёж партнёру вне корзины'); },
     partnerPkg: () => { S.transfers.push({title: d.title, tx: ['C3'], payee: 'уполномоченный партнёр'}); say('Передано партнёру; платёж вне корзины'); }, pkgCart: () => addCart({id: 'p' + d.title, title: d.title, svc: d.sv, tx: [d.tx]}),
     later: () => say('Бронь на дату: выберите слот (демо)'), consent: () => { S.qs.consent = true; render(); }, ans: () => { S.scr++; if (S.scr >= 8) S.qs.done = true; render(); }, saveScr: () => say('Результат сохранён (A3, A1)'),
-    forMe: () => go('SV06', 0, 'experts'), booked: () => { S.expState = 0; go('SV06', 1, null); say('Запись подтверждена (B2); платёж по ценам, когда утвердим'); }, meetDone: () => { S.expState = 1; say('Встреча состоялась; эксперт собрал предложение'); },
-    offerAll: () => { [['Психолог для подростка: 3 встречи', 'SV06', ['B2']], ['Пробные уроки математики', 'SV05', ['B4']], ['Тесты и разбор', 'SV01', ['B3']]].forEach((it, i) => { if (!S.cart.find(c => c.id === 'o' + i)) S.cart.push({who: S.who, id: 'o' + i, title: it[0], svc: it[1], tx: it[2]}); }); goRoot('cart'); }, endMeet: () => { S.screen = null; S.expState = 1; say('Встреча завершена, запись сохранена'); },
+    forMe: () => go('SV06', 0, 'experts'), booked: () => { onBooked(); S.expState = 0; go('SV06', 1, null); say('Запись подтверждена (B2); платёж по ценам, когда утвердим'); }, meetDone: () => { S.expState = 1; say('Встреча состоялась; эксперт собрал предложение'); },
+    offerAll: () => { offerItems().forEach((it, i) => { if (!S.cart.find(c => c.id === 'o' + i)) S.cart.push({who: S.who, id: 'o' + i, title: it[0], svc: it[1], tx: it[2], price: it[3]}); }); goRoot('cart'); }, endMeet: () => { S.screen = null; S.expState = 1; say('Встреча завершена, запись сохранена'); },
     checkout: () => say('Оформление отключено: цены не утверждены (K4)'), transfer: () => say('F-86: остаток услуг переносится между детьми (демо)'), invite: () => say('Приглашение отправлено (A5), награда не утверждена'), addMember: () => openForm('member'),
     saveRoute: () => say('Маршрут сохранён (A3): ' + d.n), wantTeen: () => say('Запрос отправлен родителю: курс в его корзину')
   };
@@ -397,9 +400,9 @@ const CAT = D.catalog, UN = Object.fromEntries(CAT.unis.map(u => [u.id, u])), PG
 const TODAY = new Date(CAT.today + 'T00:00:00');
 const dleft = dl => Math.round((new Date(dl + 'T00:00:00') - TODAY) / 86400000);
 const dlTag = dl => { const n = dleft(dl); return `<span class="dl ${n < 14 ? 'hot' : ''}">${n} дн. до подачи</span>`; };
-const feeTxt = p => p.fee === 0 ? 'обучение бесплатно' : `${p.fee.toLocaleString('ru')} ${p.cur} в год`;
+const feeTxt = p => p.fee === 0 ? 'обучение бесплатно' : `£${p.fee.toLocaleString('en-GB')} в год`;
 const STAT = ['Черновик', 'Подана', 'Рассматривается', 'Условный оффер', 'Место принято', 'Зачислен'];
-const DISC = `<p style="color:var(--mut);font-size:11.5px">Вузы и программы вымышлены для демонстрации; сроки, цены и требования сгенерированы.</p>`;
+const DISC = `<p class="sys" style="color:var(--mut);font-size:11.5px">Вузы и программы вымышлены для демонстрации; сроки, цены и требования сгенерированы.</p>`;
 function filtered() {
   const f = S.flt, q = f.q.toLowerCase();
   return CAT.programs.filter(p => { const u = UN[p.uni]; return (!q || (p.title + ' ' + u.name + ' ' + u.city + ' ' + u.country).toLowerCase().includes(q)) && (!f.cc || u.cc === f.cc) && (!f.dir || p.dir === f.dir) && (!f.level || p.level === f.level) && (!f.dl || dleft(p.deadline) <= +f.dl) && (!f.free || p.fee === 0); }).sort((a, b) => dleft(a.deadline) - dleft(b.deadline));
@@ -414,7 +417,7 @@ function catalogHtml() {
 }
 SPECIAL['SV02:0'] = catalogHtml;
 SPECIAL['SV03:0'] = () => {
-  const ids = [...new Set([...S.apps.map(a => a.pid), ...S.favs])]; const list = ids.map(id => PG[id]).sort((a, b) => dleft(a.deadline) - dleft(b.deadline));
+  const ids = [...new Set([...S.apps.filter(a => a.kind !== 'school').map(a => a.pid), ...S.favs])]; const list = ids.map(id => PG[id]).sort((a, b) => dleft(a.deadline) - dleft(b.deadline));
   return `<div class="card todo ${list.some(p => dleft(p.deadline) < 14) ? 'hot' : ''}"><h4>Ближайшие дедлайны подачи</h4><p>Показаны избранные программы и заявки. Срок виден только вместе с каналом подачи.</p></div>${list.length ? list.map(pcard).join('') : '<div class="card"><p>Сохраните программы в «Найти и сравнить»: дедлайны появятся здесь.</p><button class="btn sec" data-go=\'["SV02",0,null]\'>Найти программу</button></div>'}`;
 };
 SPECIAL['SV03:1'] = () => `<div class="h2">Мои заявки (${S.apps.length})</div>${S.apps.length ? S.apps.map(appCard).join('') : '<div class="card"><p>Заявок пока нет. Откройте карточку программы и нажмите «Подать заявку».</p><button class="btn" data-go=\'["SV02",0,null]\'>Найти программу</button></div>'}`;
@@ -422,7 +425,7 @@ function appCard(a) { const p = PG[a.pid], u = UN[p.uni], i = STAT.indexOf(a.sta
 function progScreen() {
   const p = PG[S.params.id], u = UN[p.uni], fav = S.favs.includes(p.id), cmp = S.cmp.includes(p.id), app = S.apps.find(a => a.pid === p.id);
   setMeta(['V07', 'V13', 'V14'], ['A3', 'A6', 'B2', 'D1'], 'SV02', 'F-31 карточка программы, F-80 проверка допуска и «Поступить», F-81 дедлайны, F-35 подача, F-79 встроенный браузер');
-  return `<div class="card"><h4>${esc(p.title)}</h4><p><b>${esc(u.name)}</b> · ${esc(u.city)}, ${esc(u.country)}</p><p>${esc(p.desc)}</p><p>${esc(p.level)} · ${p.years} г. · старт ${p.intake} · мест ${p.seats}</p><p><b>Стоимость:</b> ${feeTxt(p)} <span class="chip cD">D1</span> платёж организации, не через корзину MainExperts</p><p><b>Подача:</b> ${esc(p.channel)} · до ${p.deadline} ${dlTag(p.deadline)}</p>${p.appfee ? `<p>Сбор за подачу: ${p.appfee} ${p.cur} <span class="chip cD">D1</span></p>` : ''}<p>Рейтинг вуза в демо-базе: ${u.rank}.</p></div>
+  return `<div class="card"><h4>${esc(p.title)}</h4><p><b>${esc(u.name)}</b> · ${esc(u.city)}, ${esc(u.country)}</p><p>${esc(p.desc)}</p><p>${esc(p.level)} · ${p.years} г. · старт ${p.intake} · мест ${p.seats}</p><p><b>Стоимость:</b> ${feeTxt(p)} <span class="chip cD">D1</span> платёж организации, не через корзину MainExperts</p><p><b>Подача:</b> ${esc(p.channel)} · до ${p.deadline} ${dlTag(p.deadline)}</p>${p.appfee ? `<p>Сбор за подачу: £${p.appfee} <span class="chip cD">D1</span></p>` : ''}<p>Рейтинг вуза: ${u.rank}.</p></div>
   <div class="card"><h4>Что нужно для подачи</h4>${p.reqs.map(r => `<div class="ck"><span>•</span><span>${esc(r)}</span></div>`).join('')}</div>
   <div class="card"><button class="btn" data-x="access" data-id="${p.id}">Проверить допуск по профилю</button><button class="btn ${app ? 'sec' : ''}" data-x="apply" data-id="${p.id}">${app ? 'Продолжить заявку: ' + esc(app.status) : 'Подать заявку'}</button><button class="btn sec" data-x="fav" data-id="${p.id}">${fav ? 'Убрать из избранного' : 'Сохранить и следить за сроком'}</button><button class="btn sec" data-x="cmp" data-id="${p.id}">${cmp ? 'Убрать из сравнения' : 'В сравнение'}</button><button class="btn sec" data-x="site" data-id="${p.id}">Сайт вуза внутри приложения</button><button class="btn sec" data-x="expertcheck" data-id="${p.id}">Проверка заявки экспертом: в корзину ${txc('B2')}</button></div>${DISC}`;
 }
@@ -454,8 +457,8 @@ function applyScreen() {
   let body = '';
   if (st === 1) body = `<div class="card"><h4>Данные абитуриента</h4>${fg('name', 'Имя и фамилия')}${fg('birth', 'Год рождения', 'number')}<div class="fgrp"><label>Гражданство</label><select class="fld" data-fd="citizen">${['РФ', 'Казахстан', 'Узбекистан', 'ОАЭ', 'Другое'].map(x => `<option ${d.citizen === x ? 'selected' : ''}>${x}</option>`).join('')}</select></div>${fg('gpa', 'Средний балл (из 5)', 'number', 'step="0.1"')}${p.lang_min ? fg('ielts', 'Результат IELTS (если есть)', 'number', 'step="0.5"') : ''}</div>`;
   if (st === 2) body = `<div class="card"><h4>Документы</h4><p>Отметьте, какие приложены. Перевод и заверение можно заказать у партнёра.</p>${p.reqs.map((r, i) => `<label class="ck"><input type="checkbox" data-x="doc" data-i="${i}" ${d.docs[i] ? 'checked' : ''}><span>${esc(r)}${d.docs[i] ? ' <span class="ok">приложен</span>' : ''}</span></label>`).join('')}<label class="ck"><input type="checkbox" data-x="translate" ${d.translate ? 'checked' : ''}><span>Нужен перевод и заверение у партнёра ${txc('C3')}<br><small style="color:var(--mut)">платёж партнёру вне корзины, нужно согласие на передачу данных</small></span></label></div>`;
-  if (st === 3) body = `<div class="card"><h4>Письмо и способ подачи</h4><div class="fgrp"><label>Мотивационное письмо (не менее 40 символов)</label><textarea class="fld" rows="5" data-fd="letter" placeholder="Почему эта программа и этот вуз">${esc(d.letter)}</textarea></div><label class="ck"><input type="radio" name="m" data-x="method" data-m="self" ${d.method === 'self' ? 'checked' : ''}><span>Подам сам(а): ${esc(p.channel)} ${txc('A6')}</span></label><label class="ck"><input type="radio" name="m" data-x="method" data-m="expert" ${d.method === 'expert' ? 'checked' : ''}><span>С проверкой эксперта: заявка и письмо ${txc('B2')}<br><small style="color:var(--mut)">услуга в корзину, цена уточняется</small></span></label></div>`;
-  if (st === 4) body = `<div class="card"><h4>Проверьте и отправьте</h4><p><b>${esc(d.name)}</b>, ${d.birth} г.р., ${esc(d.citizen)}</p><p>Документы: ${p.reqs.filter((r, i) => d.docs[i]).length} из ${p.reqs.length}${d.translate ? ' · перевод у партнёра' : ''}</p><p>Подача: ${d.method === 'expert' ? 'с проверкой эксперта (в корзину)' : 'самостоятельно'} · ${esc(p.channel)} · до ${p.deadline} ${dlTag(p.deadline)}</p>${p.appfee ? `<p>Сбор за подачу ${p.appfee} ${p.cur} вы платите оператору ${txc('D1')}</p>` : ''}<label class="ck"><input type="checkbox" data-x="consent" ${d.consent ? 'checked' : ''}><span>Согласен(а) на передачу данных в ${esc(UN[p.uni].name)} и оператору подачи</span></label></div>`;
+  if (st === 3) body = `<div class="card"><h4>Письмо и способ подачи</h4><div class="fgrp"><label>Мотивационное письмо (не менее 40 символов)</label><textarea class="fld" rows="5" data-fd="letter" placeholder="Почему эта программа и этот вуз">${esc(d.letter)}</textarea></div><label class="ck"><input type="radio" name="m" data-x="method" data-m="self" ${d.method === 'self' ? 'checked' : ''}><span>Подам сам(а): ${esc(p.channel)} ${txc('A6')}</span></label><label class="ck"><input type="radio" name="m" data-x="method" data-m="expert" ${d.method === 'expert' ? 'checked' : ''}><span>С проверкой эксперта: заявка и письмо ${txc('B2')}<br><small style="color:var(--mut)">услуга в корзину, £45</small></span></label></div>`;
+  if (st === 4) body = `<div class="card"><h4>Проверьте и отправьте</h4><p><b>${esc(d.name)}</b>, ${d.birth} г.р., ${esc(d.citizen)}</p><p>Документы: ${p.reqs.filter((r, i) => d.docs[i]).length} из ${p.reqs.length}${d.translate ? ' · перевод у партнёра' : ''}</p><p>Подача: ${d.method === 'expert' ? 'с проверкой эксперта (в корзину)' : 'самостоятельно'} · ${esc(p.channel)} · до ${p.deadline} ${dlTag(p.deadline)}</p>${p.appfee ? `<p>Сбор за подачу £${p.appfee} вы платите оператору ${txc('D1')}</p>` : ''}<label class="ck"><input type="checkbox" data-x="consent" ${d.consent ? 'checked' : ''}><span>Согласен(а) на передачу данных в ${esc(UN[p.uni].name)} и оператору подачи</span></label></div>`;
   const nav = `<div style="display:flex;gap:8px">${st > 1 ? '<button class="btn sec" data-x="stepback">Назад</button>' : ''}${st < 4 ? '<button class="btn" data-x="stepnext">Далее</button>' : '<button class="btn" data-x="submitApp">Отправить заявку</button>'}</div>`;
   return `${head}${f.err ? `<div class="err">${esc(f.err)}</div>` : ''}${body}${nav}<button class="btn sec" data-x="savedraft" style="margin-top:8px">Сохранить черновик</button>`;
 }
@@ -550,6 +553,259 @@ document.addEventListener('input', ev => {
   else if (t.dataset.sq !== undefined) { S.params = {...S.params, q: t.value}; const pos = t.selectionStart; render(); const el = document.querySelector('[data-sq]'); if (el) { el.focus(); el.setSelectionRange(pos, pos); } }
 });
 document.addEventListener('change', ev => { const t = ev.target; if (t.dataset.flt && t.tagName === 'SELECT') { S.flt[t.dataset.flt] = t.value; S.shown = 8; render(); } else if (t.dataset.fd && S.form) { S.form.data[t.dataset.fd] = t.value; } else if (t.dataset.flt && t.type === 'checkbox') { S.flt[t.dataset.flt] = t.checked; render(); } });
+
+/* ================= расширение 2: школы, кабинет эксперта, режим пользователя, переключение аккаунта ================= */
+const SCH = Object.fromEntries(CAT.schools.map(s => [s.id, s]));
+const STAT_S = ['Черновик', 'Подана', 'Приглашение на визит', 'Вступительная диагностика', 'Место предложено', 'Зачислен'];
+const statsOf = a => a.kind === 'school' ? STAT_S : STAT;
+const appTitle = a => a.kind === 'school' ? SCH[a.pid].name : PG[a.pid].title;
+S.sfavs = []; S.visits = []; S.sform = null; S.user = false;
+S.ex = {
+  reqs: [{id: 'r1', family: 'Семья Л.', topic: 'Выбор направления для 15-летнего подростка', slot: 'завтра, 18:00', shared: ['Скрининг', 'Тест интересов'], status: 'new'}, {id: 'r2', family: 'Семья М.', topic: 'Поступление в колледж после 9 класса', slot: 'пятница, 16:00', shared: [], status: 'new'}, {id: 'r3', family: 'Семья К.', topic: 'Разбор оффера и условий', slot: 'суббота, 11:00', shared: ['Оффер вуза'], status: 'new'}],
+  meetings: [{id: 'm0', family: 'Семья Н.', topic: 'Итоги профориентации', day: 'Пн', time: '17:00', state: 'upcoming', kind: 'консультация'}],
+  clients: [{id: 'c1', family: 'Семья Н.', kid: 'Подросток 14 лет', reports: ['Скрининг', 'Тест интересов (рабочее название)'], consent: true, note: ''}, {id: 'c2', family: 'Семья Л.', kid: 'Подросток 15 лет', reports: ['Скрининг'], consent: false, note: ''}],
+  pay: [{d: 'на прошлой неделе', who: 'Семья Н.', t: 'Консультация 45 минут', price: 50, st: 'выплачено'}, {d: 'вчера', who: 'Семья Р.', t: 'Письменное заключение', price: 60, st: 'к выплате'}, {d: 'сегодня', who: 'Семья Т.', t: 'Консультация 45 минут', price: 50, st: 'к выплате'}],
+  prof: {done: [true, true, true, false, false, false, false], items: ['Фото и имя', 'Специализации', 'Образование и опыт', 'Языки и страны', 'Цены на услуги', 'Расписание', 'Видео-визитка']},
+  svc: {'Профориентация': true, 'Поступление': true, 'Математика': false, 'Психология подростка': false}, closed: true, cur: null, notes: ''
+};
+// ---------- школы
+function schoolsFiltered() {
+  const f = S.sflt || (S.sflt = {q: '', cc: '', stage: '', type: ''}), q = f.q.toLowerCase();
+  return CAT.schools.filter(s => (!q || (s.name + ' ' + s.city + ' ' + s.country).toLowerCase().includes(q)) && (!f.cc || s.cc === f.cc) && (!f.stage || s.stage === f.stage) && (!f.type || s.type === f.type)).sort((a, b) => dleft(a.deadline) - dleft(b.deadline));
+}
+const feeS = s => s.fee === 0 ? 'обучение бесплатно' : `£${s.fee.toLocaleString('en-GB')} в год`;
+function scard(s) { const app = S.apps.find(a => a.kind === 'school' && a.pid === s.id); return `<div class="pc" data-x="school" data-id="${s.id}"><b>${esc(s.name)}</b><small>${esc(s.city)}, ${esc(s.country)} · ${esc(s.stage)}, ${esc(s.grades)}</small><small>${esc(s.type)} · ${feeS(s)} · ${esc(s.curriculum)}</small><div class="r">${dlTag(s.deadline)}${S.sfavs.includes(s.id) ? '<span class="tag g">в избранном</span>' : ''}${app ? `<span class="tag">${esc(app.status)}</span>` : ''}</div></div>`; }
+SPECIAL['SV02:1'] = () => {
+  const f = S.sflt || (S.sflt = {q: '', cc: '', stage: '', type: ''}), rs = schoolsFiltered(), opt = (o, cur) => Object.entries(o).map(([k, v]) => `<option value="${k}" ${cur === k ? 'selected' : ''}>${esc(v)}</option>`).join('');
+  const stg = Object.fromEntries([...new Set(CAT.schools.map(s => s.stage))].map(x => [x, x])), typ = Object.fromEntries([...new Set(CAT.schools.map(s => s.type))].map(x => [x, x]));
+  return `<div class="card"><h4>Школы и детские центры</h4><div class="fl"><input data-sflt="q" placeholder="Название или город" value="${esc(f.q)}" style="grid-column:1/3"><select data-sflt="cc"><option value="">Все страны</option>${opt(CAT.countries, f.cc)}</select><select data-sflt="stage"><option value="">Все ступени</option>${opt(stg, f.stage)}</select><select data-sflt="type" style="grid-column:1/3"><option value="">Любой тип школы</option>${opt(typ, f.type)}</select></div><p style="margin:6px 0 0">Найдено: <b>${rs.length}</b> из ${CAT.schools.length}</p></div>${rs.map(scard).join('') || '<div class="card"><p>Школ по фильтру нет.</p></div>'}${DISC}`;
+};
+function schoolScreen() {
+  const s = SCH[S.params.id], fav = S.sfavs.includes(s.id), app = S.apps.find(a => a.kind === 'school' && a.pid === s.id);
+  setMeta(['V10', 'V09'], ['A3', 'A6', 'A4', 'D1', 'B2'], 'SV02', 'Выбор школы K-12: профиль, этапы приёма, визит, заявка; плата школе (D1) вне корзины');
+  return `<div class="card"><h4>${esc(s.name)}</h4><p>${esc(s.city)}, ${esc(s.country)} · ${esc(s.type)}</p><p>${esc(s.blurb)}</p><p>${esc(s.stage)}: ${esc(s.grades)} (возраст ${s.age_from}–${s.age_to}) · класс до ${s.class_size} детей · мест ${s.seats}</p><p><b>Программа:</b> ${esc(s.curriculum)}. Языки: ${esc(s.languages)}.</p><p><b>Стоимость:</b> ${feeS(s)} ${txc('D1')} платёж школе, не через корзину MainExperts</p><p><b>Подача заявки до</b> ${s.deadline} ${dlTag(s.deadline)}</p></div>
+  <div class="card"><h4>Как проходит приём</h4>${s.steps.map((x, i) => `<div class="ck"><span class="ok">${i + 1}</span><span>${x}</span></div>`).join('')}</div>
+  <div class="card"><button class="btn" data-x="sapply" data-id="${s.id}">${app ? 'Продолжить заявку: ' + esc(app.status) : 'Подать заявку в школу'}</button><button class="btn sec" data-x="svisit" data-id="${s.id}">Записаться на визит</button><button class="btn sec" data-x="sfav" data-id="${s.id}">${fav ? 'Убрать из избранного' : 'Сохранить школу'}</button><button class="btn sec" data-x="ssite" data-id="${s.id}">Сайт школы внутри приложения</button><button class="btn sec" data-x="sexpert" data-id="${s.id}">Помощь эксперта с поступлением: в корзину ${txc('B2')}</button></div>${DISC}`;
+}
+function sapplyScreen() {
+  const s = SCH[S.params.id];
+  if (!S.sform || S.sform.sid !== s.id) { S.sform = {sid: s.id, step: 1, err: '', data: {child: S.prof.name, birth: S.prof.birth + 0, grade: '', lang: 'Русский', docs: {}, visit: '', phone: '', consent: false}}; if (!S.apps.find(a => a.kind === 'school' && a.pid === s.id)) S.apps.push({id: 'a' + (S.apps.length + 1), kind: 'school', pid: s.id, status: 'Черновик', data: S.sform.data}); }
+  const f = S.sform, d = f.data, st = f.step; setMeta(['V10'], ['A4', 'A6', 'B2', 'D1'], 'SV02', 'Заявка в школу: ребёнок, документы, визит; плата школе (D1) вне корзины');
+  const fg = (k, l, t, e) => `<div class="fgrp"><label>${l}</label><input class="fld" data-sd="${k}" type="${t || 'text'}" value="${esc(d[k])}" ${e || ''}></div>`;
+  let body = '';
+  if (st === 1) body = `<div class="card"><h4>Ребёнок</h4>${fg('child', 'Имя')}${fg('birth', 'Год рождения', 'number')}${fg('grade', 'В какой класс поступает (число)', 'number', 'min="1" max="11"')}<div class="fgrp"><label>Язык обучения</label><select class="fld" data-sd="lang">${['Русский', 'Английский', 'Другой'].map(x => `<option ${d.lang === x ? 'selected' : ''}>${x}</option>`).join('')}</select></div></div>`;
+  if (st === 2) body = `<div class="card"><h4>Документы</h4>${s.reqs.map((r, i) => `<label class="ck"><input type="checkbox" data-x="sdoc" data-i="${i}" ${d.docs[i] ? 'checked' : ''}><span>${esc(r)}</span></label>`).join('')}</div>`;
+  if (st === 3) body = `<div class="card"><h4>Визит и знакомство</h4><p>Выберите время визита (демо).</p>${['понедельник, 10:00', 'среда, 16:00', 'суббота, 11:00'].map(v => `<label class="ck"><input type="radio" name="v" data-x="svsel" data-v="${v}" ${d.visit === v ? 'checked' : ''}><span>${v}</span></label>`).join('')}${fg('phone', 'Телефон родителя', 'tel')}</div>`;
+  if (st === 4) body = `<div class="card"><h4>Проверьте и отправьте</h4><p><b>${esc(d.child)}</b>, ${d.birth} г.р., в ${d.grade} класс</p><p>Документы: ${s.reqs.filter((r, i) => d.docs[i]).length} из ${s.reqs.length} · визит: ${esc(d.visit || 'не выбран')}</p><p>Плата школе ${feeS(s)} ${txc('D1')} оформляется школой.</p><label class="ck"><input type="checkbox" data-x="sconsent" ${d.consent ? 'checked' : ''}><span>Согласен(а) на передачу данных в школу</span></label></div>`;
+  return `<div class="step">${[1, 2, 3, 4].map(i => `<i class="${i <= st ? 'on' : ''}"></i>`).join('')}</div><p style="margin:0 0 6px"><b>${esc(s.name)}</b> · шаг ${st} из 4</p>${f.err ? `<div class="err">${esc(f.err)}</div>` : ''}${body}<div style="display:flex;gap:8px">${st > 1 ? '<button class="btn sec" data-x="sback">Назад</button>' : ''}${st < 4 ? '<button class="btn" data-x="snext">Далее</button>' : '<button class="btn" data-x="ssubmit">Отправить заявку</button>'}</div><button class="btn sec" data-x="sdraft" style="margin-top:8px">Сохранить черновик</button>`;
+}
+function schoolAppScreen(a) {
+  const s = SCH[a.pid], i = STAT_S.indexOf(a.status); setMeta(['V10', 'V15'], ['A3', 'A6', 'D1'], 'SV02', 'Статусы приёма в школу; плата школе (D1) вне корзины');
+  let act = '';
+  if (a.status === 'Черновик') act = `<button class="btn" data-x="sapply" data-id="${s.id}">Продолжить заполнение</button>`;
+  else if (a.status === 'Место предложено') act = `<div class="card todo hot"><h4>Школа предлагает место</h4><p>Подтвердите до срока; плата школе ${txc('D1')} оформляется школой.</p><button class="btn" data-x="saccept" data-id="${a.id}">Принять место</button><button class="btn sec" data-x="sexpert" data-id="${s.id}">Разобрать условия с экспертом: в корзину ${txc('B2')}</button></div>`;
+  else if (a.status !== 'Зачислен') act = `<button class="btn sec" data-x="sadv" data-id="${a.id}">Имитировать шаг школы</button>`;
+  return `<div class="card"><h4>${esc(s.name)}</h4><p>Статус: <b>${esc(a.status)}</b></p>${bar(Math.max(i, 0), STAT_S.length - 1)}<div style="font-size:12px;color:var(--mut)">${STAT_S.map((x, k) => `<span style="${k <= i ? 'color:var(--blue);font-weight:700' : ''}">${x}</span>`).join(' → ')}</div></div>${act}<button class="btn sec" data-x="school" data-id="${s.id}">Карточка школы</button>`;
+}
+// переопределения для школ
+const appCardOld = appCard;
+appCard = function (a) { if (a.kind !== 'school') return appCardOld(a); const s = SCH[a.pid], i = STAT_S.indexOf(a.status); return `<div class="card" data-x="app" data-id="${a.id}" style="cursor:pointer"><h4>${esc(s.name)}</h4><p>Школа · ${esc(a.status)}</p>${bar(Math.max(i, 0), STAT_S.length - 1)}${a.status === 'Место предложено' ? '<span class="tag">нужно решение</span>' : ''}</div>`; };
+const screenOld2 = screen;
+screen = function () {
+  const sc = S.screen;
+  if (sc === 'school') return schoolScreen(); if (sc === 'sapply') return sapplyScreen();
+  if (sc === 'app') { const a = S.apps.find(x => x.id === S.params.id); if (a && a.kind === 'school') return schoolAppScreen(a); }
+  if (sc === 'sbrowser') { const s = SCH[S.params.sid]; setMeta(['V10'], ['A6', 'D1'], 'SV02', 'Сайт школы внутри приложения'); return `<div class="brw"><div class="u">${esc(s.site)}</div><div class="c"><h4>${esc(s.name)}</h4><p>${esc(s.curriculum)}. Плата ${feeS(s)} ${txc('D1')} вносится школе, не через корзину.</p></div></div><button class="btn sec" data-a="backApp">Назад в приложение</button>`; }
+  if (sc === 'switch') return switchScreen();
+  return screenOld2();
+};
+// ---------- мои записи (визиты)
+SPECIAL['SV07:1'] = () => `<div class="h2">Мои записи</div>${S.visits.length ? `<div class="lst">${S.visits.map(v => `<div class="it"><div class="t"><b>Визит: ${esc(v.name)}</b><small>${esc(v.when)} · ${esc(v.phone)}</small></div><button class="mini" data-x="vcancel" data-id="${v.id}">отменить</button></div>`).join('')}</div>` : '<div class="card"><p>Записей нет. Запишитесь на визит в школу или на встречу клуба.</p></div>'}<div class="card"><h4>Встреча клуба: как выбрать страну для учёбы</h4><p>10 декабря, онлайн, входит в тариф.</p><button class="btn sec" data-x="eventbook">Записаться</button></div>`;
+// ---------- обработчики школ и записей
+Object.assign(X, {
+  school: d => go('SV02', 1, 'school', {id: d.id}),
+  sfav: d => { const i = S.sfavs.indexOf(d.id); if (i >= 0) { S.sfavs.splice(i, 1); say('Убрано из избранного'); } else { S.sfavs.push(d.id); say('Школа сохранена, слежу за сроком (A3)'); } },
+  ssite: d => go('SV02', 1, 'sbrowser', {sid: d.id}),
+  sexpert: d => addCart({id: 'se' + d.id, title: 'Помощь эксперта с поступлением: ' + SCH[d.id].name, svc: 'SV06', tx: ['B2']}),
+  sapply: d => { S.sform = null; go('SV02', 1, 'sapply', {id: d.id}); },
+  svisit: d => { S.visitFor = d.id; openForm('visit'); },
+  sdoc: d => { S.sform.data.docs[d.i] = !S.sform.data.docs[d.i]; render(); },
+  svsel: d => { S.sform.data.visit = d.v; },
+  sconsent: () => { S.sform.data.consent = !S.sform.data.consent; },
+  sback: () => { S.sform.step--; S.sform.err = ''; render(); },
+  snext: () => { const f = S.sform, d = f.data; f.err = ''; if (f.step === 1) { if (!String(d.child).trim()) f.err = 'Укажите имя'; else if (!(+d.grade >= 1 && +d.grade <= 11)) f.err = 'Класс: число от 1 до 11'; else if (!(+d.birth >= 2005 && +d.birth <= 2023)) f.err = 'Год рождения: от 2005 до 2023'; } if (f.step === 3 && !d.visit) f.err = 'Выберите время визита'; if (f.step === 3 && String(d.phone).replace(/\D/g, '').length < 7) f.err = 'Укажите телефон родителя'; if (!f.err) f.step++; render(); },
+  sdraft: () => { const a = S.apps.find(x => x.kind === 'school' && x.pid === S.sform.sid); if (a) a.data = S.sform.data; say('Черновик сохранён'); },
+  ssubmit: () => { const f = S.sform, d = f.data, s = SCH[f.sid]; f.err = ''; const miss = s.reqs.filter((r, i) => !d.docs[i]); if (miss.length) f.err = 'Не хватает документов: ' + miss.length; else if (!d.consent) f.err = 'Нужно согласие на передачу данных'; if (f.err) return render(); const a = S.apps.find(x => x.kind === 'school' && x.pid === f.sid); a.status = 'Подана'; a.data = d; S.visits.push({id: 'v' + (S.visits.length + 1), name: s.name, when: d.visit, phone: d.phone}); S.sform = null; S.hist = []; S.world = 'root'; S.root = 'activity'; S.params = {tab: 1}; S.screen = null; say('Заявка в школу подана, визит записан'); },
+  sadv: d => { const a = S.apps.find(x => x.id === d.id), i = STAT_S.indexOf(a.status); if (i < STAT_S.length - 1) a.status = STAT_S[i + 1]; render(); },
+  saccept: d => { const a = S.apps.find(x => x.id === d.id); a.status = 'Зачислен'; say('Место принято; плата школе оформляется у школы (D1)'); },
+  vcancel: d => { S.visits = S.visits.filter(v => v.id !== d.id); render(); },
+  eventbook: () => say('Вы записаны на встречу клуба')
+});
+FORMS.visit = {title: 'Запись на визит в школу', hint: 'Школа свяжется с вами для подтверждения.', f: [['when', 'Желаемое время', 'select:понедельник 10:00,среда 16:00,суббота 11:00', true], ['phone', 'Телефон', 'tel', true]], ok: v => { const s = SCH[S.visitFor]; S.visits.push({id: 'v' + (S.visits.length + 1), name: s.name, when: v.when, phone: v.phone}); say('Записаны на визит: ' + s.name); return ''; }};
+FORMS.meeting = {title: 'Создать встречу', hint: 'Встреча попадёт в календарь и в список клиента.', f: [['family', 'Семья', 'select:Семья Н.,Семья Л.,Семья М.,Другая', true], ['topic', 'Тема', 'text', true], ['day', 'День', 'select:Пн,Вт,Ср,Чт,Пт,Сб', true], ['time', 'Время', 'select:10:00,12:00,16:00,18:00', true], ['kind', 'Формат', 'select:Бесплатное знакомство,Платная консультация', true]], ok: v => { S.ex.meetings.push({id: 'm' + (S.ex.meetings.length + 1), family: v.family, topic: v.topic, day: v.day, time: v.time, state: 'upcoming', kind: v.kind}); say('Встреча создана'); return ''; }};
+FORMS.propose = {title: 'Предложить другое время', hint: 'Семья получит предложение.', f: [['slot', 'Время', 'select:завтра 12:00,послезавтра 16:00,в пятницу 18:00', true]], ok: v => { const r = S.ex.reqs.find(x => x.id === S.ex.cur); if (r) { r.status = 'proposed'; r.slot = v.slot; } say('Предложено: ' + v.slot); return ''; }};
+// ---------- кабинет эксперта
+function expertNav() { const items = [['ehome', 'Главная', 'Г'], ['ereq', 'Заявки', 'З'], ['ecal', 'Календарь', 'К'], ['eclients', 'Клиенты', 'Кл'], ['efin', 'Финансы', 'Ф']]; return items.map(x => `<button ${S.root === x[0] ? 'aria-current="page"' : ''} data-root="${x[0]}"><span class="gl">${x[2]}</span><span>${x[1]}</span>${x[0] === 'ereq' && S.ex.reqs.filter(r => r.status === 'new').length ? `<i class="bd">${S.ex.reqs.filter(r => r.status === 'new').length}</i>` : ''}</button>`).join(''); }
+function expertTop() { const t = ({ehome: 'Кабинет эксперта', ereq: 'Заявки семей', ecal: 'Календарь', eclients: 'Клиенты', efin: 'Финансы'})[S.root] || 'Кабинет эксперта'; return `${S.screen ? '<button class="ib" data-a="back">←</button>' : '<div class="av" data-x="switch">ЭК</div>'}<div class="ttl">${esc(t)}<small class="sys">аккаунт эксперта</small></div><button class="ib" data-x="eprof">П</button><button class="ib" data-x="switch">⇄</button>`; }
+function expertBody() {
+  const E = S.ex, sc = S.screen;
+  if (sc === 'emeet') return emeetScreen(); if (sc === 'ereqd') return ereqScreen(); if (sc === 'ebuild') return ebuildScreen(); if (sc === 'eclient') return eclientScreen(); if (sc === 'eprof') return eprofScreen(); if (sc === 'switch') return switchScreen();
+  setMeta(['V30'], ['B2'], 'EXP', 'Аккаунт эксперта: заявки, календарь, клиенты, сессии, финансы, витрина');
+  if (S.root === 'ereq') return `<div class="h2">Новые и текущие заявки</div>${E.reqs.map(r => `<div class="card" data-x="ereq" data-id="${r.id}" style="cursor:pointer"><h4>${esc(r.family)}</h4><p>${esc(r.topic)}</p><p>${esc(r.slot)} · ${r.status === 'new' ? '<b>новая</b>' : r.status === 'accepted' ? 'принята' : r.status === 'proposed' ? 'предложено другое время' : 'отклонена'}</p></div>`).join('')}`;
+  if (S.root === 'ecal') { const days = ['Пн', 'Вт', 'Ср', 'Чт', 'Пт', 'Сб']; return `<button class="btn" data-x="newmeet">Создать встречу</button><div class="h2" style="margin-top:10px">Неделя</div>${days.map(d => { const ms = E.meetings.filter(m => m.day === d); return `<div class="card"><h4>${d}</h4>${ms.length ? ms.map(m => `<p><b>${m.time}</b> · ${esc(m.family)}: ${esc(m.topic)}<br><small>${esc(m.kind)} · ${m.state === 'done' ? 'проведена' : 'впереди'}</small> ${m.state === 'done' ? `<button class="mini" data-x="ebuild" data-id="${m.id}">Предложение семье</button>` : `<button class="mini" data-x="estart" data-id="${m.id}">Начать</button>`}</p>`).join('') : '<p>Свободно</p>'}</div>`; }).join('')}`; }
+  if (S.root === 'eclients') return `<div class="h2">Клиенты</div>${E.clients.map(c => `<div class="card" data-x="eclient" data-id="${c.id}" style="cursor:pointer"><h4>${esc(c.family)}</h4><p>${esc(c.kid)} · отчёты: ${c.consent ? c.reports.length : 'нужно согласие семьи'}</p></div>`).join('')}`;
+  if (S.root === 'efin') { const sh = 0.7, due = E.pay.filter(p => p.st === 'к выплате').reduce((a, p) => a + p.price * sh, 0), paid = E.pay.filter(p => p.st === 'выплачено').reduce((a, p) => a + p.price * sh, 0); return `<div class="card todo"><h4>К выплате: ${gbp(Math.round(due * 100) / 100)}</h4><p>Выплачено: ${gbp(Math.round(paid * 100) / 100)}. Доля эксперта 70%, доля MainExperts 30%<span class="sys"> (условия придуманы для прототипа)</span>.</p></div><div class="lst">${E.pay.map(p => `<div class="it"><div class="t"><b>${esc(p.t)}: ${esc(p.who)}</b><small>${esc(p.d)} · цена ${gbp(p.price)} · вам ${gbp(Math.round(p.price * sh * 100) / 100)}</small></div><span class="tag" style="display:inline-block">${esc(p.st)}</span></div>`).join('')}</div>`; }
+  const nn = E.reqs.filter(r => r.status === 'new').length, up = E.meetings.filter(m => m.state === 'upcoming').length;
+  return `<div class="banner"><h4>${nn ? 'Новых заявок: ' + nn : 'Новых заявок нет'}</h4><p>Встреч впереди: ${up}. Рейтинг: 4,9</p><button class="btn" data-root="ereq">Открыть заявки</button></div><div class="card todo"><h4>Профиль заполнен на ${E.prof.done.filter(Boolean).length} из ${E.prof.done.length}</h4>${bar(E.prof.done.filter(Boolean).length, E.prof.done.length)}<button class="btn sec" data-x="eprof">Заполнить профиль</button></div><div class="card"><h4>Что делать сегодня</h4><button class="btn sec" data-x="newmeet">Создать встречу</button><button class="btn sec" data-x="ebuild" data-id="">Собрать предложение семье</button></div>`;
+}
+function ereqScreen() {
+  const r = S.ex.reqs.find(x => x.id === S.params.id); S.ex.cur = r.id; setMeta(['V30', 'V34'], ['B2'], 'EXP', 'F-56/F-57: заявка семьи; доступ к отчётам только с согласия семьи');
+  return `<div class="card"><h4>${esc(r.family)}</h4><p>${esc(r.topic)}</p><p>Желаемое время: ${esc(r.slot)}</p><p>Семья открыла отчёты: ${r.shared.length ? r.shared.map(esc).join(', ') : 'нет, доступ не выдан'}</p></div>${r.status === 'new' ? `<button class="btn" data-x="eaccept" data-id="${r.id}">Принять</button><button class="btn sec" data-x="eprop" data-id="${r.id}">Предложить другое время</button><button class="btn sec" data-x="edecl" data-id="${r.id}">Отклонить</button>` : `<div class="card"><p>Статус: ${r.status === 'accepted' ? 'принята, встреча в календаре' : r.status === 'proposed' ? 'предложено другое время' : 'отклонена'}</p></div>`}`;
+}
+function emeetScreen() { const m = S.ex.meetings.find(x => x.id === S.params.id); setMeta(['V24', 'V30'], ['B2'], 'EXP', 'F-88: встреча с видео и доской; итоги и предложение семье'); return `<div class="vid"><div>${esc(m.family)}</div><div>Вы</div></div><div class="board">Доска и документы вместе с видео. Заметки встречи:<textarea class="fld" rows="3" data-en placeholder="Три задачи семьи, предложения">${esc(S.ex.notes)}</textarea></div><button class="btn" data-x="eend" data-id="${m.id}">Завершить встречу</button>`; }
+function eclientScreen() { const c = S.ex.clients.find(x => x.id === S.params.id); setMeta(['V30', 'V28'], ['B2'], 'EXP', 'Клиент: отчёты видны только при согласии семьи'); return `<div class="card"><h4>${esc(c.family)}</h4><p>${esc(c.kid)}</p>${c.consent ? '<p><b>Отчёты:</b></p>' + c.reports.map(r => `<p>• ${esc(r)}</p>`).join('') : '<p>Семья не выдала доступ к отчётам. Запросите согласие.</p><button class="btn sec" data-x="ereqconsent" data-id="' + c.id + '">Запросить согласие</button>'}<div class="fgrp"><label>Заметки по клиенту</label><textarea class="fld" rows="3" data-cn="${c.id}">${esc(c.note)}</textarea></div><button class="btn" data-x="ebuild" data-id="">Собрать предложение семье</button></div>`; }
+const OFFER_OPTS = [['Пакет профориентации', 'SV01', ['B3']], ['Разбор результатов с экспертом', 'SV06', ['B2']], ['Психолог для подростка: 3 встречи', 'SV06', ['B2']], ['Пробные уроки математики: 4 преподавателя', 'SV05', ['B4']], ['Поступление под ключ', 'SV03', ['B3']], ['Проверка заявки экспертом', 'SV03', ['B2']]];
+function ebuildScreen() {
+  const sel = S.ex.sel || (S.ex.sel = {}); setMeta(['V35', 'V30'], ['B2', 'B3', 'B4'], 'EXP', 'F-68/F-89: эксперт собирает предложение из каталога; семья выбирает и платит одной корзиной');
+  return `<div class="card todo"><h4>Предложение семье</h4><p>Отметьте шаги, которые стоит предложить.</p>${OFFER_OPTS.map((o, i) => `<label class="ck"><input type="checkbox" data-x="eopt" data-i="${i}" ${sel[i] ? 'checked' : ''}><span>${esc(o[0])}<br><small style="color:var(--mut)">${SV[o[1]].name} · ${gbp(o[3])}</small></span></label>`).join('')}<div class="fgrp"><label>Комментарий семье</label><textarea class="fld" rows="3" data-eo placeholder="Что я услышал и почему предлагаю">${esc(S.ex.offerNote || '')}</textarea></div><button class="btn" data-x="esend">Отправить семье</button></div>`;
+}
+function eprofScreen() {
+  const E = S.ex; setMeta(['V30'], ['B2'], 'EXP', 'Профиль и витрина эксперта; каталог экспертов закрыт, показ только в подборе');
+  return `<div class="card"><h4>Профиль: заполнено ${E.prof.done.filter(Boolean).length} из ${E.prof.done.length}</h4>${E.prof.items.map((x, i) => `<label class="ck"><input type="checkbox" data-x="epd" data-i="${i}" ${E.prof.done[i] ? 'checked' : ''}><span>${x}</span></label>`).join('')}</div><div class="card"><h4>Что я продаю</h4>${Object.keys(E.svc).map(k => `<label class="ck"><input type="checkbox" data-x="esv" data-k="${k}" ${E.svc[k] ? 'checked' : ''}><span>${k}</span></label>`).join('')}</div><div class="card"><label class="ck"><input type="checkbox" data-x="eclosed" ${E.closed ? 'checked' : ''}><span>Показывать меня только в подборе, не в открытом каталоге</span></label></div>`;
+}
+function offerItems() { if (S.offerSent) return S.offerSent.items; return [['Психолог для подростка: 3 встречи', 'SV06', ['B2']], ['Пробные уроки математики', 'SV05', ['B4']], ['Тесты и разбор', 'SV01', ['B3']]]; }
+function onBooked() { S.ex.reqs.unshift({id: 'rp' + S.ex.reqs.length, family: 'Ваша семья', topic: 'Запрос из приложения родителя', slot: 'завтра, 18:00', shared: ['Скрининг'], status: 'new'}); }
+Object.assign(X, {
+  ereq: d => go('root', 'ereq', 'ereqd', {id: d.id}),
+  eaccept: d => { const r = S.ex.reqs.find(x => x.id === d.id); r.status = 'accepted'; S.ex.meetings.push({id: 'm' + (S.ex.meetings.length + 1), family: r.family, topic: r.topic, day: 'Вт', time: '18:00', state: 'upcoming', kind: 'Бесплатное знакомство'}); say('Заявка принята, встреча в календаре'); },
+  eprop: d => { S.ex.cur = d.id; openForm('propose'); },
+  edecl: d => { S.ex.reqs.find(x => x.id === d.id).status = 'declined'; say('Заявка отклонена'); },
+  newmeet: () => openForm('meeting'),
+  estart: d => go('root', 'ecal', 'emeet', {id: d.id}),
+  eend: d => { S.ex.meetings.find(x => x.id === d.id).state = 'done'; S.ex.lastMeet = d.id; say('Встреча завершена; соберите предложение семье'); go('root', 'ecal', 'ebuild', {id: d.id}); },
+  eclient: d => go('root', 'eclients', 'eclient', {id: d.id}),
+  ereqconsent: d => say('Запрос согласия отправлен семье'),
+  ebuild: d => go('root', S.root, 'ebuild', {id: d.id}),
+  eopt: d => { S.ex.sel = S.ex.sel || {}; S.ex.sel[d.i] = !S.ex.sel[d.i]; },
+  esend: () => { const sel = Object.keys(S.ex.sel || {}).filter(k => S.ex.sel[k]).map(k => OFFER_OPTS[k]); if (!sel.length) return say('Отметьте хотя бы один шаг'); S.offerSent = {items: sel, note: S.ex.offerNote || ''}; S.ex.sel = {}; S.ex.offerNote = ''; S.hist = []; S.screen = null; S.root = 'ehome'; say('Предложение отправлено семье: в аккаунте родителя оно появится в «Мои встречи»'); },
+  eprof: () => go('root', S.root, 'eprof'),
+  epd: d => { S.ex.prof.done[d.i] = !S.ex.prof.done[d.i]; render(); },
+  esv: d => { S.ex.svc[d.k] = !S.ex.svc[d.k]; },
+  eclosed: () => { S.ex.closed = !S.ex.closed; },
+  switch: () => go('root', S.root, 'switch'),
+  user: () => { S.user = !S.user; render(); },
+  setrole: d => { S.role = d.r; S.world = 'root'; S.root = d.r === 'expert' ? 'ehome' : 'home'; S.screen = null; S.hist = []; S.params = {}; render(); }
+});
+function switchScreen() {
+  setMeta(['V28'], ['B1'], 'R0', 'F-03 аккаунты: личный, семья, эксперт, группы');
+  return `<div class="h2">Переключить аккаунт</div><div class="lst">${[['parent', 'Родитель', 'семья, дети, заказы'], ['teen', 'Подросток', 'тест, баллы, «хочу»'], ['expert', 'Эксперт', 'заявки, календарь, клиенты'], ['guest', 'Гость', 'просмотр без входа']].map(r => `<div class="it" data-x="setrole" data-r="${r[0]}"><div class="t"><b>${r[1]}</b><small>${r[2]}${S.role === r[0] ? ' · сейчас' : ''}</small></div></div>`).join('')}</div>`;
+}
+// ---------- подключение к родительской ветке
+const topOld3 = topHtml, navOld3 = navHtml, bodyOld3 = bodyHtml;
+topHtml = function () { return S.role === 'expert' ? expertTop() : topOld3(); };
+navHtml = function () { return S.role === 'expert' ? expertNav() : navOld3(); };
+bodyHtml = function () { return S.role === 'expert' ? expertBody() : bodyOld3(); };
+document.addEventListener('input', ev => { const t = ev.target; if (t.dataset.sd && S.sform) S.sform.data[t.dataset.sd] = t.value; else if (t.dataset.sflt) { S.sflt[t.dataset.sflt] = t.value; const pos = t.selectionStart; render(); const el = document.querySelector(`[data-sflt="${t.dataset.sflt}"]`); if (el && el.type === 'text') { el.focus(); el.setSelectionRange(pos, pos); } } else if (t.dataset.en !== undefined) S.ex.notes = t.value; else if (t.dataset.eo !== undefined) S.ex.offerNote = t.value; else if (t.dataset.cn) S.ex.clients.find(c => c.id === t.dataset.cn).note = t.value; });
+document.addEventListener('change', ev => { const t = ev.target; if (t.dataset.sd && S.sform) S.sform.data[t.dataset.sd] = t.value; else if (t.dataset.sflt && t.tagName === 'SELECT') { S.sflt[t.dataset.sflt] = t.value; render(); } });
+// ---------- режим пользователя: скрывает всё системное
+const SYS_RE = /\bF-\d{2}\b|\((?:K|R)\d+\)|вымышлен|Цены не утверждены|не утверждены|условные/i;
+const renderOld4 = render;
+render = function () {
+  renderOld4(); document.body.classList.toggle('user', S.user);
+  const ub = $('#ub'); if (ub) ub.textContent = S.user ? 'Показать системное' : 'Режим пользователя';
+  if (S.user) { document.querySelectorAll('#B p, #B small').forEach(e => { if (SYS_RE.test(e.textContent) && !e.closest('button') && !e.querySelector('.sys')) e.classList.add('sys'); }); document.querySelectorAll('#B .card').forEach(c => { if ([...c.children].every(ch => getComputedStyle(ch).display === 'none')) c.classList.add('sys'); }); }
+};
+document.body.insertAdjacentHTML('beforeend', '<button id="ub" data-x="user">Режим пользователя</button>');
+if (location.hash === '#user') S.user = true;
+
+S.points = 120;
+/* ================= расширение 3: цены в фунтах, оплата, чеки, подписка ================= */
+const gbp = n => '£' + Number(n).toLocaleString('en-GB');
+const PRICE_RULES = [[/Проверка заявки/, 45], [/Разбор оффера|Разобрать оффер/, 55], [/Помощь эксперта с поступлением/, 90], [/Психолог/, 135], [/Пробные уроки/, 48], [/Пакет профориентации|Тесты и разбор/, 149], [/под ключ/i, 1490], [/Разбор результатов/, 60], [/пакет из 8|8 занятий|Математика, пакет/, 180], [/Продление тарифа/, 69], [/урок/i, 25]];
+const TXP = {B2: 60, B3: 149, B4: 25, B1: 29};
+function priceFor(c) { if (c.price != null) return c.price; for (const [re, v] of PRICE_RULES) if (re.test(c.title)) return v; return TXP[(c.tx || [])[0]] || 50; }
+const cartTotal = () => S.cart.reduce((a, c) => a + priceFor(c), 0);
+S.orders = [{id: 'N-2611-0310', date: '14 ноября', title: 'Тариф «Семья», ноябрь', total: 69, who: 'Для семьи'}, {id: 'N-2611-0298', date: '10 ноября', title: 'Английский, 12 занятий', total: 320, who: 'Алекс, 15'}];
+S.tariff = 'Старт'; S.pay = {card: '•• 4417', agree: false, err: ''};
+// ---------- корзина с оформлением
+cart = function () {
+  setMeta(['V35', 'V28'], ['B1', 'B2', 'B3', 'B4'], 'R0', 'K1: в корзине только платное MainExperts; платежи партнёру и организации идут отдельно');
+  let h = `<div class="card"><p>Одна корзина на все сервисы.</p><p class="sys">Цены в фунтах придуманы для прототипа и не утверждены.</p></div>`;
+  if (!S.cart.length) h += `<div class="card"><h4>Корзина пуста</h4><p>Выберите услугу, занятие или пакет в сервисах. Платёж вузу, школе или партнёру в корзину не попадает.</p></div>`;
+  else {
+    h += `<div class="lst">${S.cart.map((c, i) => `<div class="it"><div class="t"><b>${esc(c.title)}</b><small>${esc(SV[c.svc].name)} · для: ${esc(c.who)}</small></div><div style="text-align:right"><b>${gbp(priceFor(c))}</b><br>${c.tx.map(txc).join('')}<br><button class="mini" data-rm="${i}">убрать</button></div></div>`).join('')}</div>`;
+    h += `<div class="card"><p style="display:flex;justify-content:space-between"><span>Итого</span><b style="font-size:16px;color:var(--navy)">${gbp(cartTotal())}</b></p></div><button class="btn" data-x="checkout">Перейти к оплате</button>`;
+  }
+  if (S.transfers.length) h += `<div class="h2">Передачи партнёрам (оплата вне корзины)</div><div class="lst">${S.transfers.map(c => `<div class="it"><div class="t"><b>${esc(c.title)}</b><small>Получатель платежа: ${esc(c.payee)} · от £35 за документ</small></div><div>${c.tx.map(txc).join('')}</div></div>`).join('')}</div>`;
+  return h;
+};
+function checkoutScreen() {
+  const sub = S.params.sub, total = sub ? S.params.price : cartTotal(), title = sub ? `Тариф «${sub}»` : `Заказ из ${S.cart.length} позиций`;
+  setMeta(['V25', 'V35'], sub ? ['B1'] : ['B2', 'B3', 'B4'], 'R0', sub ? 'K3: подписка оформляется отдельно от корзины' : 'Оплата корзины: платёж MainExperts (B), платежи организациям и партнёрам вне корзины');
+  const p = S.pay;
+  return `<div class="card"><h4>${esc(title)}</h4>${sub ? `<p>${gbp(total)} в месяц, продлевается автоматически, отменить можно в профиле.</p>` : S.cart.map(c => `<p style="display:flex;justify-content:space-between;margin:2px 0"><span>${esc(c.title)}</span><b>${gbp(priceFor(c))}</b></p>`).join('')}<p style="display:flex;justify-content:space-between;border-top:1px solid var(--line);padding-top:6px"><b>К оплате</b><b>${gbp(total)}</b></p></div>
+  <div class="card"><h4>Способ оплаты</h4>${['•• 4417', '•• 0932'].map(c => `<label class="ck"><input type="radio" name="cd" data-x="paycard" data-c="${c}" ${p.card === c ? 'checked' : ''}><span>Карта ${c}</span></label>`).join('')}${S.points >= 0 ? `<label class="ck"><input type="checkbox" data-x="paypts" ${p.pts ? 'checked' : ''}><span>Списать баллы: ${S.points ?? 120} (1 балл = £0,05)</span></label>` : ''}<label class="ck"><input type="checkbox" data-x="payagree" ${p.agree ? 'checked' : ''}><span>Согласен(а) с условиями оплаты и возврата</span></label></div>${p.err ? `<div class="err">${esc(p.err)}</div>` : ''}<button class="btn" data-x="paynow" data-sub="${esc(sub || '')}" data-price="${total}">Оплатить ${gbp(Math.max(0, total - (p.pts && !sub ? Math.min((S.points ?? 120) * 0.05, total) : 0)))}</button>`;
+}
+function receiptScreen() { const o = S.orders.find(x => x.id === S.params.id); setMeta(['V25'], ['B1', 'B2', 'B3', 'B4'], 'R0', 'Чек: платёж MainExperts'); return `<div class="card todo"><h4>Оплата прошла</h4><p>${esc(o.title)}</p><p>Сумма: <b>${gbp(o.total)}</b> · ${esc(o.date)}</p><p>Чек № ${esc(o.id)}</p></div><button class="btn" data-go='["root","activity",null]'>В активность</button><button class="btn sec" data-a="home">На главную</button>`; }
+const screenOld5 = screen;
+screen = function () { const sc = S.screen; if (sc === 'checkout') return checkoutScreen(); if (sc === 'receipt') return receiptScreen(); if (sc === 'orders') return ordersScreen(); if (sc === 'spendrep') return spendScreen(); return screenOld5(); };
+function ordersScreen() { setMeta(['V25'], ['B1'], 'R0', 'F-19 оплата и чеки'); return `<div class="lst">${S.orders.map(o => `<div class="it" data-x="receipt" data-id="${o.id}"><div class="t"><b>${esc(o.title)}</b><small>${esc(o.date)} · ${esc(o.who)} · № ${esc(o.id)}</small></div><b>${gbp(o.total)}</b></div>`).join('')}</div>`; }
+function spendScreen() {
+  setMeta(['V28'], ['B1'], 'R0', 'F-82: расходы по детям для отчётности');
+  const by = {}; S.orders.forEach(o => by[o.who] = (by[o.who] || 0) + o.total);
+  return `<div class="card"><h4>Расходы по детям</h4>${Object.entries(by).map(([k, v]) => `<p style="display:flex;justify-content:space-between"><span>${esc(k)}</span><b>${gbp(v)}</b></p>`).join('')}<p style="display:flex;justify-content:space-between;border-top:1px solid var(--line);padding-top:6px"><b>Всего</b><b>${gbp(Object.values(by).reduce((a, b) => a + b, 0))}</b></p></div><p style="color:var(--mut)">Платежи вузам и школам (D1) сюда не входят: они идут напрямую организациям.</p>`;
+}
+// профиль: оплата и чеки, расходы, переключение аккаунта
+profile = function () {
+  setMeta(['V28', 'V25', 'V26'], ['B1', 'B6'], 'R0', 'Профиль: семья, документы-отчёты, тариф, баллы, карта, оплата, настройки');
+  const rows = [['Семья: участники и согласия', 'family'], ['Баллы', 'points'], ['Карта клуба', 'club'], ['Тариф: ' + S.tariff, 'plans'], ['Оплата и чеки', 'orders'], ['Документы и отчёты', 'docs'], ['Расходы по детям', 'spendrep'], ['Переключить аккаунт', 'switch'], ['Настройки и безопасность', 'settings']];
+  return `<div class="card"><h4>Профиль семьи</h4><p>Тариф «${esc(S.tariff)}» · участников 3</p></div><div class="lst">${rows.map(r => `<div class="it" ${r[1] === 'orders' || r[1] === 'spendrep' || r[1] === 'switch' ? `data-x="goscreen" data-s="${r[1]}"` : `data-a="${r[1]}"`}><div class="t"><b>${r[0]}</b></div></div>`).join('')}</div>`;
+};
+plansHtml = function () { return D.tariffs.map(t => `<div class="card ${t.name === S.tariff ? 'todo' : ''}"><h4>${esc(t.name)} · ${esc(t.price)}${t.name === S.tariff ? ' (ваш тариф)' : ''}</h4><p>${esc(t.includes)}</p>${t.name !== 'Старт' && t.name !== S.tariff && !t.price.includes('приглашению') ? `<button class="btn sec" data-tariff="${esc(t.name)}" data-price="${t.price.match(/\d+/)[0]}">Подключить</button>` : t.price.includes('приглашению') ? '<button class="btn sec" data-a="interest" data-sv="SV12">Оставить заявку на Private</button>' : ''}</div>`).join('') + '<p class="sys" style="color:var(--mut)">Цены придуманы для прототипа; подписка оформляется отдельно от корзины (K3).</p>'; };
+// заголовки и прайс в каталогах
+SPECIAL['SV05:0'] = () => `<div class="h2">Каталог: длинные и короткие</div><div class="lst">${[['Математика', 'урок 45 минут', 25], ['Английский', 'разговорный, IELTS', 28], ['Программирование', 'Python с нуля', 32], ['Рисование', 'кружок 11–15 лет', 18], ['Выступления', '12–17 лет', 20], ['Подготовка к экзамену', 'длинная программа от года, пакет', 240]].map((x, i) => `<div class="it" data-lesson="${i}"><div class="t"><b>${x[0]}</b><small>${x[1]}</small></div><div style="text-align:right"><b>${gbp(x[2])}</b>${txc('B4')}</div></div>`).join('')}</div><p class="sys" style="color:var(--mut)">Услуга называется «урок математики», а не урок с конкретным учителем (F-72).</p>`;
+const LPRICE = [25, 28, 32, 18, 20, 240];
+lessonScreen = function () { const L = ['Математика', 'Английский', 'Программирование', 'Рисование', 'Выступления', 'Подготовка к экзамену'][S.params.i], pr = LPRICE[S.params.i], pk = Math.round(pr * 8 * 0.9); setMeta(['V31'], ['B4'], 'SV05', 'Услуга «урок», не «урок с учителем»; сейчас или позже; пакет со скидкой'); return `<div class="card"><h4>${L}</h4><p>Для кого: ${esc(S.who)}.</p><p>Один урок: <b>${gbp(pr)}</b> · пакет из 8 занятий: <b>${gbp(pk)}</b> (скидка 10%)</p><button class="btn" data-a="pkgCart" data-title="${L}: урок" data-tx="B4" data-sv="SV05" data-price="${pr}">Урок сейчас: в корзину ${gbp(pr)}</button><button class="btn" data-a="pkgCart" data-title="${L}: пакет из 8 занятий" data-tx="B4" data-sv="SV05" data-price="${pk}">Пакет из 8 занятий: ${gbp(pk)}</button><button class="btn sec" data-a="later">Забронировать на дату</button></div>`; };
+SPECIAL['SV08:0'] = () => `<div class="lst">${[['Пакет профориентации', 'Тесты, отчёт, разбор с экспертом', ['B3'], 149], ['Поступление «под ключ»', 'От подбора до зачисления', ['B3'], 1490], ['Разбор результатов с экспертом', 'Консультация и заключение', ['B2'], 60], ['Перевод и заверение документов', 'Услуга партнёра, от £35 за документ', ['C3'], 35]].map((x, i) => `<div class="it" data-pkg="${i}"><div class="t"><b>${x[0]}</b><small>${x[1]}</small></div><div style="text-align:right"><b>${x[3] === 35 ? 'от ' : ''}${gbp(x[3])}</b>${x[2].map(txc).join('')}</div></div>`).join('')}</div><p class="sys" style="color:var(--mut)">Цены придуманы для прототипа. Платёж партнёру идёт не через корзину.</p>`;
+pkgScreen = function () { const i = S.params.i, P = [['Пакет профориентации', ['B3'], 'SV01', 149], ['Поступление «под ключ»', ['B3'], 'SV03', 1490], ['Разбор результатов с экспертом', ['B2'], 'SV06', 60], ['Перевод и заверение документов', ['C3'], 'SV09', 35]][i]; setMeta(['V35'], P[1], 'SV08', 'Получатель услуги: для себя, ребёнка, члена семьи или друга (F-73)'); const c3 = P[1][0] === 'C3'; return `<div class="card"><h4>${P[0]}</h4><p>Для кого: ${esc(S.who)}. Цена: <b>${c3 ? 'от ' : ''}${gbp(P[3])}</b>${i === 1 ? ' (рассрочка по месяцам)' : ''}.</p>${c3 ? `<p>Услугу оказывает уполномоченный партнёр; платёж партнёру, не через корзину. Нужно согласие на передачу данных.</p><button class="btn" data-a="partnerPkg" data-title="${P[0]}">Передать партнёру</button>` : `<button class="btn" data-a="pkgCart" data-title="${P[0]}" data-tx="${P[1][0]}" data-sv="${P[2]}" data-price="${P[3]}">В корзину: ${gbp(P[3])}</button>`}</div>`; };
+// бюджет маршрута: фунты
+budgetScreen = function () {
+  setMeta(['V17'], ['A3', 'B2'], 'SV10', 'F-78: бюджет маршрута, суммы в фунтах в год');
+  const R = [['Колледж + бакалавриат в стране А', '5 лет', 21000], ['Бакалавриат в стране Б', '3 года', 17500], ['Онлайн-программа + стажировка', '4 года', 9500]], B = S.routeBudget * 500;
+  return `<div class="card"><h4>Бюджет в год: ${gbp(B)}</h4><input type="range" min="4" max="60" value="${S.routeBudget}" data-rb style="width:100%"><p>Цель: ${S.qs.done ? 'Технологии и данные' : 'не выбрана'} · точка А: сейчас, 9 класс.</p></div><div class="lst">${R.map(r => `<div class="it" data-a="saveRoute" data-n="${r[0]}"><div class="t"><b>${r[0]}</b><small>${r[1]} · в год: ${gbp(r[2])} · ${r[2] <= B ? 'помещается' : 'выше бюджета'}</small></div>${txc('A3')}</div>`).join('')}</div><p style="color:var(--mut)">Платежи вузам и школам идут напрямую организации и не оплачиваются через корзину.</p>`;
+};
+S.routeBudget = 30;
+// запись к эксперту: цена
+bookScreen = function () { setMeta(['V34', 'V03'], ['B2'], 'SV06', 'Запись: согласие на доступ эксперта к отчётам; знакомство бесплатно, консультация платная'); return `<div class="card"><h4>Запись на знакомство</h4><p>Для кого: ${esc(S.who)}. Слот: завтра 18:00 или 19:30.</p><p><b>Знакомство 20 минут: бесплатно.</b> Если решите продолжить, консультация 45 минут стоит ${gbp(50)}. Эксперт увидит выбранные отчёты только с вашего согласия.</p><button class="btn" data-a="booked">Записаться</button></div>`; };
+OFFER_OPTS.splice(0, OFFER_OPTS.length, ['Пакет профориентации', 'SV01', ['B3'], 149], ['Разбор результатов с экспертом', 'SV06', ['B2'], 60], ['Психолог для подростка: 3 встречи', 'SV06', ['B2'], 135], ['Пробные уроки математики: 4 преподавателя', 'SV05', ['B4'], 48], ['Поступление под ключ', 'SV03', ['B3'], 1490], ['Проверка заявки экспертом', 'SV03', ['B2'], 45]);
+offerItems = function () { if (S.offerSent) return S.offerSent.items; return [['Психолог для подростка: 3 встречи', 'SV06', ['B2'], 135], ['Пробные уроки математики: 4 преподавателя', 'SV05', ['B4'], 48], ['Пакет профориентации', 'SV01', ['B3'], 149]]; };
+offerScreen = function () {
+  setMeta(['V35'], ['B2', 'B3', 'B4'], 'SV06', 'F-68 оффер-корзина эксперта: после встречи эксперт наполняет, семья выбирает'); const items = offerItems();
+  return `<div class="card todo"><h4>Предложение эксперта</h4><p>${esc((S.offerSent && S.offerSent.note) || 'Эксперт услышал три задачи и предлагает шаги. Выберите нужные.')}</p></div><div class="lst">${items.map((x, i) => `<div class="it"><div class="t"><b>${esc(x[0])}</b><small>${SV[x[1]].name}</small></div><div style="text-align:right"><b>${gbp(x[3] || priceFor({title: x[0], tx: x[2]}))}</b><br>${x[2].map(txc).join('')}<br><button class="mini" data-offeradd="${i}">в корзину</button></div></div>`).join('')}</div><button class="btn" data-a="offerAll">Добавить всё в корзину: ${gbp(items.reduce((a, x) => a + (x[3] || priceFor({title: x[0], tx: x[2]})), 0))}</button>`;
+};
+// каталог вузов: стоимость и сборы в фунтах (данные уже в £), подпись
+// ---------- обработчики
+Object.assign(X, {
+  checkout: () => { if (!S.cart.length) return say('Корзина пуста'); S.pay.err = ''; go('root', 'cart', 'checkout', {}); },
+  goscreen: d => go('root', S.root === 'family' ? 'profile' : S.root, d.s),
+  receipt: d => go('root', 'profile', 'receipt', {id: d.id}),
+  paycard: d => { S.pay.card = d.c; },
+  paypts: () => { S.pay.pts = !S.pay.pts; render(); },
+  payagree: () => { S.pay.agree = !S.pay.agree; },
+  paynow: d => {
+    if (!S.pay.agree) { S.pay.err = 'Нужно согласие с условиями оплаты'; return render(); }
+    const sub = d.sub, total = +d.price, id = 'N-2612-' + String(400 + S.orders.length).padStart(4, '0');
+    if (sub) { S.tariff = sub; S.orders.unshift({id, date: 'сегодня', title: `Тариф «${sub}», подписка`, total, who: 'Для семьи'}); S.cart = S.cart; }
+    else { const disc = S.pay.pts ? Math.min((S.points ?? 120) * 0.05, total) : 0; if (S.pay.pts) S.points = Math.round(((S.points ?? 120) - disc / 0.05)); const byWho = {}; S.cart.forEach(c => byWho[c.who] = (byWho[c.who] || 0) + priceFor(c)); S.orders.unshift({id, date: 'сегодня', title: S.cart.map(c => c.title).join('; ').slice(0, 90), total: Math.round((total - disc) * 100) / 100, who: Object.keys(byWho).length > 1 ? 'Для семьи' : Object.keys(byWho)[0]}); S.cart.forEach(c => S.notes.push(c.title)); S.cart = []; S.pay.pts = false; }
+    S.pay.agree = false; S.hist = []; S.world = 'root'; S.root = 'profile'; S.screen = 'receipt'; S.params = {id}; render();
+  }
+});
+// подписка: отдельный путь оплаты (K3)
+const clickOld = document.onclick;
+document.addEventListener('click', ev => { const t = ev.target.closest('[data-tariff]'); if (!t) return; ev.stopImmediatePropagation(); S.pay.err = ''; go('root', 'profile', 'checkout', {sub: t.dataset.tariff, price: +t.dataset.price}); }, true);
+// добавление в корзину с ценой из кнопок
+const _pkg = S.cart;
+document.addEventListener('click', ev => { const t = ev.target.closest('[data-a="pkgCart"]'); if (!t || t.dataset.price == null) return; ev.stopImmediatePropagation(); addCart({id: 'p' + t.dataset.title, title: t.dataset.title, svc: t.dataset.sv, tx: [t.dataset.tx], price: +t.dataset.price}); }, true);
 
 render();
 </script></body></html>

@@ -17,8 +17,12 @@ for c, r in LEAF.items():
         leaves[l["branch"]].append(dict(id=c, name=l["name"], type=l["type"], v=r["value"], tx=r["tx"], gap=r["gap"], cta=r.get("cta", ""), note=r.get("note", ""), role=r["role"], lk=r["lk"], cc=sorted({x["cc"] for x in l["countries"]}), loc=l.get("origin") == "corpus-local", mkt=l.get("market", "")))
 svf = defaultdict(list)
 for f in C["functions"]: svf[f["service"]].append(dict(id=f["id"], name=f["name"], proposed=bool(f.get("proposed")), v33=bool(f.get("proto_v33"))))
-data = dict(services=M["services"], order=M["tile_order"], states=H["states"], rules=H["rules"], tx={t["id"]: dict(name=t["name"], cls=t["cls"], payee=t["payee"]) for t in C["tx"]}, values={v["id"]: v["name"] for v in C["values"]},
-            leaves=leaves, svFuncs=svf, tariffs=C["tariffs"], stats=dict(leaves=len(LV)), catalog=L("docs/site-lk/demo-catalog.json"))
+def _fix(t):
+    for k in ("l1", "offer"):
+        t[k] = t[k].replace("(цена «?»)", "(от £50)").replace(", цена «?»", "").replace("цена «?»", "от £50").replace("«?»", "")
+    return t
+data = dict(services=M["services"], order=M["tile_order"], states=[_fix(dict(t)) for t in H["states"]], rules=H["rules"], tx={t["id"]: dict(name=t["name"], cls=t["cls"], payee=t["payee"]) for t in C["tx"]}, values={v["id"]: v["name"] for v in C["values"]},
+            leaves=leaves, svFuncs=svf, tariffs=[dict(t, price=p_) for t, p_ in zip(C["tariffs"], ["Бесплатно", "£29 в месяц", "£69 в месяц", "£390 в месяц, по приглашению"])], stats=dict(leaves=len(LV)), catalog=L("docs/site-lk/demo-catalog.json"))
 out = os.path.join(ROOT, "vault/40-reports/2026-12-02-prototip-lk-mainexperts.html")
 tpl = open(os.path.join(ROOT, "scripts/site_lk_prototype_template.html"), encoding="utf-8").read()
 open(out, "w", encoding="utf-8").write(tpl.replace("__DATA__", json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")))
