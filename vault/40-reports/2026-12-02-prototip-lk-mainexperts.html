@@ -996,5 +996,64 @@ const renderOld15 = render, scKey = () => [S.world, S.root, S.tab, S.screen, JSO
 let _lastKey = scKey();
 render = function () { const b = $('#B'), top = b ? b.scrollTop : 0, k = scKey(); renderOld15(); if (k === _lastKey) $('#B').scrollTop = top; _lastKey = k; };
 
+/* ================= расширение 7: занятия: поиск, категории и подбор по вопросам ================= */
+const SUBJ = [
+  {n: 'Математика', note: 'урок 45 минут', img: 'school', p: 25, cat: ['школа', 'экзамены'], g: {school: 3, exam: 2}, ages: ['child', 'teen', 'older']},
+  {n: 'Английский', note: 'разговорный, IELTS', img: 'language-class', p: 28, cat: ['языки'], g: {school: 1, exam: 2, new: 2}, ages: ['child', 'teen', 'older', 'adult']},
+  {n: 'Программирование', note: 'Python с нуля', img: 'courses', p: 32, cat: ['технологии'], g: {new: 3, hobby: 1}, ages: ['teen', 'older', 'adult']},
+  {n: 'Рисование', note: 'кружок 11–15 лет', img: 'art-studio', p: 18, cat: ['творчество'], g: {hobby: 3, new: 1}, ages: ['child', 'teen']},
+  {n: 'Выступления', note: '12–17 лет, ораторское мастерство', img: 'art-3', p: 20, cat: ['творчество'], g: {hobby: 2, new: 2}, ages: ['teen', 'older']},
+  {n: 'Подготовка к экзамену', note: 'длинная программа от года, пакет', img: 'lecture', p: 240, cat: ['экзамены'], g: {exam: 3}, ages: ['older', 'adult']},
+  {n: 'Физика', note: '7–11 класс', img: 'science-lab', p: 28, cat: ['школа'], g: {school: 3, exam: 1}, ages: ['teen', 'older']},
+  {n: 'Химия', note: '8–11 класс', img: 'science-lab', p: 28, cat: ['школа'], g: {school: 3, exam: 1}, ages: ['teen', 'older']},
+  {n: 'Биология', note: '8–11 класс', img: 'school', p: 26, cat: ['школа'], g: {school: 2, exam: 1}, ages: ['teen', 'older']},
+  {n: 'Русский язык и литература', note: 'сочинения, грамотность', img: 'library', p: 22, cat: ['школа', 'языки'], g: {school: 3, exam: 2}, ages: ['child', 'teen', 'older']},
+  {n: 'Подготовка к IELTS', note: 'интенсив, пробные тесты', img: 'language-class', p: 30, cat: ['языки', 'экзамены'], g: {exam: 3}, ages: ['older', 'adult']},
+  {n: 'Робототехника', note: '9–14 лет, проекты', img: 'courses', p: 34, cat: ['технологии'], g: {new: 3, hobby: 2}, ages: ['child', 'teen']}
+];
+LNAME.splice(0, LNAME.length, ...SUBJ.map(x => x.n)); LNOTE.splice(0, LNOTE.length, ...SUBJ.map(x => x.note)); LIMG.splice(0, LIMG.length, ...SUBJ.map(x => x.img)); LPRICE.splice(0, LPRICE.length, ...SUBJ.map(x => x.p));
+S.lq = {q: '', cat: ''}; S.quiz = {step: 0, a: {}};
+const LCATS = ['школа', 'экзамены', 'языки', 'творчество', 'технологии'];
+SPECIAL['SV05:0'] = () => {
+  const q = S.lq.q.toLowerCase(), list = SUBJ.map((x, i) => [x, i]).filter(([x]) => (!q || (x.n + ' ' + x.note + ' ' + x.cat.join(' ')).toLowerCase().includes(q)) && (!S.lq.cat || x.cat.includes(S.lq.cat)));
+  return `<input class="fld" data-lq placeholder="Найти занятие: предмет, цель, возраст" value="${esc(S.lq.q)}" style="margin:0 0 6px"><div class="seg" style="margin-bottom:8px"><button class="mini" ${!S.lq.cat ? 'style="background:var(--navy);color:var(--gold)"' : ''} data-x="lcat" data-c="">все</button>${LCATS.map(c => `<button class="mini" ${S.lq.cat === c ? 'style="background:var(--navy);color:var(--gold)"' : ''} data-x="lcat" data-c="${c}">${c}</button>`).join('')}</div>
+  <div class="card todo"><h4>Не знаете, что выбрать?</h4><p>Ответьте на 4 коротких вопроса: подскажем занятия под цель, возраст и формат. Это не диагноз и не оценка способностей.</p><button class="btn" data-x="lquiz">Подобрать занятия</button></div>
+  <div class="h2">${list.length ? 'Каталог: длинные и короткие' : 'Ничего не найдено'}</div>${list.map(([x, i]) => `<div class="pc pcw" data-lesson="${i}"><div class="im th" style="${imStyle(x.img)}"></div><div class="pb"><b>${esc(x.n)}</b><small>${esc(x.note)}</small><div class="r"><b>${gbp(x.p)}</b>${txc('B4')}<span class="dl">пакет из 8 со скидкой 10%</span></div></div></div>`).join('') || '<div class="card"><p>По запросу занятий нет. Опишите задачу эксперту или пройдите подбор.</p><button class="btn sec" data-x="lquiz">Подобрать занятия</button><button class="btn sec" data-go=\'["SV06",0,"ask"]\'>Спросить эксперта</button></div>'}<p class="sys" style="color:var(--mut)">Услуга называется «урок математики», а не урок с конкретным учителем (F-72).</p>`;
+};
+const QSTEPS = [
+  {q: 'Что сейчас важнее всего?', k: 'goal', o: [['school', 'Подтянуть школьные предметы'], ['exam', 'Подготовиться к экзамену'], ['new', 'Освоить что-то новое'], ['hobby', 'Найти увлечение']]},
+  {q: 'Сколько лет тому, кто будет заниматься?', k: 'age', o: [['child', 'до 11 лет'], ['teen', '11–14 лет'], ['older', '15–18 лет'], ['adult', 'взрослый']]},
+  {q: 'Как удобнее заниматься?', k: 'fmt', o: [['one', 'Один на один с преподавателем'], ['group', 'В небольшой группе'], ['any', 'Не важно']]},
+  {q: 'Когда начать?', k: 'when', o: [['now', 'Сегодня или завтра'], ['week', 'На этой неделе'], ['long', 'Длинная программа, не спешу']]}
+];
+function quizResult() {
+  const a = S.quiz.a, sc = SUBJ.map((x, i) => { let s = (x.g[a.goal] || 0) * 3 + (x.ages.includes(a.age) ? 2 : -4) + (a.when === 'long' && x.n.startsWith('Подготовка') ? 2 : 0) + (a.when === 'now' && x.p <= 30 ? 1 : 0) - i * 0.01; return [x, i, s]; }).sort((p, q) => q[2] - p[2]).slice(0, 3);
+  return sc;
+}
+function lquizScreen() {
+  setMeta(['V31', 'V34'], ['B4', 'A2'], 'SV05', 'Подбор занятий по вопросам: цель, возраст, формат, срок; результат не диагноз');
+  const z = S.quiz, st = z.step;
+  if (st >= QSTEPS.length) {
+    const r = quizResult(), a = z.a, goalN = {school: 'подтянуть школьные предметы', exam: 'подготовиться к экзамену', new: 'освоить новое', hobby: 'найти увлечение'}[a.goal];
+    return `<div class="card todo"><h4>Вам подойдут</h4><p>Под цель «${goalN}», возраст ${QSTEPS[1].o.find(o => o[0] === a.age)[1]}, формат: ${QSTEPS[2].o.find(o => o[0] === a.fmt)[1].toLowerCase()}.</p></div>${r.map(([x, i]) => `<div class="pc pcw" data-lesson="${i}"><div class="im th" style="${imStyle(x.img)}"></div><div class="pb"><b>${esc(x.n)}</b><small>${esc(x.note)}</small><div class="r"><b>${gbp(x.p)}</b><span class="dl">подходит под цель</span></div></div></div>`).join('')}<button class="btn sec" data-x="lquiz">Пройти заново</button><button class="btn sec" data-go='["SV06",0,"ask"]'>Всё ещё не уверены: спросить эксперта</button><p class="sys" style="color:var(--mut)">Подбор по простым правилам, не оценка способностей.</p>`;
+  }
+  const s = QSTEPS[st];
+  return `<div class="step">${QSTEPS.map((_, i) => `<i class="${i <= st ? 'on' : ''}"></i>`).join('')}</div><div class="card"><p>Вопрос ${st + 1} из ${QSTEPS.length}</p><h4>${s.q}</h4>${s.o.map(o => `<button class="btn sec" data-x="lqa" data-k="${s.k}" data-v="${o[0]}">${o[1]}</button>`).join('')}<button class="btn sec" style="border-style:dashed" data-x="lqa" data-k="${s.k}" data-v="">Не знаю</button></div>${st > 0 ? '<button class="mini" data-x="lqback">← назад</button>' : ''}`;
+}
+lessonScreen = function () {
+  const i = S.params.i, x = SUBJ[i], pk = Math.round(x.p * 8 * 0.9), tch = [EXPERTS[3], EXPERTS[0], EXPERTS[5]];
+  setMeta(['V31'], ['B4'], 'SV05', 'Услуга «урок», не «урок с учителем»; сейчас или позже; пакет со скидкой');
+  return `${hero(x.img, 130, x.n, x.note)}<div class="card"><h4>${esc(x.n)}</h4><p>Для кого: ${esc(S.who)}.</p><p>Один урок: <b>${gbp(x.p)}</b> · пакет из 8 занятий: <b>${gbp(pk)}</b> (скидка 10%)</p><button class="btn" data-a="pkgCart" data-title="${esc(x.n)}: урок" data-tx="B4" data-sv="SV05" data-price="${x.p}">Урок сейчас: в корзину ${gbp(x.p)}</button><button class="btn" data-a="pkgCart" data-title="${esc(x.n)}: пакет из 8 занятий" data-tx="B4" data-sv="SV05" data-price="${pk}">Пакет из 8 занятий: ${gbp(pk)}</button><button class="btn sec" data-a="later">Забронировать на дату</button></div><div class="card"><h4>Преподаватели</h4><p>Подберём под запрос из нескольких: сначала знакомство, потом выбор.</p><div style="display:flex;gap:8px">${tch.map(t => `<div style="text-align:center;flex:1">${exAv(t.id, 'th ph')}<small style="display:block;margin-top:3px;font-size:11px">${t.name}</small></div>`).join('')}</div></div>`;
+};
+const screenOld16 = screen; screen = function () { return S.screen === 'lquiz' ? lquizScreen() : screenOld16(); };
+Object.assign(X, {
+  lcat: d => { S.lq.cat = d.c; render(); },
+  lquiz: () => { S.quiz = {step: 0, a: {}}; go('SV05', 0, 'lquiz'); },
+  lqa: d => { S.quiz.a[d.k] = d.v || ({goal: 'school', age: 'teen', fmt: 'any', when: 'week'})[d.k]; S.quiz.step++; render(); },
+  lqback: () => { S.quiz.step = Math.max(0, S.quiz.step - 1); render(); }
+});
+document.addEventListener('input', ev => { const t = ev.target; if (t.dataset && t.dataset.lq !== undefined) { S.lq.q = t.value; const pos = t.selectionStart; render(); const el = document.querySelector('[data-lq]'); if (el) { el.focus(); el.setSelectionRange(pos, pos); } } });
+// «Мои занятия»: подпись предмета
+
 render();
 </script></body></html>
