@@ -52,7 +52,7 @@ home = dict(layers=HOME["layers"], states=[dict(s) for s in HOME["states"]], rul
 data = dict(sections=[dict(slug=s["slug"], name=s["name"], desc=s.get("desc", ""), branches=s["branches"]) for s in O["sections"]], branches=branches, leaves=leaves, valueName={v["id"]: v["name"] for v in O["values"]},
             domains=doms, values=values, services=[dict(id=s["id"], name=s["name"], desc=s.get("desc", "")) for s in O["services"]], funcs=funcs, valueFunc={v: dict(c) for v, c in vf.items()},
             svcTx=AGG["service_tx"], worlds=[dict(id=k, name=v) for k, v in WN.items() if any(a["world"] == k for a in atoms)], atoms=atoms,
-            tx=[dict(id=t["id"], cls=t["cls"], cls_name=t["cls_name"], name=t["name"], payee=t["payee"], rev=t["rev"], recur=t["recur"]) for t in O["tx"]], props=props, home=home, need_groups=HOME["need_groups"], menu=L("docs/site-lk/menu.json"), local=L("docs/site-lk/local-leaves.json"))
+            tx=[dict(id=t["id"], cls=t["cls"], cls_name=t["cls_name"], name=t["name"], payee=t["payee"], rev=t["rev"], recur=t["recur"]) for t in O["tx"]], props=props, home=home, need_groups=HOME["need_groups"], menu=L("docs/site-lk/menu.json"), local=L("docs/site-lk/local-leaves.json"), brd=L("docs/site-lk/demand-by-branch.json"))
 tpl = open(os.path.join(ROOT, "scripts/site_lk_interactive_template.html"), encoding="utf-8").read()
 html = tpl.replace("__DATA__", json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/"))
 os.makedirs(os.path.dirname(OUT), exist_ok=True); open(OUT, "w", encoding="utf-8").write(html)

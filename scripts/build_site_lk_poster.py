@@ -8,6 +8,7 @@ import html, json, math, os, subprocess, sys
 from collections import Counter, defaultdict
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 L = lambda p: json.load(open(os.path.join(ROOT, p), encoding="utf-8"))
+BRD = L("docs/site-lk/demand-by-branch.json")
 O, AGG, LEAF, UNI = L("docs/site-lk/ontology.json"), L("docs/site-lk/mapping.json"), L("docs/site-lk/leaf-mapping-clean.json"), L("docs/site-tree/unified.json")
 LV = {l["code"]: l for l in UNI["leaves"]}
 OUT = sys.argv[1] if len(sys.argv) > 1 else os.path.join(ROOT, "vault/40-reports/2026-12-02-karta-sajt-lk-A0.pdf")
@@ -108,7 +109,7 @@ for sid, d in svc_tx.items():
 svg.append("</g>")
 
 # --- колонка сайта
-text(XS, 392, "КАРТА САЙТА", 34, BLUE, 800); text(XS + 330, 392, "10 разделов · 27 ветвей · 436 страниц · покрытие в ЛК", 22, MUT)
+text(XS, 392, "КАРТА САЙТА", 34, BLUE, 800); text(XS + 330, 392, "% от 3 661 094 запросов корпуса · вне карты: организации " + str(BRD["queries"]["ORG"]["share"]).replace(".", ",") + "% · вне ветвей " + str(BRD["queries"]["OTH"]["share"]).replace(".", ",") + "% · не про образование " + str(BRD["queries"]["X"]["share"]).replace(".", ",") + "%", 18, MUT)
 for s in SECS:
     ys = [site_pos[c][0] for c in s["branches"]]; ye = [site_pos[c][0] + BRH for c in s["branches"]]
     y0, y1 = min(ys) - 6, max(ye) + 6
@@ -119,7 +120,7 @@ for s in SECS:
         rect(XS + 196, y, WS - 196, BRH, "#ffffff", SECCOL[s["slug"]], 10)
         text(XS + 214, y + 30, c, 24, SECCOL[s["slug"]], 800); text(XS + 290, y + 30, cut(b["name"], 52) + (" (новая)" if b["new"] else ""), 22, NAVY, 600)
         mk_b = {x['cc'] for l2 in LV.values() if l2['branch'] == c for x in l2['countries']}; mk_t = ', '.join(n for k_, n in (('RU', 'РФ'), ('AE', 'ОАЭ'), ('US', 'США')) if k_ in mk_b) + (f' +{len(mk_b - {"RU", "AE", "US"})}' if len(mk_b - {'RU', 'AE', 'US'}) else '')
-        text(XS + 214, y + 62, f'{b["leaves"]} стр.  ·  рынки: {mk_t or "—"}', 19, MUT)
+        qv = BRD["queries"][c]; text(XS + 214, y + 62, f'{b["leaves"]} стр. · ≈{num(qv["queries"] / 1000)} тыс. запр. · {str(qv["share"]).replace(".", ",")}%', 19, MUT); text(XS + WS - 14, y + 30, mk_t or "—", 18, MUT, 400, "end")
         g = b["gap"]; tot = max(1, sum(g.values())); bx = XS + 560; bw = 400; cx = bx
         for key in ("none", "lk_partial", "lk_missing"):
             w = bw * g.get(key, 0) / tot

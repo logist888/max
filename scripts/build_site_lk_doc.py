@@ -15,7 +15,7 @@ PDF = os.path.join(ROOT, "vault/40-reports/2026-12-02-ontologiya-sajt-lk.pdf"); 
 esc = lambda s: html.escape(str(s if s is not None else ""))
 num = lambda v: f"{int(round(float(v))):,}".replace(",", " ")
 def cut(s, n): s = str(s); return s if len(s) <= n else s[: n - 1].rstrip() + "…"
-VAL = {v["id"]: v for v in O["values"]}; TXD = {t["id"]: t for t in O["tx"]}; LV = {l["code"]: l for l in UNI["leaves"]}; BR = {b["code"]: b for b in O["branches"]}
+VAL = {v["id"]: v for v in O["values"]}; TXD = {t["id"]: t for t in O["tx"]}; BRD = L("docs/site-lk/demand-by-branch.json"); LV = {l["code"]: l for l in UNI["leaves"]}; BR = {b["code"]: b for b in O["branches"]}
 AT = {a["id"]: a for a in ATOMS["atoms"]}; AR = {r["atom"]: r for r in AREC}; FUN = {f["id"]: f for f in O["functions"]}; SVC = {s["id"]: s for s in O["services"]}
 WN = ATOMS["world_names"]; WORLD = ATOMS["world_of"]
 def aname(a):
@@ -156,8 +156,13 @@ for b in O["branches"]:
     top = ", ".join(f"{v} ({n})" for v, n in list(b["values"].items())[:4])
     txs = ", ".join(f"{t} {n}" for t, n in sorted(b["tx"].items(), key=lambda x: -x[1])[:5])
     mk = sorted({{"RU": "РФ", "AE": "ОАЭ", "US": "США"}.get(x["cc"], x["cc"]) for l2 in LV.values() if l2["branch"] == b["code"] for x in l2["countries"]}); main3 = [m for m in ("РФ", "ОАЭ", "США") if m in mk]; mkc = main3 + ([f"+{len(mk) - len(main3)}"] if len(mk) > len(main3) else [])
-    brow.append([f"<b>{b['code']}</b>", esc(b["name"]), esc(SEC[b["section"]]["name"]), b["leaves"], top, txs, bar, f"{g.get('none',0)} / {g.get('lk_partial',0)} / {g.get('lk_missing',0)}", " ".join(mkc)])
-parts.append(sec("5. Ветви сайта → ценности → покрытие в ЛК", '<p class="lead">27 ветвей карты сайта: какие ценности они приносят, к каким транзакциям ведут и как принимаются в ЛК. Полоса: синяя — принимает, голубая — частично, оранжевая — пары нет.</p>' + table(["Код", "Ветвь", "Раздел", "Стр.", "Основные ценности", "Транзакции", "Покрытие", "Принимает / частично / нет", "Рынки"], brow, nums=(3,)), wide=True))
+    brow.append([f"<b>{b['code']}</b>", esc(b["name"]), esc(SEC[b["section"]]["name"]), b["leaves"], top, txs, bar, f"{g.get('none',0)} / {g.get('lk_partial',0)} / {g.get('lk_missing',0)}", " ".join(mkc), f'{BRD["queries"][b["code"]]["share"]} ± {BRD["queries"][b["code"]]["ci"]}'])
+
+mkn = {"RU_YA": "РФ, Яндекс", "RU_G": "РФ, Google", "CIS": "СНГ без РФ", "MENA": "MENA", "US": "США"}
+rows5 = [[f"<b>{b['code']}</b> {esc(cut(b['name'], 40))}", f"≈ {num(BRD['queries'][b['code']]['queries'])}", f"{BRD['queries'][b['code']]['share']} ± {BRD['queries'][b['code']]['ci']}"] + [f"{BRD['volume_by_market'][m]['shares'][b['code']][0]} ± {BRD['volume_by_market'][m]['shares'][b['code']][1]}" for m in mkn] for b in O["branches"]]
+rows5 += [[f"<b>{k}</b> {n}", f"≈ {num(BRD['queries'][k]['queries'])}", f"{BRD['queries'][k]['share']} ± {BRD['queries'][k]['ci']}"] + [f"{BRD['volume_by_market'][m]['shares'][k][0]} ± {BRD['volume_by_market'][m]['shares'][k][1]}" for m in mkn] for k, n in (("ORG", "названия организаций"), ("OTH", "образование, но вне ветвей"), ("X", "не про образование и неясно"))]
+dist5 = f"<h2>5.1. Распределение {num(BRD['total_queries'])} запросов корпуса по ветвям</h2><p>Доля по числу строк корпуса (фраза × рынок × поисковик) оценена по равномерной выборке {num(BRD['uniform_sample'])} строк; объём по рынкам — по выборке с вероятностью, пропорциональной объёму (по 1 500 выпадений на рынок). Разметка по 27 ветвям и трём внешним меткам: два независимых прохода и арбитраж, согласие {BRD['agreement']*100:.1f}% ({BRD['disputed']} спорных из {num(BRD['labelled'])}). Интервал 95%. Корпус на 57% — Россия (Яндекс 34,5%, Google 22,6%), США 14,5%, прочие страны 26,7%, MENA 1,6% и СНГ без России 0,1%: поэтому доля запросов — это структура корпуса, а не рынка; для рынков смотрите столбцы объёма.</p>" + table(["Ветвь или метка", "Запросов, ≈", "Доля запросов, %"] + [f"Объём: {mkn[m]}, %" for m in mkn], rows5, nums=(1, 2, 3, 4, 5, 6, 7))
+parts.append(sec("5. Ветви сайта → ценности → покрытие в ЛК", '<p class="lead">27 ветвей карты сайта: какие ценности они приносят, к каким транзакциям ведут и как принимаются в ЛК. Полоса: синяя — принимает, голубая — частично, оранжевая — пары нет.</p>' + table(["Код", "Ветвь", "Раздел", "Стр.", "Основные ценности", "Транзакции", "Покрытие", "Принимает / частично / нет", "Рынки", "Запросов корпуса, %"], brow, nums=(3,)) + dist5, wide=True))
 md.append("\n## 5. Ветви сайта и покрытие\n")
 mdt(["Код", "Ветвь", "Стр.", "Ценности", "Принимает/частично/нет"], [[b["code"], b["name"], b["leaves"], ", ".join(f"{v} ({n})" for v, n in list(b["values"].items())[:4]), f"{b['gap'].get('none',0)}/{b['gap'].get('lk_partial',0)}/{b['gap'].get('lk_missing',0)}"] for b in O["branches"]])
 

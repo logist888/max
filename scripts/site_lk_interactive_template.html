@@ -52,6 +52,7 @@ main{flex:1;display:flex;min-height:0}
 .card b{color:var(--navy)}.card small{display:block;color:var(--mut);margin-top:2px}
 table{border-collapse:collapse;width:100%;font-size:12px}th{background:var(--light);text-align:left;padding:4px 7px;border-bottom:1px solid var(--line)}td{padding:4px 7px;border-bottom:1px solid var(--line);vertical-align:top}
 .hint{color:var(--mut);font-size:12px;margin:2px 0}
+.mbar{height:5px;background:#e7ecf8;border-radius:3px;margin-top:3px}.mbar i{display:block;height:100%;background:#2b4eac;border-radius:3px}
 .tagc{display:inline-block;font-size:9.5px;font-weight:700;border-radius:4px;padding:0 4px;margin-left:3px;background:#e7f3ea;color:#1f6e3a;border:1px solid #b9dcc4}
 .tagc.cand{background:#fff4d6;color:#8a6612;border-color:#ecd48c}
 .node.cand{border-style:dashed;background:#fffdf5}.node.mt{box-shadow:inset 0 0 0 2px #2f9e5a}
@@ -81,6 +82,8 @@ footer{padding:4px 16px;border-top:1px solid var(--line);color:var(--mut);font-s
   <button class="chipb on" data-comb="or">любой</button><button class="chipb" data-comb="and">все сразу</button>
   <span class="sep"></span><span class="lbl">Кабинет</span>
   <button class="chipb on" data-lkmode="func">функции</button><button class="chipb" data-lkmode="atom">части (экраны, листы, действия)</button>
+  <span class="sep"></span><span class="lbl">Метрика сайта</span>
+  <button class="chipb on" data-met="q">запросы</button><button class="chipb" data-met="RU_YA">РФ-Я</button><button class="chipb" data-met="RU_G">РФ-G</button><button class="chipb" data-met="CIS">СНГ</button><button class="chipb" data-met="MENA">MENA</button><button class="chipb" data-met="US">США</button>
   <span class="sep"></span><span class="lbl">Рынок</span>
   <button class="chipb" data-mkt="RU">РФ</button><button class="chipb" data-mkt="CIS">СНГ</button><button class="chipb" data-mkt="MENA">MENA</button><button class="chipb" data-mkt="AE">ОАЭ</button><button class="chipb" data-mkt="US">США</button>
   <span class="sep"></span><span class="lbl">Отметить страницы</span>
@@ -140,10 +143,19 @@ D.home.states.forEach(s => fineOf['state:' + s.id] = new Set([...(s.v || []).map
 D.menu.services.forEach(sv => { const all = new Set(); sv.tabs.forEach((t, i) => { const f = new Set(D.leaves.filter(l => t.branches.includes(l.br)).map(l => 'L:' + l.id)); fineOf['tab:' + sv.id + ':' + i] = f; f.forEach(x => all.add(x)); }); fineOf['sv:' + sv.id] = all; });
 const fine = id => fineOf[id] || new Set([id]);
 // ---------- состояние
-const S = {sel: [], depth: 1, comb: 'or', lk: 'func', marks: new Set(), mkts: new Set(), expanded: new Set(), q: '', mk: 'RU_YA'};
+const S = {sel: [], depth: 1, comb: 'or', lk: 'func', marks: new Set(), mkts: new Set(), expanded: new Set(), q: '', mk: 'RU_YA', met: 'q'};
 const els = {}; // идентификатор узла → элемент
 const parentOf = {}; // видимый ребёнок → группа
 const colOfNode = id => id.startsWith('L:') || id.startsWith('C:') || id.startsWith('tab:') || id.startsWith('sv:') || id === 'newb' || id.startsWith('B:') || id.startsWith('sec:') ? 0 : id.startsWith('V:') || id.startsWith('dom:') ? 1 : id.startsWith('F:') || id.startsWith('A:') || id.startsWith('svc:') || id.startsWith('wld:') ? 2 : 3;
+const metricOf0 = code => { const v = D.brd.queries[code]; return v ? `≈ ${fmtN(v.queries)} (${String(v.share).replace('.', ',')}% ± ${String(v.ci).replace('.', ',')})` : '—'; };
+const mktVol = code => Object.entries({RU_YA: 'РФ-Я', RU_G: 'РФ-G', CIS: 'СНГ', MENA: 'MENA', US: 'США'}).map(([m, n]) => { const v = D.brd.volume_by_market[m].shares[code]; return `${n} ${String(v[0]).replace('.', ',')}%`; }).join(' · ');
+const fmtN = n => n >= 1e6 ? (n / 1e6).toFixed(2).replace('.', ',') + ' млн' : n >= 1e3 ? Math.round(n / 1e3).toLocaleString('ru') + ' тыс.' : String(n);
+function metricOf(code) {
+  const B = D.brd; if (S.met === 'q') { const v = B.queries[code]; return v ? {pct: v.share, ci: v.ci, txt: `≈ ${fmtN(v.queries)} запросов · ${String(v.share).replace('.', ',')}%`} : null; }
+  const m = B.volume_by_market[S.met]; const v = m && m.shares[code]; return v ? {pct: v[0], ci: v[1], txt: `${String(v[0]).replace('.', ',')}% объёма рынка (± ${String(v[1]).replace('.', ',')})`} : null;
+}
+const MAXM = () => Math.max(...D.branches.map(b => (metricOf(b.id) || {pct: 0}).pct), ...['ORG', 'OTH', 'X'].map(k => (metricOf(k) || {pct: 0}).pct));
+const mbar = (code, mx) => { const m = metricOf(code); return m ? `<div class="mbar"><i style="width:${Math.min(100, 100 * m.pct / mx)}%"></i></div>` : ''; };
 function gapBar(g) { const t = Math.max(1, (g.none || 0) + (g.lk_partial || 0) + (g.lk_missing || 0)); return '<div class="gapbar">' + ['none', 'lk_partial', 'lk_missing'].map(k => `<i style="width:${100 * (g[k] || 0) / t}%;background:${GAPC[k]}"></i>`).join('') + '</div>'; }
 function node(id, cls, title, sub, idl, extra) {
   const n = el('div', 'node ' + cls); n.dataset.id = id;
@@ -154,11 +166,13 @@ function render() {
   for (const k in els) delete els[k];
   const L0 = $('#L0'), L1 = $('#L1'), L2 = $('#L2'), L3 = $('#L3'); [L0, L1, L2, L3].forEach(x => x.innerHTML = '');
   const keepY = [];
+  const MX = MAXM();
+  { const hdr = node('corp', 'group', S.met === 'q' ? `Все запросы корпуса: ${D.brd.total_queries.toLocaleString('ru')}` : `Объём запросов рынка: ${({RU_YA: 'Россия, Яндекс', RU_G: 'Россия, Google', CIS: 'СНГ без России', MENA: 'MENA', US: 'США'})[S.met]}`, 'вне карты сайта:', ''); L0.appendChild(hdr); for (const [k, nm] of [['ORG', 'названия организаций'], ['OTH', 'образование, но вне ветвей'], ['X', 'не про образование и неясно']]) { const m = metricOf(k); const n = node('ext:' + k, 'child', nm, m ? m.txt : '', '', mbar(k, MX)); L0.appendChild(n); } }
   // сайт
   for (const s of D.sections) {
-    const g = node('sec:' + s.slug, 'group sec', s.name, `${fineOf['sec:' + s.slug].size} стр.`, ''); g.style.setProperty('--sc', SECCOL[s.slug]); g.style.borderLeft = `6px solid ${SECCOL[s.slug]}`; L0.appendChild(g);
+    const secPct = s.branches.reduce((a, bc) => a + ((metricOf(bc) || {pct: 0}).pct), 0); const g = node('sec:' + s.slug, 'group sec', s.name, `${fineOf['sec:' + s.slug].size} стр. · ${String(secPct.toFixed(1)).replace('.', ',')}% ${S.met === 'q' ? 'запросов корпуса' : 'объёма рынка'}`, ''); g.style.setProperty('--sc', SECCOL[s.slug]); g.style.borderLeft = `6px solid ${SECCOL[s.slug]}`; L0.appendChild(g);
     for (const bc of s.branches) {
-      const b = BD[bc]; const bn = node('B:' + bc, 'child', b.name + (b.new ? ' (новая)' : ''), `${b.leaves} стр. ${ccTag(b)} ${(D.local.filter(c => c.branch === bc).length) ? `<span class="tagc cand">+${D.local.filter(c => c.branch === bc).length} кандидатов</span>` : ''}`, bc, gapBar(b.gap)); L0.appendChild(bn);
+      const b = BD[bc]; const bn = node('B:' + bc, 'child', b.name + (b.new ? ' (новая)' : ''), `${b.leaves} стр. · ${(metricOf(bc) || {txt: ''}).txt} ${ccTag(b)} ${(D.local.filter(c => c.branch === bc).length) ? `<span class="tagc cand">+${D.local.filter(c => c.branch === bc).length} кандидатов</span>` : ''}`, bc, gapBar(b.gap) + mbar(bc, MX)); L0.appendChild(bn);
       if (S.expanded.has('B:' + bc)) for (const l of branchLeaves[bc] || []) { const ln = node('L:' + l.id, 'leafn', l.name, `<span style="color:${GAPC[l.gap]}">●</span> ${l.type} · ${esc(D.valueName[l.v])} ${l.tx.map(txChip).join('')} ${ccTag(l)}`, l.id); L0.appendChild(ln); parentOf['L:' + l.id] = 'B:' + bc; }
       if (S.expanded.has('B:' + bc)) for (const c of D.local.filter(c => c.branch === bc)) { const cn = node('C:' + c.id, 'leafn cand', c.name, `кандидат · ${ccTagM(c.market)} · ${(c.total_volume || 0).toLocaleString('ru')} в мес.`, ''); L0.appendChild(cn); parentOf['C:' + c.id] = 'B:' + bc; }
     }
@@ -203,7 +217,7 @@ function related() {
   if (S.comb === 'and' && sets.length > 1) { return sets.reduce((a, b) => new Set([...a].filter(x => b.has(x)))); }
   const U = new Set(); sets.forEach(s => s.forEach(x => U.add(x))); return U;
 }
-function select(id, add) { if (add) { const i = S.sel.indexOf(id); i >= 0 ? S.sel.splice(i, 1) : S.sel.push(id); } else S.sel = S.sel.length === 1 && S.sel[0] === id ? [] : [id];
+function select(id, add) { if (id.startsWith('ext:') || id === 'corp' || id === 'newb') return; if (add) { const i = S.sel.indexOf(id); i >= 0 ? S.sel.splice(i, 1) : S.sel.push(id); } else S.sel = S.sel.length === 1 && S.sel[0] === id ? [] : [id];
   autoExpand(); render(); detail(S.sel[S.sel.length - 1]); }
 function autoExpand() { const R = related(); if (!R) return; for (const [gid, set] of Object.entries(fineOf)) { if (!gid.startsWith('B:') && !gid.startsWith('wld:')) continue; let n = 0; set.forEach(x => { if (R.has(x)) n++; }); if (n && n <= 60 && (gid.startsWith('B:') || S.lk === 'atom')) S.expanded.add(gid); } }
 function mktLeaf(l) { return [...S.mkts].some(m => (l.cc || []).includes(m)); }
@@ -253,7 +267,7 @@ function detail(id) {
   const nb = neighbors(id);
   const rel = (by) => relBlock('Страницы сайта', by.L.map(x => [x, x.slice(2) + ' ' + (LD[x.slice(2)] ? LD[x.slice(2)].name.slice(0, 40) : '')])) + relBlock('Ценности', by.V.map(x => [x, x.slice(2) + ' ' + VD[x.slice(2)].name])) + relBlock('Функции и задачи ЛК', by.F.map(x => [x, x.slice(2) + ' ' + (FD[x.slice(2)] ? FD[x.slice(2)].name.slice(0, 40) : '')])) + relBlock('Части ЛК', by.A.map(x => [x, AD[x.slice(2)].name.slice(0, 42)])) + relBlock('Транзакции', by.T.map(x => [x, x.slice(2) + ' ' + TXD[x.slice(2)].name])) + relBlock('Предложения ЛК+', by.P.map(x => [x, D.props[+x.slice(2)].name.slice(0, 50)]));
   if (t === 'L') { const l = LD[key]; h = `<h3>${esc(l.id)} · ${esc(l.name)}</h3><p class="mut">${esc(l.type)} · ветвь ${esc(l.br)} ${esc(BD[l.br].name)}</p><div class="kv"><b>Ценность</b><span>${esc(l.v)} ${esc(VD[l.v].name)}</span><b>Роль страницы</b><span>${esc(ROLE[l.role] || l.role)}</span><b>Покрытие в ЛК</b><span style="color:${GAPC[l.gap]};font-weight:700">${GAPN[l.gap]}</span><b>Транзакции</b><span>${l.tx.map(txChip).join('') || '—'}</span><b>Призыв</b><span>${esc(l.cta || '—')}</span></div><p>${esc(l.note || '')}</p>${l.res ? `<h4>Результат на странице</h4><p>${esc(l.res)}</p>` : ''}${rel(nb)}`; }
-  else if (t === 'B') { const b = BD[key]; h = `<h3>${esc(b.id)} · ${esc(b.name)}</h3><p class="mut">${b.leaves} страниц</p><div class="kv"><b>Принимает</b><span>${b.gap.none || 0}</span><b>Частично</b><span>${b.gap.lk_partial || 0}</span><b>Пары нет</b><span style="color:var(--red)">${b.gap.lk_missing || 0}</span></div><h4>Основные ценности</h4>${Object.entries(b.values).slice(0, 8).map(([v, n]) => `<span class="rel" data-sel="V:${v}">${v} ${esc(VD[v].name)} (${n})</span>`).join('')}<h4>Транзакции</h4>${Object.entries(b.tx).map(([x, n]) => `<span class="rel" data-sel="T:${x}">${x} ×${n}</span>`).join('')}`; }
+  else if (t === 'B') { const b = BD[key]; h = `<h3>${esc(b.id)} · ${esc(b.name)}</h3><p class="mut">${b.leaves} страниц</p><div class="kv"><b>Запросов корпуса</b><span>${metricOf0(b.id)}</span><b>Объём по рынкам</b><span>${mktVol(b.id)}</span><b>Принимает</b><span>${b.gap.none || 0}</span><b>Частично</b><span>${b.gap.lk_partial || 0}</span><b>Пары нет</b><span style="color:var(--red)">${b.gap.lk_missing || 0}</span></div><h4>Основные ценности</h4>${Object.entries(b.values).slice(0, 8).map(([v, n]) => `<span class="rel" data-sel="V:${v}">${v} ${esc(VD[v].name)} (${n})</span>`).join('')}<h4>Транзакции</h4>${Object.entries(b.tx).map(([x, n]) => `<span class="rel" data-sel="T:${x}">${x} ×${n}</span>`).join('')}`; }
   else if (t === 'sec') { const s = D.sections.find(x => x.slug === key); h = `<h3>${esc(s.name)}</h3><p class="mut">${esc(s.desc || '')}</p>` + s.branches.map(b => `<span class="rel" data-sel="B:${b}">${b} ${esc(BD[b].name)}</span>`).join(''); }
   else if (t === 'V') { const v = VD[key]; h = `<h3>${esc(v.id)} · ${esc(v.name)}</h3><p class="mut">${esc(v.dname)}</p><p>${esc(v.result)}</p><div class="kv"><b>Страниц сайта</b><span>${v.site}</span><b>Частей ЛК</b><span>${v.lk}</span><b>Транзакции</b><span>${v.tx.map(txChip).join('')}</span></div>${v.impr.length ? '<h4>Замечания к ЛК</h4><ul>' + v.impr.map(i => `<li>${esc(i)}</li>`).join('') + '</ul>' : ''}${rel(nb)}`; }
   else if (t === 'F') { const f = FD[key]; h = `<h3>${esc(f.id)} · ${esc(f.name)}</h3><p class="mut">${esc(SVD[f.svc].name)}${f.kind === 'task' ? ' · задача семьи' : ''}</p><div class="kv">${f.why ? `<b>Зачем</b><span>${esc(f.why)}</span>` : ''}${f.lever ? `<b>Рычаг</b><span>${esc(f.lever)}</span>` : ''}${f.access ? `<b>Доступ</b><span>${esc(f.access)}</span>` : ''}${f.status ? `<b>Статус</b><span>${esc(f.status)}</span>` : ''}</div>${rel(nb)}`; }
@@ -303,6 +317,7 @@ document.querySelectorAll('[data-tab]').forEach(b => b.onclick = () => setTab(b.
 document.querySelectorAll('[data-depth]').forEach(b => b.onclick = () => { S.depth = +b.dataset.depth; document.querySelectorAll('[data-depth]').forEach(x => x.classList.toggle('on', x === b)); autoExpand(); render(); });
 document.querySelectorAll('[data-comb]').forEach(b => b.onclick = () => { S.comb = b.dataset.comb; document.querySelectorAll('[data-comb]').forEach(x => x.classList.toggle('on', x === b)); autoExpand(); render(); });
 document.querySelectorAll('[data-lkmode]').forEach(b => b.onclick = () => { S.lk = b.dataset.lkmode; document.querySelectorAll('[data-lkmode]').forEach(x => x.classList.toggle('on', x === b)); S.sel = S.sel.filter(i => !i.startsWith('F:') && !i.startsWith('A:') && !i.startsWith('svc:') && !i.startsWith('wld:')); autoExpand(); render(); });
+document.querySelectorAll('[data-met]').forEach(b => b.onclick = () => { S.met = b.dataset.met; document.querySelectorAll('[data-met]').forEach(x => x.classList.toggle('on', x === b)); render(); });
 document.querySelectorAll('[data-mkt]').forEach(b => b.onclick = () => { const m = b.dataset.mkt; S.mkts.has(m) ? S.mkts.delete(m) : S.mkts.add(m); b.classList.toggle('on'); if (S.mkts.size) { D.local.forEach(c => { if (S.mkts.has(c.market) || (S.mkts.has('AE') && c.market === 'MENA')) { if (!String(c.branch).startsWith('NEW:')) S.expanded.add('B:' + c.branch); } }); D.leaves.forEach(l => { if (mktLeaf(l) && S.mkts.size && D.leaves.filter(x => x.br === l.br && mktLeaf(x)).length <= 12) S.expanded.add('B:' + l.br); }); render(); } else paint(); });
 document.querySelectorAll('[data-mark]').forEach(b => b.onclick = () => { const m = b.dataset.mark; S.marks.has(m) ? S.marks.delete(m) : S.marks.add(m); b.classList.toggle('on'); paint(); });
 $('#clear').onclick = () => { S.sel = []; S.q = ''; $('#q').value = ''; render(); };
