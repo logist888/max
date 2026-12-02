@@ -1,0 +1,268 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Карта сайта, ценности, ЛК, транзакции: интерактив</title>
+<style>
+:root{--navy:#14213d;--blue:#2b4eac;--light:#eaf0fd;--band:#f3f6fe;--line:#d8e1f4;--mut:#5b6b8c;--ink:#1b2a4a;--red:#e4572e;--A:#7f95c4;--B:#2b4eac;--C:#7b5cc4;--D:#4a5570}
+*{box-sizing:border-box}html,body{margin:0;height:100%}body{font-family:Inter,system-ui,"Segoe UI",Roboto,Arial,sans-serif;color:var(--ink);background:#fff;font-size:13px;display:flex;flex-direction:column}
+header{padding:10px 16px 8px;border-bottom:1px solid var(--line);background:#fff}
+h1{font-size:17px;margin:0 0 2px;color:var(--navy)}h1 em{font-style:normal;color:var(--blue)}
+.sub{color:var(--mut);font-size:12px}
+.bar{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-top:8px}
+.bar input[type=search]{border:1px solid var(--line);border-radius:6px;padding:5px 9px;width:230px;font:inherit}
+.btn,.chipb{border:1px solid var(--line);background:#fff;border-radius:6px;padding:4px 9px;cursor:pointer;font:inherit;color:var(--ink)}
+.btn:hover,.chipb:hover{background:var(--light)}.btn.on,.chipb.on{background:var(--blue);color:#fff;border-color:var(--blue)}
+.sep{width:1px;height:20px;background:var(--line)}
+.lbl{color:var(--mut);font-size:12px}
+.tabs{display:flex;gap:4px;margin-left:auto}
+main{flex:1;display:flex;min-height:0}
+#stage{position:relative;flex:1;display:flex;gap:56px;padding:10px 14px;overflow:auto;min-height:0}
+#svg{position:absolute;left:0;top:0;pointer-events:none;z-index:5}
+.col{width:300px;flex:0 0 300px;display:flex;flex-direction:column;min-height:0}
+.col.c1{width:270px;flex-basis:270px}.col.c3{width:230px;flex-basis:230px}
+.col h2{font-size:12px;letter-spacing:.04em;text-transform:uppercase;color:var(--blue);margin:0 0 6px;display:flex;justify-content:space-between;align-items:center}
+.col h2 small{font-weight:400;color:var(--mut);text-transform:none;letter-spacing:0}
+.list{overflow:auto;flex:1;padding-right:4px;min-height:0}
+.node{position:relative;border:1px solid var(--line);border-radius:7px;background:#fff;padding:5px 8px;margin:0 0 4px;cursor:pointer;line-height:1.25;transition:opacity .12s}
+.node:hover{border-color:var(--blue)}
+.node .t{font-weight:600;color:var(--navy);display:flex;gap:6px;align-items:baseline}.node .id{color:var(--blue);font-weight:800;font-size:11.5px;white-space:nowrap}
+.node .s{color:var(--mut);font-size:11px;margin-top:1px}
+.node.group{background:var(--navy);border-color:var(--navy);color:#fff;margin-top:8px}.node.group .t{color:#fff}.node.group .s{color:#c9d3ec}.node.group .id{color:#9bb3e8}
+.node.sec{border-left:5px solid var(--sc,#999)}
+.node.child{margin-left:14px;padding:3px 7px}.node.leafn{margin-left:26px;padding:3px 7px;font-size:12px}
+.node.dim{opacity:.18}.node.lit{border-color:var(--blue);box-shadow:0 0 0 2px #bcd0f7;background:#f4f8ff}
+.node.group.lit{box-shadow:0 0 0 2px #9bb3e8;background:#1d3166}
+.node.sel{border-color:var(--red);box-shadow:0 0 0 2px #f5c1b2;background:#fff6f2}.node.group.sel{background:#7a2a12;border-color:var(--red)}
+.node.hit{outline:2px solid #f2b705}
+.badge{margin-left:auto;font-size:10.5px;background:var(--blue);color:#fff;border-radius:9px;padding:0 6px;font-weight:700;white-space:nowrap}
+.group .badge{background:#9bb3e8;color:var(--navy)}
+.mk{outline:2px dashed var(--red);outline-offset:-1px}
+.chip{display:inline-block;color:#fff;font-size:10px;font-weight:700;border-radius:4px;padding:0 5px;margin-left:3px}.cA{background:var(--A)}.cB{background:var(--B)}.cC{background:var(--C)}.cD{background:var(--D)}
+.gapbar{display:flex;height:4px;border-radius:2px;overflow:hidden;margin-top:3px;background:#eee}.gapbar i{display:block;height:100%}
+.tog{cursor:pointer;color:var(--mut);margin-right:2px;user-select:none;width:12px;display:inline-block}
+#detail{width:380px;flex:0 0 380px;border-left:1px solid var(--line);overflow:auto;padding:12px 14px;background:var(--band)}
+#detail h3{margin:0 0 4px;font-size:15px;color:var(--navy)}#detail h4{margin:12px 0 4px;font-size:11.5px;text-transform:uppercase;letter-spacing:.04em;color:var(--blue)}
+#detail p{margin:3px 0}#detail .mut{color:var(--mut)}
+.rel{display:inline-block;border:1px solid var(--line);background:#fff;border-radius:5px;padding:1px 6px;margin:0 3px 3px 0;cursor:pointer;font-size:12px}.rel:hover{background:var(--light);border-color:var(--blue)}
+.kv{display:grid;grid-template-columns:auto 1fr;gap:2px 10px;font-size:12px}.kv b{color:var(--mut);font-weight:600}
+#home{display:none;flex:1;overflow:auto;padding:14px 18px}
+#home h2{color:var(--navy);margin:16px 0 6px;font-size:15px}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:8px}
+.card{border:1px solid var(--line);border-radius:8px;padding:8px 10px;background:#fff;cursor:pointer}.card:hover{border-color:var(--blue);background:var(--band)}
+.card b{color:var(--navy)}.card small{display:block;color:var(--mut);margin-top:2px}
+table{border-collapse:collapse;width:100%;font-size:12px}th{background:var(--light);text-align:left;padding:4px 7px;border-bottom:1px solid var(--line)}td{padding:4px 7px;border-bottom:1px solid var(--line);vertical-align:top}
+.hint{color:var(--mut);font-size:12px;margin:2px 0}
+footer{padding:4px 16px;border-top:1px solid var(--line);color:var(--mut);font-size:11px}
+@media (max-width:900px){#detail{display:none}}
+</style></head>
+<body>
+<header>
+ <h1>Карта сайта, ценности, личный кабинет, <em>транзакции</em>: интерактив</h1>
+ <div class="sub">Нажмите на любой пункт: подсветятся связанные. Нажатие с Shift добавляет пункт к выбору. Проект соответствия от 2 декабря 2026: ценности и классы транзакций — выводы разметки, не утверждённая архитектура; цены не утверждены.</div>
+ <div class="bar">
+  <input id="q" type="search" placeholder="Найти страницу, функцию, ценность…">
+  <button class="btn" id="clear">Сбросить выбор</button>
+  <button class="btn" id="expand">Развернуть всё</button>
+  <span class="sep"></span><span class="lbl">Глубина связей</span>
+  <button class="chipb on" data-depth="1">1 шаг</button><button class="chipb" data-depth="2">2 шага</button>
+  <span class="lbl">Несколько пунктов</span>
+  <button class="chipb on" data-comb="or">любой</button><button class="chipb" data-comb="and">все сразу</button>
+  <span class="sep"></span><span class="lbl">Кабинет</span>
+  <button class="chipb on" data-lkmode="func">функции</button><button class="chipb" data-lkmode="atom">части (экраны, листы, действия)</button>
+  <span class="sep"></span><span class="lbl">Отметить страницы</span>
+  <button class="chipb" data-mark="miss">нет пары в ЛК</button><button class="chipb" data-mark="part">частично</button><button class="chipb" data-mark="paid">платёж B/C</button><button class="chipb" data-mark="ext">платёж организации D</button>
+  <div class="tabs"><button class="btn on" data-tab="map">Карта</button><button class="btn" data-tab="home">Главная и меню</button></div>
+ </div>
+</header>
+<main>
+ <div id="stage"><svg id="svg"></svg>
+  <div class="col c0"><h2>Карта сайта <small id="n0"></small></h2><div class="list" id="L0"></div></div>
+  <div class="col c1"><h2>Ценности <small id="n1"></small></h2><div class="list" id="L1"></div></div>
+  <div class="col c2"><h2>Личный кабинет <small id="n2"></small></h2><div class="list" id="L2"></div></div>
+  <div class="col c3"><h2>Транзакции <small id="n3"></small></h2><div class="list" id="L3"></div></div>
+ </div>
+ <div id="home"></div>
+ <aside id="detail"><h3>Что это</h3><p class="mut">Слева направо: страницы сайта → ценности → части личного кабинета → транзакции. Нажмите на пункт, чтобы увидеть связи и описание. Рамка пунктиром — отмеченные страницы. Число на пункте — сколько связанных объектов внутри.</p><h4>Классы транзакций</h4><p><span class="chip cA">A</span> конверсия без оплаты · <span class="chip cB">B</span> платёж MainExperts · <span class="chip cC">C</span> платёж партнёру · <span class="chip cD">D</span> обязательный внешний платёж</p></aside>
+</main>
+<footer>Данные: docs/site-lk (ontology.json, leaf-mapping-clean.json, atom-mapping-flat.json, home.json), карта сайта v3.0. Спрос в меню главной считан по фразам США.</footer>
+<script>
+const D = __DATA__;
+const $ = s => document.querySelector(s), el = (t, c, h) => { const e = document.createElement(t); if (c) e.className = c; if (h != null) e.innerHTML = h; return e; };
+const esc = s => String(s == null ? '' : s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const SECCOL = {choose:'#2a5ea6',careers:'#9a2f63',study:'#8a6612',exams:'#2f6d2a',admission:'#a2511b',recognition:'#1f6e5d',money:'#5b3f9a',life:'#7c5a1e',studying:'#3c5a76',help:'#9a3a3a'};
+const ROLE = {discover:'найти тему',answer:'бесплатный ответ',tool:'инструмент',convert:'точка перехода',track:'состояние дела',hand_off:'выход к оператору',entry:'вход',commit:'фиксация',retention:'возврат',social:'рекомендации',supply:'сторона эксперта',admin:'служебное'};
+const GAPN = {none:'ЛК принимает',lk_partial:'частично',lk_missing:'пары в ЛК нет'}, GAPC = {none:'#2b4eac',lk_partial:'#9bb3e8',lk_missing:'#e4572e'};
+const KIND = {screen:'экран',sheet:'лист',action:'действие',rule:'правило',entity:'сущность',module:'модуль'};
+const txChip = t => `<span class="chip c${t[0]}">${t}</span>`;
+const TXD = Object.fromEntries(D.tx.map(t => [t.id, t])), VD = Object.fromEntries(D.values.map(v => [v.id, v])), LD = Object.fromEntries(D.leaves.map(l => [l.id, l]));
+VD.V00 = {id:'V00',name:'Служебное, без ценности',dname:'',result:'Часть кабинета без ценности для клиента: настройки, помощь, служебные экраны',site:0,lk:0,tx:[],impr:[]};
+const FD = Object.fromEntries(D.funcs.map(f => [f.id, f])), AD = Object.fromEntries(D.atoms.map(a => [a.id, a])), BD = Object.fromEntries(D.branches.map(b => [b.id, b])), SVD = Object.fromEntries(D.services.map(s => [s.id, s]));
+// ---------- смежность между конечными объектами
+const adj = new Map(); const add = (a, b) => { if (!adj.has(a)) adj.set(a, new Set()); if (!adj.has(b)) adj.set(b, new Set()); adj.get(a).add(b); adj.get(b).add(a); };
+for (const l of D.leaves) {
+  const L = 'L:' + l.id; add(L, 'V:' + l.v); (l.v2 || []).forEach(v => add(L, 'V:' + v));
+  for (const f of l.f) { add(L, 'F:' + f); add('F:' + f, 'V:' + l.v); l.tx.forEach(t => add('F:' + f, 'T:' + t)); }
+  for (const t of l.tx) { add(L, 'T:' + t); add('V:' + l.v, 'T:' + t); }
+}
+for (const a of D.atoms) { const A = 'A:' + a.id; add(A, 'V:' + a.v); a.tx.forEach(t => { add(A, 'T:' + t); add('V:' + a.v, 'T:' + t); }); }
+D.props.forEach((p, i) => { const P = 'P:' + i; add(P, 'V:' + p.value); p.tx.forEach(t => add(P, 'T:' + t)); (p.site_pair || []).forEach(c => { if (LD[c]) add(P, 'L:' + c); }); });
+// ---------- состав групп
+const fineOf = {}; // идентификатор группы → множество конечных объектов
+const branchLeaves = {}; D.leaves.forEach(l => (branchLeaves[l.br] = branchLeaves[l.br] || []).push(l));
+D.branches.forEach(b => fineOf['B:' + b.id] = new Set((branchLeaves[b.id] || []).map(l => 'L:' + l.id)));
+D.sections.forEach(s => fineOf['sec:' + s.slug] = new Set(s.branches.flatMap(b => [...fineOf['B:' + b]])));
+D.domains.forEach(d => fineOf['dom:' + d.id] = new Set(D.values.filter(v => v.domain === d.id).map(v => 'V:' + v.id)));
+D.services.forEach(s => fineOf['svc:' + s.id] = new Set(D.funcs.filter(f => f.svc === s.id).map(f => 'F:' + f.id)));
+D.worlds.forEach(w => fineOf['wld:' + w.id] = new Set(D.atoms.filter(a => a.world === w.id).map(a => 'A:' + a.id)));
+['A', 'B', 'C', 'D'].forEach(c => fineOf['cls:' + c] = new Set(D.tx.filter(t => t.cls === c).map(t => 'T:' + t.id)));
+D.need_groups.forEach(g => { const vs = D.values.filter(v => g.domains.includes(v.domain)).map(v => 'V:' + v.id); fineOf['need:' + g.id] = new Set(vs); });
+D.home.states.forEach(s => fineOf['state:' + s.id] = new Set([...(s.v || []).map(v => 'V:' + v), ...(s.offer_tx || []).concat(s.l1_tx || []).map(t => 'T:' + t)]));
+const fine = id => fineOf[id] || new Set([id]);
+// ---------- состояние
+const S = {sel: [], depth: 1, comb: 'or', lk: 'func', marks: new Set(), expanded: new Set(), q: ''};
+const els = {}; // идентификатор узла → элемент
+const parentOf = {}; // видимый ребёнок → группа
+const colOfNode = id => id.startsWith('L:') || id.startsWith('B:') || id.startsWith('sec:') ? 0 : id.startsWith('V:') || id.startsWith('dom:') ? 1 : id.startsWith('F:') || id.startsWith('A:') || id.startsWith('svc:') || id.startsWith('wld:') ? 2 : 3;
+function gapBar(g) { const t = Math.max(1, (g.none || 0) + (g.lk_partial || 0) + (g.lk_missing || 0)); return '<div class="gapbar">' + ['none', 'lk_partial', 'lk_missing'].map(k => `<i style="width:${100 * (g[k] || 0) / t}%;background:${GAPC[k]}"></i>`).join('') + '</div>'; }
+function node(id, cls, title, sub, idl, extra) {
+  const n = el('div', 'node ' + cls); n.dataset.id = id;
+  n.innerHTML = `<div class="t">${cls.includes('group') || cls.includes('child') && id.startsWith('B:') ? `<span class="tog" data-tog="${id}">${S.expanded.has(id) ? '▾' : '▸'}</span>` : ''}${idl ? `<span class="id">${esc(idl)}</span>` : ''}<span>${esc(title)}</span><span class="badge" style="display:none"></span></div>${sub ? `<div class="s">${sub}</div>` : ''}${extra || ''}`;
+  els[id] = n; return n;
+}
+function render() {
+  for (const k in els) delete els[k];
+  const L0 = $('#L0'), L1 = $('#L1'), L2 = $('#L2'), L3 = $('#L3'); [L0, L1, L2, L3].forEach(x => x.innerHTML = '');
+  const keepY = [];
+  // сайт
+  for (const s of D.sections) {
+    const g = node('sec:' + s.slug, 'group sec', s.name, `${fineOf['sec:' + s.slug].size} стр.`, ''); g.style.setProperty('--sc', SECCOL[s.slug]); g.style.borderLeft = `6px solid ${SECCOL[s.slug]}`; L0.appendChild(g);
+    for (const bc of s.branches) {
+      const b = BD[bc]; const bn = node('B:' + bc, 'child', b.name + (b.new ? ' (новая)' : ''), `${b.leaves} стр.`, bc, gapBar(b.gap)); L0.appendChild(bn);
+      if (S.expanded.has('B:' + bc)) for (const l of branchLeaves[bc] || []) { const ln = node('L:' + l.id, 'leafn', l.name, `<span style="color:${GAPC[l.gap]}">●</span> ${l.type} · ${esc(D.valueName[l.v])} ${l.tx.map(txChip).join('')}`, l.id); L0.appendChild(ln); parentOf['L:' + l.id] = 'B:' + bc; }
+    }
+  }
+  // ценности
+  for (const d of D.domains) {
+    L1.appendChild(node('dom:' + d.id, 'group', d.name, '', d.id));
+    for (const v of D.values.filter(v => v.domain === d.id)) { const n = node('V:' + v.id, 'child', v.name, `сайт ${v.site} · ЛК ${v.lk} ${v.tx.map(txChip).join('')}`, v.id); n.style.marginLeft = '0'; L1.appendChild(n); }
+  }
+  // ЛК
+  if (S.lk === 'func') {
+    for (const s of D.services) {
+      L2.appendChild(node('svc:' + s.id, 'group', s.name, '', s.id));
+      for (const f of D.funcs.filter(f => f.svc === s.id)) { const n = node('F:' + f.id, 'child', f.name, f.kind === 'task' ? 'задача семьи · ' + esc(f.lever || '') : esc(f.lever || ''), f.id); n.style.marginLeft = '0'; L2.appendChild(n); }
+    }
+  } else {
+    for (const w of D.worlds) {
+      const gs = node('wld:' + w.id, 'group', w.name, `${fineOf['wld:' + w.id].size} частей`, ''); gs.querySelector('.t').insertAdjacentHTML('afterbegin', `<span class="tog" data-tog="wld:${w.id}">${S.expanded.has('wld:' + w.id) ? '▾' : '▸'}</span>`); L2.appendChild(gs);
+      if (S.expanded.has('wld:' + w.id)) for (const a of D.atoms.filter(a => a.world === w.id)) { const n = node('A:' + a.id, 'child', a.name, `${KIND[a.kind]} ${esc(a.id.split(':')[1])} · ${ROLE[a.role] || a.role} ${a.tx.map(txChip).join('')}`, ''); n.style.marginLeft = '0'; L2.appendChild(n); parentOf['A:' + a.id] = 'wld:' + w.id; }
+    }
+  }
+  // транзакции
+  for (const c of ['A', 'B', 'C', 'D']) {
+    L3.appendChild(node('cls:' + c, 'group', {A:'Конверсия без оплаты',B:'Платёж MainExperts',C:'Платёж партнёру',D:'Обязательный внешний платёж'}[c], '', c));
+    for (const t of D.tx.filter(t => t.cls === c)) { const n = node('T:' + t.id, 'child', t.name, esc(t.payee), t.id); n.style.marginLeft = '0'; L3.appendChild(n); }
+  }
+  $('#n0').textContent = `${D.leaves.length} страниц`; $('#n1').textContent = `${D.values.length}`; $('#n2').textContent = S.lk === 'func' ? `${D.funcs.length} функций и задач` : `${D.atoms.length} частей`; $('#n3').textContent = `${D.tx.length}`;
+  for (const id in els) els[id].addEventListener('click', ev => { if (ev.target.dataset && ev.target.dataset.tog) { toggle(ev.target.dataset.tog); ev.stopPropagation(); return; } select(id, ev.shiftKey); });
+  paint();
+}
+function toggle(id) { S.expanded.has(id) ? S.expanded.delete(id) : S.expanded.add(id); const y = ['L0', 'L1', 'L2', 'L3'].map(i => $('#' + i).scrollTop); render(); ['L0', 'L1', 'L2', 'L3'].forEach((i, k) => $('#' + i).scrollTop = y[k]); }
+function related() {
+  if (!S.sel.length) return null;
+  const sets = S.sel.map(id => {
+    const f = fine(id); let R = new Set(f);
+    const hop = X => { const o = new Set(); X.forEach(x => (adj.get(x) || []).forEach(y => o.add(y))); return o; };
+    let H = hop(f); H.forEach(x => R.add(x));
+    if (S.depth === 2) hop(H).forEach(x => R.add(x));
+    return R;
+  });
+  if (S.comb === 'and' && sets.length > 1) { return sets.reduce((a, b) => new Set([...a].filter(x => b.has(x)))); }
+  const U = new Set(); sets.forEach(s => s.forEach(x => U.add(x))); return U;
+}
+function select(id, add) { if (add) { const i = S.sel.indexOf(id); i >= 0 ? S.sel.splice(i, 1) : S.sel.push(id); } else S.sel = S.sel.length === 1 && S.sel[0] === id ? [] : [id];
+  autoExpand(); render(); detail(S.sel[S.sel.length - 1]); }
+function autoExpand() { const R = related(); if (!R) return; for (const [gid, set] of Object.entries(fineOf)) { if (!gid.startsWith('B:') && !gid.startsWith('wld:')) continue; let n = 0; set.forEach(x => { if (R.has(x)) n++; }); if (n && n <= 60 && (gid.startsWith('B:') || S.lk === 'atom')) S.expanded.add(gid); } }
+function markTest(l) { for (const m of S.marks) { if (m === 'miss' && l.gap === 'lk_missing') return true; if (m === 'part' && l.gap === 'lk_partial') return true; if (m === 'paid' && l.tx.some(t => 'BC'.includes(t[0]))) return true; if (m === 'ext' && l.tx.some(t => t[0] === 'D')) return true; } return false; }
+function paint() {
+  const R = related(), q = S.q.trim().toLowerCase();
+  for (const [id, n] of Object.entries(els)) {
+    n.classList.remove('lit', 'dim', 'sel', 'hit', 'mk'); const bd = n.querySelector('.badge'); bd.style.display = 'none';
+    if (S.sel.includes(id)) n.classList.add('sel');
+    if (R) { const f = fine(id); let c = 0; f.forEach(x => { if (R.has(x)) c++; }); if (c) { if (!S.sel.includes(id)) n.classList.add('lit'); if (f.size > 1 || id.includes(':') && fineOf[id]) { bd.textContent = c; bd.style.display = ''; } } else n.classList.add('dim'); }
+    if (q) { const t = n.textContent.toLowerCase(); if (t.includes(q)) n.classList.add('hit'); }
+    if (S.marks.size) { if (id.startsWith('L:') && markTest(LD[id.slice(2)])) n.classList.add('mk'); else if (fineOf[id] && (id.startsWith('B:') || id.startsWith('sec:'))) { let c = 0; fineOf[id].forEach(x => { if (markTest(LD[x.slice(2)])) c++; }); if (c) { n.classList.add('mk'); if (!n.classList.contains('lit') && !R) { bd.textContent = c; bd.style.display = ''; } } } }
+  }
+  requestAnimationFrame(drawEdges);
+}
+// ---------- рёбра
+function anchor(id) { let e = els[id]; if (e) return e; const p = parentOf[id]; if (p && els[p]) return els[p]; for (const g in fineOf) if (els[g] && fineOf[g].has(id) && (g.startsWith('B:') || g.startsWith('sec:') || g.startsWith('wld:') || g.startsWith('dom:') || g.startsWith('svc:'))) return els[g]; return null; }
+function pt(e, side) { const st = $('#stage').getBoundingClientRect(), r = e.getBoundingClientRect(), col = e.closest('.list').getBoundingClientRect(); let y = r.top + r.height / 2; const cl = Math.min(Math.max(y, col.top + 4), col.bottom - 4); const off = cl !== y; return {x: (side === 'r' ? r.right : r.left) - st.left + $('#stage').scrollLeft, y: cl - st.top + $('#stage').scrollTop, off}; }
+function drawEdges() {
+  const svg = $('#svg'), st = $('#stage'); svg.setAttribute('width', st.scrollWidth); svg.setAttribute('height', st.scrollHeight); svg.style.width = st.scrollWidth + 'px'; svg.style.height = st.scrollHeight + 'px'; svg.innerHTML = '';
+  const out = []; const curve = (a, b, c, w, o) => { const dx = (b.x - a.x) / 2; out.push(`<path d="M${a.x},${a.y} C${a.x + dx},${a.y} ${b.x - dx},${b.y} ${b.x},${b.y}" fill="none" stroke="${c}" stroke-width="${w}" stroke-opacity="${o}"/>`); };
+  const R = related();
+  if (!R) { // фон: сводные связи ветвь → ценность → сервис/функция → класс транзакции
+    for (const b of D.branches) { const a = els['B:' + b.id]; if (!a) continue; const A = pt(a, 'r'); for (const [v, n] of Object.entries(b.values)) { const e = els['V:' + v]; if (!e) continue; curve(A, pt(e, 'l'), SECCOL[b.sec], .6 + .7 * Math.sqrt(n), .22); } }
+    for (const [v, fs] of Object.entries(D.valueFunc)) { const e = els['V:' + v]; if (!e) continue; const A = pt(e, 'r'); for (const [f, n] of Object.entries(fs)) { const t = anchor('F:' + f) || (S.lk === 'atom' ? null : null); if (t) curve(A, pt(t, 'l'), '#2b4eac', .5 + .5 * Math.sqrt(n), .16); } }
+    if (S.lk === 'atom') for (const a of D.atoms) { const e = els['V:' + a.v], t = anchor('A:' + a.id); if (e && t) curve(pt(e, 'r'), pt(t, 'l'), '#2b4eac', .5, .1); }
+    for (const [s, ts] of Object.entries(D.svcTx)) { const e = S.lk === 'func' ? els['svc:' + s] : null; if (!e) continue; const A = pt(e, 'r'); for (const [t, n] of Object.entries(ts)) { const x = els['T:' + t]; if (x) curve(A, pt(x, 'l'), '#7f95c4', .5 + .4 * Math.sqrt(n), .22); } }
+    svg.innerHTML = out.join(''); return; }
+  let drawn = 0;
+  for (const sid of S.sel) {
+    const se = els[sid] || anchor(sid); if (!se) continue; const sc = colOfNode(sid);
+    for (const [id, e] of Object.entries(els)) {
+      if (id === sid || !e.classList.contains('lit') || e.classList.contains('group') && false) continue; const c = colOfNode(id); if (c === sc) continue; if (drawn > 500) break;
+      const left = c > sc; const A = pt(se, left ? 'r' : 'l'), B = pt(e, left ? 'l' : 'r'); curve(A, B, '#e4572e', 1.6, B.off || A.off ? .25 : .55); drawn++;
+    }
+  }
+  svg.innerHTML = out.join('');
+}
+// ---------- панель описания
+const chipsFor = (ids, pre) => ids.map(i => `<span class="rel" data-sel="${pre}${i}">${esc(i)}</span>`).join('');
+function relBlock(title, items) { return items.length ? `<h4>${title} (${items.length})</h4>` + items.slice(0, 80).map(([id, label]) => `<span class="rel" data-sel="${id}">${esc(label)}</span>`).join('') + (items.length > 80 ? `<p class="mut">… и ещё ${items.length - 80}</p>` : '') : ''; }
+function neighbors(id) { const s = adj.get(id) || new Set(); const by = {L: [], V: [], F: [], A: [], T: [], P: []}; s.forEach(x => by[x[0]] && by[x[0]].push(x)); return by; }
+function detail(id) {
+  const d = $('#detail'); if (!id) { return; } let h = '';
+  const t = id.split(':')[0], key = id.slice(id.indexOf(':') + 1);
+  const nb = neighbors(id);
+  const rel = (by) => relBlock('Страницы сайта', by.L.map(x => [x, x.slice(2) + ' ' + (LD[x.slice(2)] ? LD[x.slice(2)].name.slice(0, 40) : '')])) + relBlock('Ценности', by.V.map(x => [x, x.slice(2) + ' ' + VD[x.slice(2)].name])) + relBlock('Функции и задачи ЛК', by.F.map(x => [x, x.slice(2) + ' ' + (FD[x.slice(2)] ? FD[x.slice(2)].name.slice(0, 40) : '')])) + relBlock('Части ЛК', by.A.map(x => [x, AD[x.slice(2)].name.slice(0, 42)])) + relBlock('Транзакции', by.T.map(x => [x, x.slice(2) + ' ' + TXD[x.slice(2)].name])) + relBlock('Предложения ЛК+', by.P.map(x => [x, D.props[+x.slice(2)].name.slice(0, 50)]));
+  if (t === 'L') { const l = LD[key]; h = `<h3>${esc(l.id)} · ${esc(l.name)}</h3><p class="mut">${esc(l.type)} · ветвь ${esc(l.br)} ${esc(BD[l.br].name)}</p><div class="kv"><b>Ценность</b><span>${esc(l.v)} ${esc(VD[l.v].name)}</span><b>Роль страницы</b><span>${esc(ROLE[l.role] || l.role)}</span><b>Покрытие в ЛК</b><span style="color:${GAPC[l.gap]};font-weight:700">${GAPN[l.gap]}</span><b>Транзакции</b><span>${l.tx.map(txChip).join('') || '—'}</span><b>Призыв</b><span>${esc(l.cta || '—')}</span><b>Фраз США</b><span>${l.ph}</span></div><p>${esc(l.note || '')}</p>${l.res ? `<h4>Результат на странице</h4><p>${esc(l.res)}</p>` : ''}${rel(nb)}`; }
+  else if (t === 'B') { const b = BD[key]; h = `<h3>${esc(b.id)} · ${esc(b.name)}</h3><p class="mut">${b.leaves} страниц · ${b.ph} фраз США</p><div class="kv"><b>Принимает</b><span>${b.gap.none || 0}</span><b>Частично</b><span>${b.gap.lk_partial || 0}</span><b>Пары нет</b><span style="color:var(--red)">${b.gap.lk_missing || 0}</span></div><h4>Основные ценности</h4>${Object.entries(b.values).slice(0, 8).map(([v, n]) => `<span class="rel" data-sel="V:${v}">${v} ${esc(VD[v].name)} (${n})</span>`).join('')}<h4>Транзакции</h4>${Object.entries(b.tx).map(([x, n]) => `<span class="rel" data-sel="T:${x}">${x} ×${n}</span>`).join('')}`; }
+  else if (t === 'sec') { const s = D.sections.find(x => x.slug === key); h = `<h3>${esc(s.name)}</h3><p class="mut">${esc(s.desc || '')}</p>` + s.branches.map(b => `<span class="rel" data-sel="B:${b}">${b} ${esc(BD[b].name)}</span>`).join(''); }
+  else if (t === 'V') { const v = VD[key]; h = `<h3>${esc(v.id)} · ${esc(v.name)}</h3><p class="mut">${esc(v.dname)}</p><p>${esc(v.result)}</p><div class="kv"><b>Страниц сайта</b><span>${v.site}</span><b>Частей ЛК</b><span>${v.lk}</span><b>Транзакции</b><span>${v.tx.map(txChip).join('')}</span></div>${v.impr.length ? '<h4>Замечания к ЛК</h4><ul>' + v.impr.map(i => `<li>${esc(i)}</li>`).join('') + '</ul>' : ''}${rel(nb)}`; }
+  else if (t === 'F') { const f = FD[key]; h = `<h3>${esc(f.id)} · ${esc(f.name)}</h3><p class="mut">${esc(SVD[f.svc].name)}${f.kind === 'task' ? ' · задача семьи' : ''}</p><div class="kv">${f.why ? `<b>Зачем</b><span>${esc(f.why)}</span>` : ''}${f.lever ? `<b>Рычаг</b><span>${esc(f.lever)}</span>` : ''}${f.access ? `<b>Доступ</b><span>${esc(f.access)}</span>` : ''}${f.status ? `<b>Статус</b><span>${esc(f.status)}</span>` : ''}</div>${rel(nb)}`; }
+  else if (t === 'A') { const a = AD[key]; h = `<h3>${esc(a.name)}</h3><p class="mut">${KIND[a.kind]} · мир «${esc(a.worldName)}» · ${esc(a.id)}</p><div class="kv"><b>Ценность</b><span>${esc(a.v)} ${esc(VD[a.v].name)}</span><b>Роль</b><span>${esc(ROLE[a.role] || a.role)}</span><b>Транзакции</b><span>${a.tx.map(txChip).join('') || '—'}</span><b>Ветви сайта</b><span>${(a.site || []).map(b => `<span class="rel" data-sel="B:${b}">${b}</span>`).join('') || '—'}</span></div><p>${esc(a.note || '')}</p>${a.improve ? `<h4>Замечание</h4><p>${esc(a.improve)}</p>` : ''}${rel(nb)}`; }
+  else if (t === 'T') { const x = TXD[key]; h = `<h3>${esc(x.id)} · ${esc(x.name)}</h3><p class="mut">Класс ${x.cls}: ${esc(x.cls_name)}</p><div class="kv"><b>Получатель</b><span>${esc(x.payee)}</span><b>Доход MainExperts</b><span>${esc(x.rev)}</span><b>Повторяемость</b><span>${esc(x.recur)}</span></div>${rel(nb)}`; }
+  else if (t === 'P') { const p = D.props[+key]; h = `<h3>${esc(p.name)}</h3><p class="mut">${KIND[p.kind] || p.kind} · ценность ${esc(p.value)} · приоритет ${esc(p.priority)}${p.bet ? ' · ставка' : ''}</p><p>${esc(p.summary)}</p><div class="kv"><b>Бесплатно до платного</b><span>${esc(p.free_first || '—')}</span><b>Когда платное</b><span>${esc(p.trigger || '—')}</span><b>Получатель</b><span>${esc(p.payee || '—')}</span><b>Транзакции</b><span>${p.tx.map(txChip).join('')}</span>${p.surface ? `<b>На главной</b><span>${esc(p.surface)} ${esc((p.states || []).join(', '))}</span>` : ''}</div>${p.risks ? `<h4>Риски</h4><p>${esc(p.risks)}</p>` : ''}${rel(nb)}`; }
+  else if (t === 'dom' || t === 'svc' || t === 'wld' || t === 'cls') { const names = {dom: D.domains.find(x => x.id === key), svc: SVD[key], wld: D.worlds.find(x => x.id === key)}; const n = names[t]; h = `<h3>${esc(n ? (n.name) : key)}</h3><p class="mut">${fine(id).size} объектов внутри</p>${n && n.desc ? `<p>${esc(n.desc)}</p>` : ''}`; }
+  else if (t === 'need') { const g = D.need_groups.find(x => x.id === key); h = `<h3>${esc(g.id)} · ${esc(g.name)}</h3><p><b>Место в меню:</b> ${esc(g.place)}</p><p class="mut">${esc(g.why)}</p><div class="kv"><b>Страниц</b><span>${g.leaves}</span><b>Спрос (фразы США)</b><span>${g.demand}%</span><b>Без пары в ЛК</b><span>${g.no_pair}</span><b>Платных страниц</b><span>${g.paid_pages}</span></div>`; }
+  else if (t === 'state') { const s = D.home.states.find(x => x.id === key); h = `<h3>${esc(s.id)} · ${esc(s.name)}</h3><p class="mut">${esc(s.who)} · ${esc(s.cond)}</p><div class="kv"><b>Дальше по делу</b><span>${esc(s.l1)}</span><b>Оффер</b><span>${esc(s.offer)} ${(s.offer_tx || []).map(txChip).join('')}</span><b>Платное</b><span>${esc(s.paid)}</span><b>Запрещено</b><span>${esc(s.ban)}</span></div>`; }
+  d.innerHTML = h; d.querySelectorAll('[data-sel]').forEach(e => e.addEventListener('click', () => { const id = e.dataset.sel; focusNode(id); select(id, false); })); d.scrollTop = 0;
+}
+function focusNode(id) { if (id.startsWith('L:')) { const b = LD[id.slice(2)].br; S.expanded.add('B:' + b); } if (id.startsWith('A:') && S.lk !== 'atom') { S.lk = 'atom'; document.querySelectorAll('[data-lkmode]').forEach(x => x.classList.toggle('on', x.dataset.lkmode === 'atom')); } if (id.startsWith('A:')) S.expanded.add('wld:' + AD[id.slice(2)].world); if (id.startsWith('F:') && S.lk !== 'func') { S.lk = 'func'; document.querySelectorAll('[data-lkmode]').forEach(x => x.classList.toggle('on', x.dataset.lkmode === 'func')); } }
+// ---------- вкладка «Главная и меню»
+function buildHome() {
+  const H = D.home; let h = '<p class="hint">Нажмите карточку потребности или состояния: на вкладке «Карта» подсветятся связанные ценности, страницы, части кабинета и транзакции.</p>';
+  h += '<h2>Три слоя навигации</h2><div class="cards">' + H.nav_layers.map(n => `<div class="card"><b>${esc(n.name)}</b><small>${esc(n.role)}</small><ul style="margin:4px 0 0 16px;padding:0">${n.items.map(i => `<li>${esc(i)}</li>`).join('')}</ul><small>${esc(n.note)}</small></div>`).join('') + '</div>';
+  h += '<h2>Потребности карты сайта и место в меню</h2><div class="cards">' + D.need_groups.map(g => `<div class="card" data-need="need:${g.id}"><b>${g.id} · ${esc(g.name)}</b><small>${g.leaves} страниц · спрос ${g.demand}% · без пары в ЛК ${g.no_pair} · платных ${g.paid_pages}</small><small>${esc(g.place)}</small></div>`).join('') + '</div>';
+  h += '<h2>Состояния клиента: что показывает главная</h2><div class="cards">' + H.states.map(s => `<div class="card" data-need="state:${s.id}"><b>${s.id} · ${esc(s.name)}</b><small>${esc(s.who)}: ${esc(s.cond)}</small><small>Дальше: ${esc(s.l1)}</small><small>Оффер: ${esc(s.offer)} ${(s.offer_tx || []).map(txChip).join('')}</small></div>`).join('') + '</div>';
+  h += '<h2>Правила выбора оффера</h2><table><tr><th>Код</th><th>Правило</th><th>Содержание</th></tr>' + H.rules.map(r => `<tr><td>${r.id}</td><td><b>${esc(r.name)}</b></td><td>${esc(r.text)}</td></tr>`).join('') + '</table>';
+  h += '<h2>Корзина</h2><table><tr><th>Код</th><th>Правило</th><th>Содержание</th></tr>' + H.cart_rules.map(r => `<tr><td>${r.id}</td><td><b>${esc(r.name)}</b></td><td>${esc(r.text)}</td></tr>`).join('') + '</table>';
+  h += '<p class="hint" style="margin-top:14px">Меню, состояния и правила — предложение, не утверждено. Спрос считан по фразам США; для СНГ и MENA веса групп могут быть другими.</p>';
+  $('#home').innerHTML = h; $('#home').querySelectorAll('[data-need]').forEach(c => c.addEventListener('click', () => { setTab('map'); S.sel = [c.dataset.need]; autoExpand(); render(); detail(c.dataset.need); }));
+}
+function setTab(t) { document.querySelectorAll('[data-tab]').forEach(b => b.classList.toggle('on', b.dataset.tab === t)); $('#stage').style.display = t === 'map' ? 'flex' : 'none'; $('#home').style.display = t === 'home' ? 'block' : 'none'; $('#detail').style.display = t === 'map' ? '' : 'none'; if (t === 'map') requestAnimationFrame(drawEdges); }
+// ---------- управление
+document.querySelectorAll('[data-tab]').forEach(b => b.onclick = () => setTab(b.dataset.tab));
+document.querySelectorAll('[data-depth]').forEach(b => b.onclick = () => { S.depth = +b.dataset.depth; document.querySelectorAll('[data-depth]').forEach(x => x.classList.toggle('on', x === b)); autoExpand(); render(); });
+document.querySelectorAll('[data-comb]').forEach(b => b.onclick = () => { S.comb = b.dataset.comb; document.querySelectorAll('[data-comb]').forEach(x => x.classList.toggle('on', x === b)); autoExpand(); render(); });
+document.querySelectorAll('[data-lkmode]').forEach(b => b.onclick = () => { S.lk = b.dataset.lkmode; document.querySelectorAll('[data-lkmode]').forEach(x => x.classList.toggle('on', x === b)); S.sel = S.sel.filter(i => !i.startsWith('F:') && !i.startsWith('A:') && !i.startsWith('svc:') && !i.startsWith('wld:')); autoExpand(); render(); });
+document.querySelectorAll('[data-mark]').forEach(b => b.onclick = () => { const m = b.dataset.mark; S.marks.has(m) ? S.marks.delete(m) : S.marks.add(m); b.classList.toggle('on'); paint(); });
+$('#clear').onclick = () => { S.sel = []; S.q = ''; $('#q').value = ''; render(); };
+let allOpen = false; $('#expand').onclick = () => { allOpen = !allOpen; S.expanded = new Set(); if (allOpen) { D.branches.forEach(b => S.expanded.add('B:' + b.id)); D.worlds.forEach(w => S.expanded.add('wld:' + w.id)); } $('#expand').textContent = allOpen ? 'Свернуть всё' : 'Развернуть всё'; render(); };
+$('#q').addEventListener('input', e => { S.q = e.target.value; const q = S.q.trim().toLowerCase(); if (q.length >= 2) { D.leaves.forEach(l => { if ((l.id + ' ' + l.name).toLowerCase().includes(q)) S.expanded.add('B:' + l.br); }); if (S.lk === 'atom') D.atoms.forEach(a => { if (a.name.toLowerCase().includes(q)) S.expanded.add('wld:' + a.world); }); render(); const f = document.querySelector('.node.hit'); if (f) f.scrollIntoView({block: 'center'}); } else paint(); });
+['L0', 'L1', 'L2', 'L3'].forEach(i => $('#' + i).addEventListener('scroll', () => requestAnimationFrame(drawEdges)));
+$('#stage').addEventListener('scroll', () => requestAnimationFrame(drawEdges)); window.addEventListener('resize', () => requestAnimationFrame(drawEdges));
+buildHome(); render();
+const sp = new URLSearchParams(location.hash.slice(1)); if (sp.get('sel')) { sp.get('sel').split(',').forEach(i => S.sel.push(i)); autoExpand(); render(); detail(S.sel[0]); }
+</script></body></html>
