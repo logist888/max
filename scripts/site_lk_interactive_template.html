@@ -44,6 +44,7 @@ main{flex:1;display:flex;min-height:0}
 #detail p{margin:3px 0}#detail .mut{color:var(--mut)}
 .rel{display:inline-block;border:1px solid var(--line);background:#fff;border-radius:5px;padding:1px 6px;margin:0 3px 3px 0;cursor:pointer;font-size:12px}.rel:hover{background:var(--light);border-color:var(--blue)}
 .kv{display:grid;grid-template-columns:auto 1fr;gap:2px 10px;font-size:12px}.kv b{color:var(--mut);font-weight:600}
+#menu{display:none;flex:1;overflow:auto;padding:14px 18px}
 #home{display:none;flex:1;overflow:auto;padding:14px 18px}
 #home h2{color:var(--navy);margin:16px 0 6px;font-size:15px}
 .cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:8px}
@@ -51,6 +52,18 @@ main{flex:1;display:flex;min-height:0}
 .card b{color:var(--navy)}.card small{display:block;color:var(--mut);margin-top:2px}
 table{border-collapse:collapse;width:100%;font-size:12px}th{background:var(--light);text-align:left;padding:4px 7px;border-bottom:1px solid var(--line)}td{padding:4px 7px;border-bottom:1px solid var(--line);vertical-align:top}
 .hint{color:var(--mut);font-size:12px;margin:2px 0}
+.tagc{display:inline-block;font-size:9.5px;font-weight:700;border-radius:4px;padding:0 4px;margin-left:3px;background:#e7f3ea;color:#1f6e3a;border:1px solid #b9dcc4}
+.tagc.cand{background:#fff4d6;color:#8a6612;border-color:#ecd48c}
+.node.cand{border-style:dashed;background:#fffdf5}.node.mt{box-shadow:inset 0 0 0 2px #2f9e5a}
+.phones{display:flex;gap:18px;flex-wrap:wrap;align-items:flex-start;margin:10px 0 20px}
+.phone{width:215px;border:2px solid var(--navy);border-radius:22px;background:#fff;overflow:hidden;display:flex;flex-direction:column;min-height:420px}
+.ph-h{background:var(--navy);color:#fff;padding:9px 12px;font-weight:700;font-size:13px;cursor:pointer}.ph-h small{display:block;font-weight:400;color:#c9d3ec;font-size:10.5px}
+.ph-b{flex:1;padding:8px 9px;background:var(--band);font-size:11.5px}
+.ph-s{border:1px solid var(--line);background:#fff;border-radius:7px;padding:4px 8px;color:var(--mut);margin-bottom:7px}
+.ph-g{display:grid;grid-template-columns:1fr 1fr 1fr;gap:5px}.ph-t{background:#fff;border:1px solid var(--line);border-radius:8px;padding:5px 3px;text-align:center;font-size:10px;line-height:1.15;cursor:pointer;min-height:44px}.ph-t:hover{border-color:var(--blue)}.ph-t.p2{opacity:.45;border-style:dashed}.ph-t b{display:block;color:var(--blue);font-size:11px}
+.ph-w{display:flex;gap:5px;margin-top:7px}.ph-w div{flex:1;background:#fff;border:1px solid var(--line);border-radius:7px;padding:4px;text-align:center;font-size:10px}
+.ph-tab{background:#fff;border:1px solid var(--line);border-radius:8px;padding:6px 8px;margin-bottom:6px;cursor:pointer}.ph-tab:hover{border-color:var(--blue)}.ph-tab b{color:var(--navy)}.ph-tab small{display:block;color:var(--mut);font-size:10.5px;margin-top:2px}
+.ph-n{display:flex;border-top:1px solid var(--line);background:#fff}.ph-n div{flex:1;text-align:center;padding:7px 2px;font-size:10px;color:var(--mut)}.ph-n div.fix{color:var(--navy);font-weight:800}
 footer{padding:4px 16px;border-top:1px solid var(--line);color:var(--mut);font-size:11px}
 @media (max-width:900px){#detail{display:none}}
 </style></head>
@@ -68,9 +81,11 @@ footer{padding:4px 16px;border-top:1px solid var(--line);color:var(--mut);font-s
   <button class="chipb on" data-comb="or">любой</button><button class="chipb" data-comb="and">все сразу</button>
   <span class="sep"></span><span class="lbl">Кабинет</span>
   <button class="chipb on" data-lkmode="func">функции</button><button class="chipb" data-lkmode="atom">части (экраны, листы, действия)</button>
+  <span class="sep"></span><span class="lbl">Рынок</span>
+  <button class="chipb" data-mkt="RU">РФ</button><button class="chipb" data-mkt="CIS">СНГ</button><button class="chipb" data-mkt="MENA">MENA</button><button class="chipb" data-mkt="AE">ОАЭ</button><button class="chipb" data-mkt="US">США</button>
   <span class="sep"></span><span class="lbl">Отметить страницы</span>
   <button class="chipb" data-mark="miss">нет пары в ЛК</button><button class="chipb" data-mark="part">частично</button><button class="chipb" data-mark="paid">платёж B/C</button><button class="chipb" data-mark="ext">платёж организации D</button>
-  <div class="tabs"><button class="btn on" data-tab="map">Карта</button><button class="btn" data-tab="home">Главная и меню</button></div>
+  <div class="tabs"><button class="btn on" data-tab="map">Карта</button><button class="btn" data-tab="menu">Меню сервисов</button><button class="btn" data-tab="home">Главная и правила</button></div>
  </div>
 </header>
 <main>
@@ -80,10 +95,11 @@ footer{padding:4px 16px;border-top:1px solid var(--line);color:var(--mut);font-s
   <div class="col c2"><h2>Личный кабинет <small id="n2"></small></h2><div class="list" id="L2"></div></div>
   <div class="col c3"><h2>Транзакции <small id="n3"></small></h2><div class="list" id="L3"></div></div>
  </div>
+ <div id="menu"></div>
  <div id="home"></div>
- <aside id="detail"><h3>Что это</h3><p class="mut">Слева направо: страницы сайта → ценности → части личного кабинета → транзакции. Нажмите на пункт, чтобы увидеть связи и описание. Рамка пунктиром — отмеченные страницы. Число на пункте — сколько связанных объектов внутри.</p><h4>Классы транзакций</h4><p><span class="chip cA">A</span> конверсия без оплаты · <span class="chip cB">B</span> платёж MainExperts · <span class="chip cC">C</span> платёж партнёру · <span class="chip cD">D</span> обязательный внешний платёж</p></aside>
+ <aside id="detail"><h3>Что это</h3><p class="mut">Зелёная рамка и метки РФ, ОАЭ, США у страниц — из национальных онтологий; жёлтые пунктирные пункты — кандидаты в новые страницы по фразам корпуса (РФ, СНГ, MENA), в карту сайта не внесены.</p><p class="mut">Слева направо: страницы сайта → ценности → части личного кабинета → транзакции. Нажмите на пункт, чтобы увидеть связи и описание. Рамка пунктиром — отмеченные страницы. Число на пункте — сколько связанных объектов внутри.</p><h4>Классы транзакций</h4><p><span class="chip cA">A</span> конверсия без оплаты · <span class="chip cB">B</span> платёж MainExperts · <span class="chip cC">C</span> платёж партнёру · <span class="chip cD">D</span> обязательный внешний платёж</p></aside>
 </main>
-<footer>Данные: docs/site-lk (ontology.json, leaf-mapping-clean.json, atom-mapping-flat.json, home.json), карта сайта v3.0. Спрос в меню главной считан по фразам США.</footer>
+<footer>Данные: docs/site-lk (ontology.json, leaf-mapping-clean.json, atom-mapping-flat.json, home.json, menu.json, demand-by-market.json, local-leaves.json), карта сайта v3.0. Спрос — доли объёма запросов по рынкам, выборочная разметка, интервал ±1–4 п.п.; метки рынка у страниц — из национальных онтологий (13 стран и США), у кандидатов — из корпуса.</footer>
 <script>
 const D = __DATA__;
 const $ = s => document.querySelector(s), el = (t, c, h) => { const e = document.createElement(t); if (c) e.className = c; if (h != null) e.innerHTML = h; return e; };
@@ -105,6 +121,11 @@ for (const l of D.leaves) {
 }
 for (const a of D.atoms) { const A = 'A:' + a.id; add(A, 'V:' + a.v); a.tx.forEach(t => { add(A, 'T:' + t); add('V:' + a.v, 'T:' + t); }); }
 D.props.forEach((p, i) => { const P = 'P:' + i; add(P, 'V:' + p.value); p.tx.forEach(t => add(P, 'T:' + t)); (p.site_pair || []).forEach(c => { if (LD[c]) add(P, 'L:' + c); }); });
+const CD = Object.fromEntries(D.local.map(c => [c.id, c]));
+D.local.forEach(c => { const m = /^([QN]\d+\.[0-9a-zA-Z.]+)/.exec(c.nearest_leaf || ''); if (m && LD[m[1]]) add('C:' + c.id, 'L:' + m[1]); });
+const MKN = {RU: 'РФ', CIS: 'СНГ', MENA: 'MENA', AE: 'ОАЭ', US: 'США'};
+const ccTagM = m => `<span class="tagc cand">${({RU:'РФ',CIS:'СНГ',MENA:'MENA'})[m] || m}</span>`;
+const ccTag = l => { const cc = l.cc || []; const known = cc.filter(x => MKN[x]).map(x => `<span class="tagc">${MKN[x]}</span>`).join(''); const rest = cc.filter(x => !MKN[x]).length; return known + (rest ? `<span class="tagc">+${rest}</span>` : ''); };
 // ---------- состав групп
 const fineOf = {}; // идентификатор группы → множество конечных объектов
 const branchLeaves = {}; D.leaves.forEach(l => (branchLeaves[l.br] = branchLeaves[l.br] || []).push(l));
@@ -116,12 +137,13 @@ D.worlds.forEach(w => fineOf['wld:' + w.id] = new Set(D.atoms.filter(a => a.worl
 ['A', 'B', 'C', 'D'].forEach(c => fineOf['cls:' + c] = new Set(D.tx.filter(t => t.cls === c).map(t => 'T:' + t.id)));
 D.need_groups.forEach(g => { const vs = D.values.filter(v => g.domains.includes(v.domain)).map(v => 'V:' + v.id); fineOf['need:' + g.id] = new Set(vs); });
 D.home.states.forEach(s => fineOf['state:' + s.id] = new Set([...(s.v || []).map(v => 'V:' + v), ...(s.offer_tx || []).concat(s.l1_tx || []).map(t => 'T:' + t)]));
+D.menu.services.forEach(sv => { const all = new Set(); sv.tabs.forEach((t, i) => { const f = new Set(D.leaves.filter(l => t.branches.includes(l.br)).map(l => 'L:' + l.id)); fineOf['tab:' + sv.id + ':' + i] = f; f.forEach(x => all.add(x)); }); fineOf['sv:' + sv.id] = all; });
 const fine = id => fineOf[id] || new Set([id]);
 // ---------- состояние
-const S = {sel: [], depth: 1, comb: 'or', lk: 'func', marks: new Set(), expanded: new Set(), q: ''};
+const S = {sel: [], depth: 1, comb: 'or', lk: 'func', marks: new Set(), mkts: new Set(), expanded: new Set(), q: '', mk: 'RU_YA'};
 const els = {}; // идентификатор узла → элемент
 const parentOf = {}; // видимый ребёнок → группа
-const colOfNode = id => id.startsWith('L:') || id.startsWith('B:') || id.startsWith('sec:') ? 0 : id.startsWith('V:') || id.startsWith('dom:') ? 1 : id.startsWith('F:') || id.startsWith('A:') || id.startsWith('svc:') || id.startsWith('wld:') ? 2 : 3;
+const colOfNode = id => id.startsWith('L:') || id.startsWith('C:') || id.startsWith('tab:') || id.startsWith('sv:') || id === 'newb' || id.startsWith('B:') || id.startsWith('sec:') ? 0 : id.startsWith('V:') || id.startsWith('dom:') ? 1 : id.startsWith('F:') || id.startsWith('A:') || id.startsWith('svc:') || id.startsWith('wld:') ? 2 : 3;
 function gapBar(g) { const t = Math.max(1, (g.none || 0) + (g.lk_partial || 0) + (g.lk_missing || 0)); return '<div class="gapbar">' + ['none', 'lk_partial', 'lk_missing'].map(k => `<i style="width:${100 * (g[k] || 0) / t}%;background:${GAPC[k]}"></i>`).join('') + '</div>'; }
 function node(id, cls, title, sub, idl, extra) {
   const n = el('div', 'node ' + cls); n.dataset.id = id;
@@ -136,10 +158,12 @@ function render() {
   for (const s of D.sections) {
     const g = node('sec:' + s.slug, 'group sec', s.name, `${fineOf['sec:' + s.slug].size} стр.`, ''); g.style.setProperty('--sc', SECCOL[s.slug]); g.style.borderLeft = `6px solid ${SECCOL[s.slug]}`; L0.appendChild(g);
     for (const bc of s.branches) {
-      const b = BD[bc]; const bn = node('B:' + bc, 'child', b.name + (b.new ? ' (новая)' : ''), `${b.leaves} стр.`, bc, gapBar(b.gap)); L0.appendChild(bn);
-      if (S.expanded.has('B:' + bc)) for (const l of branchLeaves[bc] || []) { const ln = node('L:' + l.id, 'leafn', l.name, `<span style="color:${GAPC[l.gap]}">●</span> ${l.type} · ${esc(D.valueName[l.v])} ${l.tx.map(txChip).join('')}`, l.id); L0.appendChild(ln); parentOf['L:' + l.id] = 'B:' + bc; }
+      const b = BD[bc]; const bn = node('B:' + bc, 'child', b.name + (b.new ? ' (новая)' : ''), `${b.leaves} стр. ${ccTag(b)} ${(D.local.filter(c => c.branch === bc).length) ? `<span class="tagc cand">+${D.local.filter(c => c.branch === bc).length} кандидатов</span>` : ''}`, bc, gapBar(b.gap)); L0.appendChild(bn);
+      if (S.expanded.has('B:' + bc)) for (const l of branchLeaves[bc] || []) { const ln = node('L:' + l.id, 'leafn', l.name, `<span style="color:${GAPC[l.gap]}">●</span> ${l.type} · ${esc(D.valueName[l.v])} ${l.tx.map(txChip).join('')} ${ccTag(l)}`, l.id); L0.appendChild(ln); parentOf['L:' + l.id] = 'B:' + bc; }
+      if (S.expanded.has('B:' + bc)) for (const c of D.local.filter(c => c.branch === bc)) { const cn = node('C:' + c.id, 'leafn cand', c.name, `кандидат · ${ccTagM(c.market)} · ${(c.total_volume || 0).toLocaleString('ru')} в мес.`, ''); L0.appendChild(cn); parentOf['C:' + c.id] = 'B:' + bc; }
     }
   }
+  { const newc = D.local.filter(c => String(c.branch).startsWith('NEW:')); if (newc.length) { const g = node('newb', 'group', 'Новые ветви (кандидаты из корпуса)', `${newc.length} кандидатов`, ''); L0.appendChild(g); newc.forEach(c => { const cn = node('C:' + c.id, 'leafn cand', c.name, `${c.branch.slice(4)} · ${ccTagM(c.market)}`, ''); L0.appendChild(cn); }); } }
   // ценности
   for (const d of D.domains) {
     L1.appendChild(node('dom:' + d.id, 'group', d.name, '', d.id));
@@ -182,14 +206,16 @@ function related() {
 function select(id, add) { if (add) { const i = S.sel.indexOf(id); i >= 0 ? S.sel.splice(i, 1) : S.sel.push(id); } else S.sel = S.sel.length === 1 && S.sel[0] === id ? [] : [id];
   autoExpand(); render(); detail(S.sel[S.sel.length - 1]); }
 function autoExpand() { const R = related(); if (!R) return; for (const [gid, set] of Object.entries(fineOf)) { if (!gid.startsWith('B:') && !gid.startsWith('wld:')) continue; let n = 0; set.forEach(x => { if (R.has(x)) n++; }); if (n && n <= 60 && (gid.startsWith('B:') || S.lk === 'atom')) S.expanded.add(gid); } }
+function mktLeaf(l) { return [...S.mkts].some(m => (l.cc || []).includes(m)); }
 function markTest(l) { for (const m of S.marks) { if (m === 'miss' && l.gap === 'lk_missing') return true; if (m === 'part' && l.gap === 'lk_partial') return true; if (m === 'paid' && l.tx.some(t => 'BC'.includes(t[0]))) return true; if (m === 'ext' && l.tx.some(t => t[0] === 'D')) return true; } return false; }
 function paint() {
   const R = related(), q = S.q.trim().toLowerCase();
   for (const [id, n] of Object.entries(els)) {
-    n.classList.remove('lit', 'dim', 'sel', 'hit', 'mk'); const bd = n.querySelector('.badge'); bd.style.display = 'none';
+    n.classList.remove('lit', 'dim', 'sel', 'hit', 'mk', 'mt'); const bd = n.querySelector('.badge'); bd.style.display = 'none';
     if (S.sel.includes(id)) n.classList.add('sel');
     if (R) { const f = fine(id); let c = 0; f.forEach(x => { if (R.has(x)) c++; }); if (c) { if (!S.sel.includes(id)) n.classList.add('lit'); if (f.size > 1 || id.includes(':') && fineOf[id]) { bd.textContent = c; bd.style.display = ''; } } else n.classList.add('dim'); }
     if (q) { const t = n.textContent.toLowerCase(); if (t.includes(q)) n.classList.add('hit'); }
+    if (S.mkts.size) { let hit = false; if (id.startsWith('L:')) hit = mktLeaf(LD[id.slice(2)]); else if (id.startsWith('C:')) hit = [...S.mkts].some(m => m === CD[id.slice(2)].market || (m === 'AE' && CD[id.slice(2)].market === 'MENA')); else if (id.startsWith('B:') || id.startsWith('sec:')) { let c = 0; fineOf[id].forEach(x => { if (mktLeaf(LD[x.slice(2)])) c++; }); c += id.startsWith('B:') ? D.local.filter(q => q.branch === id.slice(2) && [...S.mkts].some(m => m === q.market || (m === 'AE' && q.market === 'MENA'))).length : 0; hit = c > 0; if (hit && !R && bd.style.display === 'none') { bd.textContent = c; bd.style.display = ''; } } if (hit) n.classList.add('mt'); }
     if (S.marks.size) { if (id.startsWith('L:') && markTest(LD[id.slice(2)])) n.classList.add('mk'); else if (fineOf[id] && (id.startsWith('B:') || id.startsWith('sec:'))) { let c = 0; fineOf[id].forEach(x => { if (markTest(LD[x.slice(2)])) c++; }); if (c) { n.classList.add('mk'); if (!n.classList.contains('lit') && !R) { bd.textContent = c; bd.style.display = ''; } } } }
   }
   requestAnimationFrame(drawEdges);
@@ -235,28 +261,49 @@ function detail(id) {
   else if (t === 'T') { const x = TXD[key]; h = `<h3>${esc(x.id)} · ${esc(x.name)}</h3><p class="mut">Класс ${x.cls}: ${esc(x.cls_name)}</p><div class="kv"><b>Получатель</b><span>${esc(x.payee)}</span><b>Доход MainExperts</b><span>${esc(x.rev)}</span><b>Повторяемость</b><span>${esc(x.recur)}</span></div>${rel(nb)}`; }
   else if (t === 'P') { const p = D.props[+key]; h = `<h3>${esc(p.name)}</h3><p class="mut">${KIND[p.kind] || p.kind} · ценность ${esc(p.value)} · приоритет ${esc(p.priority)}${p.bet ? ' · ставка' : ''}</p><p>${esc(p.summary)}</p><div class="kv"><b>Бесплатно до платного</b><span>${esc(p.free_first || '—')}</span><b>Когда платное</b><span>${esc(p.trigger || '—')}</span><b>Получатель</b><span>${esc(p.payee || '—')}</span><b>Транзакции</b><span>${p.tx.map(txChip).join('')}</span>${p.surface ? `<b>На главной</b><span>${esc(p.surface)} ${esc((p.states || []).join(', '))}</span>` : ''}</div>${p.risks ? `<h4>Риски</h4><p>${esc(p.risks)}</p>` : ''}${rel(nb)}`; }
   else if (t === 'dom' || t === 'svc' || t === 'wld' || t === 'cls') { const names = {dom: D.domains.find(x => x.id === key), svc: SVD[key], wld: D.worlds.find(x => x.id === key)}; const n = names[t]; h = `<h3>${esc(n ? (n.name) : key)}</h3><p class="mut">${fine(id).size} объектов внутри</p>${n && n.desc ? `<p>${esc(n.desc)}</p>` : ''}`; }
-  else if (t === 'need') { const g = D.need_groups.find(x => x.id === key); h = `<h3>${esc(g.id)} · ${esc(g.name)}</h3><p><b>Место в меню:</b> ${esc(g.place)}</p><p class="mut">${esc(g.why)}</p><div class="kv"><b>Страниц</b><span>${g.leaves}</span><b>Спрос (фразы США)</b><span>${g.demand}%</span><b>Без пары в ЛК</b><span>${g.no_pair}</span><b>Платных страниц</b><span>${g.paid_pages}</span></div>`; }
+  else if (t === 'sv' || t === 'tab') { const parts = key.split(':'); const x = D.menu.services.find(z => z.id === parts[0]); const tb = t === 'tab' ? x.tabs[+parts[1]] : null; h = `<h3>${esc(x.name)}${tb ? ' · ' + esc(tb.name) : ''}</h3><p class="mut">${x.id} · фаза ${x.phase}</p><p>${esc(tb ? tb.note : x.note)}</p><div class="kv"><b>Нижнее меню</b><span>${x.menu.map(esc).join(' · ')}</span><b>Транзакции</b><span>${x.tx.map(txChip).join('')}</span>${tb ? `<b>Ветви карты</b><span>${tb.branches.map(b => `<span class="rel" data-sel="B:${b}">${b}</span>`).join('') || 'нет, только ЛК'}</span><b>Страниц</b><span>${tb.leaves}, платных ${tb.paid}, без пары ${tb.no_pair}, внешних ${tb.external}</span>` : ''}</div>`; }
+  else if (t === 'C') { const c = CD[key]; h = `<h3>${esc(c.name)}</h3><p class="mut">кандидат из корпуса · рынок ${esc(c.market)} · ${esc(String(c.branch).startsWith('NEW:') ? 'новая ветвь «' + c.branch.slice(4) + '»' : 'ветвь ' + c.branch)} · ${esc(c.kind === 'gap' ? 'общая тема, которой нет в карте' : 'локальная тема')}</p><div class="kv"><b>Страны</b><span>${(c.countries || []).map(esc).join(', ')}</span><b>Объём в мес.</b><span>${(c.total_volume || 0).toLocaleString('ru')}</span><b>Ближайший лист</b><span>${esc(c.nearest_leaf || '—')}</span></div><p>${esc(c.note || '')}</p><h4>Фразы-основания</h4><ul>${(c.evidence || []).map(e => `<li>${esc(e)}</li>`).join('')}</ul><p class="mut">Проект: предложено по фразам корпуса одним проходом, не проверено; в карту сайта не внесено.</p>`; }
+  else if (t === 'need') { const g = D.need_groups.find(x => x.id === key); h = `<h3>${esc(g.id)} · ${esc(g.name)}</h3><p><b>Место в меню:</b> ${esc(g.place)}</p><p class="mut">${esc(g.why)}</p><div class="kv"><b>Страниц</b><span>${g.leaves}</span><b>Спрос по рынкам, %</b><span>${demStr(g)}</span><b>Без пары в ЛК</b><span>${g.no_pair}</span><b>Платных страниц</b><span>${g.paid_pages}</span></div>`; }
   else if (t === 'state') { const s = D.home.states.find(x => x.id === key); h = `<h3>${esc(s.id)} · ${esc(s.name)}</h3><p class="mut">${esc(s.who)} · ${esc(s.cond)}</p><div class="kv"><b>Дальше по делу</b><span>${esc(s.l1)}</span><b>Оффер</b><span>${esc(s.offer)} ${(s.offer_tx || []).map(txChip).join('')}</span><b>Платное</b><span>${esc(s.paid)}</span><b>Запрещено</b><span>${esc(s.ban)}</span></div>`; }
   d.innerHTML = h; d.querySelectorAll('[data-sel]').forEach(e => e.addEventListener('click', () => { const id = e.dataset.sel; focusNode(id); select(id, false); })); d.scrollTop = 0;
 }
 function focusNode(id) { if (id.startsWith('L:')) { const b = LD[id.slice(2)].br; S.expanded.add('B:' + b); } if (id.startsWith('A:') && S.lk !== 'atom') { S.lk = 'atom'; document.querySelectorAll('[data-lkmode]').forEach(x => x.classList.toggle('on', x.dataset.lkmode === 'atom')); } if (id.startsWith('A:')) S.expanded.add('wld:' + AD[id.slice(2)].world); if (id.startsWith('F:') && S.lk !== 'func') { S.lk = 'func'; document.querySelectorAll('[data-lkmode]').forEach(x => x.classList.toggle('on', x.dataset.lkmode === 'func')); } }
 // ---------- вкладка «Главная и меню»
+const MKNAME = {RU_YA: 'Россия, Яндекс', RU_G: 'Россия, Google', CIS: 'СНГ без России', MENA: 'MENA', US: 'США'};
+const demStr = g => g.demand && Object.keys(g.demand).length ? Object.entries(g.demand).map(([m, v]) => `${({RU_YA: 'РФ-Я', RU_G: 'РФ-G', CIS: 'СНГ', MENA: 'MENA', US: 'США'})[m]} ${v}`).join(' · ') + (g.org_share ? ' (+ названия организаций: ' + Object.entries(g.org_share).map(([m, v]) => `${({RU_YA: 'РФ-Я', RU_G: 'РФ-G', CIS: 'СНГ', MENA: 'MENA', US: 'США'})[m]} ${v}`).join(' · ') + ')' : '') : 'нет данных (только ЛК)';
 function buildHome() {
   const H = D.home; let h = '<p class="hint">Нажмите карточку потребности или состояния: на вкладке «Карта» подсветятся связанные ценности, страницы, части кабинета и транзакции.</p>';
   h += '<h2>Три слоя навигации</h2><div class="cards">' + H.nav_layers.map(n => `<div class="card"><b>${esc(n.name)}</b><small>${esc(n.role)}</small><ul style="margin:4px 0 0 16px;padding:0">${n.items.map(i => `<li>${esc(i)}</li>`).join('')}</ul><small>${esc(n.note)}</small></div>`).join('') + '</div>';
-  h += '<h2>Потребности карты сайта и место в меню</h2><div class="cards">' + D.need_groups.map(g => `<div class="card" data-need="need:${g.id}"><b>${g.id} · ${esc(g.name)}</b><small>${g.leaves} страниц · спрос ${g.demand}% · без пары в ЛК ${g.no_pair} · платных ${g.paid_pages}</small><small>${esc(g.place)}</small></div>`).join('') + '</div>';
+  h += '<h2>Потребности карты сайта и место в меню</h2><div class="cards">' + D.need_groups.map(g => `<div class="card" data-need="need:${g.id}"><b>${g.id} · ${esc(g.name)}</b><small>${g.leaves} страниц · спрос: ${demStr(g)} · без пары в ЛК ${g.no_pair} · платных ${g.paid_pages}</small><small>${esc(g.place)}</small></div>`).join('') + '</div>';
   h += '<h2>Состояния клиента: что показывает главная</h2><div class="cards">' + H.states.map(s => `<div class="card" data-need="state:${s.id}"><b>${s.id} · ${esc(s.name)}</b><small>${esc(s.who)}: ${esc(s.cond)}</small><small>Дальше: ${esc(s.l1)}</small><small>Оффер: ${esc(s.offer)} ${(s.offer_tx || []).map(txChip).join('')}</small></div>`).join('') + '</div>';
   h += '<h2>Правила выбора оффера</h2><table><tr><th>Код</th><th>Правило</th><th>Содержание</th></tr>' + H.rules.map(r => `<tr><td>${r.id}</td><td><b>${esc(r.name)}</b></td><td>${esc(r.text)}</td></tr>`).join('') + '</table>';
   h += '<h2>Корзина</h2><table><tr><th>Код</th><th>Правило</th><th>Содержание</th></tr>' + H.cart_rules.map(r => `<tr><td>${r.id}</td><td><b>${esc(r.name)}</b></td><td>${esc(r.text)}</td></tr>`).join('') + '</table>';
   h += '<p class="hint" style="margin-top:14px">Меню, состояния и правила — предложение, не утверждено. Спрос считан по фразам США; для СНГ и MENA веса групп могут быть другими.</p>';
   $('#home').innerHTML = h; $('#home').querySelectorAll('[data-need]').forEach(c => c.addEventListener('click', () => { setTab('map'); S.sel = [c.dataset.need]; autoExpand(); render(); detail(c.dataset.need); }));
 }
-function setTab(t) { document.querySelectorAll('[data-tab]').forEach(b => b.classList.toggle('on', b.dataset.tab === t)); $('#stage').style.display = t === 'map' ? 'flex' : 'none'; $('#home').style.display = t === 'home' ? 'block' : 'none'; $('#detail').style.display = t === 'map' ? '' : 'none'; if (t === 'map') requestAnimationFrame(drawEdges); }
+
+function buildMenu() {
+  const M = D.menu, sv = Object.fromEntries(M.services.map(x => [x.id, x]));
+  const ord = M.tile_order[S.mk];
+  let h = '<p class="hint">Образец: Careem. На корне нижнее меню — Главная · Активность · Корзина · Профиль. В сервисе оно меняется: Главная · две вкладки сервиса · Корзина. Главная и Корзина стоят на тех же местах везде. Нажмите плитку, заголовок или вкладку: на вкладке «Карта» подсветятся страницы сайта этой вкладки. Вес плитки — доля объёма запросов выбранного рынка (два прохода разметки, интервал ±1–4 п.п.).</p>';
+  h += '<div class="bar" style="margin:6px 0 4px"><span class="lbl">Порядок плиток по рынку</span>' + Object.entries(MKNAME).map(([m, n]) => `<button class="chipb ${m === S.mk ? 'on' : ''}" data-mk="${m}">${n}</button>`).join('') + '</div>';
+  h += '<div class="phones">';
+  h += `<div class="phone"><div class="ph-h">Главная<small>корень · ${MKNAME[S.mk]}</small></div><div class="ph-b"><div class="ph-s">🔍 Найти вуз, школу, эксперта…</div><div class="ph-g">` + ord.map(id => { const x = sv[id], w = x.weights[S.mk]; return `<div class="ph-t ${x.phase === 2 ? 'p2' : ''}" data-go="sv:${id}"><b>${w == null ? '—' : w + '%'}</b>${esc(x.name)}${x.phase === 2 ? '<br>скоро' : ''}</div>`; }).join('') + '</div><div class="ph-w">' + M.widgets.map(w => `<div>${esc(w.name)}</div>`).join('') + '</div></div><div class="ph-n">' + M.root_menu.map((m, i) => `<div class="${i === 0 || i === 2 ? 'fix' : ''}">${esc(m.name)}</div>`).join('') + '</div></div>';
+  for (const id of ord) { const x = sv[id]; h += `<div class="phone"><div class="ph-h" data-go="sv:${id}">${esc(x.name)}<small>${x.id} · фаза ${x.phase} · ${x.tx.map(txChip).join('')}</small></div><div class="ph-b">` + x.tabs.map((t, i) => `<div class="ph-tab" data-go="tab:${id}:${i}"><b>${esc(t.name)}</b><small>${esc(t.note)}</small><small>${t.leaves ? `${t.leaves} стр. · платных ${t.paid} · без пары ${t.no_pair}${t.external ? ' · внеш. ' + t.external : ''}` : 'только в ЛК'}</small></div>`).join('') + `<small style="color:var(--mut)">${esc(x.note)}</small></div><div class="ph-n">` + x.menu.map((m, i, a) => `<div class="${i === 0 || i === a.length - 1 ? 'fix' : ''}">${esc(m)}</div>`).join('') + '</div></div>'; }
+  h += '</div>';
+  h += '<h2 style="color:var(--navy);font-size:15px">Вес сервиса по рынкам, % объёма запросов</h2><table><tr><th>Сервис</th><th>Метки спроса</th>' + Object.values(MKNAME).map(n => `<th>${n}</th>`).join('') + '<th>Фаза</th></tr>' + M.services.map(x => `<tr><td><b>${esc(x.name)}</b></td><td>${x.labels.join('+') || '—'}</td>` + Object.keys(MKNAME).map(m => `<td>${x.weights[m] == null ? '—' : x.weights[m]}</td>`).join('') + `<td>${x.phase}</td></tr>`).join('') + '</table>';
+  h += '<p class="hint">Сервисы без метки спроса (Услуги и пакеты, Клуб) существуют только в ЛК. Запросы по названию организации входят в вес «Найти и сравнить»: они ведут на карточку организации. Фаза 2 — сервисы, отложенные созвоном; они остаются в карте, не удалены.</p>';
+  $('#menu').innerHTML = h;
+  $('#menu').querySelectorAll('[data-mk]').forEach(b => b.onclick = () => { S.mk = b.dataset.mk; buildMenu(); });
+  $('#menu').querySelectorAll('[data-go]').forEach(b => b.onclick = ev => { ev.stopPropagation(); const id = b.dataset.go; setTab('map'); S.sel = [id]; autoExpand(); render(); detail(id); });
+}
+function setTab(t) { $('#menu').style.display = t === 'menu' ? 'block' : 'none'; if (t === 'menu') buildMenu(); document.querySelectorAll('[data-tab]').forEach(b => b.classList.toggle('on', b.dataset.tab === t)); $('#stage').style.display = t === 'map' ? 'flex' : 'none'; [...$('.bar').children].forEach(c => { c.style.display = (c.classList.contains('tabs') || t === 'map') ? '' : 'none'; }); $('#home').style.display = t === 'home' ? 'block' : 'none'; $('#detail').style.display = t === 'map' ? '' : 'none'; if (t === 'map') requestAnimationFrame(drawEdges); }
 // ---------- управление
 document.querySelectorAll('[data-tab]').forEach(b => b.onclick = () => setTab(b.dataset.tab));
 document.querySelectorAll('[data-depth]').forEach(b => b.onclick = () => { S.depth = +b.dataset.depth; document.querySelectorAll('[data-depth]').forEach(x => x.classList.toggle('on', x === b)); autoExpand(); render(); });
 document.querySelectorAll('[data-comb]').forEach(b => b.onclick = () => { S.comb = b.dataset.comb; document.querySelectorAll('[data-comb]').forEach(x => x.classList.toggle('on', x === b)); autoExpand(); render(); });
 document.querySelectorAll('[data-lkmode]').forEach(b => b.onclick = () => { S.lk = b.dataset.lkmode; document.querySelectorAll('[data-lkmode]').forEach(x => x.classList.toggle('on', x === b)); S.sel = S.sel.filter(i => !i.startsWith('F:') && !i.startsWith('A:') && !i.startsWith('svc:') && !i.startsWith('wld:')); autoExpand(); render(); });
+document.querySelectorAll('[data-mkt]').forEach(b => b.onclick = () => { const m = b.dataset.mkt; S.mkts.has(m) ? S.mkts.delete(m) : S.mkts.add(m); b.classList.toggle('on'); if (S.mkts.size) { D.local.forEach(c => { if (S.mkts.has(c.market) || (S.mkts.has('AE') && c.market === 'MENA')) { if (!String(c.branch).startsWith('NEW:')) S.expanded.add('B:' + c.branch); } }); D.leaves.forEach(l => { if (mktLeaf(l) && S.mkts.size && D.leaves.filter(x => x.br === l.br && mktLeaf(x)).length <= 12) S.expanded.add('B:' + l.br); }); render(); } else paint(); });
 document.querySelectorAll('[data-mark]').forEach(b => b.onclick = () => { const m = b.dataset.mark; S.marks.has(m) ? S.marks.delete(m) : S.marks.add(m); b.classList.toggle('on'); paint(); });
 $('#clear').onclick = () => { S.sel = []; S.q = ''; $('#q').value = ''; render(); };
 let allOpen = false; $('#expand').onclick = () => { allOpen = !allOpen; S.expanded = new Set(); if (allOpen) { D.branches.forEach(b => S.expanded.add('B:' + b.id)); D.worlds.forEach(w => S.expanded.add('wld:' + w.id)); } $('#expand').textContent = allOpen ? 'Свернуть всё' : 'Развернуть всё'; render(); };

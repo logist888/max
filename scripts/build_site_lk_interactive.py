@@ -20,7 +20,7 @@ fid = {f["id"] for f in funcs}
 leaves = []
 for c, r in LEAF.items():
     l = LV[c]
-    leaves.append(dict(id=c, name=l["name"], type=l["type"], br=l["branch"], v=r["value"], v2=r.get("values2", []), role=r["role"], f=[x for x in r["lk"] if x in fid], tx=r["tx"], gap=r["gap"], cta=r.get("cta", ""), note=r.get("note", ""), ph=l["phrases_us"], res=cut(l.get("result", "") or "", 300)))
+    leaves.append(dict(id=c, name=l["name"], type=l["type"], br=l["branch"], v=r["value"], v2=r.get("values2", []), role=r["role"], f=[x for x in r["lk"] if x in fid], tx=r["tx"], gap=r["gap"], cta=r.get("cta", ""), note=r.get("note", ""), ph=l["phrases_us"], cc=sorted({x["cc"] for x in l["countries"]}), res=cut(l.get("result", "") or "", 300)))
 vf = defaultdict(Counter)
 for l in leaves:
     for f in l["f"]: vf[l["v"]][f] += 1
@@ -39,7 +39,10 @@ doms = []
 for v in O["values"]:
     if v["domain"] not in [d["id"] for d in doms]: doms.append(dict(id=v["domain"], name=v["domain_name"]))
 values = [dict(id=v["id"], name=v["name"], domain=v["domain"], dname=v["domain_name"], result=v["result"], site=v["site_leaves"], lk=v["lk_atoms"], tx=sorted(set(v["tx_site"]) | set(v["tx_lk"]) | set(v["tx_registry"])), impr=[i["text"] for i in v["improvements"][:4]]) for v in O["values"]]
-branches = [dict(id=b["code"], name=b["name"], sec=b["section"], new=b["new"], leaves=b["leaves"], gap=b["gap"], values=b["values"], tx=b["tx"], ph=b["phrases_us"]) for b in O["branches"]]
+bcc = defaultdict(set)
+for l in leaves:
+    bcc[l["br"]].update(l["cc"])
+branches = [dict(id=b["code"], name=b["name"], sec=b["section"], new=b["new"], leaves=b["leaves"], gap=b["gap"], values=b["values"], tx=b["tx"], ph=b["phrases_us"], cc=sorted(bcc[b["code"]])) for b in O["branches"]]
 props = []
 pm = HOME.get("proposal_map", [])
 for i, p in enumerate(O["proposals"]):
@@ -49,7 +52,7 @@ home = dict(layers=HOME["layers"], states=[dict(s) for s in HOME["states"]], rul
 data = dict(sections=[dict(slug=s["slug"], name=s["name"], desc=s.get("desc", ""), branches=s["branches"]) for s in O["sections"]], branches=branches, leaves=leaves, valueName={v["id"]: v["name"] for v in O["values"]},
             domains=doms, values=values, services=[dict(id=s["id"], name=s["name"], desc=s.get("desc", "")) for s in O["services"]], funcs=funcs, valueFunc={v: dict(c) for v, c in vf.items()},
             svcTx=AGG["service_tx"], worlds=[dict(id=k, name=v) for k, v in WN.items() if any(a["world"] == k for a in atoms)], atoms=atoms,
-            tx=[dict(id=t["id"], cls=t["cls"], cls_name=t["cls_name"], name=t["name"], payee=t["payee"], rev=t["rev"], recur=t["recur"]) for t in O["tx"]], props=props, home=home, need_groups=HOME["need_groups"])
+            tx=[dict(id=t["id"], cls=t["cls"], cls_name=t["cls_name"], name=t["name"], payee=t["payee"], rev=t["rev"], recur=t["recur"]) for t in O["tx"]], props=props, home=home, need_groups=HOME["need_groups"], menu=L("docs/site-lk/menu.json"), local=L("docs/site-lk/local-leaves.json"))
 tpl = open(os.path.join(ROOT, "scripts/site_lk_interactive_template.html"), encoding="utf-8").read()
 html = tpl.replace("__DATA__", json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/"))
 os.makedirs(os.path.dirname(OUT), exist_ok=True); open(OUT, "w", encoding="utf-8").write(html)
