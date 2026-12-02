@@ -3,7 +3,7 @@
 Вход: docs/site-lk/{menu,home,core,leaf-mapping-clean}.json, docs/site-tree/unified-ext.json. Выход: vault/40-reports/2026-12-02-prototip-lk-mainexperts.html (один файл).
 Запуск: python3 scripts/build_site_lk_prototype.py
 """
-import json, os
+import base64, json, os
 from collections import defaultdict
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 L = lambda p: json.load(open(os.path.join(ROOT, p), encoding="utf-8"))
@@ -23,6 +23,10 @@ def _fix(t):
     return t
 data = dict(services=M["services"], order=M["tile_order"], states=[_fix(dict(t)) for t in H["states"]], rules=H["rules"], tx={t["id"]: dict(name=t["name"], cls=t["cls"], payee=t["payee"]) for t in C["tx"]}, values={v["id"]: v["name"] for v in C["values"]},
             leaves=leaves, svFuncs=svf, tariffs=[dict(t, price=p_) for t, p_ in zip(C["tariffs"], ["Бесплатно", "£29 в месяц", "£69 в месяц", "£390 в месяц, по приглашению"])], stats=dict(leaves=len(LV)), catalog=L("docs/site-lk/demo-catalog.json"))
+img = {}
+for f in sorted(os.listdir(os.path.join(ROOT, "docs/site-lk/proto-img"))):
+    if f.endswith(".jpg"): img[f[:-4]] = "data:image/jpeg;base64," + base64.b64encode(open(os.path.join(ROOT, "docs/site-lk/proto-img", f), "rb").read()).decode()
+data["img"] = img
 out = os.path.join(ROOT, "vault/40-reports/2026-12-02-prototip-lk-mainexperts.html")
 tpl = open(os.path.join(ROOT, "scripts/site_lk_prototype_template.html"), encoding="utf-8").read()
 open(out, "w", encoding="utf-8").write(tpl.replace("__DATA__", json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")))

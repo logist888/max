@@ -2,7 +2,7 @@
 <html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>MainExperts: прототип ЛК по онтологии</title>
 <style>
-:root{--navy:#101010;--blue:#9a7b2e;--gold:#c0a870;--light:#f3eddc;--band:#f8f8f8;--line:#e4dccb;--mut:#6b6b6b;--ink:#1a1a1a;--red:#c0462a;--green:#2f7d5b;--A:#9a9a9a;--B:#a8883f;--C:#6f5f9a;--D:#4a4a4a;--E:#2f7d5b}
+:root{--navy:#101010;--blue:#9a7b2e;--gold:#ddc094;--light:#f3eddc;--band:#f8f8f8;--line:#e4dccb;--mut:#6b6b6b;--ink:#1a1a1a;--red:#c0462a;--green:#2f7d5b;--A:#9a9a9a;--B:#a8883f;--C:#6f5f9a;--D:#4a4a4a;--E:#2f7d5b}
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}html,body{margin:0;height:100%}
 body{font-family:Inter,system-ui,"Segoe UI",Roboto,Arial,sans-serif;color:var(--ink);background:#ececec;font-size:14px}
 #app{display:flex;gap:20px;justify-content:center;align-items:flex-start;padding:16px;min-height:100%}
@@ -65,6 +65,13 @@ select.sel{width:100%;border:1px solid var(--line);border-radius:6px;padding:5px
 .cmpt{width:100%;border-collapse:collapse;font-size:11.5px;background:#fff}.cmpt td,.cmpt th{border:1px solid var(--line);padding:4px 6px;vertical-align:top;text-align:left}.cmpt th{background:var(--light)}
 body.user .side{display:none}body.user #app{padding:12px;justify-content:center}body.user .sys,body.user .chip,body.user .tag,body.user .gp{display:none!important}
 #ub{position:fixed;right:14px;top:12px;z-index:50;background:#101010;color:#c0a870;border:1px solid #c0a870;border-radius:20px;padding:7px 14px;font:inherit;font-weight:700;cursor:pointer;font-size:12.5px}
+
+.im{background-size:cover;background-position:center;border-radius:10px;position:relative;overflow:hidden;background-color:#d9d2bf}.imt{position:absolute;left:0;right:0;bottom:0;padding:8px 10px;background:linear-gradient(0deg,rgba(0,0,0,.7),rgba(0,0,0,0));color:#fff}.imt b{display:block;font-size:14px}.imt small{display:block;font-size:11px;color:#eee}
+.pcw{display:flex;gap:10px}.th{width:78px;height:78px;flex:0 0 78px;border-radius:10px}.pb{flex:1;min-width:0}.bn{height:118px;margin-bottom:6px;border-radius:14px;cursor:pointer}
+.tile .ic.im{width:34px;height:34px;border-radius:10px;color:#fff;font-weight:800;font-size:13px;background-size:cover}.tile .ic.im span{background:rgba(0,0,0,.5);width:100%;height:100%;display:flex;align-items:center;justify-content:center}
+#B.nopad{padding:0;background:#fff}.ob{display:flex;flex-direction:column;min-height:100%}.obh{height:300px;border-radius:0;flex:0 0 300px}.obh.sm{height:180px;flex-basis:180px}.obs{position:absolute;inset:0;background:linear-gradient(180deg,rgba(16,16,16,.25),rgba(16,16,16,.88))}.obt{position:absolute;left:18px;right:18px;bottom:16px;color:#fff}.obt h2{margin:6px 0 2px;font-size:22px}.obt p{margin:0;color:#e6dfc9;font-size:13px}.obb{padding:14px 16px;background:#fff;flex:1}
+.gbtn{width:100%;border:1px solid var(--line);background:#fff;border-radius:10px;padding:11px;font:inherit;font-weight:700;cursor:pointer;margin-bottom:8px;display:flex;align-items:center;justify-content:center;gap:8px}.gbtn.dark{background:#101010;color:#fff;border-color:#101010}.gl2{width:22px;height:22px;border-radius:50%;background:var(--gold);color:#101010;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:12px}.or{display:flex;align-items:center;gap:8px;color:var(--mut);margin:8px 0;font-size:12px}.or:before,.or:after{content:"";flex:1;height:1px;background:var(--line)}
+.role-card{border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin-bottom:8px;cursor:pointer}.role-card:hover{border-color:var(--gold);background:var(--band)}.role-card b{display:block}.role-card small{color:var(--mut)}
 @media (max-width:1060px){#app{flex-direction:column;align-items:center}.side{width:410px;flex:auto;max-height:none}}
 </style></head>
 <body><div id="app">
@@ -806,6 +813,83 @@ document.addEventListener('click', ev => { const t = ev.target.closest('[data-ta
 // добавление в корзину с ценой из кнопок
 const _pkg = S.cart;
 document.addEventListener('click', ev => { const t = ev.target.closest('[data-a="pkgCart"]'); if (!t || t.dataset.price == null) return; ev.stopImmediatePropagation(); addCart({id: 'p' + t.dataset.title, title: t.dataset.title, svc: t.dataset.sv, tx: [t.dataset.tx], price: +t.dataset.price}); }, true);
+
+/* ================= расширение 4: картинки, вход через Google, Apple или почту, аккаунт ================= */
+const IMG = D.img;
+const imStyle = (n, extra) => `background-image:linear-gradient(0deg,rgba(0,0,0,.0),rgba(0,0,0,.0)),url(${IMG[n]});${extra || ''}`;
+const hero = (n, h, title, sub) => `<div class="im" style="${imStyle(n)};height:${h}px;margin-bottom:10px">${title ? `<div class="imt"><b>${esc(title)}</b>${sub ? `<small>${esc(sub)}</small>` : ''}</div>` : ''}</div>`;
+const UIMG = {vuz: ['campus', 'modern-campus', 'library', 'lecture', 'summer-campus', 'science-lab'], college: ['courses', 'language-class', 'art-studio', 'science-lab'], school: ['school', 'language-class', 'campus', 'summer-campus']};
+const idHash = id => [...id].reduce((a, c) => a + c.charCodeAt(0), 0);
+const imgOfProg = p => { const u = UN[p.uni]; const l = UIMG[u.kind] || UIMG.vuz; return l[idHash(p.id) % l.length]; };
+const imgOfSchool = s => UIMG.school[idHash(s.id) % UIMG.school.length];
+const SVIMG = {SV01: 'art-1', SV02: 'campus', SV03: 'library', SV04: 'lecture', SV05: 'courses', SV06: 'art-3', SV07: 'art-4', SV08: 'art-2', SV09: 'library', SV10: 'art-1', SV11: 'summer-campus', SV12: 'modern-campus', SV13: 'art-3', SV14: 'science-lab'};
+// ---------- карточки с картинками
+pcard = function (p) {
+  const u = UN[p.uni], fav = S.favs.includes(p.id), app = S.apps.find(a => a.pid === p.id && a.kind !== 'school');
+  return `<div class="pc pcw" data-x="prog" data-id="${p.id}"><div class="im th" style="${imStyle(imgOfProg(p))}"></div><div class="pb"><b>${esc(p.title)}</b><small>${esc(u.name)} · ${esc(u.city)}, ${esc(u.country)}</small><small>${esc(p.level)} · ${p.years} г. · ${feeTxt(p)}</small><div class="r">${dlTag(p.deadline)}${p.kind === 'college' ? '<span class="tag g">колледж</span>' : ''}${fav ? '<span class="tag g">в избранном</span>' : ''}${S.cmp.includes(p.id) ? '<span class="tag g">в сравнении</span>' : ''}${app ? `<span class="tag">${esc(app.status)}</span>` : ''}</div></div></div>`;
+};
+scard = function (s) { const app = S.apps.find(a => a.kind === 'school' && a.pid === s.id); return `<div class="pc pcw" data-x="school" data-id="${s.id}"><div class="im th" style="${imStyle(imgOfSchool(s))}"></div><div class="pb"><b>${esc(s.name)}</b><small>${esc(s.city)}, ${esc(s.country)} · ${esc(s.stage)}, ${esc(s.grades)}</small><small>${esc(s.type)} · ${feeS(s)}</small><div class="r">${dlTag(s.deadline)}${S.sfavs.includes(s.id) ? '<span class="tag g">в избранном</span>' : ''}${app ? `<span class="tag">${esc(app.status)}</span>` : ''}</div></div></div>`; };
+const progOld5 = progScreen; progScreen = function () { const p = PG[S.params.id]; return hero(imgOfProg(p), 140) + progOld5(); };
+const schoolOld5 = schoolScreen; schoolScreen = function () { const s = SCH[S.params.id]; return hero(imgOfSchool(s), 140) + schoolOld5(); };
+const svcViewOld = svcView;
+svcView = function () { const h = svcViewOld(); if (S.screen || S.world === 'SV13' || !SV[S.world]) return h; const sv = SV[S.world]; return hero(SVIMG[sv.id] || 'campus', 96, sv.name, sv.tabs[S.tab].note) + h; };
+// ---------- главная с картинками-баннерами
+homeParent = function () {
+  const s = ST[S.st], order = D.order[S.market].map(id => SV[id]), g = GO[S.st] || {};
+  let offer = s.offer, otx = s.offer_tx.slice(), ofGo = g.l3, ruleNote = '';
+  if (S.near && otx.some(t => 'BC'.includes(t[0]))) { offer = 'Открыть дело и закрыть ближайший срок'; otx = ['A3']; ofGo = g.l1; ruleNote = 'R1: срок ближе 14 дней, платный оффер отложен'; }
+  const slides = [];
+  if (offer && ofGo !== null) slides.push({offer: true, t: offer, s: 'Предложение по вашему делу' + (ruleNote ? ' · ' + ruleNote : ''), tx: otx, go: ofGo});
+  slides.push({img: 'banner-1', go: ['SV02', 0, null]}, {img: 'banner-2', go: ['SV01', 1, null]}, {img: 'banner-3', go: ['SV02', 0, null], pre: 'college'}, {img: 'banner-4', go: ['SV07', 0, null]});
+  const sl = slides[S.slide % slides.length];
+  setMeta(s.v, s.offer_tx.concat(s.l1_tx), 'R0', `Состояние ${s.id} ${s.name}. Запрещено: ${s.ban}`);
+  let h = `<div class="search" data-a="search">Найти вуз, школу, эксперта, услугу</div>${forWho()}`;
+  h += sl.offer ? `<div class="banner" style="${imStyle('modern-campus', 'background-size:cover;background-position:center')};position:relative"><div style="position:absolute;inset:0;border-radius:14px;background:linear-gradient(135deg,rgba(16,16,16,.88),rgba(74,63,38,.72))"></div><div style="position:relative"><h4>${esc(sl.t)}</h4><p>${esc(sl.s)}</p><div>${(sl.tx || []).map(txc).join('')}</div><div style="margin-top:8px"><button class="btn" data-go='${JSON.stringify(sl.go)}'>Открыть</button></div></div></div>`
+    : `<div class="im bn" data-x="banner" data-go='${JSON.stringify(sl.go)}' data-pre="${sl.pre || ''}" style="${imStyle(sl.img)}"></div>`;
+  h += `<div class="dots">${slides.map((_, i) => `<i class="${i === S.slide % slides.length ? 'on' : ''}" data-slide="${i}"></i>`).join('')}</div>`;
+  h += `<div class="card todo ${s.id === 'H05' || s.id === 'H06' ? 'hot' : ''}"><h4>Дальше по вашему делу</h4><p>${esc(s.l1)}</p><div>${s.l1_tx.map(txc).join('')}</div>${g.l1 ? `<button class="btn sec" data-go='${JSON.stringify(g.l1)}'>Перейти</button>` : ''}</div>`;
+  h += `<div class="h2">Сервисы</div><div class="grid">${order.map(x => `<div class="tile ${x.phase === 2 ? 'soon' : ''}" data-sv="${x.id}"><div class="ic im" style="${imStyle(SVIMG[x.id] || 'campus')}"><span>${esc(x.name[0])}</span></div>${esc(x.name)}${x.weights[S.market] != null && S.showW ? `<span class="w">${x.weights[S.market]}%</span>` : ''}${x.phase === 2 ? '<span class="w">скоро</span>' : ''}</div>`).join('')}</div>`;
+  h += `<div class="wid"><div data-a="points"><b>${S.points ?? 120}</b>Баллы</div><div data-a="family"><b>3</b>Семья</div><div data-a="club"><b>QR</b>Карта клуба</div></div>`;
+  return h;
+};
+X.banner = (d) => { const g = JSON.parse(d.go); if (d.pre === 'college') { S.flt.level = 'Колледж'; } go(g[0], g[1], g[2]); };
+// эксперт: картинка на главной
+const expertBodyOld6 = expertBody;
+expertBody = function () { const h = expertBodyOld6(); return (!S.screen && S.root === 'ehome') ? hero('art-3', 100, 'Кабинет эксперта', 'Заявки, встречи и предложения семьям') + h : h; };
+// ---------- вход: Google, Apple или почта; аккаунт создаётся сразу
+S.auth = null; S.ob = {step: 1, email: '', err: ''}; S.init = 'МС';
+const LOGO = '<svg viewBox="134 360 1040 598" width="46" height="26" xmlns="http://www.w3.org/2000/svg"><path fill="#AD844C" d="M134 957 540 521 609 590 778 361 1174 957Z"/><path fill="#DDC094" d="M134 957 540 521C563 551 583 573 609 590C638 608 661 620 671 647C697 718 608 782 555 839C532 864 517 888 533 918C544 939 566 953 588 957Z"/></svg>';
+function onboardHtml() {
+  const o = S.ob;
+  if (o.step === 1) return `<div class="ob"><div class="im obh" style="${imStyle('modern-campus')}"><div class="obs"></div><div class="obt">${LOGO}<h2>MainExperts</h2><p>Подбор образования для всей семьи: от выбора пути до зачисления</p></div></div><div class="obb"><button class="gbtn" data-x="auth" data-p="Google"><span class="gl2">G</span> Продолжить с Google</button><button class="gbtn dark" data-x="auth" data-p="Apple"><span class="gl2">A</span> Продолжить с Apple</button><div class="or"><span>или</span></div><input class="fld" data-ob="email" type="email" placeholder="Электронная почта" value="${esc(o.email)}">${o.err ? `<div class="err">${esc(o.err)}</div>` : ''}<button class="btn" data-x="authmail">Продолжить по почте</button><p class="sys" style="color:var(--mut);font-size:11.5px;text-align:center">В демо подтверждение не требуется: аккаунт создаётся сразу.</p><p style="text-align:center;margin:6px 0 0"><a href="#" data-x="guestgo" style="color:var(--blue);font-weight:700">Посмотреть без входа</a></p></div></div>`;
+  return `<div class="ob"><div class="im obh sm" style="${imStyle('art-3')}"><div class="obs"></div><div class="obt">${LOGO}<h2>Аккаунт создан</h2><p>${esc(S.auth.name)} · ${esc(S.auth.email)}</p></div></div><div class="obb"><h4 style="margin:0 0 8px">Кто вы?</h4>${[['parent', 'Я родитель', 'подбираю образование для ребёнка'], ['teen', 'Я подросток', 'хочу пройти тест и выбрать путь'], ['expert', 'Я эксперт', 'консультирую семьи']].map(r => `<div class="role-card" data-x="pickrole" data-r="${r[0]}"><b>${r[1]}</b><small>${r[2]}</small></div>`).join('')}<p style="text-align:center;margin:8px 0 0"><a href="#" data-x="pickrole" data-r="parent" style="color:var(--blue)">Пропустить</a></p></div></div>`;
+}
+function makeAuth(provider, email) {
+  const local = (email || '').split('@')[0] || '', nm = local ? local.replace(/[._-]+/g, ' ').replace(/\b\w/g, c => c.toUpperCase()) : (provider === 'Google' ? 'Мария Сидорова' : 'Мария Сидорова');
+  S.auth = {provider, email: email || (provider === 'Google' ? 'maria@gmail.com' : 'maria@icloud.com'), name: nm}; S.init = (nm.split(' ').map(w => w[0]).join('').slice(0, 2) || 'МС').toUpperCase(); S.ob.step = 2; S.ob.err = ''; render();
+}
+Object.assign(X, {
+  auth: d => makeAuth(d.p, ''),
+  authmail: () => { const e = String(S.ob.email || '').trim(); if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(e)) { S.ob.err = 'Введите адрес почты, например name@mail.com'; return render(); } makeAuth('Почта', e); },
+  pickrole: d => { S.role = d.r; S.world = 'root'; S.root = d.r === 'expert' ? 'ehome' : 'home'; S.screen = null; S.hist = []; S.params = {}; S.ob.step = 3; say(d.r === 'expert' ? 'Добро пожаловать в кабинет эксперта' : 'Добро пожаловать в MainExperts'); },
+  guestgo: () => { S.auth = {provider: 'Гость', email: '', name: 'Гость', guest: true}; S.role = 'guest'; S.init = 'Г'; S.world = 'root'; S.root = 'home'; S.ob.step = 3; render(); },
+  logout: () => { S.auth = null; S.ob = {step: 1, email: '', err: ''}; S.role = 'parent'; S.world = 'root'; S.root = 'home'; S.screen = null; S.hist = []; S.cart = []; render(); }
+});
+const topOld7 = topHtml, navOld7 = navHtml, bodyOld7 = bodyHtml;
+const inOb = () => !S.auth || S.ob.step === 2;
+topHtml = function () { return inOb() ? '' : topOld7(); };
+navHtml = function () { return inOb() ? '' : navOld7(); };
+bodyHtml = function () { return inOb() ? onboardHtml() : bodyOld7(); };
+const profileOld8 = profile;
+profile = function () { const a = S.auth || {}; return `<div class="card"><h4>${esc(a.name || '')}</h4><p>${esc(a.email || '')}${a.provider ? ' · вход через ' + esc(a.provider) : ''}</p></div>` + profileOld8() + '<button class="btn sec" data-x="logout">Выйти из аккаунта</button>'; };
+document.addEventListener('input', ev => { const t = ev.target; if (t.dataset.ob === 'email') S.ob.email = t.value; });
+document.addEventListener('keydown', ev => { if (ev.key === 'Enter' && ev.target.dataset && ev.target.dataset.ob === 'email') { ev.preventDefault(); X.authmail(); } });
+document.addEventListener('click', ev => { if (!S.auth && ev.target.closest('.side') && ev.target.closest('[data-role],[data-sv],[data-state],[data-mkt],[data-nv]')) { S.auth = {provider: 'Демо', email: 'demo@example.com', name: 'Демо-пользователь'}; S.ob.step = 3; } }, true);
+const renderOld9 = render;
+render = function () { renderOld9(); const av = document.querySelector('.av[data-a="profile"]'); if (av) av.textContent = S.init || 'МС'; };
+
+const renderOld10 = render;
+render = function () { renderOld10(); $('#B').classList.toggle('nopad', inOb()); $('#T').style.display = inOb() ? 'none' : ''; };
 
 render();
 </script></body></html>
