@@ -17,7 +17,7 @@ select.sel{width:100%;border:1px solid var(--line);border-radius:6px;padding:5px
 .top .ttl{font-weight:700;flex:1;font-size:15px;line-height:1.15}.top .ttl small{display:block;font-weight:400;font-size:11px;color:#cdc4aa}
 .ib{width:34px;height:34px;border-radius:50%;border:0;background:rgba(255,255,255,.14);color:#fff;cursor:pointer;font:inherit;position:relative;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:700}
 .ib .bd{position:absolute;top:-3px;right:-3px;background:var(--red);color:#fff;border-radius:9px;min-width:16px;height:16px;font-size:10px;line-height:16px;text-align:center;padding:0 3px}
-.av{width:34px;height:34px;border-radius:50%;background:var(--gold);color:#101010;font-weight:800;display:flex;align-items:center;justify-content:center;font-size:12px;cursor:pointer}
+.brandmark{display:flex;align-items:center;width:46px;flex:none}.av{width:34px;height:34px;border-radius:50%;background:var(--gold);color:#101010;font-weight:800;display:flex;align-items:center;justify-content:center;font-size:12px;cursor:pointer}
 .body{flex:1;overflow:auto;background:var(--band);padding:10px 12px 14px}
 .nav{display:flex;border-top:1px solid var(--line);background:#fff;min-height:58px}
 .nav button{flex:1;border:0;background:#fff;color:var(--mut);cursor:pointer;font:inherit;font-size:11px;padding:6px 2px;display:flex;flex-direction:column;align-items:center;gap:3px;position:relative}
@@ -1228,6 +1228,10 @@ setInterval(() => {
   if (document.querySelector('.mod') || ['INPUT', 'TEXTAREA'].includes((document.activeElement || {}).tagName)) return;
   S.slide = (S.slide || 0) + 1; render();
 }, 5000);
+
+/* ================= расширение 13: профиль только внизу, вверху слева знак вместо дубля ================= */
+const topOld13 = topHtml;
+topHtml = function () { return topOld13().replace(/<div class="av" data-a="profile">[^<]*<\/div>/, `<div class="brandmark">${LOGO}</div>`); };
 
 render();
 </script></body></html>
