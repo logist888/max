@@ -772,7 +772,28 @@ profile = function () {
   const rows = [['Семья: участники и согласия', 'family'], ['Баллы', 'points'], ['Карта клуба', 'club'], ['Тариф: ' + S.tariff, 'plans'], ['Оплата и чеки', 'orders'], ['Документы и отчёты', 'docs'], ['Расходы по детям', 'spendrep'], ['Переключить аккаунт', 'switch'], ['Настройки и безопасность', 'settings']];
   return `<div class="card"><h4>Профиль семьи</h4><p>Тариф «${esc(S.tariff)}» · участников 3</p></div><div class="lst">${rows.map(r => `<div class="it" ${r[1] === 'orders' || r[1] === 'spendrep' || r[1] === 'switch' ? `data-x="goscreen" data-s="${r[1]}"` : `data-a="${r[1]}"`}><div class="t"><b>${r[0]}</b></div></div>`).join('')}</div>`;
 };
-plansHtml = function () { return D.tariffs.map(t => `<div class="card ${t.name === S.tariff ? 'todo' : ''}"><h4>${esc(t.name)} · ${esc(t.price)}${t.name === S.tariff ? ' (ваш тариф)' : ''}</h4><p>${esc(t.includes)}</p>${t.name !== 'Старт' && t.name !== S.tariff && !t.price.includes('приглашению') ? `<button class="btn sec" data-tariff="${esc(t.name)}" data-price="${t.price.match(/\d+/)[0]}">Подключить</button>` : t.price.includes('приглашению') ? '<button class="btn sec" data-a="interest" data-sv="SV12">Оставить заявку на Private</button>' : ''}</div>`).join('') + '<p class="sys" style="color:var(--mut)">Цены придуманы для прототипа; подписка оформляется отдельно от корзины (K3).</p>'; };
+const TCARD = {
+  'Старт': {bg: 'linear-gradient(135deg,#ffffff,#eeeae0)', fg: '#101010', sub: '#6b6558', bd: '1px solid #d9d2c0', chip: '#d8c9a0', nfc: '#9a948a'},
+  'Клуб': {bg: 'linear-gradient(135deg,#7a4a22 0%,#c58a52 45%,#8f5a2c 100%)', fg: '#fff6ea', sub: '#f0d9bf', bd: 'none', chip: '#e6c78f', nfc: '#f0d9bf'},
+  'Семья': {bg: 'linear-gradient(135deg,#a8802f 0%,#f2de9c 48%,#b98f38 100%)', fg: '#2b2108', sub: '#5b4710', bd: 'none', chip: '#fff3c4', nfc: '#5b4710'},
+  'Private': {bg: 'linear-gradient(135deg,#1c1f23 0%,#5f656d 46%,#23272c 100%)', fg: '#f1f3f5', sub: '#b9bfc7', bd: '1px solid #8a9099', chip: '#e2c27a', nfc: '#aab0b8'}
+};
+const chipSvg = c => `<svg width="40" height="30" viewBox="0 0 40 30"><rect width="40" height="30" rx="5" fill="${c}"/><path d="M0 10h13v10H0M27 10h13M13 10v10M27 10v10M13 20h14M20 0v10M20 20v10" stroke="rgba(0,0,0,.35)" stroke-width="1.2" fill="none"/></svg>`;
+const nfcSvg = c => `<svg width="22" height="26" viewBox="0 0 22 26" fill="none" stroke="${c}" stroke-width="2.2" stroke-linecap="round"><path d="M4 7c3 3.5 3 8.500 0 12"/><path d="M9 4c4.500 5 4.500 13 0 18"/><path d="M14 1c6 6.500 6 17.500 0 24"/></svg>`;
+plansHtml = function () {
+  return D.tariffs.map(t => {
+    const k = TCARD[t.name] || TCARD['Старт'], cur = t.name === S.tariff, inv = t.price.includes('приглашению');
+    const price = inv ? t.price.replace(', по приглашению', '') : t.price;
+    const btn = t.name !== 'Старт' && !cur && !inv ? `<button class="btn sec" data-tariff="${esc(t.name)}" data-price="${t.price.match(/\d+/)[0]}">Подключить</button>` : inv ? '<button class="btn sec" data-a="interest" data-sv="SV12">Оставить заявку на Private</button>' : '';
+    return `<div style="margin:0 0 16px"><div style="position:relative;aspect-ratio:1.586;border-radius:16px;background:${k.bg};color:${k.fg};border:${k.bd};box-shadow:0 8px 20px rgba(16,16,16,.22);padding:16px 18px;overflow:hidden;display:flex;flex-direction:column;justify-content:space-between">
+      <div style="position:absolute;inset:0;background:linear-gradient(115deg,transparent 35%,rgba(255,255,255,.28) 48%,transparent 60%);pointer-events:none"></div>
+      <div style="display:flex;justify-content:space-between;align-items:flex-start;position:relative"><div style="font-size:22px;font-weight:700;letter-spacing:.5px">${esc(t.name)}</div>${cur ? `<span style="font-size:11px;border:1px solid ${k.sub};color:${k.sub};border-radius:10px;padding:2px 8px">ваш тариф</span>` : ''}</div>
+      <div style="position:relative">${chipSvg(k.chip)}</div>
+      <div style="display:flex;justify-content:space-between;align-items:flex-end;position:relative"><div><div style="font-size:19px;font-weight:700">${esc(price)}</div>${inv ? `<div style="font-size:12px;color:${k.sub}">по приглашению</div>` : ''}</div>${nfcSvg(k.nfc)}</div>
+    </div>
+    <div class="card" style="margin-top:8px"><p style="margin:0 0 ${btn ? 8 : 0}px">${esc(t.includes)}</p>${btn}</div></div>`;
+  }).join('') + '<p class="sys" style="color:var(--mut)">Цены придуманы для прототипа; подписка оформляется отдельно от корзины (K3).</p>';
+};
 // заголовки и прайс в каталогах
 SPECIAL['SV05:0'] = () => `<div class="h2">Каталог: длинные и короткие</div><div class="lst">${[['Математика', 'урок 45 минут', 25], ['Английский', 'разговорный, IELTS', 28], ['Программирование', 'Python с нуля', 32], ['Рисование', 'кружок 11–15 лет', 18], ['Выступления', '12–17 лет', 20], ['Подготовка к экзамену', 'длинная программа от года, пакет', 240]].map((x, i) => `<div class="it" data-lesson="${i}"><div class="t"><b>${x[0]}</b><small>${x[1]}</small></div><div style="text-align:right"><b>${gbp(x[2])}</b>${txc('B4')}</div></div>`).join('')}</div><p class="sys" style="color:var(--mut)">Услуга называется «урок математики», а не урок с конкретным учителем (F-72).</p>`;
 const LPRICE = [25, 28, 32, 18, 20, 240];
