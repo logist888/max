@@ -53,6 +53,7 @@ data = dict(sections=[dict(slug=s["slug"], name=s["name"], desc=s.get("desc", ""
             domains=doms, values=values, services=[dict(id=s["id"], name=s["name"], desc=s.get("desc", "")) for s in O["services"]], funcs=funcs, valueFunc={v: dict(c) for v, c in vf.items()},
             svcTx=AGG["service_tx"], worlds=[dict(id=k, name=v) for k, v in WN.items() if any(a["world"] == k for a in atoms)], atoms=atoms,
             tx=[dict(id=t["id"], cls=t["cls"], cls_name=t["cls_name"], name=t["name"], payee=t["payee"], rev=t["rev"], recur=t["recur"]) for t in O["tx"]], props=props, home=home, need_groups=HOME["need_groups"], menu=L("docs/site-lk/menu.json"), local=[], brd=L("docs/site-lk/demand-by-branch.json"))
+data["v11"] = dict(decisions=O["proto_decisions"], roles=O["roles"], access=O["access"], access_heads=O["access_heads"], gates=O["gates"], nav=O["nav"], critique=O["proto_critique"], openq=[q["q"] for q in O["open_questions"] if q.get("v2")], tariffs=[dict(name=t["name"], card=t["card"], price=t["price"], color=t["color"], includes=t["includes"]) for t in O["tariffs"] if t.get("card")])
 tpl = open(os.path.join(ROOT, "scripts/site_lk_interactive_template.html"), encoding="utf-8").read()
 html = tpl.replace("__DATA__", json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/"))
 os.makedirs(os.path.dirname(OUT), exist_ok=True); open(OUT, "w", encoding="utf-8").write(html)

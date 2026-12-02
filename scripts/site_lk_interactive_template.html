@@ -46,6 +46,8 @@ main{flex:1;display:flex;min-height:0}
 .kv{display:grid;grid-template-columns:auto 1fr;gap:2px 10px;font-size:12px}.kv b{color:var(--mut);font-weight:600}
 #menu{display:none;flex:1;overflow:auto;padding:14px 18px}
 #home{display:none;flex:1;overflow:auto;padding:14px 18px}
+#v11{display:none;flex:1;overflow:auto;padding:14px 18px}
+#v11 h2{color:var(--navy);margin:16px 0 6px;font-size:15px}
 #home h2{color:var(--navy);margin:16px 0 6px;font-size:15px}
 .cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:8px}
 .card{border:1px solid var(--line);border-radius:8px;padding:8px 10px;background:#fff;cursor:pointer}.card:hover{border-color:var(--blue);background:var(--band)}
@@ -88,7 +90,7 @@ footer{padding:4px 16px;border-top:1px solid var(--line);color:var(--mut);font-s
   <button class="chipb" data-mkt="RU">РФ</button><button class="chipb" data-mkt="CIS">СНГ</button><button class="chipb" data-mkt="MENA">MENA</button><button class="chipb" data-mkt="AE">ОАЭ</button><button class="chipb" data-mkt="US">США</button>
   <span class="sep"></span><span class="lbl">Отметить страницы</span>
   <button class="chipb" data-mark="miss">нет пары в ЛК</button><button class="chipb" data-mark="part">частично</button><button class="chipb" data-mark="paid">платёж B/C</button><button class="chipb" data-mark="ext">платёж организации D</button>
-  <div class="tabs"><button class="btn on" data-tab="map">Карта</button><button class="btn" data-tab="menu">Меню сервисов</button><button class="btn" data-tab="home">Главная и правила</button></div>
+  <div class="tabs"><button class="btn on" data-tab="map">Карта</button><button class="btn" data-tab="menu">Меню сервисов</button><button class="btn" data-tab="home">Главная и правила</button><button class="btn" data-tab="v11">Редакция 1.1</button></div>
  </div>
 </header>
 <main>
@@ -100,6 +102,7 @@ footer{padding:4px 16px;border-top:1px solid var(--line);color:var(--mut);font-s
  </div>
  <div id="menu"></div>
  <div id="home"></div>
+ <div id="v11"></div>
  <aside id="detail"><h3>Что это</h3><p class="mut">Зелёная рамка и метки РФ, ОАЭ, США у страниц — из национальных онтологий; жёлтые пунктирные страницы — кандидаты из корпуса (РФ, СНГ, MENA): внесены в карту с тегом рынка, не проверены вручную. Пункты кабинета «предложено» — новые части по созвону 02.12 и прототипу v3.3.</p><p class="mut">Слева направо: страницы сайта → ценности → части личного кабинета → транзакции. Нажмите на пункт, чтобы увидеть связи и описание. Рамка пунктиром — отмеченные страницы. Число на пункте — сколько связанных объектов внутри.</p><h4>Классы транзакций</h4><p><span class="chip cA">A</span> конверсия без оплаты · <span class="chip cB">B</span> платёж MainExperts · <span class="chip cC">C</span> платёж партнёру · <span class="chip cD">D</span> обязательный внешний платёж</p></aside>
 </main>
 <footer>Данные: docs/site-lk (ontology.json, leaf-mapping-clean.json, atom-mapping-flat.json, home.json, menu.json, demand-by-market.json, local-leaves.json), карта сайта v3.0. Спрос — доли объёма запросов по рынкам, выборочная разметка, интервал ±1–4 п.п.; метки рынка у страниц — из национальных онтологий (13 стран и США), у кандидатов — из корпуса.</footer>
@@ -299,11 +302,11 @@ function buildHome() {
 function buildMenu() {
   const M = D.menu, sv = Object.fromEntries(M.services.map(x => [x.id, x]));
   const ord = M.tile_order[S.mk];
-  let h = '<p class="hint">Образец: Careem. На корне нижнее меню — Главная · Активность · Корзина · Профиль. В сервисе оно меняется: Главная · две вкладки сервиса · Корзина. Главная и Корзина стоят на тех же местах везде. Нажмите плитку, заголовок или вкладку: на вкладке «Карта» подсветятся страницы сайта этой вкладки. Вес плитки — доля объёма запросов выбранного рынка (два прохода разметки, интервал ±1–4 п.п.).</p>';
+  let h = '<p class="hint">Образец: Careem. На корне нижнее меню — Главная · Активность · Корзина · Профиль. Внутри сервиса своя панель, и она статична (решение P-02): Главная · вкладки самого сервиса · Корзина, где есть покупки; пункты, уводящие в другой сервис, в панель не входят. Подробности и роли — на вкладке «Редакция 1.1». Нажмите плитку, заголовок или вкладку: на вкладке «Карта» подсветятся страницы сайта этой вкладки. Вес плитки — доля объёма запросов выбранного рынка (два прохода разметки, интервал ±1–4 п.п.).</p>';
   h += '<div class="bar" style="margin:6px 0 4px"><span class="lbl">Порядок плиток по рынку</span>' + Object.entries(MKNAME).map(([m, n]) => `<button class="chipb ${m === S.mk ? 'on' : ''}" data-mk="${m}">${n}</button>`).join('') + '</div>';
   h += '<div class="phones">';
   h += `<div class="phone"><div class="ph-h">Главная<small>корень · ${MKNAME[S.mk]}</small></div><div class="ph-b"><div class="ph-s">🔍 Найти вуз, школу, эксперта…</div><div class="ph-g">` + ord.map(id => { const x = sv[id], w = x.weights[S.mk]; return `<div class="ph-t ${x.phase === 2 ? 'p2' : ''}" data-go="sv:${id}"><b>${w == null ? '—' : w + '%'}</b>${esc(x.name)}${x.phase === 2 ? '<br>скоро' : ''}</div>`; }).join('') + '</div><div class="ph-w">' + M.widgets.map(w => `<div>${esc(w.name)}</div>`).join('') + '</div></div><div class="ph-n">' + M.root_menu.map((m, i) => `<div class="${i === 0 || i === 2 ? 'fix' : ''}">${esc(m.name)}</div>`).join('') + '</div></div>';
-  for (const id of ord) { const x = sv[id]; h += `<div class="phone"><div class="ph-h" data-go="sv:${id}">${esc(x.name)}<small>${x.id} · фаза ${x.phase} · ${x.tx.map(txChip).join('')}</small></div><div class="ph-b">` + x.tabs.map((t, i) => `<div class="ph-tab" data-go="tab:${id}:${i}"><b>${esc(t.name)}</b><small>${esc(t.note)}</small><small>${t.leaves ? `${t.leaves} стр. · платных ${t.paid} · без пары ${t.no_pair}${t.external ? ' · внеш. ' + t.external : ''}` : 'только в ЛК'}</small></div>`).join('') + `<small style="color:var(--mut)">${esc(x.note)}</small></div><div class="ph-n">` + x.menu.map((m, i, a) => `<div class="${i === 0 || i === a.length - 1 ? 'fix' : ''}">${esc(m)}</div>`).join('') + '</div></div>'; }
+  for (const id of ord) { const x = sv[id]; h += `<div class="phone"><div class="ph-h" data-go="sv:${id}">${esc(x.name)}<small>${x.id} · фаза ${x.phase} · ${x.tx.map(txChip).join('')}</small></div><div class="ph-b">` + x.tabs.map((t, i) => `<div class="ph-tab" data-go="tab:${id}:${i}"><b>${esc(t.name)}</b><small>${esc(t.note)}</small><small>${t.leaves ? `${t.leaves} стр. · платных ${t.paid} · без пары ${t.no_pair}${t.external ? ' · внеш. ' + t.external : ''}` : 'только в ЛК'}</small></div>`).join('') + `<small style="color:var(--mut)">${esc(x.note)}</small></div><div class="ph-n">` + (D.v11.nav.services[id] ? ['Главная'].concat(D.v11.nav.services[id].items) : x.menu).map((m, i) => `<div class="${i === 0 || m === 'Корзина' ? 'fix' : ''}">${esc(m)}</div>`).join('') + '</div></div>'; }
   h += '</div>';
   h += '<h2 style="color:var(--navy);font-size:15px">Вес сервиса по рынкам, % объёма запросов</h2><table><tr><th>Сервис</th><th>Метки спроса</th>' + Object.values(MKNAME).map(n => `<th>${n}</th>`).join('') + '<th>Фаза</th></tr>' + M.services.map(x => `<tr><td><b>${esc(x.name)}</b></td><td>${x.labels.join('+') || '—'}</td>` + Object.keys(MKNAME).map(m => `<td>${x.weights[m] == null ? '—' : x.weights[m]}</td>`).join('') + `<td>${x.phase}</td></tr>`).join('') + '</table>';
   h += '<p class="hint">Сервисы без метки спроса (Услуги и пакеты, Клуб) существуют только в ЛК. Запросы по названию организации входят в вес «Найти и сравнить»: они ведут на карточку организации. Фаза 2 — сервисы, отложенные созвоном; они остаются в карте, не удалены.</p>';
@@ -311,7 +314,19 @@ function buildMenu() {
   $('#menu').querySelectorAll('[data-mk]').forEach(b => b.onclick = () => { S.mk = b.dataset.mk; buildMenu(); });
   $('#menu').querySelectorAll('[data-go]').forEach(b => b.onclick = ev => { ev.stopPropagation(); const id = b.dataset.go; setTab('map'); S.sel = [id]; autoExpand(); render(); detail(id); });
 }
-function setTab(t) { $('#menu').style.display = t === 'menu' ? 'block' : 'none'; if (t === 'menu') buildMenu(); document.querySelectorAll('[data-tab]').forEach(b => b.classList.toggle('on', b.dataset.tab === t)); $('#stage').style.display = t === 'map' ? 'flex' : 'none'; [...$('.bar').children].forEach(c => { c.style.display = (c.classList.contains('tabs') || t === 'map') ? '' : 'none'; }); $('#home').style.display = t === 'home' ? 'block' : 'none'; $('#detail').style.display = t === 'map' ? '' : 'none'; if (t === 'map') requestAnimationFrame(drawEdges); }
+function buildV11() {
+  const V = D.v11, T = (heads, rows) => '<table><tr>' + heads.map(h => `<th>${esc(h)}</th>`).join('') + '</tr>' + rows.map(r => '<tr>' + r.map(c => `<td>${c}</td>`).join('') + '</tr>').join('') + '</table>';
+  let h = '<p class="hint">Редакция 1.1 вносит решения по собственному прототипу ЛК: роли и доступ, статичная панель сервиса, тарифы-карты, класс транзакции A7. Они заменяют часть решений версии 1.0 (D-02, D-03, D-16, правило R5 для подростка). Цены в фунтах придуманы для прототипа.</p>';
+  h += '<h2 style="color:var(--navy);font-size:15px">Решения</h2>' + T(['Код', 'Решение', 'Статус', 'Заменяет'], V.decisions.map(d => [`<b>${d.id}</b>`, esc(d.decision), esc(d.status), esc(d.supersedes)]));
+  h += '<h2 style="color:var(--navy);font-size:15px">Роли</h2>' + T(['Роль', 'Может', 'Не может'], V.roles.map(r => [`<b>${esc(r.name)}</b><br><small>${esc(r.who)}</small>`, esc(r.can), esc(r.cannot)]));
+  h += '<h2 style="color:var(--navy);font-size:15px">Доступ: действие × роль</h2>' + T(V.access_heads, V.access.map(r => r.map(esc)));
+  h += '<h2 style="color:var(--navy);font-size:15px">Гейты оплаты</h2>' + T(['Код', 'Правило', 'Содержание', 'Транзакции', 'Решение'], V.gates.map(g => [g.id, `<b>${esc(g.name)}</b>`, esc(g.rule), g.tx.map(txChip).join(' '), esc(g.decision)]));
+  h += '<h2 style="color:var(--navy);font-size:15px">Тарифы-карты</h2><div class="phones">' + V.tariffs.map(t => `<div class="phone"><div class="ph-h" style="background:${t.color};color:${t.card === 'белая' ? '#14213d' : '#fff'}">${esc(t.name)}<small>${esc(t.card)} · ${esc(t.price)}</small></div><div class="ph-b"><small>${esc(t.includes)}</small></div></div>`).join('') + '</div>';
+  h += '<h2 style="color:var(--navy);font-size:15px">Критика</h2>' + T(['Тема', 'Замечание', 'Серьёзность'], V.critique.map(c => [`<b>${esc(c.topic)}</b>`, esc(c.text), esc(c.sev)]));
+  h += '<h2 style="color:var(--navy);font-size:15px">Новые открытые вопросы</h2><ol>' + V.openq.map(q => `<li>${esc(q)}</li>`).join('') + '</ol>';
+  $('#v11').innerHTML = h;
+}
+function setTab(t) { $('#menu').style.display = t === 'menu' ? 'block' : 'none'; if (t === 'menu') buildMenu(); document.querySelectorAll('[data-tab]').forEach(b => b.classList.toggle('on', b.dataset.tab === t)); $('#stage').style.display = t === 'map' ? 'flex' : 'none'; [...$('.bar').children].forEach(c => { c.style.display = (c.classList.contains('tabs') || t === 'map') ? '' : 'none'; }); $('#home').style.display = t === 'home' ? 'block' : 'none'; $('#v11').style.display = t === 'v11' ? 'block' : 'none'; if (t === 'v11') buildV11(); $('#detail').style.display = t === 'map' ? '' : 'none'; if (t === 'map') requestAnimationFrame(drawEdges); }
 // ---------- управление
 document.querySelectorAll('[data-tab]').forEach(b => b.onclick = () => setTab(b.dataset.tab));
 document.querySelectorAll('[data-depth]').forEach(b => b.onclick = () => { S.depth = +b.dataset.depth; document.querySelectorAll('[data-depth]').forEach(x => x.classList.toggle('on', x === b)); autoExpand(); render(); });
