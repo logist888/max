@@ -72,6 +72,7 @@ body.user .side{display:none}body.user #app{padding:12px;justify-content:center}
 #B.nopad{padding:0;background:#fff}.ob{display:flex;flex-direction:column;min-height:100%}.obh{height:300px;border-radius:0;flex:0 0 300px}.obh.sm{height:180px;flex-basis:180px}.obs{position:absolute;inset:0;background:linear-gradient(180deg,rgba(16,16,16,.25),rgba(16,16,16,.88))}.obt{position:absolute;left:18px;right:18px;bottom:16px;color:#fff}.obt h2{margin:6px 0 2px;font-size:22px}.obt p{margin:0;color:#e6dfc9;font-size:13px}.obb{padding:14px 16px;background:#fff;flex:1}
 .gbtn{width:100%;border:1px solid var(--line);background:#fff;border-radius:10px;padding:11px;font:inherit;font-weight:700;cursor:pointer;margin-bottom:8px;display:flex;align-items:center;justify-content:center;gap:8px}.gbtn.dark{background:#101010;color:#fff;border-color:#101010}.gl2{width:22px;height:22px;border-radius:50%;background:var(--gold);color:#101010;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:12px}.or{display:flex;align-items:center;gap:8px;color:var(--mut);margin:8px 0;font-size:12px}.or:before,.or:after{content:"";flex:1;height:1px;background:var(--line)}
 .role-card{border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin-bottom:8px;cursor:pointer}.role-card:hover{border-color:var(--gold);background:var(--band)}.role-card b{display:block}.role-card small{color:var(--mut)}
+.th.ph{width:58px;height:58px;flex:0 0 58px;border-radius:50%;margin:0 auto}
 @media (max-width:1060px){#app{flex-direction:column;align-items:center}.side{width:410px;flex:auto;max-height:none}}
 </style></head>
 <body><div id="app">
@@ -247,7 +248,7 @@ function screening() {
 }
 function askScreen() {
   setMeta(['V34'], ['B2'], 'SV06', 'F-69 подбор, F-70 распределитель: запрос своими словами → 3 варианта или «за меня»');
-  return `<div class="card"><h4>Запрос</h4><textarea class="fld" rows="4" placeholder="Например: ребёнку 15 лет, не знаем, куда поступать, и нужна помощь с нагрузкой">${esc(S.notes[0] || '')}</textarea><button class="btn" data-screen="experts">Подобрать 3 варианта</button><button class="btn sec" data-a="forMe">Подберите за меня</button></div>`;
+  return `<div class="card"><h4>Запрос</h4><textarea class="fld" data-ask rows="4" placeholder="Например: ребёнку 15 лет, не знаем, куда поступать, и нужна помощь с нагрузкой">${esc(S.ask || '')}</textarea><button class="btn" data-screen="experts">Подобрать 3 варианта</button><button class="btn sec" data-a="forMe">Подберите за меня</button></div>`;
 }
 function expertsScreen() {
   setMeta(['V34'], ['B2'], 'SV06', 'Каталог экспертов закрыт: только подбор по запросу');
@@ -890,6 +891,70 @@ render = function () { renderOld9(); const av = document.querySelector('.av[data
 
 const renderOld10 = render;
 render = function () { renderOld10(); $('#B').classList.toggle('nopad', inOb()); $('#T').style.display = inOb() ? 'none' : ''; };
+
+/* ================= расширение 5: картинки занятий, портреты экспертов, профиль эксперта ================= */
+const LIMG = ['school', 'language-class', 'courses', 'art-studio', 'art-3', 'lecture'];
+const SKIN = ['#f1c9a5', '#e0ac85', '#c98e63', '#f6d7bd', '#a8714b', '#e8b992'], HAIR = ['#2b2118', '#4a3322', '#1f1f1f', '#8a5a2b', '#6b6b6b', '#c9a35f'], BG = ['#e9dfc7', '#d8d2c2', '#cfe0d6', '#e2d4e6', '#d6dde8', '#ecd9c9'], SHIRT = ['#101010', '#4a3f26', '#2f7d5b', '#6f5f9a', '#9a7b2e', '#3a3a3a'];
+function avatarUri(i, kind) {
+  const k = i % 6, f = kind === 'f' || (kind == null && i % 2 === 1), sk = SKIN[(i * 5 + 1) % 6], hr = HAIR[(i * 7 + 2) % 6], bg = BG[k], sh = SHIRT[(i * 3 + 1) % 6];
+  const hair = f ? `<path d="M60 52 C60 24 100 24 100 52 L104 92 C96 84 92 70 80 70 C68 70 64 84 56 92 Z" fill="${hr}"/>` : `<path d="M62 54 C60 28 100 28 98 54 C92 44 68 44 62 54 Z" fill="${hr}"/>`;
+  const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160"><rect width="160" height="160" fill="${bg}"/><circle cx="130" cy="30" r="46" fill="#ffffff" opacity=".28"/><path d="M20 160 C24 118 54 108 80 108 C106 108 136 118 140 160 Z" fill="${sh}"/><rect x="72" y="88" width="16" height="24" rx="6" fill="${sk}"/><ellipse cx="80" cy="66" rx="22" ry="26" fill="${sk}"/>${hair}${i % 3 === 0 ? '<g fill="none" stroke="#222" stroke-width="2.2"><circle cx="71" cy="68" r="7"/><circle cx="89" cy="68" r="7"/><path d="M78 68h4"/></g>' : '<circle cx="71" cy="68" r="2" fill="#222"/><circle cx="89" cy="68" r="2" fill="#222"/>'}<path d="M72 80 Q80 86 88 80" fill="none" stroke="#7a3b2e" stroke-width="2.2" stroke-linecap="round"/></svg>`;
+  return 'data:image/svg+xml;utf8,' + encodeURIComponent(svg);
+}
+const avStyle = (i, kind) => `background-image:url('${avatarUri(i, kind)}')`;
+const EXPERTS = [
+  {id: 'e1', name: 'Анна К.', role: 'Консультант по профориентации', years: 9, langs: 'русский, английский', rate: 4.9, n: 128, price: 50, f: true, tags: ['профориентация', 'выбор пути', 'подростки'], bio: 'Помогает семьям выбрать направление и построить маршрут от школы до профессии. Работает с результатами тестов и объясняет их простым языком.'},
+  {id: 'e2', name: 'Дмитрий А.', role: 'Эксперт по поступлению в вузы Великобритании', years: 12, langs: 'русский, английский', rate: 4.8, n: 203, price: 70, f: false, tags: ['поступление', 'Великобритания', 'документы'], bio: 'Сопровождает подачу в британские вузы: выбор программ, письмо, документы, подготовка к собеседованию.'},
+  {id: 'e3', name: 'Мария Л.', role: 'Психолог подростков', years: 7, langs: 'русский', rate: 4.9, n: 96, price: 45, f: true, tags: ['психология', 'нагрузка', 'мотивация'], bio: 'Работает с учебной нагрузкой, тревожностью и мотивацией подростков. Консультации спокойные, без давления.'},
+  {id: 'e4', name: 'Ирина К.', role: 'Преподаватель математики', years: 15, langs: 'русский, английский', rate: 4.8, n: 311, price: 25, f: true, tags: ['математика', 'экзамены', 'школа'], bio: 'Готовит к школьным и международным экзаменам. Подбирает темп под ученика и показывает слабые места на пробных заданиях.'},
+  {id: 'e5', name: 'Павел С.', role: 'Консультант по документам и визам', years: 10, langs: 'русский, английский, немецкий', rate: 4.7, n: 87, price: 60, f: false, tags: ['документы', 'визы', 'признание'], bio: 'Объясняет, какие документы нужны, где их заверить и в какие сроки подавать. Не оказывает юридических услуг: направляет к партнёрам.'},
+  {id: 'e6', name: 'Ольга Н.', role: 'Карьерный консультант', years: 8, langs: 'русский, английский', rate: 4.8, n: 142, price: 55, f: true, tags: ['профессии', 'стажировки', 'работа'], bio: 'Показывает, как выглядит работа в разных профессиях, и помогает связать выбор вуза с будущей карьерой.'}
+];
+const EX = Object.fromEntries(EXPERTS.map(e => [e.id, e])); S.expSel = 'e1';
+const exIdx = id => EXPERTS.findIndex(e => e.id === id);
+const exAv = (id, size) => `<div class="im ${size || 'th'}" style="${avStyle(exIdx(id), EX[id].f ? 'f' : 'm')}"></div>`;
+// ---------- занятия: картинки
+const LNAME = ['Математика', 'Английский', 'Программирование', 'Рисование', 'Выступления', 'Подготовка к экзамену'], LNOTE = ['урок 45 минут', 'разговорный, IELTS', 'Python с нуля', 'кружок 11–15 лет', '12–17 лет', 'длинная программа от года, пакет'];
+SPECIAL['SV05:0'] = () => `<div class="h2">Каталог: длинные и короткие</div>${LNAME.map((n, i) => `<div class="pc pcw" data-lesson="${i}"><div class="im th" style="${imStyle(LIMG[i])}"></div><div class="pb"><b>${n}</b><small>${LNOTE[i]}</small><div class="r"><b>${gbp(LPRICE[i])}</b>${txc('B4')}<span class="dl">пакет из 8 со скидкой 10%</span></div></div></div>`).join('')}<p class="sys" style="color:var(--mut)">Услуга называется «урок математики», а не урок с конкретным учителем (F-72).</p>`;
+const lessonOld5 = lessonScreen;
+lessonScreen = function () { const i = S.params.i; const tch = [EXPERTS[3], EXPERTS[0], EXPERTS[5]]; return hero(LIMG[i], 130, LNAME[i], LNOTE[i]) + lessonOld5() + `<div class="card"><h4>Преподаватели</h4><p>Подберём под запрос из нескольких: сначала знакомство, потом выбор.</p><div style="display:flex;gap:8px">${tch.map(t => `<div style="text-align:center;flex:1">${exAv(t.id, 'th ph')}<small style="display:block;margin-top:3px;font-size:11px">${t.name}</small></div>`).join('')}</div></div>`; };
+const SPOLD = SPECIAL['SV05:1']; SPECIAL['SV05:1'] = () => `<div class="pc pcw"><div class="im th" style="${imStyle(LIMG[0])}"></div><div class="pb"><b>Математика, пакет из 8 занятий</b><small>Мая · осталось ${S.lessons.math.left} из 8 · ${S.lessons.math.state}</small>${bar(8 - S.lessons.math.left, 8)}<div class="r"><span class="tag g" style="display:inline-block">${EXPERTS[3].name}</span></div></div></div><div class="card"><button class="btn sec" data-screen="pack">Управлять пакетом</button><button class="btn sec" data-screen="avail">Моё свободное время</button></div>`;
+// ---------- эксперты: подбор, профиль, запись
+function matchExperts() {
+  const q = (S.ask || '').toLowerCase(); const sc = EXPERTS.map((e, i) => [e, e.tags.filter(t => q.includes(t.slice(0, 5))).length * 2 + (q.includes('психол') && e.id === 'e3' ? 3 : 0) + (q.includes('математ') && e.id === 'e4' ? 3 : 0) - i * 0.01]); sc.sort((a, b) => b[1] - a[1]); return sc.slice(0, 3).map(x => x[0]);
+}
+expertsScreen = function () {
+  setMeta(['V34'], ['B2'], 'SV06', 'Каталог экспертов закрыт: только подбор по запросу; имя сокращено до открытия профиля');
+  return `<div class="h2">Подходящие под запрос</div>${matchExperts().map(e => `<div class="pc pcw" data-x="expert" data-id="${e.id}">${exAv(e.id)}<div class="pb"><b>${e.name} · ${e.role}</b><small>Оценка ${e.rate} (${e.n} отзывов) · опыт ${e.years} лет · ${e.langs}</small><div class="r"><span class="dl">знакомство 20 минут бесплатно</span><b>${gbp(e.price)}</b><small>консультация 45 минут</small></div></div></div>`).join('')}<p style="color:var(--mut)">Это три варианта из подбора, весь каталог закрыт.</p><button class="btn sec" data-a="forMe">Подберите за меня</button>`;
+};
+function expertScreen() {
+  const e = EX[S.params.id]; setMeta(['V34', 'V03'], ['B2'], 'SV06', 'Профиль эксперта в подборе; запись на знакомство');
+  return `<div class="im" style="${avStyle(exIdx(e.id), e.f ? 'f' : 'm')};height:190px;background-size:contain;background-repeat:no-repeat;background-position:center;background-color:${BG[exIdx(e.id) % 6]};margin-bottom:10px"><div class="imt"><b>${e.name}</b><small>${e.role}</small></div></div><div class="card"><p>Оценка <b>${e.rate}</b> · ${e.n} отзывов · опыт ${e.years} лет · ${e.langs}</p><p>${esc(e.bio)}</p><div>${e.tags.map(t => `<span class="rel">${esc(t)}</span>`).join('')}</div></div><div class="card"><h4>Услуги и цены</h4><div class="ck"><span></span><span style="flex:1">Знакомство 20 минут</span><b>бесплатно</b></div><div class="ck"><span></span><span style="flex:1">Консультация 45 минут</span><b>${gbp(e.price)}</b></div><div class="ck"><span></span><span style="flex:1">Письменное заключение</span><b>${gbp(Math.round(e.price * 1.2))}</b></div><div class="ck"><span></span><span style="flex:1">Пакет из 3 встреч</span><b>${gbp(Math.round(e.price * 2.7))}</b></div><button class="btn" data-x="expbook" data-id="${e.id}">Записаться на знакомство</button><button class="btn sec" data-x="expcart" data-id="${e.id}" data-t="3">Пакет из 3 встреч в корзину</button></div><div class="card"><h4>Отзывы семей</h4><p>«Объяснила результаты так, что мы наконец поняли, что делать дальше».</p><p>«Спокойно, по делу, без давления. Рекомендуем».</p></div>`;
+}
+bookScreen = function () { const e = EX[S.expSel]; setMeta(['V34', 'V03'], ['B2'], 'SV06', 'Запись: согласие на доступ эксперта к отчётам; знакомство бесплатно, консультация платная'); return `<div class="card pcw" style="gap:10px;align-items:center">${exAv(e.id)}<div><b>${e.name}</b><br><small style="color:var(--mut)">${e.role}</small></div></div><div class="card"><h4>Запись на знакомство</h4><p>Для кого: ${esc(S.who)}. Слот: завтра 18:00 или 19:30.</p><p><b>Знакомство 20 минут: бесплатно.</b> Если решите продолжить, консультация 45 минут стоит ${gbp(e.price)}. Эксперт увидит выбранные отчёты только с вашего согласия.</p><button class="btn" data-a="booked">Записаться</button></div>`; };
+SPECIAL['SV06:1'] = () => { const e = EX[S.expSel]; return `<div class="lst"><div class="it" data-screen="meetDetail"><div class="im th" style="width:46px;height:46px;flex:0 0 46px;${avStyle(exIdx(e.id), e.f ? 'f' : 'm')}"></div><div class="t"><b>Знакомство с экспертом, 20 минут</b><small>${e.name} · ${(S.expState >= 1 || S.offerSent) ? 'Состоялась · есть предложение' : 'Запись подтверждена на завтра'}</small></div>${txc('B2')}</div></div>${(S.expState >= 1 || S.offerSent) ? `<div class="card todo"><h4>Предложение эксперта: ${e.name}</h4><p>Три шага из разговора, соберите в корзину.</p><button class="btn" data-screen="offer">Открыть предложение</button></div>` : ''}`; };
+SPECIAL['SV06:0'] = () => `<div class="card todo"><h4>Что вы хотите решить?</h4><p>Опишите задачу своими словами. Каталог экспертов закрытый: подбор из 3 вариантов или «за меня».</p><button class="btn" data-screen="ask">Описать запрос</button></div><div class="h2">Недавно смотрели</div><div style="display:flex;gap:8px">${[EXPERTS[0], EXPERTS[2], EXPERTS[3]].map(e => `<div data-x="expert" data-id="${e.id}" style="flex:1;text-align:center;cursor:pointer">${exAv(e.id, 'th ph')}<small style="display:block;margin-top:3px;font-size:11px">${e.name}</small></div>`).join('')}</div>`;
+const screenOld11 = screen;
+screen = function () { if (S.screen === 'expert') return expertScreen(); return screenOld11(); };
+Object.assign(X, {
+  expert: d => go('SV06', S.world === 'SV06' ? S.tab : 0, 'expert', {id: d.id}),
+  expbook: d => { S.expSel = d.id; go('SV06', 0, 'book'); },
+  expcart: d => { const e = EX[d.id]; addCart({id: 'ep' + d.id, title: `Пакет из 3 встреч: ${e.name}`, svc: 'SV06', tx: ['B2'], price: Math.round(e.price * 2.7)}); }
+});
+// предложение эксперта: от кого
+const offerOld6 = offerScreen;
+offerScreen = function () { const e = EX[S.expSel]; return `<div class="card pcw" style="gap:10px;align-items:center">${exAv(e.id)}<div><b>${e.name}</b><br><small style="color:var(--mut)">${e.role}</small></div></div>` + offerOld6(); };
+// кабинет эксперта: аватары семей в списках
+const expertBodyOld7 = expertBody;
+expertBody = function () {
+  let h = expertBodyOld7();
+  if (S.screen) return h;
+  if (S.root === 'ereq' || S.root === 'eclients') { let i = 0; h = h.replace(/<div class="card" data-x="(ereq|eclient)" data-id="([^"]+)" style="cursor:pointer">/g, (m, t, id) => { const k = (idHash(id) + i++) % 6; return `<div class="card pcw" data-x="${t}" data-id="${id}" style="cursor:pointer;align-items:center"><div class="im th" style="width:52px;height:52px;flex:0 0 52px;${avStyle(k + 7, k % 2 ? 'f' : 'm')}"></div><div class="pb">`; }); h = h.replace(/<\/p><\/div>(?=<div class="card pcw"|$)/g, '</p></div></div>'); }
+  return h;
+};
+
+S.ask = '';
+document.addEventListener('input', ev => { if (ev.target.dataset && ev.target.dataset.ask !== undefined) S.ask = ev.target.value; });
 
 render();
 </script></body></html>
