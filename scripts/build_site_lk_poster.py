@@ -200,6 +200,9 @@ def chain(name, codes):
         cells += f'<div class="step" style="border-color:{GAPC[g]}"><b>{c}</b> {esc(cut(LV[c]["name"], 36))}<br><span class="mut">{r["value"]} · {esc(" ".join(r["lk"][:3]) or "нет в ЛК")}</span><br>{tx}</div>'
     return f'<div class="chain"><div class="cname">{esc(name)}</div>{cells}</div>'
 p_paths = panel("Пути конверсии: шесть сквозных сценариев сайта в ЛК и транзакциях", "".join(chain(n, c) for n, c in SCEN) + '<p class="mut">Рамка шага: синяя — ЛК принимает, голубая — частично, оранжевая — пары в ЛК нет. Метки: ценность, функции ЛК, транзакции.</p>', "wide2")
+H = L("docs/site-lk/home.json")
+p_nav = panel("Навигация ЛК, выведенная из потребностей карты сайта", "".join(f"<p><b>{esc(n['name'])}.</b> " + "; ".join(esc(cut(i, 70)) for i in n["items"]) + "</p>" for n in H["nav_layers"]) + table(["Группа", "Потребность", "Стр.", "Спрос, %", "Без пары", "Место в меню"], [[g["id"], esc(cut(g["name"], 34)), g["leaves"], g["demand"], g["no_pair"], f'<small>{esc(cut(g["place"], 60))}</small>'] for g in H["need_groups"]]) + "<p class='mut'>Схема пользователя принята как пример типа, пункты выведены из данных. Спрос — число фраз США по страницам группы, перекос в сторону поиска вариантов. Корзина — значок в верхнем меню.</p>", "wide2")
+p_home = panel("Главная как витрина конверсий: состояние клиента → следующий шаг → оффер", table(["Состояние", "Дальше по делу (L1)", "Оффер (L3)", "Транз.", "Запрещено"], [[f"<b>{s['id']}</b> {esc(cut(s['name'], 30))}", f"<small>{esc(cut(s['l1'], 70))}</small>", f"<small>{esc(cut(s['offer'], 80))}</small>", " ".join(s["offer_tx"]) or "—", f"<small>{esc(cut(s['ban'], 70))}</small>"] for s in H["states"]]) + "<p><b>Правила:</b> " + "; ".join(f"{r['id']} {esc(r['name'].lower())}" for r in H["rules"]) + ".</p>", "wide2")
 prop = O["proposals"]
 pr = [p for p in prop if p.get("priority") == "high"][:18] or prop[:18]
 p_prop = panel(f"Предложения ЛК+ (высокий приоритет, {len(prop)} после критики)", table(["Часть", "Тип", "Ценность", "Что делает", "Транзакции"], [[f'<b>{esc(cut(p["name"], 44))}</b>', esc(p["kind"]), p["value"], f'<small>{esc(cut(p["summary"], 150))}</small>', " ".join(p["tx"][:3])] for p in pr]), "wide2")
@@ -241,7 +244,7 @@ body = f"""<div class="head"><div class="brand">MainExperts</div><div class="ver
 <div class="kp"><div><b>{st['leaves']}</b><span>страниц сайта</span></div><div><b>32</b><span>ценности</span></div><div><b>{st['lk_atoms']}</b><span>частей ЛК размечено</span></div><div><b>16</b><span>типов транзакций</span></div><div><b>{st['gap_none']}/{st['gap_partial']}/{st['gap_missing']}</b><span>страниц: ЛК принимает / частично / нет пары</span></div><div><b>{len(prop)}</b><span>предложений ЛК+</span></div></div></div>
 {legend}
 {svg_main}
-<div class="panels">{p_sum}{p_gap}{p_lk}{p_cab}{p_paths}{p_prop}{p_crit}{p_q}</div>
+<div class="panels">{p_sum}{p_gap}{p_lk}{p_cab}{p_nav}{p_home}{p_paths}{p_prop}{p_crit}{p_q}</div>
 <div class="foot">Источники: карта сайта v3.0 (docs/33-derevo-sajta.md), документ Саши «ЛК MainExperts как клуб» от 1 декабря 2026 и код прототипа v2; разметка 436 листьев и 296 частей ЛК выполнена в два независимых прохода с арбитражем. Транзакции и ценности — выводы сборки; цены, лимиты и баллы не утверждены.</div>"""
 # высота: измеряем через браузер
 from playwright.sync_api import sync_playwright
