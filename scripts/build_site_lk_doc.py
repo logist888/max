@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Документ «Онтология соответствия: карта сайта ↔ ценности ↔ личный кабинет ↔ транзакции» (PDF A4/A3 и Markdown).
 
-Вход: docs/site-lk/{ontology,core,atoms,atom-mapping-flat,leaf-mapping-clean,mapping,proposals}.json, docs/site-tree/unified.json.
+Вход: docs/site-lk/{ontology,core,atoms,atom-mapping-flat,leaf-mapping-clean,mapping,proposals}.json, docs/site-tree/unified-ext.json.
 Выход: vault/40-reports/2026-12-02-ontologiya-sajt-lk.pdf и docs/34-karta-sajt-lk.md.
 Запуск: python3 scripts/build_site_lk_doc.py
 """
@@ -9,7 +9,7 @@ import html, json, os, re, subprocess, sys
 from collections import Counter, defaultdict
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 L = lambda p: json.load(open(os.path.join(ROOT, p), encoding="utf-8"))
-O, CORE, ATOMS, AREC, LEAF, AGG, UNI = L("docs/site-lk/ontology.json"), L("docs/site-lk/core.json"), L("docs/site-lk/atoms.json"), L("docs/site-lk/atom-mapping-flat.json"), L("docs/site-lk/leaf-mapping-clean.json"), L("docs/site-lk/mapping.json"), L("docs/site-tree/unified.json")
+O, CORE, ATOMS, AREC, LEAF, AGG, UNI = L("docs/site-lk/ontology.json"), L("docs/site-lk/core.json"), L("docs/site-lk/atoms.json"), L("docs/site-lk/atom-mapping-flat.json"), L("docs/site-lk/leaf-mapping-clean.json"), L("docs/site-lk/mapping.json"), L("docs/site-tree/unified-ext.json")
 PROP = O["proposals"]
 PDF = os.path.join(ROOT, "vault/40-reports/2026-12-02-ontologiya-sajt-lk.pdf"); MD = os.path.join(ROOT, "docs/34-karta-sajt-lk.md")
 esc = lambda s: html.escape(str(s if s is not None else ""))
@@ -27,10 +27,10 @@ def home(a):
     return x.get("world") or "root"
 SEC = {s["slug"]: s for s in UNI["sections"]}
 ROLE = {"discover": "найти тему", "answer": "бесплатный ответ", "tool": "инструмент", "convert": "точка перехода", "track": "состояние дела", "hand_off": "выход к оператору", "entry": "вход", "commit": "фиксация", "retention": "возврат", "social": "рекомендации", "supply": "сторона эксперта", "admin": "служебное"}
-CLS = {"A": "Конверсия без оплаты", "B": "Платёж MainExperts", "C": "Платёж партнёру", "D": "Обязательный внешний платёж"}
+CLS = {"A": "Конверсия без оплаты", "B": "Платёж MainExperts", "C": "Платёж партнёру", "D": "Обязательный внешний платёж", "E": "Операция над оплаченным"}
 PRIO = {"high": "высокий", "medium": "средний", "low": "низкий"}
 GAP = {"none": "ЛК принимает", "lk_partial": "частично", "lk_missing": "пары в ЛК нет"}
-KIND = {"screen": "экран", "sheet": "лист", "action": "действие", "rule": "правило", "entity": "сущность", "module": "модуль"}
+KIND = {"proposed": "предложено", "screen": "экран", "sheet": "лист", "action": "действие", "rule": "правило", "entity": "сущность", "module": "модуль"}
 
 # ====================================================================== вспомогательное
 sections = []
@@ -59,7 +59,7 @@ b1 = f"""<p class="lead">Задача — связать карту сайта (
 <h2>1.1. Что сделано</h2>
 {table(["Шаг","Результат"],[
  ["Разбор документа Саши и кода прототипа", f"{st['screens']} экранов, {st['sheets']} листа, {st['actions']} действия, {st['entities']} сущностей, 67 функций, 15 задач семьи в 6 циклах, 11 задач эксперта, 4 тарифа, 30 решений, 17 открытых вопросов"],
- ["Реестр ценностей и транзакций", f"{len(O['values'])} ценностей в 13 доменах; {len(O['tx'])} типов транзакций в 4 классах по получателю денег"],
+ ["Реестр ценностей и транзакций", f"{len(O['values'])} ценностей в 13 доменах; {len(O['tx'])} типов транзакций в 5 классовх по получателю денег"],
  ["Разметка страниц сайта", f"{st['leaves']} листьев по ценности, роли, функциям ЛК и транзакциям; два независимых прохода, арбитраж 285 спорных"],
  ["Разметка частей ЛК", f"{st['lk_atoms']} частей (экраны, листы, действия); два прохода, арбитраж 116 спорных"],
  ["Предложения ЛК+", f"{len(PROP)} предложений по недостающим частям и улучшениям после двух независимых критиков и слияния дублей"]])}
@@ -74,7 +74,7 @@ parts.append(sec("1. Назначение, метод и ограничения"
 md.append("# Онтология соответствия: сайт, ценности, личный кабинет, транзакции\n\nВерсия 1.0 от 2 декабря 2026. Проект соответствия карты сайта v3.0 (`docs/33-derevo-sajta.md`) и личного кабинета клуба (документ Саши от 1 декабря 2026 и код прототипа v2). Данные — `docs/site-lk/` (`ontology.json`, `leaf-mapping.csv`, `atom-mapping-flat.json`, `atoms.json`, `proposals.json`); карта на одном листе — `vault/40-reports/2026-12-02-karta-sajt-lk-A0.pdf`.\n\nРазметка: **известно** — из документа Саши, кода прототипа и карты сайта; **вывод** — ценности, классы транзакций и разметка соответствия (две независимые оценки с арбитражем); **гипотеза** — пути конверсии и предложения ЛК+; **пробел** — цены, лимиты, баллы, состав пакетов.\n")
 
 # ---------------------------------------------------------------------- 2 онтология
-LAY = '<div class="flow"><div><b>Страница сайта</b>лист карты: 436, тип CAT, CARD, GUIDE, HAND, REG, CHECK, CALC, CMP, FLOW, PLAN, TRACK</div><i>→</i><div><b>Ценность</b>результат для человека: 32 в 13 доменах</div><i>→</i><div><b>Часть ЛК</b>экран, лист, действие; функция F; задача T, E</div><i>→</i><div><b>Транзакция</b>A без оплаты; B платёж MainExperts; C партнёру; D внешний</div></div>'
+LAY = '<div class="flow"><div><b>Страница сайта</b>лист карты: 499, тип CAT, CARD, GUIDE, HAND, REG, CHECK, CALC, CMP, FLOW, PLAN, TRACK</div><i>→</i><div><b>Ценность</b>результат для человека: 32 в 13 доменах</div><i>→</i><div><b>Часть ЛК</b>экран, лист, действие; функция F; задача T, E</div><i>→</i><div><b>Транзакция</b>A без оплаты; B платёж MainExperts; C партнёру; D внешний</div></div>'
 REL = [("Страница сайта","приносит","Ценность","Одна основная ценность; смежные в списке (до двух)"), ("Ценность","принимается","Частью ЛК","Часть ЛК даёт тот же результат или следующий шаг; пары может не быть"),
        ("Часть ЛК","запускает","Транзакцию","Навигация транзакции не создаёт; фиксирует результат или платёж действие"), ("Транзакция","имеет","Получателя денег","MainExperts, партнёр или организация и государство; не смешивать"),
        ("Страница сайта","ведёт к","Функции ЛК","Если ценность принимается частично, пара частичная"), ("Раздел кабинета сайта","соответствует","Частям ЛК","13 разделов; три не имеют пары"),
@@ -156,10 +156,10 @@ for b in O["branches"]:
     top = ", ".join(f"{v} ({n})" for v, n in list(b["values"].items())[:4])
     txs = ", ".join(f"{t} {n}" for t, n in sorted(b["tx"].items(), key=lambda x: -x[1])[:5])
     mk = sorted({{"RU": "РФ", "AE": "ОАЭ", "US": "США"}.get(x["cc"], x["cc"]) for l2 in LV.values() if l2["branch"] == b["code"] for x in l2["countries"]}); main3 = [m for m in ("РФ", "ОАЭ", "США") if m in mk]; mkc = main3 + ([f"+{len(mk) - len(main3)}"] if len(mk) > len(main3) else [])
-    brow.append([f"<b>{b['code']}</b>", esc(b["name"]), esc(SEC[b["section"]]["name"]), b["leaves"], top, txs, bar, f"{g.get('none',0)} / {g.get('lk_partial',0)} / {g.get('lk_missing',0)}", " ".join(mkc), f'{BRD["queries"][b["code"]]["share"]} ± {BRD["queries"][b["code"]]["ci"]}'])
+    brow.append([f"<b>{b['code']}</b>", esc(b["name"]), esc(SEC[b["section"]]["name"]), b["leaves"], top, txs, bar, f"{g.get('none',0)} / {g.get('lk_partial',0)} / {g.get('lk_missing',0)}", " ".join(mkc), (f'{BRD["queries"][b["code"]]["share"]} ± {BRD["queries"][b["code"]]["ci"]}' if b["code"] in BRD["queries"] else "не размечено")])
 
 mkn = {"RU_YA": "РФ, Яндекс", "RU_G": "РФ, Google", "CIS": "СНГ без РФ", "MENA": "MENA", "US": "США"}
-rows5 = [[f"<b>{b['code']}</b> {esc(cut(b['name'], 40))}", f"≈ {num(BRD['queries'][b['code']]['queries'])}", f"{BRD['queries'][b['code']]['share']} ± {BRD['queries'][b['code']]['ci']}"] + [f"{BRD['volume_by_market'][m]['shares'][b['code']][0]} ± {BRD['volume_by_market'][m]['shares'][b['code']][1]}" for m in mkn] for b in O["branches"]]
+rows5 = [[f"<b>{b['code']}</b> {esc(cut(b['name'], 40))}", f"≈ {num(BRD['queries'][b['code']]['queries'])}", f"{BRD['queries'][b['code']]['share']} ± {BRD['queries'][b['code']]['ci']}"] + [f"{BRD['volume_by_market'][m]['shares'][b['code']][0]} ± {BRD['volume_by_market'][m]['shares'][b['code']][1]}" for m in mkn] for b in O["branches"] if b["code"] in BRD["queries"]]
 rows5 += [[f"<b>{k}</b> {n}", f"≈ {num(BRD['queries'][k]['queries'])}", f"{BRD['queries'][k]['share']} ± {BRD['queries'][k]['ci']}"] + [f"{BRD['volume_by_market'][m]['shares'][k][0]} ± {BRD['volume_by_market'][m]['shares'][k][1]}" for m in mkn] for k, n in (("ORG", "названия организаций"), ("OTH", "образование, но вне ветвей"), ("X", "не про образование и неясно"))]
 dist5 = f"<h2>5.1. Распределение {num(BRD['total_queries'])} запросов корпуса по ветвям</h2><p>Доля по числу строк корпуса (фраза × рынок × поисковик) оценена по равномерной выборке {num(BRD['uniform_sample'])} строк; объём по рынкам — по выборке с вероятностью, пропорциональной объёму (по 1 500 выпадений на рынок). Разметка по 27 ветвям и трём внешним меткам: два независимых прохода и арбитраж, согласие {BRD['agreement']*100:.1f}% ({BRD['disputed']} спорных из {num(BRD['labelled'])}). Интервал 95%. Корпус на 57% — Россия (Яндекс 34,5%, Google 22,6%), США 14,5%, прочие страны 26,7%, MENA 1,6% и СНГ без России 0,1%: поэтому доля запросов — это структура корпуса, а не рынка; для рынков смотрите столбцы объёма.</p>" + table(["Ветвь или метка", "Запросов, ≈", "Доля запросов, %"] + [f"Объём: {mkn[m]}, %" for m in mkn], rows5, nums=(1, 2, 3, 4, 5, 6, 7))
 parts.append(sec("5. Ветви сайта → ценности → покрытие в ЛК", '<p class="lead">27 ветвей карты сайта: какие ценности они приносят, к каким транзакциям ведут и как принимаются в ЛК. Полоса: синяя — принимает, голубая — частично, оранжевая — пары нет.</p>' + table(["Код", "Ветвь", "Раздел", "Стр.", "Основные ценности", "Транзакции", "Покрытие", "Принимает / частично / нет", "Рынки", "Запросов корпуса, %"], brow, nums=(3,)) + dist5, wide=True))
@@ -173,12 +173,12 @@ for w, name in WN.items():
     ids = [a for a in AR if home(a) == w and AT[a]["kind"] != "entity"]
     if not ids: continue
     rows = []
-    for k in ("screen", "sheet", "action"):
+    for k in ("screen", "sheet", "action", "proposed"):
         for a in sorted([x for x in ids if AT[x]["kind"] == k]):
             r = AR[a]
             rows.append([KIND[k], f"<small>{esc(a.split(':',1)[1])}</small>", esc(cut(aname(a), 46)), r["value"], ROLE.get(r["role"], r["role"]), chips(r["tx"]), f"<small>{esc(', '.join(r['site'][:5]))}</small>", f"<small>{esc(cut(r.get('improve',''), 150))}</small>"])
     wb += f'<h2>{esc(name)} <span class="mut">({sum(1 for a in ids if AT[a]["kind"]=="screen")} экранов, {sum(1 for a in ids if AT[a]["kind"]=="sheet")} листов, {sum(1 for a in ids if AT[a]["kind"]=="action")} действий)</span></h2>' + table(["Часть", "Код", "Название", "Ценность", "Роль", "Транзакции", "Пара на сайте", "Замечание"], rows)
-parts.append(sec("6. Неделимые части ЛК по мирам", '<p class="lead">Все 296 частей прототипа: экраны, листы и действия по мирам кабинета; для каждой — ценность, роль, транзакции, пара на сайте и замечание.</p>' + wb, wide=True))
+parts.append(sec("6. Неделимые части ЛК по мирам", '<p class="lead">Части прототипа v2 (296: экраны, листы и действия по мирам) и 23 предложенных частей по созвону 02.12 и прототипу v3.3; для каждой — ценность, роль, транзакции, пара на сайте и замечание.</p>' + wb, wide=True))
 
 # ---------------------------------------------------------------------- 7 кабинет сайта
 cab = O["cabinet_site"]
@@ -297,7 +297,20 @@ lrows = []
 for c, r in LEAF.items():
     l = LV[c]
     lrows.append([f"<b>{c}</b>", esc(cut(l["name"], 54)), l["type"], r["value"], ROLE.get(r["role"], r["role"]), f"<small>{esc(', '.join(r['lk'][:4]))}</small>", chips(r["tx"]), GAP[r["gap"]], f"<small>{esc(cut(r.get('cta',''), 40))}</small>", " ".join(sorted({{"RU":"РФ","AE":"ОАЭ","US":"США"}.get(x["cc"], x["cc"]) for x in l["countries"]}))])
-parts.append(sec("14. Приложение А. Страницы сайта: ценность, ЛК, транзакции, рынки (436)", table(["Код", "Страница", "Тип", "Ценность", "Роль", "Функции ЛК", "Транзакции", "ЛК", "CTA", "Рынки"], lrows), wide=True))
+parts.append(sec("14. Приложение А. Страницы сайта: ценность, ЛК, транзакции, рынки (499)", table(["Код", "Страница", "Тип", "Ценность", "Роль", "Функции ЛК", "Транзакции", "ЛК", "CTA", "Рынки"], lrows), wide=True))
+
+
+# ---------------------------------------------------------------------- 15 изменения узлов
+AREC_BY = {r["atom"]: r for r in AREC}; RX = L("docs/site-lk/result-ext.json"); VNEW = ["V31", "V33", "V34", "V35", "V36"]
+NF = [f for f in O["functions"] if f.get("proposed")]
+chg = [[f"<b>{c['leaf']}</b> {esc(cut(LV[c['leaf']]['name'], 52))}", esc(c.get("new_value") or "—"), esc(", ".join((c.get("add_lk") or []) + (c.get("add_tx") or []) + (c.get("add_values2") or [])) or "—"), esc(c.get("gap") or "—"), f"<small>{esc(c['why'])}</small>"] for c in RX["old"] if c["leaf"] in LV]
+b15 = f"""<p class="lead">Версия 2.0 меняет сами узлы, а не только подписи: добавлены страницы карты, ценности, части ЛК и класс транзакций; сервисы ЛК перегруппированы под меню сервисов. Прототип Саши v3.3 (02.12.2026) использован как образец примерно на пятую часть: названия сервисов, «Нужно ваше действие», «В работе», перенос услуг между детьми, «Для кого», встречи с доской, корзина и оффер эксперта; остальное собрано самостоятельно по созвону и по корпусу. Экраны v3.3 в разбор частей ЛК не включены.</p>
+<h2>15.1. Что добавлено</h2>{table(["Узел","Было","Стало"],[["Страницы карты сайта","436 (v3.0)",f"{len(LV)}: +{sum(1 for l in LV.values() if l.get('origin')=='corpus-local')} локальных кандидатов с тегом рынка (РФ, СНГ, MENA); ветви K-12 сохранены; две новые ветви Z01, Z02"],["Ценности","32",f"{len(O['values'])}: добавлены V33–V36 и домен VD14 «Подбор и распределение»; V31 расширена до «Получение результатов»"],["Типы транзакций","16 в 4 классах",f"{len(O['tx'])} в 5 классах: класс E «Операция над оплаченным» (перенос, отмена, пауза, завершение)"],["Группы ЛК (сервисы)","10 (S01–S10, по прототипу v2)",f"{len(O['services'])}: Корень, 14 сервисов меню, Подросток, Эксперт, Гость"],["Функции ЛК","67",f"{len(O['functions'])}: +{len(NF)} предложенных, из них {sum(1 for f in NF if f.get('proto_v33'))} уже есть в прототипе v3.3"],["Покрытие страниц в ЛК (принимает / частично / нет пары)","17 / 291 / 128",f"{st['gap_none']} / {st['gap_partial']} / {st['gap_missing']}"]])}
+<h2>15.2. Новые ценности</h2>{table(["Код","Ценность","Домен","Результат"],[[v['id'],esc(v['name']),esc(v['domain_name']),esc(v['result'])] for v in O['values'] if v['id'] in VNEW])}
+<h2>15.3. Новые функции и части ЛК</h2>{table(["Код","Функция","Сервис","Ценность","Есть в v3.3"],[[f['id'],esc(cut(f['name'], 120)),esc(f['service']),esc(AREC_BY.get('new:'+f['id'],{}).get('value','')),"да" if f.get('proto_v33') else "нет, наше предложение"] for f in NF])}
+<h2>15.4. Пересмотр связей старых страниц ({len(chg)})</h2><p>Страницы, для которых новая ценность или функция прямо подходит; прочие связи не менялись.</p>{table(["Страница","Новая ценность","Добавлено","Покрытие","Основание"],chg)}"""
+parts.append(sec("15. Изменения узлов версии 2.0", b15, wide=True))
+md.append("\n## 15. Изменения узлов версии 2.0\n\nСтраницы карты: 499 (+63 локальных кандидата с тегом рынка, ветви K-12 сохранены); ценности 36; типы транзакций 19 в 5 классах (добавлен E); группы ЛК 18; функции ЛК 90 (+23 предложенных). Прототип v3.3 использован примерно на пятую часть. Подробные таблицы — в PDF.\n")
 
 # ====================================================================== сборка HTML/PDF
 CSS = """
@@ -314,7 +327,7 @@ tbody tr:nth-child(even) td{background:var(--band)} td.n,th.n{text-align:right;w
 .cover{height:255mm} .cover .brand{font-weight:800;color:var(--blue);font-size:13pt;margin-top:6mm} .cover .ver{color:var(--mut);font-size:8.5pt;margin-top:1mm}
 .cover h1{border:0;font-size:32pt;line-height:1.1;margin-top:16mm;padding:0} .cover h1 em{font-style:normal;color:var(--blue)} .cover p.lead{font-size:11pt;margin-top:3mm}
 .toc{margin-top:8mm} .toc div{display:flex;justify-content:space-between;border-bottom:.4pt solid var(--line);padding:2mm 0;font-size:10pt}
-.chip{display:inline-block;color:#fff;font-size:6.6pt;font-weight:700;border-radius:1.4mm;padding:0 1.4mm;margin:0 .6mm} .cA{background:#7f95c4}.cB{background:#2b4eac}.cC{background:#7b5cc4}.cD{background:#4a5570}
+.chip{display:inline-block;color:#fff;font-size:6.6pt;font-weight:700;border-radius:1.4mm;padding:0 1.4mm;margin:0 .6mm} .cA{background:#7f95c4}.cB{background:#2b4eac}.cC{background:#7b5cc4}.cD{background:#4a5570}.cE{background:#2f8f6a}
 .flow{display:flex;align-items:stretch;gap:2mm;margin:4mm 0}.flow div{flex:1;border:.6pt solid var(--line);border-radius:2mm;padding:2.5mm;font-size:8pt}.flow div b{display:block;color:var(--blue);margin-bottom:1mm}.flow i{align-self:center;color:var(--blue);font-style:normal;font-weight:800}
 .vblock{border:.6pt solid var(--line);border-radius:2mm;padding:2.5mm 3mm;margin:3mm 0;break-inside:avoid;background:#fff} .vh{font-size:10.4pt;font-weight:800;color:var(--navy)} .vid{color:var(--blue);margin-right:2mm} .vr{color:var(--mut);margin:.5mm 0 1.5mm}
 .v3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:3mm} .vc{background:var(--band);border-radius:1.5mm;padding:2mm} .vc p{font-size:7.8pt;margin:.5mm 0} .vc ul{margin:1mm 0;padding-left:4mm;font-size:7.6pt} .vc li{margin:.4mm 0}

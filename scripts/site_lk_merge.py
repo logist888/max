@@ -2,14 +2,14 @@
 """Сводная онтология соответствия: карта сайта ↔ ценности ↔ ЛК ↔ транзакции. Собирает docs/site-lk/ontology.json.
 
 Вход: core.json, leaf-mapping-clean.json (436 листьев сайта), atom-mapping-flat.json (296 частей ЛК), atoms.json, mapping.json, proposals.json (если есть),
-docs/site-tree/unified.json.
+docs/site-tree/unified-ext.json.
 Запуск: python3 scripts/site_lk_merge.py
 """
 import json, os
 from collections import Counter, defaultdict
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 L = lambda p: json.load(open(os.path.join(ROOT, p), encoding="utf-8"))
-core, leaf, atomrec, atoms, agg, uni = L("docs/site-lk/core.json"), L("docs/site-lk/leaf-mapping-clean.json"), L("docs/site-lk/atom-mapping-flat.json"), L("docs/site-lk/atoms.json"), L("docs/site-lk/mapping.json"), L("docs/site-tree/unified.json")
+core, leaf, atomrec, atoms, agg, uni = L("docs/site-lk/core.json"), L("docs/site-lk/leaf-mapping-clean.json"), L("docs/site-lk/atom-mapping-flat.json"), L("docs/site-lk/atoms.json"), L("docs/site-lk/mapping.json"), L("docs/site-tree/unified-ext.json")
 prop = L("docs/site-lk/proposals.json") if os.path.exists(os.path.join(ROOT, "docs/site-lk/proposals.json")) else []
 VAL = {v["id"]: v for v in core["values"]}
 TX = {t["id"]: t for t in core["tx"]}

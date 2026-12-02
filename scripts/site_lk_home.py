@@ -88,7 +88,7 @@ NEED_GROUPS = [  # id, название потребности, домены ц�
     ("G6", "Квалификации и документы", ["VD7"], "Сервис SV09 «Документы и признание» (фаза 2)", "Дела о признании, документы; платные операции у партнёра (C3), не в корзине"),
     ("G7", "Виза и жизнь на месте", ["VD8"], "Сервис SV11 «Виза и жизнь» (фаза 2)", "Разрешения на пребывание, жильё; партнёрские платежи (C2) и платёж государству (D1)"),
     ("G8", "Учёба, переходы, завершение", ["VD9"], "Сервис SV05 «Курсы и занятия» (вкладка «Мои занятия»)", "В России (Яндекс) около 10% объёма, в остальных рынках до 2%; в ЛК пары нет у большинства страниц"),
-    ("G9", "Живой контакт: события, экскурсии, консультации", ["VD10"], "Сервисы SV06 «Эксперты» и SV07 «Встречи и афиша»", "Контакт и запись; объединяется с экспертами, потому что запись одна механика"),
+    ("G9", "Живой контакт: события, экскурсии, консультации, подбор эксперта", ["VD10", "VD14"], "Сервисы SV06 «Эксперты» и SV07 «Встречи и афиша»", "Контакт и запись; объединяется с экспертами, потому что запись одна механика"),
     ("G10", "Клуб, эксперт, развитие навыков (есть только в ЛК)", ["VD11", "VD12", "VD13"], "Сервис SV12 «Клуб»; виджеты Главной: баллы, семья, карта", "Не из карты сайта: клубные механики и сторона эксперта"),
 ]
 NAV_LAYERS = [
@@ -121,7 +121,7 @@ CART_RULES = [
 
 
 def _need_stats():
-    L = json.load(open(os.path.join(ROOT, "docs/site-lk/leaf-mapping-clean.json"), encoding="utf-8")); U = json.load(open(os.path.join(ROOT, "docs/site-tree/unified.json"), encoding="utf-8")); O = json.load(open(os.path.join(ROOT, "docs/site-lk/ontology.json"), encoding="utf-8"))
+    L = json.load(open(os.path.join(ROOT, "docs/site-lk/leaf-mapping-clean.json"), encoding="utf-8")); U = json.load(open(os.path.join(ROOT, "docs/site-tree/unified-ext.json"), encoding="utf-8")); O = json.load(open(os.path.join(ROOT, "docs/site-lk/ontology.json"), encoding="utf-8"))
     LV = {l["code"]: l for l in U["leaves"]}; V = {v["id"]: v for v in O["values"]}
     d2g = {d: g for g, _n, ds, _m, _w in NEED_GROUPS for d in ds}
     acc = {g[0]: dict(n=0, ph=0, miss=0, paid=0, op=0, a6=0) for g in NEED_GROUPS}

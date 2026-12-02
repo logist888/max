@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Агрегация разметки листьев карты сайта: проверка, связи ветвь→ценность→ЛК→транзакция, пробелы, таблицы (CSV).
 
-Вход: docs/site-lk/leaf-mapping.json (результат разметки), docs/site-lk/core.json, docs/site-tree/unified.json.
+Вход: docs/site-lk/leaf-mapping.json (результат разметки), docs/site-lk/core.json, docs/site-tree/unified-ext.json.
 Выход: docs/site-lk/mapping.json (агрегаты), docs/site-lk/leaf-mapping.csv, value-matrix.csv, branch-value.csv.
 Запуск: python3 scripts/site_lk_aggregate.py
 """
@@ -9,7 +9,7 @@ import csv, json, os, sys
 from collections import Counter, defaultdict
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 L = lambda p: json.load(open(os.path.join(ROOT, p), encoding="utf-8"))
-core, uni = L("docs/site-lk/core.json"), L("docs/site-tree/unified.json")
+core, uni = L("docs/site-lk/core.json"), L("docs/site-tree/unified-ext.json")
 raw = L("docs/site-lk/leaf-mapping.json")
 VAL = {v["id"]: v for v in core["values"]}
 TXD = {t["id"]: t for t in core["tx"]}

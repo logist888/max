@@ -33,7 +33,8 @@
     "Q08",
     "N01",
     "N03",
-    "N04"
+    "N04",
+    "Z02"
    ]
   },
   {
@@ -88,7 +89,8 @@
    "desc": "Ход обучения, перевод, пауза, завершение",
    "branches": [
     "Q17",
-    "Q22"
+    "Q22",
+    "Z01"
    ]
   },
   {
@@ -107,14 +109,14 @@
    "section": "choose",
    "slug": "goal-and-route",
    "new": false,
-   "leaves": 14,
+   "leaves": 15,
    "gap": {
-    "lk_partial": 12,
+    "lk_partial": 13,
     "none": 1,
     "lk_missing": 1
    },
    "values": {
-    "V01": 3,
+    "V01": 4,
     "V07": 2,
     "V03": 2,
     "V02": 1,
@@ -126,12 +128,12 @@
     "V13": 1
    },
    "tx": {
-    "A2": 3,
+    "A2": 4,
     "A3": 9,
     "B2": 4,
     "A1": 4,
     "A4": 3,
-    "B3": 1,
+    "B3": 2,
     "B1": 1,
     "B4": 1
    },
@@ -140,7 +142,8 @@
     "GUIDE": 2,
     "PLAN": 4,
     "CHECK": 3,
-    "CALC": 1
+    "CALC": 1,
+    "LOC": 1
    },
    "phrases_us": 1700
   },
@@ -150,24 +153,26 @@
    "section": "choose",
    "slug": "systems-and-levels",
    "new": false,
-   "leaves": 16,
+   "leaves": 23,
    "gap": {
-    "lk_missing": 9,
-    "lk_partial": 7
+    "lk_missing": 11,
+    "lk_partial": 12
    },
    "values": {
-    "V04": 16
+    "V04": 23
    },
    "tx": {
-    "A1": 8,
-    "A3": 7,
-    "A6": 1
+    "A1": 9,
+    "A3": 12,
+    "A6": 3,
+    "A4": 1
    },
    "types": {
     "GUIDE": 12,
     "CMP": 1,
     "CHECK": 2,
-    "REG": 1
+    "REG": 1,
+    "LOC": 7
    },
    "phrases_us": 373
   },
@@ -177,22 +182,22 @@
    "section": "careers",
    "slug": "professions-and-work",
    "new": false,
-   "leaves": 18,
+   "leaves": 24,
    "gap": {
-    "lk_partial": 13,
-    "lk_missing": 5
+    "lk_partial": 16,
+    "lk_missing": 8
    },
    "values": {
-    "V06": 14,
-    "V05": 2,
+    "V06": 19,
+    "V05": 3,
     "V23": 1,
     "V01": 1
    },
    "tx": {
-    "A4": 11,
-    "A2": 3,
-    "A6": 11,
-    "D1": 1,
+    "A4": 15,
+    "A2": 4,
+    "A6": 16,
+    "D1": 2,
     "B2": 2,
     "A3": 2
    },
@@ -203,7 +208,8 @@
     "CAT": 3,
     "PLAN": 2,
     "CHECK": 3,
-    "CMP": 1
+    "CMP": 1,
+    "LOC": 6
    },
    "phrases_us": 2419
   },
@@ -213,16 +219,17 @@
    "section": "careers",
    "slug": "teaching-careers",
    "new": true,
-   "leaves": 3,
+   "leaves": 5,
    "gap": {
-    "lk_partial": 2,
-    "lk_missing": 1
+    "lk_partial": 3,
+    "lk_missing": 2
    },
    "values": {
-    "V06": 3
+    "V06": 4,
+    "V31": 1
    },
    "tx": {
-    "A4": 2,
+    "A4": 4,
     "A3": 2,
     "A6": 1,
     "D1": 1
@@ -230,7 +237,8 @@
    "types": {
     "PLAN": 1,
     "FLOW": 1,
-    "CAT": 1
+    "CAT": 1,
+    "LOC": 2
    },
    "phrases_us": 1203
   },
@@ -240,20 +248,20 @@
    "section": "study",
    "slug": "institutions",
    "new": false,
-   "leaves": 15,
+   "leaves": 21,
    "gap": {
-    "lk_partial": 9,
+    "lk_partial": 15,
     "lk_missing": 6
    },
    "values": {
-    "V09": 9,
+    "V09": 11,
+    "V07": 6,
     "V24": 3,
-    "V07": 2,
     "V04": 1
    },
    "tx": {
-    "A3": 7,
-    "A6": 11,
+    "A3": 13,
+    "A6": 16,
     "A1": 1,
     "B1": 1
    },
@@ -262,7 +270,8 @@
     "REG": 5,
     "GUIDE": 3,
     "FLOW": 1,
-    "HAND": 1
+    "HAND": 1,
+    "LOC": 6
    },
    "phrases_us": 82760
   },
@@ -272,14 +281,14 @@
    "section": "study",
    "slug": "programmes",
    "new": false,
-   "leaves": 20,
+   "leaves": 22,
    "gap": {
-    "none": 2,
-    "lk_partial": 13,
+    "none": 3,
+    "lk_partial": 14,
     "lk_missing": 5
    },
    "values": {
-    "V07": 6,
+    "V07": 8,
     "V04": 5,
     "V08": 2,
     "V13": 2,
@@ -289,18 +298,20 @@
     "V05": 1
    },
    "tx": {
-    "A3": 13,
-    "A6": 8,
+    "A3": 15,
+    "A6": 10,
     "A1": 6,
     "B2": 1,
     "A4": 2,
-    "A2": 2
+    "A2": 2,
+    "B4": 1
    },
    "types": {
     "CARD": 8,
     "REG": 1,
     "CHECK": 5,
-    "GUIDE": 6
+    "GUIDE": 6,
+    "LOC": 2
    },
    "phrases_us": 4720
   },
@@ -310,24 +321,24 @@
    "section": "study",
    "slug": "intakes",
    "new": false,
-   "leaves": 17,
+   "leaves": 18,
    "gap": {
-    "lk_partial": 12,
+    "lk_partial": 13,
     "lk_missing": 5
    },
    "values": {
     "V08": 6,
     "V15": 3,
     "V22": 3,
-    "V07": 1,
+    "V07": 2,
     "V13": 1,
     "V14": 1,
     "V09": 1,
     "V04": 1
    },
    "tx": {
-    "A3": 11,
-    "A6": 13,
+    "A3": 12,
+    "A6": 14,
     "A1": 1
    },
    "types": {
@@ -335,7 +346,8 @@
     "CHECK": 8,
     "CARD": 5,
     "REG": 1,
-    "GUIDE": 1
+    "GUIDE": 1,
+    "LOC": 1
    },
    "phrases_us": 421
   },
@@ -345,23 +357,25 @@
    "section": "study",
    "slug": "search-and-compare",
    "new": false,
-   "leaves": 17,
+   "leaves": 22,
    "gap": {
-    "none": 5,
-    "lk_partial": 10,
-    "lk_missing": 2
+    "none": 7,
+    "lk_partial": 14,
+    "lk_missing": 1
    },
    "values": {
-    "V07": 10,
+    "V07": 12,
     "V08": 3,
+    "V04": 2,
+    "V31": 1,
     "V13": 1,
     "V09": 1,
     "V15": 1,
     "V23": 1
    },
    "tx": {
-    "A3": 15,
-    "A1": 9,
+    "A3": 20,
+    "A1": 14,
     "B4": 1,
     "B2": 1,
     "A4": 1
@@ -371,7 +385,8 @@
     "CMP": 4,
     "CHECK": 5,
     "FLOW": 2,
-    "PLAN": 1
+    "PLAN": 1,
+    "LOC": 5
    },
    "phrases_us": 28407
   },
@@ -381,19 +396,20 @@
    "section": "study",
    "slug": "outcomes-and-rankings",
    "new": false,
-   "leaves": 16,
+   "leaves": 17,
    "gap": {
-    "lk_partial": 13,
+    "lk_partial": 14,
     "lk_missing": 3
    },
    "values": {
     "V09": 12,
     "V08": 2,
     "V24": 1,
-    "V17": 1
+    "V17": 1,
+    "V04": 1
    },
    "tx": {
-    "A3": 14,
+    "A3": 15,
     "A6": 7,
     "A4": 1,
     "A1": 1
@@ -404,7 +420,8 @@
     "CAT": 1,
     "GUIDE": 4,
     "CHECK": 2,
-    "CALC": 1
+    "CALC": 1,
+    "LOC": 1
    },
    "phrases_us": 29229
   },
@@ -442,22 +459,22 @@
    "section": "study",
    "slug": "k12-school-choice",
    "new": true,
-   "leaves": 13,
+   "leaves": 18,
    "gap": {
-    "lk_partial": 5,
-    "lk_missing": 8
+    "lk_partial": 8,
+    "lk_missing": 10
    },
    "values": {
-    "V10": 8,
-    "V09": 2,
+    "V10": 12,
+    "V09": 3,
     "V04": 1,
     "V17": 1,
     "V08": 1
    },
    "tx": {
-    "A6": 9,
-    "A3": 3,
-    "A1": 4
+    "A6": 13,
+    "A3": 5,
+    "A1": 5
    },
    "types": {
     "CARD": 6,
@@ -465,7 +482,8 @@
     "REG": 1,
     "GUIDE": 1,
     "CMP": 1,
-    "HAND": 1
+    "HAND": 1,
+    "LOC": 5
    },
    "phrases_us": 122672
   },
@@ -475,20 +493,21 @@
    "section": "study",
    "slug": "k12-programmes-and-support",
    "new": true,
-   "leaves": 6,
+   "leaves": 8,
    "gap": {
-    "lk_partial": 6
+    "lk_partial": 6,
+    "lk_missing": 2
    },
    "values": {
+    "V04": 4,
     "V10": 2,
-    "V04": 2,
     "V11": 1,
     "V08": 1
    },
    "tx": {
     "A3": 6,
     "A6": 5,
-    "A1": 2,
+    "A1": 4,
     "B2": 1,
     "D1": 1
    },
@@ -496,7 +515,8 @@
     "GUIDE": 3,
     "CHECK": 1,
     "CMP": 1,
-    "CAT": 1
+    "CAT": 1,
+    "LOC": 2
    },
    "phrases_us": 1470
   },
@@ -506,9 +526,9 @@
    "section": "study",
    "slug": "early-childhood-care",
    "new": true,
-   "leaves": 10,
+   "leaves": 11,
    "gap": {
-    "lk_partial": 6,
+    "lk_partial": 7,
     "lk_missing": 4
    },
    "values": {
@@ -517,13 +537,15 @@
     "V17": 1,
     "V18": 1,
     "V14": 1,
-    "V13": 1
+    "V13": 1,
+    "V31": 1
    },
    "tx": {
-    "A3": 10,
-    "A6": 6,
+    "A3": 11,
+    "A6": 7,
     "A1": 3,
-    "B5": 1
+    "B5": 2,
+    "B4": 1
    },
    "types": {
     "CARD": 2,
@@ -532,7 +554,8 @@
     "CMP": 1,
     "CHECK": 2,
     "GUIDE": 1,
-    "FLOW": 1
+    "FLOW": 1,
+    "LOC": 1
    },
    "phrases_us": 39152
   },
@@ -542,27 +565,30 @@
    "section": "exams",
    "slug": "assessment-and-results",
    "new": false,
-   "leaves": 26,
+   "leaves": 32,
    "gap": {
-    "lk_missing": 17,
-    "lk_partial": 9
+    "lk_missing": 21,
+    "lk_partial": 11
    },
    "values": {
-    "V11": 15,
+    "V11": 16,
     "V13": 5,
+    "V12": 4,
     "V09": 1,
     "V17": 1,
     "V14": 1,
     "V15": 1,
     "V08": 1,
-    "V18": 1
+    "V18": 1,
+    "V04": 1
    },
    "tx": {
-    "A6": 20,
-    "A3": 5,
-    "D1": 5,
-    "A1": 4,
-    "B2": 1
+    "A6": 23,
+    "A3": 8,
+    "D1": 6,
+    "A1": 5,
+    "B2": 2,
+    "B4": 3
    },
    "types": {
     "CARD": 4,
@@ -573,7 +599,8 @@
     "REG": 1,
     "CALC": 1,
     "CHECK": 2,
-    "CMP": 1
+    "CMP": 1,
+    "LOC": 6
    },
    "phrases_us": 14184
   },
@@ -583,20 +610,22 @@
    "section": "exams",
    "slug": "preparation",
    "new": false,
-   "leaves": 13,
+   "leaves": 16,
    "gap": {
-    "lk_partial": 7,
+    "lk_partial": 10,
     "lk_missing": 6
    },
    "values": {
-    "V12": 12,
-    "V11": 1
+    "V12": 13,
+    "V11": 1,
+    "V34": 1,
+    "V31": 1
    },
    "tx": {
-    "A3": 6,
-    "A1": 2,
+    "A3": 9,
+    "A1": 3,
     "A6": 7,
-    "B4": 2,
+    "B4": 5,
     "B2": 3
    },
    "types": {
@@ -605,7 +634,8 @@
     "CMP": 1,
     "PLAN": 1,
     "CHECK": 4,
-    "GUIDE": 1
+    "GUIDE": 1,
+    "LOC": 3
    },
    "phrases_us": 5223
   },
@@ -615,20 +645,20 @@
    "section": "admission",
    "slug": "eligibility",
    "new": false,
-   "leaves": 20,
+   "leaves": 23,
    "gap": {
-    "lk_partial": 17,
+    "lk_partial": 20,
     "lk_missing": 3
    },
    "values": {
-    "V13": 17,
+    "V13": 20,
     "V15": 1,
     "V14": 1,
     "V10": 1
    },
    "tx": {
-    "A3": 15,
-    "A6": 12,
+    "A3": 18,
+    "A6": 14,
     "B2": 3,
     "A4": 2
    },
@@ -637,7 +667,8 @@
     "CHECK": 6,
     "GUIDE": 7,
     "TRACK": 1,
-    "CALC": 1
+    "CALC": 1,
+    "LOC": 3
    },
    "phrases_us": 7376
   },
@@ -647,26 +678,26 @@
    "section": "admission",
    "slug": "application",
    "new": false,
-   "leaves": 31,
+   "leaves": 37,
    "gap": {
-    "none": 4,
-    "lk_partial": 24,
-    "lk_missing": 3
+    "none": 5,
+    "lk_partial": 28,
+    "lk_missing": 4
    },
    "values": {
-    "V14": 20,
+    "V14": 25,
     "V15": 5,
-    "V19": 3,
-    "V13": 3
+    "V13": 4,
+    "V19": 3
    },
    "tx": {
-    "A6": 8,
-    "A3": 18,
-    "B2": 5,
+    "A6": 11,
+    "A3": 23,
+    "B2": 6,
     "A4": 1,
     "C3": 3,
-    "D1": 1,
-    "A1": 8
+    "D1": 2,
+    "A1": 10
    },
    "types": {
     "GUIDE": 8,
@@ -676,7 +707,8 @@
     "TRACK": 3,
     "CHECK": 5,
     "CAT": 1,
-    "CMP": 1
+    "CMP": 1,
+    "LOC": 6
    },
    "phrases_us": 4752
   },
@@ -749,22 +781,22 @@
    "section": "recognition",
    "slug": "qualifications",
    "new": false,
-   "leaves": 17,
+   "leaves": 18,
    "gap": {
     "lk_missing": 11,
-    "lk_partial": 6
+    "lk_partial": 7
    },
    "values": {
-    "V19": 13,
+    "V19": 14,
     "V04": 3,
     "V23": 1
    },
    "tx": {
     "A1": 4,
-    "A6": 13,
+    "A6": 14,
     "D1": 4,
     "A4": 3,
-    "B2": 2,
+    "B2": 3,
     "C3": 2,
     "A3": 1
    },
@@ -775,7 +807,8 @@
     "HAND": 1,
     "CHECK": 1,
     "CMP": 2,
-    "CARD": 1
+    "CARD": 1,
+    "LOC": 1
    },
    "phrases_us": 799
   },
@@ -825,19 +858,19 @@
    "section": "money",
    "slug": "funding",
    "new": false,
-   "leaves": 19,
+   "leaves": 20,
    "gap": {
-    "lk_partial": 12,
+    "lk_partial": 13,
     "lk_missing": 7
    },
    "values": {
     "V18": 17,
-    "V23": 1,
-    "V17": 1
+    "V17": 2,
+    "V23": 1
    },
    "tx": {
-    "A3": 11,
-    "A1": 3,
+    "A3": 12,
+    "A1": 4,
     "A2": 2,
     "B2": 3,
     "A6": 11,
@@ -850,7 +883,8 @@
     "FLOW": 2,
     "TRACK": 3,
     "CARD": 2,
-    "CALC": 1
+    "CALC": 1,
+    "LOC": 1
    },
    "phrases_us": 7432
   },
@@ -860,21 +894,21 @@
    "section": "life",
    "slug": "visa-and-stay",
    "new": false,
-   "leaves": 17,
+   "leaves": 18,
    "gap": {
-    "lk_partial": 17
+    "lk_partial": 18
    },
    "values": {
-    "V20": 14,
+    "V20": 15,
     "V23": 2,
     "V14": 1
    },
    "tx": {
-    "A6": 16,
-    "A4": 10,
+    "A6": 17,
+    "A4": 11,
     "A3": 8,
-    "D1": 4,
-    "C1": 1,
+    "D1": 5,
+    "C1": 2,
     "B3": 2,
     "A1": 1
    },
@@ -884,7 +918,8 @@
     "FLOW": 1,
     "CARD": 1,
     "TRACK": 1,
-    "PLAN": 1
+    "PLAN": 1,
+    "LOC": 1
    },
    "phrases_us": 505
   },
@@ -1012,7 +1047,8 @@
     "A6": 9,
     "A3": 8,
     "A1": 2,
-    "B2": 1
+    "B2": 1,
+    "E1": 1
    },
    "types": {
     "CARD": 1,
@@ -1021,6 +1057,48 @@
     "HAND": 1,
     "CHECK": 2,
     "GUIDE": 1
+   },
+   "phrases_us": 0
+  },
+  {
+   "code": "Z01",
+   "name": "Школьная жизнь после зачисления",
+   "section": "studying",
+   "slug": "local-z01",
+   "new": true,
+   "leaves": 2,
+   "gap": {
+    "lk_missing": 2
+   },
+   "values": {
+    "V22": 2
+   },
+   "tx": {
+    "A6": 1
+   },
+   "types": {
+    "LOC": 2
+   },
+   "phrases_us": 0
+  },
+  {
+   "code": "Z02",
+   "name": "Прикладное обучение взрослых",
+   "section": "study",
+   "slug": "local-z02",
+   "new": true,
+   "leaves": 1,
+   "gap": {
+    "lk_missing": 1
+   },
+   "values": {
+    "V07": 1
+   },
+   "tx": {
+    "A6": 1
+   },
+   "types": {
+    "LOC": 1
    },
    "phrases_us": 0
   }
@@ -1036,49 +1114,53 @@
     "A2",
     "A3"
    ],
-   "site_leaves": 5,
-   "site_leaves_secondary": 5,
+   "site_leaves": 6,
+   "site_leaves_secondary": 8,
    "site_branches": {
-    "Q01": 3,
+    "Q01": 4,
     "Q04": 1,
     "Q19": 1
    },
    "site_gap": {
-    "lk_partial": 3,
+    "lk_partial": 4,
     "none": 2
    },
-   "lk_atoms": 10,
+   "lk_atoms": 12,
    "lk_screens": 3,
    "lk_sheets": 1,
    "lk_actions": 6,
    "lk_functions": {
-    "F-23": 4,
-    "F-24": 4,
+    "F-23": 5,
+    "F-24": 5,
     "F-01": 1,
     "F-16": 1,
     "F-32": 1,
     "F-30": 1,
     "F-29": 1,
-    "F-22": 1
+    "F-22": 1,
+    "F-25": 1
    },
    "lk_services": {
-    "S02": 5,
-    "S03": 2,
-    "S01": 1,
-    "S10": 1
+    "SV01": 6,
+    "R0": 2,
+    "SV02": 2,
+    "TEEN": 1
    },
    "tx_site": {
-    "A2": 4,
+    "A2": 5,
     "A3": 4,
     "A1": 1,
-    "A4": 1
+    "A4": 1,
+    "B3": 1
    },
    "tx_lk": {
-    "A2": 7,
-    "A3": 2,
-    "A4": 1,
-    "A1": 2,
-    "B1": 1
+    "A2": 8,
+    "A3": 3,
+    "A4": 2,
+    "A1": 3,
+    "B1": 1,
+    "B2": 1,
+    "A5": 1
    },
    "improvements": [
     {
@@ -1108,6 +1190,14 @@
     {
      "atom": "act:scr-skip",
      "text": "При пропуске не писать результат скрининга и не отмечать шаг выполненным: оставить его открытым в «Завершите настройку», результат без ответов выдуман."
+    },
+    {
+     "atom": "new:F-83",
+     "text": "Есть в прототипе v3.3 (Саша)"
+    },
+    {
+     "atom": "new:F-90",
+     "text": "Есть в прототипе v3.3 (Саша)"
     }
    ]
   },
@@ -1123,7 +1213,7 @@
     "A2"
    ],
    "site_leaves": 1,
-   "site_leaves_secondary": 3,
+   "site_leaves_secondary": 4,
    "site_branches": {
     "Q01": 1
    },
@@ -1141,8 +1231,9 @@
     "F-27": 1
    },
    "lk_services": {
-    "S02": 1,
-    "S04": 1
+    "SV01": 1,
+    "SV06": 1,
+    "TEEN": 1
    },
    "tx_site": {
     "A2": 1,
@@ -1219,7 +1310,7 @@
     "B1"
    ],
    "site_leaves": 2,
-   "site_leaves_secondary": 13,
+   "site_leaves_secondary": 15,
    "site_branches": {
     "Q01": 2
    },
@@ -1239,10 +1330,10 @@
     "F-16": 1
    },
    "lk_services": {
-    "S02": 2,
-    "S03": 1,
-    "S01": 1,
-    "S04": 1
+    "SV06": 2,
+    "SV02": 1,
+    "R0": 1,
+    "SV01": 1
    },
    "tx_site": {
     "A3": 2,
@@ -1317,52 +1408,84 @@
     "A3",
     "A1"
    ],
-   "site_leaves": 32,
-   "site_leaves_secondary": 28,
+   "site_leaves": 45,
+   "site_leaves_secondary": 40,
    "site_branches": {
-    "Q02": 16,
+    "Q02": 23,
     "Q04": 5,
+    "N03": 4,
     "Q13": 3,
-    "N03": 2,
+    "Q06": 2,
     "Q01": 1,
     "Q03": 1,
     "Q05": 1,
     "Q17": 1,
     "N01": 1,
-    "N02": 1
+    "N02": 1,
+    "Q07": 1,
+    "Q10": 1
    },
    "site_gap": {
-    "lk_missing": 16,
-    "lk_partial": 16
+    "lk_missing": 21,
+    "lk_partial": 24
    },
    "lk_atoms": 0,
    "lk_screens": 0,
    "lk_sheets": 0,
    "lk_actions": 0,
    "lk_functions": {
-    "F-29": 10,
-    "F-32": 3,
-    "F-31": 2,
+    "F-29": 16,
+    "F-32": 5,
+    "F-31": 4,
     "F-16": 2,
     "F-33": 1,
     "F-47": 1,
     "F-08": 1,
-    "F-17": 1
+    "F-17": 1,
+    "F-78": 1,
+    "F-36": 1
    },
    "lk_services": {
-    "S03": 15,
-    "S01": 3,
-    "S04": 1,
-    "S05": 1
+    "SV02": 22,
+    "R0": 3,
+    "SV06": 1,
+    "SV05": 1,
+    "SV10": 1,
+    "SV03": 1
    },
    "tx_site": {
-    "A1": 20,
-    "A3": 16,
-    "A6": 3,
+    "A1": 25,
+    "A3": 25,
+    "A6": 5,
     "B2": 1,
     "A2": 1,
-    "D1": 1
+    "D1": 1,
+    "A4": 1
    },
+   "tx_lk": {},
+   "improvements": []
+  },
+  {
+   "id": "V33",
+   "name": "Понять другого",
+   "domain": "VD1",
+   "domain_name": "Понять себя и цель",
+   "result": "Родитель понимает ребёнка и наоборот: сопоставление интересов, запросов и ожиданий; общий язык для маршрута (созвон 02.12, предложение)",
+   "tx_registry": [
+    "A2",
+    "B2"
+   ],
+   "site_leaves": 0,
+   "site_leaves_secondary": 1,
+   "site_branches": {},
+   "site_gap": {},
+   "lk_atoms": 0,
+   "lk_screens": 0,
+   "lk_sheets": 0,
+   "lk_actions": 0,
+   "lk_functions": {},
+   "lk_services": {},
+   "tx_site": {},
    "tx_lk": {},
    "improvements": []
   },
@@ -1376,34 +1499,35 @@
     "A3",
     "A4"
    ],
-   "site_leaves": 4,
-   "site_leaves_secondary": 9,
+   "site_leaves": 5,
+   "site_leaves_secondary": 12,
    "site_branches": {
-    "Q19": 2,
+    "Q19": 3,
     "Q01": 1,
     "Q04": 1
    },
    "site_gap": {
-    "lk_partial": 4
+    "lk_partial": 5
    },
    "lk_atoms": 1,
    "lk_screens": 0,
    "lk_sheets": 0,
    "lk_actions": 1,
    "lk_functions": {
-    "F-22": 4,
-    "F-24": 3,
-    "F-47": 1
+    "F-22": 5,
+    "F-24": 4,
+    "F-47": 1,
+    "F-23": 1
    },
    "lk_services": {
-    "S10": 4,
-    "S02": 3,
-    "S05": 1
+    "R0": 5,
+    "SV01": 4,
+    "SV05": 1
    },
    "tx_site": {
-    "A4": 4,
+    "A4": 5,
     "B4": 1,
-    "A2": 2
+    "A2": 3
    },
    "tx_lk": {
     "A4": 1
@@ -1425,46 +1549,47 @@
     "A4",
     "A6"
    ],
-   "site_leaves": 19,
-   "site_leaves_secondary": 9,
+   "site_leaves": 25,
+   "site_leaves_secondary": 12,
    "site_branches": {
-    "Q19": 14,
-    "N05": 3,
+    "Q19": 19,
+    "N05": 4,
     "Q01": 1,
     "Q04": 1
    },
    "site_gap": {
-    "lk_partial": 14,
-    "lk_missing": 5
+    "lk_partial": 16,
+    "lk_missing": 9
    },
    "lk_atoms": 0,
    "lk_screens": 0,
    "lk_sheets": 0,
    "lk_actions": 0,
    "lk_functions": {
-    "F-22": 12,
+    "F-22": 14,
     "F-31": 3,
     "F-24": 2,
     "F-27": 1,
     "F-26": 1,
+    "F-78": 1,
     "F-39": 1,
     "F-40": 1,
     "F-16": 1
    },
    "lk_services": {
-    "S10": 12,
-    "S03": 3,
-    "S02": 2,
-    "S04": 2,
-    "S01": 1
+    "R0": 14,
+    "SV06": 3,
+    "SV02": 3,
+    "SV01": 2,
+    "SV10": 1
    },
    "tx_site": {
-    "A4": 12,
+    "A4": 16,
     "B2": 3,
     "B3": 1,
-    "A6": 12,
+    "A6": 17,
     "A3": 4,
-    "D1": 2,
+    "D1": 3,
     "A2": 1
    },
    "tx_lk": {},
@@ -1480,55 +1605,59 @@
     "A3",
     "A1"
    ],
-   "site_leaves": 23,
-   "site_leaves_secondary": 50,
+   "site_leaves": 33,
+   "site_leaves_secondary": 65,
    "site_branches": {
-    "Q06": 10,
-    "Q04": 6,
+    "Q06": 12,
+    "Q04": 8,
+    "Q03": 6,
     "Q01": 2,
-    "Q03": 2,
-    "Q05": 1,
+    "Q05": 2,
     "Q17": 1,
-    "Q22": 1
+    "Q22": 1,
+    "Z02": 1
    },
    "site_gap": {
-    "lk_partial": 19,
-    "none": 4
+    "lk_partial": 25,
+    "none": 7,
+    "lk_missing": 1
    },
-   "lk_atoms": 32,
+   "lk_atoms": 33,
    "lk_screens": 7,
    "lk_sheets": 4,
    "lk_actions": 21,
    "lk_functions": {
-    "F-29": 10,
-    "F-31": 10,
-    "F-32": 7,
-    "F-30": 6,
-    "F-33": 3,
-    "F-50": 2,
+    "F-29": 20,
+    "F-31": 19,
+    "F-30": 9,
+    "F-32": 8,
+    "F-33": 5,
+    "F-51": 3,
+    "F-81": 2,
     "F-17": 1,
-    "F-51": 1,
-    "F-47": 1,
-    "F-49": 1,
-    "F-43": 1
+    "F-50": 1,
+    "F-43": 1,
+    "F-76": 1,
+    "F-47": 1
    },
    "lk_services": {
-    "S03": 21,
-    "S05": 2,
-    "S01": 1,
-    "S06": 1,
-    "S04": 1
+    "SV02": 31,
+    "SV07": 3,
+    "SV03": 2,
+    "SV05": 2,
+    "R0": 1,
+    "SV06": 1
    },
    "tx_site": {
-    "A3": 23,
-    "A1": 8,
-    "A6": 8,
-    "B4": 1,
-    "A4": 1
+    "A3": 32,
+    "A1": 11,
+    "A6": 16,
+    "A4": 1,
+    "B4": 1
    },
    "tx_lk": {
     "A3": 12,
-    "A6": 2,
+    "A6": 3,
     "A2": 1,
     "A1": 1,
     "A4": 1
@@ -1595,7 +1724,7 @@
     "A1"
    ],
    "site_leaves": 18,
-   "site_leaves_secondary": 33,
+   "site_leaves_secondary": 41,
    "site_branches": {
     "Q05": 6,
     "Q06": 3,
@@ -1607,8 +1736,8 @@
     "N03": 1
    },
    "site_gap": {
-    "lk_partial": 15,
-    "lk_missing": 2,
+    "lk_partial": 16,
+    "lk_missing": 1,
     "none": 1
    },
    "lk_atoms": 2,
@@ -1619,11 +1748,13 @@
     "F-33": 15,
     "F-31": 7,
     "F-29": 1,
+    "F-78": 1,
     "F-30": 1,
     "F-32": 1
    },
    "lk_services": {
-    "S03": 16
+    "SV02": 16,
+    "SV10": 1
    },
    "tx_site": {
     "A3": 15,
@@ -1654,43 +1785,42 @@
     "A3",
     "B2"
    ],
-   "site_leaves": 40,
-   "site_leaves_secondary": 23,
+   "site_leaves": 43,
+   "site_leaves_secondary": 35,
    "site_branches": {
     "Q08": 13,
     "Q07": 12,
-    "Q03": 9,
-    "N01": 2,
+    "Q03": 11,
+    "N01": 3,
     "Q05": 1,
     "Q06": 1,
     "Q10": 1,
     "N04": 1
    },
    "site_gap": {
-    "lk_partial": 25,
-    "lk_missing": 15
+    "lk_partial": 27,
+    "lk_missing": 16
    },
    "lk_atoms": 0,
    "lk_screens": 0,
    "lk_sheets": 0,
    "lk_actions": 0,
    "lk_functions": {
-    "F-31": 21,
+    "F-31": 22,
     "F-32": 10,
     "F-33": 5,
+    "F-29": 4,
     "F-16": 3,
-    "F-29": 2,
-    "F-30": 1,
+    "F-30": 2,
     "F-22": 1
    },
    "lk_services": {
-    "S03": 25,
-    "S01": 3,
-    "S10": 1
+    "SV02": 27,
+    "R0": 4
    },
    "tx_site": {
-    "A3": 23,
-    "A6": 30,
+    "A3": 25,
+    "A6": 32,
     "A4": 1,
     "A1": 1,
     "D1": 1
@@ -1709,10 +1839,10 @@
     "A6",
     "A4"
    ],
-   "site_leaves": 22,
-   "site_leaves_secondary": 23,
+   "site_leaves": 26,
+   "site_leaves_secondary": 27,
    "site_branches": {
-    "N01": 8,
+    "N01": 12,
     "N04": 5,
     "N02": 4,
     "Q18": 2,
@@ -1720,20 +1850,21 @@
     "Q09": 1
    },
    "site_gap": {
-    "lk_missing": 6,
-    "lk_partial": 16
+    "lk_missing": 7,
+    "lk_partial": 19
    },
    "lk_atoms": 0,
    "lk_screens": 0,
    "lk_sheets": 0,
    "lk_actions": 0,
    "lk_functions": {
-    "F-32": 9,
+    "F-32": 11,
     "F-51": 6,
     "F-53": 5,
     "F-16": 3,
     "F-29": 2,
     "F-38": 2,
+    "F-79": 1,
     "F-34": 1,
     "F-39": 1,
     "F-40": 1,
@@ -1741,15 +1872,16 @@
     "F-33": 1
    },
    "lk_services": {
-    "S03": 10,
-    "S06": 6,
-    "S01": 3,
-    "S04": 2
+    "SV02": 12,
+    "SV07": 6,
+    "R0": 3,
+    "SV03": 2,
+    "SV06": 2
    },
    "tx_site": {
-    "A6": 16,
-    "A3": 15,
-    "A1": 6,
+    "A6": 19,
+    "A3": 17,
+    "A1": 7,
     "B2": 2,
     "D1": 1,
     "B5": 1
@@ -1767,15 +1899,15 @@
     "A6",
     "D1"
    ],
-   "site_leaves": 17,
-   "site_leaves_secondary": 13,
+   "site_leaves": 18,
+   "site_leaves_secondary": 20,
    "site_branches": {
-    "Q10": 15,
+    "Q10": 16,
     "Q20": 1,
     "N03": 1
    },
    "site_gap": {
-    "lk_missing": 12,
+    "lk_missing": 13,
     "lk_partial": 5
    },
    "lk_atoms": 0,
@@ -1787,13 +1919,13 @@
     "F-51": 1
    },
    "lk_services": {
-    "S01": 5,
-    "S06": 1
+    "R0": 5,
+    "SV07": 1
    },
    "tx_site": {
-    "A6": 16,
+    "A6": 17,
     "A3": 4,
-    "D1": 3
+    "D1": 4
    },
    "tx_lk": {},
    "improvements": []
@@ -1809,41 +1941,41 @@
     "A3",
     "B1"
    ],
-   "site_leaves": 12,
-   "site_leaves_secondary": 15,
+   "site_leaves": 17,
+   "site_leaves_secondary": 20,
    "site_branches": {
-    "Q20": 12
+    "Q20": 13,
+    "Q10": 4
    },
    "site_gap": {
-    "lk_missing": 5,
-    "lk_partial": 7
+    "lk_missing": 8,
+    "lk_partial": 9
    },
    "lk_atoms": 1,
    "lk_screens": 0,
    "lk_sheets": 1,
    "lk_actions": 0,
    "lk_functions": {
-    "F-47": 3,
+    "F-47": 6,
+    "F-06": 3,
     "F-40": 3,
     "F-49": 2,
-    "F-38": 2,
-    "F-06": 1,
     "F-48": 1,
     "F-16": 1,
+    "F-38": 1,
     "F-50": 1,
-    "F-19": 1,
-    "F-39": 1
+    "F-19": 1
    },
    "lk_services": {
-    "S05": 4,
-    "S01": 3,
-    "S04": 3
+    "SV05": 7,
+    "R0": 5,
+    "SV06": 3
    },
    "tx_site": {
-    "A6": 6,
-    "A3": 6,
-    "A1": 2,
-    "B4": 2,
+    "A6": 8,
+    "A3": 9,
+    "A1": 3,
+    "B4": 7,
     "B2": 3
    },
    "tx_lk": {
@@ -1867,12 +1999,12 @@
     "A3",
     "B2"
    ],
-   "site_leaves": 31,
-   "site_leaves_secondary": 37,
+   "site_leaves": 35,
+   "site_leaves_secondary": 45,
    "site_branches": {
-    "Q09": 17,
+    "Q09": 20,
     "Q10": 5,
-    "Q11": 3,
+    "Q11": 4,
     "Q04": 2,
     "Q01": 1,
     "Q05": 1,
@@ -1880,17 +2012,18 @@
     "N04": 1
    },
    "site_gap": {
-    "lk_partial": 25,
-    "lk_missing": 6
+    "lk_partial": 28,
+    "lk_missing": 7
    },
    "lk_atoms": 0,
    "lk_screens": 0,
    "lk_sheets": 0,
    "lk_actions": 0,
    "lk_functions": {
-    "F-31": 20,
+    "F-31": 23,
+    "F-80": 6,
     "F-40": 4,
-    "F-33": 2,
+    "F-33": 3,
     "F-16": 2,
     "F-29": 1,
     "F-22": 1,
@@ -1900,17 +2033,18 @@
     "F-09": 1
    },
    "lk_services": {
-    "S03": 20,
-    "S04": 4,
-    "S01": 3,
-    "S10": 1
+    "SV02": 23,
+    "SV03": 7,
+    "R0": 4,
+    "SV06": 4,
+    "TEEN": 1
    },
    "tx_site": {
-    "A3": 22,
+    "A3": 26,
     "A4": 3,
-    "A6": 13,
+    "A6": 15,
     "B2": 5,
-    "A1": 3
+    "A1": 4
    },
    "tx_lk": {},
    "improvements": []
@@ -1927,10 +2061,10 @@
     "B3",
     "D1"
    ],
-   "site_leaves": 25,
-   "site_leaves_secondary": 29,
+   "site_leaves": 30,
+   "site_leaves_secondary": 32,
    "site_branches": {
-    "Q11": 20,
+    "Q11": 25,
     "Q05": 1,
     "Q09": 1,
     "Q10": 1,
@@ -1939,45 +2073,50 @@
    },
    "site_gap": {
     "lk_missing": 2,
-    "lk_partial": 20,
-    "none": 3
+    "lk_partial": 24,
+    "none": 4
    },
-   "lk_atoms": 10,
+   "lk_atoms": 11,
    "lk_screens": 2,
    "lk_sheets": 2,
    "lk_actions": 6,
    "lk_functions": {
-    "F-34": 11,
-    "F-35": 6,
-    "F-40": 5,
-    "F-39": 3,
+    "F-34": 14,
+    "F-35": 8,
+    "F-40": 6,
+    "F-80": 4,
+    "F-39": 4,
+    "F-69": 3,
     "F-08": 2,
     "F-31": 2,
     "F-36": 2,
     "F-16": 2,
-    "F-33": 1,
-    "F-32": 1,
-    "F-37": 1
+    "F-37": 2,
+    "F-33": 1
    },
    "lk_services": {
-    "S03": 17,
-    "S04": 5,
-    "S01": 4
+    "SV03": 21,
+    "SV06": 6,
+    "SV02": 5,
+    "R0": 4,
+    "SV08": 2,
+    "SV10": 1
    },
    "tx_site": {
-    "A6": 11,
-    "A3": 13,
-    "D1": 3,
-    "B2": 5,
-    "A1": 7,
+    "A6": 14,
+    "A3": 17,
+    "D1": 4,
+    "B2": 6,
+    "A1": 8,
     "A4": 1,
     "B3": 1
    },
    "tx_lk": {
-    "A6": 7,
+    "A6": 8,
     "A3": 1,
     "A1": 1,
-    "A4": 1
+    "A4": 1,
+    "B2": 1
    },
    "improvements": [
     {
@@ -2015,6 +2154,10 @@
     {
      "atom": "act:pseudo",
      "text": "Назвать действие «Отметить заявку поданной», показать получателя и пометить подачу через портал как гипотезу, чтобы пользователь не решил, что заявка реально подана."
+    },
+    {
+     "atom": "new:F-80",
+     "text": "Есть в прототипе v3.3 (Саша)"
     }
    ]
   },
@@ -2044,7 +2187,7 @@
     "lk_partial": 19,
     "none": 2
    },
-   "lk_atoms": 13,
+   "lk_atoms": 16,
    "lk_screens": 6,
    "lk_sheets": 1,
    "lk_actions": 6,
@@ -2052,11 +2195,15 @@
     "F-16": 17,
     "F-34": 12,
     "F-32": 9,
+    "F-81": 4,
+    "F-78": 1,
     "F-31": 1
    },
    "lk_services": {
-    "S03": 20,
-    "S01": 17
+    "R0": 17,
+    "SV03": 15,
+    "SV02": 9,
+    "SV10": 1
    },
    "tx_site": {
     "A3": 21,
@@ -2065,7 +2212,7 @@
     "D1": 1
    },
    "tx_lk": {
-    "A3": 9,
+    "A3": 12,
     "A6": 1
    },
    "improvements": [
@@ -2092,6 +2239,18 @@
     {
      "atom": "act:notif",
      "text": "В ленте нет уведомлений о сроках подачи за 30, 7 и 1 день, хотя это главный повод вернуться."
+    },
+    {
+     "atom": "new:F-81",
+     "text": "Наше предложение; в прототипе v3.3 не найдено"
+    },
+    {
+     "atom": "new:F-84",
+     "text": "Есть в прототипе v3.3 (Саша)"
+    },
+    {
+     "atom": "new:F-85",
+     "text": "Есть в прототипе v3.3 (Саша)"
     }
    ]
   },
@@ -2127,9 +2286,11 @@
     "F-30": 1
    },
    "lk_services": {
-    "S03": 12,
-    "S01": 5,
-    "S04": 1
+    "SV03": 12,
+    "SV09": 4,
+    "R0": 2,
+    "SV02": 2,
+    "SV06": 1
    },
    "tx_site": {
     "A3": 6,
@@ -2150,52 +2311,63 @@
     "A3",
     "B2"
    ],
-   "site_leaves": 17,
-   "site_leaves_secondary": 26,
+   "site_leaves": 18,
+   "site_leaves_secondary": 27,
    "site_branches": {
     "Q14": 11,
+    "Q15": 2,
     "Q07": 1,
     "Q10": 1,
-    "Q15": 1,
     "Q22": 1,
     "N01": 1,
     "N04": 1
    },
    "site_gap": {
-    "lk_missing": 6,
-    "none": 1,
-    "lk_partial": 10
+    "lk_partial": 12,
+    "lk_missing": 5,
+    "none": 1
    },
-   "lk_atoms": 0,
+   "lk_atoms": 1,
    "lk_screens": 0,
    "lk_sheets": 0,
    "lk_actions": 0,
    "lk_functions": {
-    "F-31": 8,
+    "F-31": 9,
+    "F-78": 4,
     "F-32": 3,
+    "F-30": 2,
     "F-19": 2,
     "F-34": 1,
     "F-22": 1,
-    "F-30": 1,
     "F-33": 1,
     "F-21": 1,
     "F-20": 1,
     "F-05": 1
    },
    "lk_services": {
-    "S03": 9,
-    "S01": 3,
-    "S10": 1
+    "SV02": 9,
+    "SV10": 4,
+    "R0": 3,
+    "SV03": 1,
+    "SV09": 1
    },
    "tx_site": {
-    "A3": 8,
-    "A1": 2,
+    "A3": 9,
+    "A1": 3,
     "D1": 7,
     "A6": 10,
     "A4": 1
    },
-   "tx_lk": {},
-   "improvements": []
+   "tx_lk": {
+    "A3": 1,
+    "B2": 1
+   },
+   "improvements": [
+    {
+     "atom": "new:F-78",
+     "text": "Есть в прототипе v3.3 (Саша)"
+    }
+   ]
   },
   {
    "id": "V18",
@@ -2209,7 +2381,7 @@
     "A6"
    ],
    "site_leaves": 20,
-   "site_leaves_secondary": 6,
+   "site_leaves_secondary": 7,
    "site_branches": {
     "Q15": 17,
     "Q10": 1,
@@ -2236,10 +2408,11 @@
     "F-64": 1
    },
    "lk_services": {
-    "S03": 8,
-    "S01": 3,
-    "S04": 2,
-    "S09": 2
+    "SV03": 5,
+    "SV02": 4,
+    "R0": 3,
+    "SV06": 2,
+    "GST": 2
    },
    "tx_site": {
     "A6": 13,
@@ -2263,14 +2436,14 @@
     "A6",
     "D1"
    ],
-   "site_leaves": 16,
-   "site_leaves_secondary": 17,
+   "site_leaves": 17,
+   "site_leaves_secondary": 21,
    "site_branches": {
-    "Q13": 13,
+    "Q13": 14,
     "Q11": 3
    },
    "site_gap": {
-    "lk_partial": 5,
+    "lk_partial": 6,
     "lk_missing": 11
    },
    "lk_atoms": 0,
@@ -2279,22 +2452,24 @@
    "lk_actions": 0,
    "lk_functions": {
     "F-37": 3,
+    "F-40": 2,
     "F-22": 1,
-    "F-40": 1,
-    "F-34": 1
+    "F-34": 1,
+    "F-38": 1
    },
    "lk_services": {
-    "S03": 3,
-    "S10": 1,
-    "S04": 1
+    "SV08": 3,
+    "SV06": 2,
+    "R0": 1,
+    "SV03": 1
    },
    "tx_site": {
     "A4": 4,
     "C3": 5,
     "A1": 3,
-    "A6": 12,
+    "A6": 13,
     "D1": 4,
-    "B2": 1
+    "B2": 2
    },
    "tx_lk": {},
    "improvements": []
@@ -2311,20 +2486,20 @@
     "D1",
     "B3"
    ],
-   "site_leaves": 14,
-   "site_leaves_secondary": 10,
+   "site_leaves": 15,
+   "site_leaves_secondary": 11,
    "site_branches": {
-    "Q16": 14
+    "Q16": 15
    },
    "site_gap": {
-    "lk_partial": 14
+    "lk_partial": 15
    },
    "lk_atoms": 1,
    "lk_screens": 1,
    "lk_sheets": 0,
    "lk_actions": 0,
    "lk_functions": {
-    "F-22": 10,
+    "F-22": 11,
     "F-16": 4,
     "F-34": 2,
     "F-08": 2,
@@ -2334,16 +2509,18 @@
     "F-21": 1
    },
    "lk_services": {
-    "S10": 10,
-    "S01": 7,
-    "S03": 4
+    "R0": 11,
+    "SV03": 2,
+    "SV02": 1,
+    "SV08": 1,
+    "SV09": 1
    },
    "tx_site": {
-    "A4": 7,
-    "A6": 14,
+    "A4": 8,
+    "A6": 15,
     "A3": 7,
-    "D1": 3,
-    "C1": 1,
+    "D1": 4,
+    "C1": 2,
     "B3": 1
    },
    "tx_lk": {
@@ -2391,10 +2568,10 @@
     "F-53": 1
    },
    "lk_services": {
-    "S03": 8,
-    "S10": 5,
-    "S01": 3,
-    "S06": 1
+    "R0": 8,
+    "SV02": 5,
+    "SV08": 4,
+    "SV07": 1
    },
    "tx_site": {
     "A4": 4,
@@ -2416,17 +2593,18 @@
     "A3",
     "B2"
    ],
-   "site_leaves": 35,
+   "site_leaves": 37,
    "site_leaves_secondary": 15,
    "site_branches": {
     "Q17": 18,
     "Q18": 7,
     "Q22": 6,
     "Q05": 3,
+    "Z01": 2,
     "Q12": 1
    },
    "site_gap": {
-    "lk_missing": 23,
+    "lk_missing": 25,
     "lk_partial": 12
    },
    "lk_atoms": 0,
@@ -2440,24 +2618,25 @@
     "F-34": 2,
     "F-16": 1,
     "F-47": 1,
+    "F-69": 1,
     "F-39": 1,
     "F-31": 1,
     "F-32": 1,
     "F-51": 1,
-    "F-22": 1,
-    "F-64": 1
+    "F-22": 1
    },
    "lk_services": {
-    "S01": 4,
-    "S04": 3,
-    "S03": 3,
-    "S05": 1,
-    "S06": 1,
-    "S09": 1,
-    "S10": 1
+    "SV06": 3,
+    "SV09": 3,
+    "R0": 2,
+    "SV03": 2,
+    "SV05": 1,
+    "SV02": 1,
+    "GST": 1,
+    "SV07": 1
    },
    "tx_site": {
-    "A6": 31,
+    "A6": 32,
     "A3": 9,
     "B2": 3,
     "A1": 2,
@@ -2480,7 +2659,7 @@
     "A6"
    ],
    "site_leaves": 21,
-   "site_leaves_secondary": 23,
+   "site_leaves_secondary": 24,
    "site_branches": {
     "Q22": 11,
     "Q04": 2,
@@ -2511,10 +2690,10 @@
     "F-32": 1
    },
    "lk_services": {
-    "S04": 6,
-    "S03": 4,
-    "S10": 2,
-    "S01": 1
+    "SV06": 6,
+    "R0": 3,
+    "SV03": 2,
+    "SV02": 2
    },
    "tx_site": {
     "A1": 3,
@@ -2525,6 +2704,54 @@
    },
    "tx_lk": {},
    "improvements": []
+  },
+  {
+   "id": "V36",
+   "name": "Управление оплаченными занятиями и пакетом",
+   "domain": "VD9",
+   "domain_name": "Учёба и переходы",
+   "result": "Перенос, отмена, пауза, завершение занятий и пакета; отметка удобного времени (созвон 02.12)",
+   "tx_registry": [
+    "E1",
+    "E2",
+    "E3",
+    "B4"
+   ],
+   "site_leaves": 0,
+   "site_leaves_secondary": 1,
+   "site_branches": {},
+   "site_gap": {},
+   "lk_atoms": 4,
+   "lk_screens": 0,
+   "lk_sheets": 0,
+   "lk_actions": 0,
+   "lk_functions": {},
+   "lk_services": {},
+   "tx_site": {},
+   "tx_lk": {
+    "B4": 1,
+    "E1": 2,
+    "E2": 1,
+    "E3": 1
+   },
+   "improvements": [
+    {
+     "atom": "new:F-72",
+     "text": "Есть в прототипе v3.3 (Саша)"
+    },
+    {
+     "atom": "new:F-74",
+     "text": "Есть в прототипе v3.3 (Саша)"
+    },
+    {
+     "atom": "new:F-75",
+     "text": "Есть в прототипе v3.3 (Саша)"
+    },
+    {
+     "atom": "new:F-76",
+     "text": "Есть в прототипе v3.3 (Саша)"
+    }
+   ]
   },
   {
    "id": "V24",
@@ -2539,7 +2766,7 @@
     "B1"
    ],
    "site_leaves": 16,
-   "site_leaves_secondary": 17,
+   "site_leaves_secondary": 21,
    "site_branches": {
     "Q21": 12,
     "Q03": 3,
@@ -2549,7 +2776,7 @@
     "lk_partial": 12,
     "none": 4
    },
-   "lk_atoms": 12,
+   "lk_atoms": 13,
    "lk_screens": 3,
    "lk_sheets": 3,
    "lk_actions": 6,
@@ -2564,27 +2791,31 @@
     "F-49": 1,
     "F-05": 1,
     "F-35": 1,
-    "F-38": 1,
-    "F-39": 1
+    "F-74": 1,
+    "F-38": 1
    },
    "lk_services": {
-    "S06": 13,
-    "S01": 4,
-    "S04": 4,
-    "S03": 3,
-    "S05": 1
+    "SV07": 13,
+    "R0": 4,
+    "SV06": 4,
+    "SV02": 3,
+    "SV05": 2,
+    "SV03": 1
    },
    "tx_site": {
     "A6": 12,
     "A3": 11,
     "B1": 1,
     "A1": 2,
+    "E1": 1,
     "B2": 1
    },
    "tx_lk": {
     "A6": 3,
     "B5": 7,
-    "B1": 1
+    "B1": 1,
+    "B2": 1,
+    "E1": 1
    },
    "improvements": [
     {
@@ -2626,6 +2857,10 @@
     {
      "atom": "act:tr-go",
      "text": "Сделать подтверждение фиксирующим: выдавать QR-пропуск и запись в «Мои записи», показывать доплату партнёру."
+    },
+    {
+     "atom": "new:F-88",
+     "text": "Есть в прототипе v3.3 (Саша)"
     }
    ]
   },
@@ -2847,7 +3082,7 @@
    "site_gap": {
     "lk_partial": 1
    },
-   "lk_atoms": 22,
+   "lk_atoms": 26,
    "lk_screens": 4,
    "lk_sheets": 7,
    "lk_actions": 11,
@@ -2858,16 +3093,19 @@
     "F-18": 1
    },
    "lk_services": {
-    "S01": 1,
-    "S07": 1
+    "R0": 1,
+    "TEEN": 1
    },
    "tx_site": {
     "A1": 1,
     "B1": 1
    },
    "tx_lk": {
-    "B1": 8,
-    "A2": 2
+    "B1": 9,
+    "A2": 2,
+    "B2": 2,
+    "B3": 2,
+    "B4": 3
    },
    "improvements": [
     {
@@ -2992,29 +3230,58 @@
   },
   {
    "id": "V31",
-   "name": "Развитие навыков ребёнка",
+   "name": "Получение результатов: развитие навыков и другое",
    "domain": "VD13",
    "domain_name": "Развитие навыков",
-   "result": "Курсы, кружки, бесплатные занятия по тарифу, расписание и онлайн-класс",
+   "result": "Курсы, кружки, бесплатные занятия по тарифу, расписание и онлайн-класс; результат занятий — навык, умение, квалификация, знание; получатель не только ребёнок (созвон 02.12)",
    "tx_registry": [
     "B4",
     "B1",
     "A3"
    ],
-   "site_leaves": 0,
-   "site_leaves_secondary": 0,
-   "site_branches": {},
-   "site_gap": {},
-   "lk_atoms": 8,
+   "site_leaves": 4,
+   "site_leaves_secondary": 12,
+   "site_branches": {
+    "Q06": 1,
+    "Q20": 1,
+    "N04": 1,
+    "N05": 1
+   },
+   "site_gap": {
+    "lk_partial": 4
+   },
+   "lk_atoms": 9,
    "lk_screens": 6,
    "lk_sheets": 0,
    "lk_actions": 2,
-   "lk_functions": {},
-   "lk_services": {},
-   "tx_site": {},
+   "lk_functions": {
+    "F-49": 3,
+    "F-47": 2,
+    "F-50": 1,
+    "F-76": 1,
+    "F-81": 1,
+    "F-06": 1,
+    "F-51": 1,
+    "F-53": 1,
+    "F-22": 1
+   },
+   "lk_services": {
+    "SV05": 3,
+    "R0": 2,
+    "SV03": 1,
+    "SV07": 1
+   },
+   "tx_site": {
+    "A3": 3,
+    "B4": 3,
+    "A1": 1,
+    "A6": 1,
+    "B5": 1,
+    "A4": 1
+   },
    "tx_lk": {
     "A3": 2,
-    "B4": 4,
+    "B4": 5,
     "B1": 2,
     "B6": 1
    },
@@ -3050,6 +3317,102 @@
     {
      "atom": "act:enr-go",
      "text": "Перед записью показывать, чем оплачено: лимит тарифа или доплата; остаток лимита виден только после."
+    },
+    {
+     "atom": "new:F-77",
+     "text": "Есть в прототипе v3.3 (Саша)"
+    }
+   ]
+  },
+  {
+   "id": "V34",
+   "name": "Подбор подходящего эксперта или услуги",
+   "domain": "VD14",
+   "domain_name": "Подбор и распределение",
+   "result": "3–5 подходящих вариантов или услуга без выбора эксперта по абстрактному запросу; распределитель платформы (созвон 02.12)",
+   "tx_registry": [
+    "B2",
+    "B3"
+   ],
+   "site_leaves": 1,
+   "site_leaves_secondary": 5,
+   "site_branches": {
+    "Q20": 1
+   },
+   "site_gap": {
+    "lk_partial": 1
+   },
+   "lk_atoms": 3,
+   "lk_screens": 0,
+   "lk_sheets": 0,
+   "lk_actions": 0,
+   "lk_functions": {
+    "F-38": 1,
+    "F-39": 1,
+    "F-40": 1,
+    "F-69": 1,
+    "F-70": 1
+   },
+   "lk_services": {
+    "SV06": 1
+   },
+   "tx_site": {
+    "A3": 1,
+    "B2": 1
+   },
+   "tx_lk": {
+    "B2": 2
+   },
+   "improvements": [
+    {
+     "atom": "new:F-69",
+     "text": "Есть в прототипе v3.3 (Саша)"
+    },
+    {
+     "atom": "new:F-70",
+     "text": "Наше предложение; в прототипе v3.3 не найдено"
+    },
+    {
+     "atom": "new:F-71",
+     "text": "Есть в прототипе v3.3 (Саша)"
+    }
+   ]
+  },
+  {
+   "id": "V35",
+   "name": "Набор предложений после разговора",
+   "domain": "VD14",
+   "domain_name": "Подбор и распределение",
+   "result": "Эксперт после встречи собирает оффер-корзину из услуг, пакетов, экспертов; семья выбирает (созвон 02.12)",
+   "tx_registry": [
+    "B2",
+    "B3",
+    "B4"
+   ],
+   "site_leaves": 0,
+   "site_leaves_secondary": 0,
+   "site_branches": {},
+   "site_gap": {},
+   "lk_atoms": 2,
+   "lk_screens": 0,
+   "lk_sheets": 0,
+   "lk_actions": 0,
+   "lk_functions": {},
+   "lk_services": {},
+   "tx_site": {},
+   "tx_lk": {
+    "B2": 2,
+    "B3": 1,
+    "B4": 1
+   },
+   "improvements": [
+    {
+     "atom": "new:F-68",
+     "text": "Есть в прототипе v3.3 (Саша)"
+    },
+    {
+     "atom": "new:F-89",
+     "text": "Есть в прототипе v3.3 (Саша)"
     }
    ]
   },
@@ -3131,64 +3494,112 @@
  ],
  "services": [
   {
-   "id": "S01",
-   "name": "Клуб и аккаунт",
-   "desc": "Главная, активности, семья, клуб, баллы, приглашения, профиль, настройки",
+   "id": "R0",
+   "name": "Корень: Главная, Активность, Корзина, Профиль",
+   "desc": "Витрина, плитки сервисов, активность, одна корзина на все сервисы, профиль, семья, баллы, карта, настройки",
    "group": "3.1 Клуб и аккаунт"
   },
   {
-   "id": "S02",
-   "name": "Профориентация",
-   "desc": "Скрининг, тесты, пакеты 1–3, разбор, отчёты",
+   "id": "SV01",
+   "name": "Выбрать путь",
+   "desc": "Скрининг, тесты, отчёты, цель и маршрут, профессии",
    "group": "3.2 Профориентация"
   },
   {
-   "id": "S03",
-   "name": "Обучение (портал)",
-   "desc": "Поиск, выдача, карточка, избранное, сравнение, заявки, услуги и пакеты",
+   "id": "SV02",
+   "name": "Найти и сравнить",
+   "desc": "Поиск, выдача, карточка, избранное, сравнение, школы и детские центры",
    "group": "3.3 Обучение (портал внутри ЛК)"
   },
   {
-   "id": "S04",
-   "name": "Эксперты",
-   "desc": "Каталог, запись A и B, записи, видеосессия, заключения, чаты",
-   "group": "3.4 Эксперты"
+   "id": "SV03",
+   "name": "Поступить",
+   "desc": "Допуск, дедлайны, заявки, документы, оффер, зачисление",
+   "group": "3.3 Обучение (портал внутри ЛК)"
   },
   {
-   "id": "S05",
-   "name": "Курсы",
-   "desc": "Каталог, запись, бесплатные занятия, расписание, онлайн-класс",
+   "id": "SV04",
+   "name": "Экзамены",
+   "desc": "Выбор, запись, результаты, подготовка",
+   "group": "—"
+  },
+  {
+   "id": "SV05",
+   "name": "Занятия",
+   "desc": "Каталог курсов, запись, расписание, мои занятия, онлайн-класс, операции над занятиями",
    "group": "3.5 Курсы"
   },
   {
-   "id": "S06",
-   "name": "Афиша и карта",
-   "desc": "Встречи, экскурсии, брони, пропуск QR, страница партнёра",
+   "id": "SV06",
+   "name": "Эксперты",
+   "desc": "Подбор, запись, видеосессия, заключения, чаты, оффер-корзина эксперта",
+   "group": "3.4 Эксперты"
+  },
+  {
+   "id": "SV07",
+   "name": "Афиша",
+   "desc": "События, экскурсии, брони, пропуск QR, страница партнёра",
    "group": "3.6 Афиша и карта"
   },
   {
-   "id": "S07",
+   "id": "SV13",
+   "name": "Встречи",
+   "desc": "Созвон с доской и записью, итоги, создание встречи экспертом (образец: прототип v3.3)",
+   "group": "—"
+  },
+  {
+   "id": "SV08",
+   "name": "Услуги и пакеты",
+   "desc": "Каталог услуг, пакеты, мои пакеты, получатель услуги",
+   "group": "—"
+  },
+  {
+   "id": "SV09",
+   "name": "Документы и признание",
+   "desc": "Признание, документы семьи, перевод и заверение у партнёра (фаза 2)",
+   "group": "—"
+  },
+  {
+   "id": "SV10",
+   "name": "Деньги",
+   "desc": "Бюджет маршрута, финансирование (фаза 2)",
+   "group": "—"
+  },
+  {
+   "id": "SV11",
+   "name": "Виза и жизнь",
+   "desc": "Въезд, пребывание, жильё и быт (фаза 2)",
+   "group": "—"
+  },
+  {
+   "id": "SV12",
+   "name": "Клуб",
+   "desc": "Тариф, карта, баллы, приглашения, куратор",
+   "group": "—"
+  },
+  {
+   "id": "SV14",
+   "name": "Стажировки",
+   "desc": "Проба профессии в компании, вакансии для студентов (фаза 2, «скоро»)",
+   "group": "—"
+  },
+  {
+   "id": "TEEN",
    "name": "Приложение подростка",
    "desc": "Тест, учёба, баллы, взгляд глазами ребёнка",
    "group": "3.7 Приложение подростка"
   },
   {
-   "id": "S08",
+   "id": "EXP",
    "name": "Аккаунт эксперта",
    "desc": "Заявки, календарь, клиенты, сессии, финансы, витрина",
    "group": "3.8 Аккаунт эксперта"
   },
   {
-   "id": "S09",
+   "id": "GST",
    "name": "Гость и вход в клуб",
    "desc": "Главная гостя, поиск без входа, тарифы, вход по коду за 9 шагов",
    "group": "3.9 Гость и вход в клуб"
-  },
-  {
-   "id": "S10",
-   "name": "Скоро (сбор интереса)",
-   "desc": "Профессии, Стажировки, Переезд, Журнал: серые плитки с двумя кнопками",
-   "group": "—"
   }
  ],
  "functions": [
@@ -3200,7 +3611,7 @@
    "access": "Старт",
    "status": "Работает",
    "group": "Клуб и аккаунт",
-   "service": "S01"
+   "service": "R0"
   },
   {
    "id": "F-02",
@@ -3210,7 +3621,7 @@
    "access": "Старт",
    "status": "Работает",
    "group": "Клуб и аккаунт",
-   "service": "S01"
+   "service": "R0"
   },
   {
    "id": "F-03",
@@ -3220,7 +3631,7 @@
    "access": "Старт",
    "status": "Работает, группы: «Узнать»",
    "group": "Клуб и аккаунт",
-   "service": "S01"
+   "service": "R0"
   },
   {
    "id": "F-04",
@@ -3230,7 +3641,7 @@
    "access": "Старт",
    "status": "Работает",
    "group": "Клуб и аккаунт",
-   "service": "S01"
+   "service": "R0"
   },
   {
    "id": "F-05",
@@ -3240,7 +3651,7 @@
    "access": "Старт",
    "status": "Работает",
    "group": "Клуб и аккаунт",
-   "service": "S01"
+   "service": "R0"
   },
   {
    "id": "F-06",
@@ -3250,7 +3661,7 @@
    "access": "Старт",
    "status": "Работает",
    "group": "Клуб и аккаунт",
-   "service": "S01"
+   "service": "R0"
   },
   {
    "id": "F-07",
@@ -3260,7 +3671,7 @@
    "access": "Старт",
    "status": "Работает",
    "group": "Клуб и аккаунт",
-   "service": "S01"
+   "service": "R0"
   },
   {
    "id": "F-08",
@@ -3270,7 +3681,7 @@
    "access": "Семья",
    "status": "Работает",
    "group": "Клуб и аккаунт",
-   "service": "S01"
+   "service": "R0"
   },
   {
    "id": "F-09",
@@ -3280,7 +3691,7 @@
    "access": "Семья",
    "status": "Работает",
    "group": "Клуб и аккаунт",
-   "service": "S01"
+   "service": "TEEN"
   },
   {
    "id": "F-10",
@@ -3290,7 +3701,7 @@
    "access": "Клуб",
    "status": "Работает",
    "group": "Клуб и аккаунт",
-   "service": "S01"
+   "service": "SV12"
   },
   {
    "id": "F-11",
@@ -3300,7 +3711,7 @@
    "access": "Клуб",
    "status": "Работает, Wallet: имитация",
    "group": "Клуб и аккаунт",
-   "service": "S01"
+   "service": "SV12"
   },
   {
    "id": "F-12",
@@ -3310,7 +3721,7 @@
    "access": "Гость",
    "status": "Работает",
    "group": "Клуб и аккаунт",
-   "service": "S01"
+   "service": "SV12"
   },
   {
    "id": "F-13",
@@ -3320,7 +3731,7 @@
    "access": "Клуб",
    "status": "Работает, правила «?»",
    "group": "Клуб и аккаунт",
-   "service": "S01"
+   "service": "R0"
   },
   {
    "id": "F-14",
@@ -3330,7 +3741,7 @@
    "access": "Старт: 1 в месяц, Семья: 3",
    "status": "Работает",
    "group": "Клуб и аккаунт",
-   "service": "S01"
+   "service": "R0"
   },
   {
    "id": "F-15",
@@ -3340,7 +3751,7 @@
    "access": "Старт",
    "status": "Работает",
    "group": "Клуб и аккаунт",
-   "service": "S01"
+   "service": "R0"
   },
   {
    "id": "F-16",
@@ -3350,7 +3761,7 @@
    "access": "Старт",
    "status": "Работает",
    "group": "Клуб и аккаунт",
-   "service": "S01"
+   "service": "R0"
   },
   {
    "id": "F-17",
@@ -3360,7 +3771,7 @@
    "access": "Старт",
    "status": "Работает",
    "group": "Клуб и аккаунт",
-   "service": "S01"
+   "service": "R0"
   },
   {
    "id": "F-18",
@@ -3370,7 +3781,7 @@
    "access": "Старт",
    "status": "Работает",
    "group": "Клуб и аккаунт",
-   "service": "S01"
+   "service": "R0"
   },
   {
    "id": "F-19",
@@ -3380,7 +3791,7 @@
    "access": "Старт",
    "status": "Работает",
    "group": "Клуб и аккаунт",
-   "service": "S01"
+   "service": "R0"
   },
   {
    "id": "F-20",
@@ -3390,7 +3801,7 @@
    "access": "Старт, куратор с Клуба",
    "status": "Работает",
    "group": "Клуб и аккаунт",
-   "service": "S01"
+   "service": "R0"
   },
   {
    "id": "F-21",
@@ -3400,7 +3811,7 @@
    "access": "Старт",
    "status": "Работает",
    "group": "Клуб и аккаунт",
-   "service": "S01"
+   "service": "SV09"
   },
   {
    "id": "F-22",
@@ -3410,7 +3821,7 @@
    "access": "Старт",
    "status": "Скоро",
    "group": "Клуб и аккаунт",
-   "service": "S10"
+   "service": "R0"
   },
   {
    "id": "F-23",
@@ -3420,7 +3831,7 @@
    "access": "Старт",
    "status": "Работает, вопросы демо",
    "group": "Профориентация",
-   "service": "S02"
+   "service": "SV01"
   },
   {
    "id": "F-24",
@@ -3430,7 +3841,7 @@
    "access": "Старт",
    "status": "Работает",
    "group": "Профориентация",
-   "service": "S02"
+   "service": "SV01"
   },
   {
    "id": "F-25",
@@ -3440,7 +3851,7 @@
    "access": "Клуб: один ребёнок, Семья: все",
    "status": "Работает, отчёт Big Five демо",
    "group": "Профориентация",
-   "service": "S02"
+   "service": "TEEN"
   },
   {
    "id": "F-26",
@@ -3450,7 +3861,7 @@
    "access": "Пакеты 1 и 2 с Клуба, пакет 3 доплата",
    "status": "Работает, состав пакета 3 «?»",
    "group": "Профориентация",
-   "service": "S02"
+   "service": "SV01"
   },
   {
    "id": "F-27",
@@ -3460,7 +3871,7 @@
    "access": "Клуб: один на ребёнка в квартал",
    "status": "Работает",
    "group": "Профориентация",
-   "service": "S02"
+   "service": "SV06"
   },
   {
    "id": "F-28",
@@ -3470,7 +3881,7 @@
    "access": "Клуб",
    "status": "Работает",
    "group": "Профориентация",
-   "service": "S02"
+   "service": "SV01"
   },
   {
    "id": "F-29",
@@ -3480,7 +3891,7 @@
    "access": "Гость: 5 карточек",
    "status": "Работает",
    "group": "Обучение (портал внутри ЛК)",
-   "service": "S03"
+   "service": "SV02"
   },
   {
    "id": "F-30",
@@ -3490,7 +3901,7 @@
    "access": "Старт",
    "status": "Работает",
    "group": "Обучение (портал внутри ЛК)",
-   "service": "S03"
+   "service": "SV02"
   },
   {
    "id": "F-31",
@@ -3500,7 +3911,7 @@
    "access": "Старт",
    "status": "Работает",
    "group": "Обучение (портал внутри ЛК)",
-   "service": "S03"
+   "service": "SV02"
   },
   {
    "id": "F-32",
@@ -3510,7 +3921,7 @@
    "access": "Старт",
    "status": "Работает",
    "group": "Обучение (портал внутри ЛК)",
-   "service": "S03"
+   "service": "SV02"
   },
   {
    "id": "F-33",
@@ -3520,7 +3931,7 @@
    "access": "Старт",
    "status": "Работает",
    "group": "Обучение (портал внутри ЛК)",
-   "service": "S03"
+   "service": "SV02"
   },
   {
    "id": "F-34",
@@ -3530,7 +3941,7 @@
    "access": "Старт",
    "status": "Работает",
    "group": "Обучение (портал внутри ЛК)",
-   "service": "S03"
+   "service": "SV03"
   },
   {
    "id": "F-35",
@@ -3540,7 +3951,7 @@
    "access": "Старт, эксперт за доплату",
    "status": "Работает, путь через портал: гипотеза",
    "group": "Обучение (портал внутри ЛК)",
-   "service": "S03"
+   "service": "SV03"
   },
   {
    "id": "F-36",
@@ -3550,7 +3961,7 @@
    "access": "?",
    "status": "Гипотеза",
    "group": "Обучение (портал внутри ЛК)",
-   "service": "S03"
+   "service": "SV03"
   },
   {
    "id": "F-37",
@@ -3560,7 +3971,7 @@
    "access": "Доплата, «под ключ» по цене клуба в Private",
    "status": "Лист ожидания",
    "group": "Обучение (портал внутри ЛК)",
-   "service": "S03"
+   "service": "SV08"
   },
   {
    "id": "F-38",
@@ -3570,7 +3981,7 @@
    "access": "Старт",
    "status": "Работает",
    "group": "Эксперты",
-   "service": "S04"
+   "service": "SV06"
   },
   {
    "id": "F-39",
@@ -3580,7 +3991,7 @@
    "access": "Старт",
    "status": "Работает",
    "group": "Эксперты",
-   "service": "S04"
+   "service": "SV06"
   },
   {
    "id": "F-40",
@@ -3590,7 +4001,7 @@
    "access": "Старт",
    "status": "Работает",
    "group": "Эксперты",
-   "service": "S04"
+   "service": "SV06"
   },
   {
    "id": "F-41",
@@ -3600,7 +4011,7 @@
    "access": "Старт, участники семьи в Семье",
    "status": "Работает",
    "group": "Эксперты",
-   "service": "S04"
+   "service": "SV06"
   },
   {
    "id": "F-42",
@@ -3610,7 +4021,7 @@
    "access": "Старт",
    "status": "Работает, оплата: имитация",
    "group": "Эксперты",
-   "service": "S04"
+   "service": "SV06"
   },
   {
    "id": "F-43",
@@ -3620,7 +4031,7 @@
    "access": "Старт",
    "status": "Работает",
    "group": "Эксперты",
-   "service": "S04"
+   "service": "SV06"
   },
   {
    "id": "F-44",
@@ -3630,7 +4041,7 @@
    "access": "Старт",
    "status": "Видео: имитация",
    "group": "Эксперты",
-   "service": "S04"
+   "service": "SV13"
   },
   {
    "id": "F-45",
@@ -3640,7 +4051,7 @@
    "access": "Старт",
    "status": "Работает",
    "group": "Эксперты",
-   "service": "S04"
+   "service": "SV06"
   },
   {
    "id": "F-46",
@@ -3650,7 +4061,7 @@
    "access": "Старт, куратор с Клуба",
    "status": "Работает, ответы автоматические",
    "group": "Эксперты",
-   "service": "S04"
+   "service": "SV06"
   },
   {
    "id": "F-47",
@@ -3660,7 +4071,7 @@
    "access": "Старт",
    "status": "Работает",
    "group": "Курсы",
-   "service": "S05"
+   "service": "SV05"
   },
   {
    "id": "F-48",
@@ -3670,7 +4081,7 @@
    "access": "Доплата",
    "status": "Работает, оплата: имитация",
    "group": "Курсы",
-   "service": "S05"
+   "service": "SV05"
   },
   {
    "id": "F-49",
@@ -3680,7 +4091,7 @@
    "access": "Клуб",
    "status": "Работает",
    "group": "Курсы",
-   "service": "S05"
+   "service": "SV05"
   },
   {
    "id": "F-50",
@@ -3690,7 +4101,7 @@
    "access": "Клуб или доплата",
    "status": "Работает, видео: имитация",
    "group": "Курсы",
-   "service": "S05"
+   "service": "SV05"
   },
   {
    "id": "F-51",
@@ -3700,7 +4111,7 @@
    "access": "Старт: открытые встречи",
    "status": "Работает",
    "group": "Афиша и карта",
-   "service": "S06"
+   "service": "SV07"
   },
   {
    "id": "F-52",
@@ -3710,7 +4121,7 @@
    "access": "Клуб: по карте",
    "status": "Работает",
    "group": "Афиша и карта",
-   "service": "S06"
+   "service": "SV07"
   },
   {
    "id": "F-53",
@@ -3720,7 +4131,7 @@
    "access": "Клуб",
    "status": "Работает, партнёры вымышлены",
    "group": "Афиша и карта",
-   "service": "S06"
+   "service": "SV07"
   },
   {
    "id": "F-54",
@@ -3730,7 +4141,7 @@
    "access": "Семья",
    "status": "Работает",
    "group": "Приложение подростка",
-   "service": "S07"
+   "service": "TEEN"
   },
   {
    "id": "F-55",
@@ -3740,7 +4151,7 @@
    "access": "Семья",
    "status": "Работает",
    "group": "Приложение подростка",
-   "service": "S07"
+   "service": "TEEN"
   },
   {
    "id": "F-56",
@@ -3750,7 +4161,7 @@
    "access": "Эксперт",
    "status": "Работает",
    "group": "Аккаунт эксперта",
-   "service": "S08"
+   "service": "EXP"
   },
   {
    "id": "F-57",
@@ -3760,7 +4171,7 @@
    "access": "Эксперт",
    "status": "Работает",
    "group": "Аккаунт эксперта",
-   "service": "S08"
+   "service": "EXP"
   },
   {
    "id": "F-58",
@@ -3770,7 +4181,7 @@
    "access": "Эксперт",
    "status": "Работает",
    "group": "Аккаунт эксперта",
-   "service": "S08"
+   "service": "EXP"
   },
   {
    "id": "F-59",
@@ -3780,7 +4191,7 @@
    "access": "Эксперт",
    "status": "Работает",
    "group": "Аккаунт эксперта",
-   "service": "S08"
+   "service": "EXP"
   },
   {
    "id": "F-60",
@@ -3790,7 +4201,7 @@
    "access": "Эксперт",
    "status": "Работает",
    "group": "Аккаунт эксперта",
-   "service": "S08"
+   "service": "EXP"
   },
   {
    "id": "F-61",
@@ -3800,7 +4211,7 @@
    "access": "Эксперт",
    "status": "Работает, ставки «?»",
    "group": "Аккаунт эксперта",
-   "service": "S08"
+   "service": "EXP"
   },
   {
    "id": "F-62",
@@ -3810,7 +4221,7 @@
    "access": "Эксперт",
    "status": "Работает",
    "group": "Аккаунт эксперта",
-   "service": "S08"
+   "service": "EXP"
   },
   {
    "id": "F-63",
@@ -3820,7 +4231,7 @@
    "access": "Эксперт",
    "status": "Работает",
    "group": "Аккаунт эксперта",
-   "service": "S08"
+   "service": "EXP"
   },
   {
    "id": "F-64",
@@ -3830,7 +4241,7 @@
    "access": "Гость",
    "status": "Работает",
    "group": "Гость и вход в клуб",
-   "service": "S09"
+   "service": "GST"
   },
   {
    "id": "F-65",
@@ -3840,7 +4251,7 @@
    "access": "Гость",
    "status": "Работает",
    "group": "Гость и вход в клуб",
-   "service": "S09"
+   "service": "GST"
   },
   {
    "id": "F-66",
@@ -3850,7 +4261,7 @@
    "access": "Гость",
    "status": "Работает",
    "group": "Гость и вход в клуб",
-   "service": "S09"
+   "service": "GST"
   },
   {
    "id": "F-67",
@@ -3860,7 +4271,283 @@
    "access": "Гость",
    "status": "Работает, личность и оплата: имитация",
    "group": "Гость и вход в клуб",
-   "service": "S09"
+   "service": "GST"
+  },
+  {
+   "id": "F-68",
+   "name": "Оффер-корзина эксперта: после разговора эксперт наполняет предложениями (услуги, пакеты, эксперты, курсы), семья выбирает",
+   "why": "Превратить разговор в набор следующих шагов",
+   "lever": "Конверсия",
+   "access": "Клуб",
+   "status": "Предложено (созвон 02.12.2026); есть в прототипе v3.3",
+   "group": "Эксперты",
+   "service": "SV06",
+   "proposed": true,
+   "proto_v33": true
+  },
+  {
+   "id": "F-69",
+   "name": "Подбор: 3–5 подходящих экспертов или услуга без выбора эксперта по абстрактному запросу",
+   "why": "Не искать среди сотен вариантов",
+   "lever": "Конверсия",
+   "access": "Клуб",
+   "status": "Предложено (созвон 02.12.2026); есть в прототипе v3.3",
+   "group": "Эксперты",
+   "service": "SV06",
+   "proposed": true,
+   "proto_v33": true
+  },
+  {
+   "id": "F-70",
+   "name": "Распределитель: сущность платформы направляет запрос подходящим экспертам и бронирует слот",
+   "why": "Один вход вместо выбора вручную",
+   "lever": "Конверсия, нагрузка",
+   "access": "Клуб",
+   "status": "Предложено (созвон 02.12.2026)",
+   "group": "Эксперты",
+   "service": "SV06",
+   "proposed": true,
+   "proto_v33": false
+  },
+  {
+   "id": "F-71",
+   "name": "Закрытый каталог экспертов: показ только по запросу и в подборке",
+   "why": "Защита экспертов и качество подбора",
+   "lever": "Доверие",
+   "access": "Клуб",
+   "status": "Предложено (созвон 02.12.2026); есть в прототипе v3.3",
+   "group": "Эксперты",
+   "service": "SV06",
+   "proposed": true,
+   "proto_v33": true
+  },
+  {
+   "id": "F-72",
+   "name": "Услуга без привязки к эксперту: замена эксперта в том же слоте или пакете",
+   "why": "Не терять оплаченное при смене эксперта",
+   "lever": "Удержание",
+   "access": "Клуб",
+   "status": "Предложено (созвон 02.12.2026); есть в прототипе v3.3",
+   "group": "Услуги",
+   "service": "SV08",
+   "proposed": true,
+   "proto_v33": true
+  },
+  {
+   "id": "F-73",
+   "name": "Получатель услуги: для себя, ребёнка, другого члена семьи или друга",
+   "why": "Покупать для любого близкого",
+   "lever": "Конверсия",
+   "access": "Клуб",
+   "status": "Предложено (созвон 02.12.2026); есть в прототипе v3.3",
+   "group": "Услуги",
+   "service": "SV08",
+   "proposed": true,
+   "proto_v33": true
+  },
+  {
+   "id": "F-74",
+   "name": "Операции над занятиями: перенос и отмена с остатком и условиями возврата",
+   "why": "Управлять оплаченным без обращения к куратору",
+   "lever": "Удержание",
+   "access": "Клуб",
+   "status": "Предложено (созвон 02.12.2026); есть в прототипе v3.3",
+   "group": "Курсы",
+   "service": "SV05",
+   "proposed": true,
+   "proto_v33": true
+  },
+  {
+   "id": "F-75",
+   "name": "Пауза и завершение: пауза занятий, пауза пакета, завершение занятий, завершение пакета",
+   "why": "Закрывать цикл и видеть итог",
+   "lever": "Удержание, продление",
+   "access": "Клуб",
+   "status": "Предложено (созвон 02.12.2026); есть в прототипе v3.3",
+   "group": "Курсы",
+   "service": "SV05",
+   "proposed": true,
+   "proto_v33": true
+  },
+  {
+   "id": "F-76",
+   "name": "Свободное время ученика: отметка удобного и неудобного времени в приложении",
+   "why": "Не договариваться в переписке",
+   "lever": "Удержание",
+   "access": "Клуб",
+   "status": "Предложено (созвон 02.12.2026); есть в прототипе v3.3",
+   "group": "Курсы",
+   "service": "SV05",
+   "proposed": true,
+   "proto_v33": true
+  },
+  {
+   "id": "F-77",
+   "name": "Бронь на будущую дату и «хочу сейчас» для коротких занятий",
+   "why": "Купить занятие сегодня или на воскресенье",
+   "lever": "Конверсия",
+   "access": "Клуб",
+   "status": "Предложено (созвон 02.12.2026); есть в прототипе v3.3",
+   "group": "Курсы",
+   "service": "SV05",
+   "proposed": true,
+   "proto_v33": true
+  },
+  {
+   "id": "F-78",
+   "name": "Бюджет маршрута: цель, точка Б, варианты со сроком и бюджетом (как Google Карты для программ)",
+   "why": "Увидеть стоимость пути до выбора",
+   "lever": "Конверсия",
+   "access": "Клуб",
+   "status": "Предложено (созвон 02.12.2026); есть в прототипе v3.3",
+   "group": "Деньги",
+   "service": "SV10",
+   "proposed": true,
+   "proto_v33": true
+  },
+  {
+   "id": "F-79",
+   "name": "Встроенный браузер: сайт вуза открывается внутри приложения",
+   "why": "Не терять человека при переходе к оператору",
+   "lever": "Удержание",
+   "access": "Клуб",
+   "status": "Предложено (созвон 02.12.2026); есть в прототипе v3.3",
+   "group": "Обучение",
+   "service": "SV02",
+   "proposed": true,
+   "proto_v33": true
+  },
+  {
+   "id": "F-80",
+   "name": "Проверка доступа и кнопка «Поступить» на карточке вуза: допуск по профилю, затем заявка",
+   "why": "Один шаг от карточки до подачи",
+   "lever": "Конверсия",
+   "access": "Клуб",
+   "status": "Предложено (созвон 02.12.2026); есть в прототипе v3.3",
+   "group": "Поступить",
+   "service": "SV03",
+   "proposed": true,
+   "proto_v33": true
+  },
+  {
+   "id": "F-81",
+   "name": "Дедлайны подачи и даты старта на карточке курса и программы",
+   "why": "Не пропустить срок",
+   "lever": "Конверсия",
+   "access": "Клуб",
+   "status": "Предложено (созвон 02.12.2026)",
+   "group": "Поступить",
+   "service": "SV03",
+   "proposed": true,
+   "proto_v33": false
+  },
+  {
+   "id": "F-82",
+   "name": "Отчётность по расходам по детям: что потрачено и на какого ребёнка",
+   "why": "Контроль семейного бюджета",
+   "lever": "Доверие, удержание",
+   "access": "Семья",
+   "status": "Предложено (созвон 02.12.2026); есть в прототипе v3.3",
+   "group": "Профиль",
+   "service": "R0",
+   "proposed": true,
+   "proto_v33": true
+  },
+  {
+   "id": "F-83",
+   "name": "Баннеры и карусель на Главной: нажатие ведёт в сервис, свои баннеры у каждого сервиса",
+   "why": "Сразу показать предложения при входе",
+   "lever": "Конверсия",
+   "access": "Клуб",
+   "status": "Предложено (созвон 02.12.2026); есть в прототипе v3.3",
+   "group": "Главная",
+   "service": "R0",
+   "proposed": true,
+   "proto_v33": true
+  },
+  {
+   "id": "F-84",
+   "name": "«Нужно ваше действие» на Главной: незавершённые шаги из всех сервисов (замена «Finish setting up»)",
+   "why": "Видеть следующий шаг сразу при входе",
+   "lever": "Возврат, конверсия",
+   "access": "Клуб",
+   "status": "Предложено (созвон 02.12.2026); есть в прототипе v3.3",
+   "group": "Главная",
+   "service": "R0",
+   "proposed": true,
+   "proto_v33": true
+  },
+  {
+   "id": "F-85",
+   "name": "«В работе»: всё начатое из всех сервисов в «Активности» с прогрессом и «для кого»",
+   "why": "Одно место для всех начатых дел",
+   "lever": "Возврат",
+   "access": "Клуб",
+   "status": "Предложено (созвон 02.12.2026); есть в прототипе v3.3",
+   "group": "Активность",
+   "service": "R0",
+   "proposed": true,
+   "proto_v33": true
+  },
+  {
+   "id": "F-86",
+   "name": "Перенос остатка услуг между детьми: старший закончил цикл, остаток получает младшая",
+   "why": "Не терять оплаченное при смене ребёнка",
+   "lever": "Удержание, LTV",
+   "access": "Семья",
+   "status": "Предложено (созвон 02.12.2026); есть в прототипе v3.3",
+   "group": "Услуги",
+   "service": "SV08",
+   "proposed": true,
+   "proto_v33": true
+  },
+  {
+   "id": "F-87",
+   "name": "«Для кого»: один выбор получателя (ребёнок, семья) наверху сервиса, как адрес доставки",
+   "why": "Не выбирать получателя на каждом шаге",
+   "lever": "Конверсия",
+   "access": "Клуб",
+   "status": "Предложено (созвон 02.12.2026); есть в прототипе v3.3",
+   "group": "Главная",
+   "service": "R0",
+   "proposed": true,
+   "proto_v33": true
+  },
+  {
+   "id": "F-88",
+   "name": "Встреча: видео и доска вместе, запись и итоги; сервис без нижнего меню",
+   "why": "Один экран для живого контакта",
+   "lever": "Конверсия, удержание",
+   "access": "Клуб",
+   "status": "Предложено (созвон 02.12.2026); есть в прототипе v3.3",
+   "group": "Встречи",
+   "service": "SV13",
+   "proposed": true,
+   "proto_v33": true
+  },
+  {
+   "id": "F-89",
+   "name": "Создание встречи экспертом и сборка предложения семье из каталога",
+   "why": "Превратить знакомство в следующий шаг",
+   "lever": "Конверсия",
+   "access": "Эксперт",
+   "status": "Предложено (созвон 02.12.2026); есть в прототипе v3.3",
+   "group": "Аккаунт эксперта",
+   "service": "EXP",
+   "proposed": true,
+   "proto_v33": true
+  },
+  {
+   "id": "F-90",
+   "name": "Плашка приглашения ученика: скопировать ссылку, отправить снова",
+   "why": "Ученик начинает свои тесты",
+   "lever": "Активация",
+   "access": "Клуб",
+   "status": "Предложено (созвон 02.12.2026); есть в прототипе v3.3",
+   "group": "Профиль",
+   "service": "R0",
+   "proposed": true,
+   "proto_v33": true
   }
  ],
  "tasks_parent": [
@@ -4073,8 +4760,8 @@
    "payee": "—",
    "rev": "Нет (вход в воронку)",
    "recur": "разовая",
-   "site_leaves": 72,
-   "lk_atoms": 11
+   "site_leaves": 86,
+   "lk_atoms": 12
   },
   {
    "id": "A2",
@@ -4084,8 +4771,8 @@
    "payee": "—",
    "rev": "Нет (данные)",
    "recur": "разовая",
-   "site_leaves": 11,
-   "lk_atoms": 17
+   "site_leaves": 13,
+   "lk_atoms": 18
   },
   {
    "id": "A3",
@@ -4095,8 +4782,8 @@
    "payee": "—",
    "rev": "Нет (возврат)",
    "recur": "постоянная",
-   "site_leaves": 235,
-   "lk_atoms": 31
+   "site_leaves": 273,
+   "lk_atoms": 36
   },
   {
    "id": "A4",
@@ -4106,8 +4793,8 @@
    "payee": "—",
    "rev": "Нет (спрос)",
    "recur": "разовая",
-   "site_leaves": 43,
-   "lk_atoms": 11
+   "site_leaves": 51,
+   "lk_atoms": 12
   },
   {
    "id": "A5",
@@ -4118,7 +4805,7 @@
    "rev": "Нет (рост)",
    "recur": "постоянная",
    "site_leaves": 0,
-   "lk_atoms": 4
+   "lk_atoms": 5
   },
   {
    "id": "A6",
@@ -4128,8 +4815,8 @@
    "payee": "оператор",
    "rev": "Нет; модель дохода неизвестна",
    "recur": "разовая",
-   "site_leaves": 255,
-   "lk_atoms": 14
+   "site_leaves": 287,
+   "lk_atoms": 16
   },
   {
    "id": "B1",
@@ -4140,7 +4827,7 @@
    "rev": "Поток подписки",
    "recur": "постоянная",
    "site_leaves": 2,
-   "lk_atoms": 39
+   "lk_atoms": 40
   },
   {
    "id": "B2",
@@ -4150,8 +4837,8 @@
    "payee": "MainExperts и эксперт",
    "rev": "Разовая продажа",
    "recur": "разовая",
-   "site_leaves": 37,
-   "lk_atoms": 39
+   "site_leaves": 40,
+   "lk_atoms": 49
   },
   {
    "id": "B3",
@@ -4161,8 +4848,8 @@
    "payee": "MainExperts",
    "rev": "Разовая продажа",
    "recur": "разовая",
-   "site_leaves": 3,
-   "lk_atoms": 2
+   "site_leaves": 4,
+   "lk_atoms": 5
   },
   {
    "id": "B4",
@@ -4172,8 +4859,8 @@
    "payee": "MainExperts и провайдер",
    "rev": "Разовая продажа",
    "recur": "разовая или серия",
-   "site_leaves": 4,
-   "lk_atoms": 10
+   "site_leaves": 12,
+   "lk_atoms": 16
   },
   {
    "id": "B5",
@@ -4183,7 +4870,7 @@
    "payee": "партнёр, комиссия MainExperts не установлена",
    "rev": "Модель не установлена",
    "recur": "разовая",
-   "site_leaves": 1,
+   "site_leaves": 2,
    "lk_atoms": 15
   },
   {
@@ -4205,7 +4892,7 @@
    "payee": "партнёр",
    "rev": "Модель дохода не установлена",
    "recur": "разовая",
-   "site_leaves": 1,
+   "site_leaves": 2,
    "lk_atoms": 0
   },
   {
@@ -4231,6 +4918,39 @@
    "lk_atoms": 0
   },
   {
+   "id": "E1",
+   "name": "Перенос или отмена занятия",
+   "cls": "E",
+   "cls_name": "Операция над оплаченным",
+   "payee": "—",
+   "rev": "Нет нового платежа; влияет на остаток и возврат",
+   "recur": "по событию",
+   "site_leaves": 1,
+   "lk_atoms": 3
+  },
+  {
+   "id": "E2",
+   "name": "Пауза занятий или пакета",
+   "cls": "E",
+   "cls_name": "Операция над оплаченным",
+   "payee": "—",
+   "rev": "Нет нового платежа; влияет на срок и удержание",
+   "recur": "по событию",
+   "site_leaves": 0,
+   "lk_atoms": 1
+  },
+  {
+   "id": "E3",
+   "name": "Завершение занятий или пакета",
+   "cls": "E",
+   "cls_name": "Операция над оплаченным",
+   "payee": "—",
+   "rev": "Нет нового платежа; повод для продления",
+   "recur": "по событию",
+   "site_leaves": 0,
+   "lk_atoms": 1
+  },
+  {
    "id": "D1",
    "name": "Платёж организации или государству",
    "cls": "D",
@@ -4238,7 +4958,7 @@
    "payee": "учебное заведение, оператор, госорган",
    "rev": "Нет; платформа не получатель",
    "recur": "разовая",
-   "site_leaves": 34,
+   "site_leaves": 38,
    "lk_atoms": 0
   }
  ],
@@ -4440,6 +5160,11 @@
    "id": "teen",
    "name": "Приложение подростка",
    "screens": 4
+  },
+  {
+   "id": "new",
+   "name": "Предложено по созвону 02.12 и прототипу v3.3",
+   "screens": 0
   }
  ],
  "decisions": [
@@ -9210,44 +9935,46 @@
   }
  ],
  "stats": {
-  "leaves": 436,
-  "lk_atoms": 296,
+  "leaves": 499,
+  "lk_atoms": 319,
   "screens": 87,
   "sheets": 53,
   "actions": 156,
   "entities": 17,
   "roles": {
-   "tool": 135,
-   "answer": 173,
-   "convert": 12,
+   "tool": 144,
+   "answer": 210,
+   "convert": 14,
    "track": 30,
-   "discover": 34,
-   "hand_off": 52
+   "discover": 47,
+   "hand_off": 54
   },
   "tx_counts": {
-   "A2": 11,
-   "A3": 235,
-   "A1": 72,
-   "B2": 37,
-   "A4": 43,
-   "B3": 3,
+   "A2": 13,
+   "A3": 273,
+   "A1": 86,
+   "B2": 40,
+   "A4": 51,
+   "B3": 4,
    "B1": 2,
-   "B4": 4,
-   "A6": 255,
-   "D1": 34,
+   "B4": 12,
+   "A6": 287,
+   "D1": 38,
    "C3": 6,
    "C2": 5,
-   "C1": 1,
-   "B5": 1
+   "C1": 2,
+   "E1": 1,
+   "B5": 2
   },
   "tx_class_counts": {
-   "A": 616,
-   "B": 47,
-   "D": 34,
-   "C": 12
+   "A": 710,
+   "B": 60,
+   "D": 38,
+   "C": 13,
+   "E": 1
   },
-  "paid_leaves": 57,
-  "convert_leaves": 12,
+  "paid_leaves": 69,
+  "convert_leaves": 14,
   "lk_functions_without_site": [
    "F-02",
    "F-03",
@@ -9272,7 +9999,22 @@
    "F-62",
    "F-63",
    "F-65",
-   "F-66"
+   "F-66",
+   "F-68",
+   "F-71",
+   "F-72",
+   "F-73",
+   "F-75",
+   "F-77",
+   "F-82",
+   "F-83",
+   "F-84",
+   "F-85",
+   "F-86",
+   "F-87",
+   "F-88",
+   "F-89",
+   "F-90"
   ],
   "lk_tasks_without_site": [
    "T15",
@@ -9288,8 +10030,8 @@
    "E10",
    "E11"
   ],
-  "gap_missing": 128,
-  "gap_partial": 291,
-  "gap_none": 17
+  "gap_missing": 145,
+  "gap_partial": 333,
+  "gap_none": 21
  }
 }

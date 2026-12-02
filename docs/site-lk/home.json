@@ -548,7 +548,7 @@
    ],
    "place": "Сервис SV01 «Выбрать путь»; первый шаг (скрининг) вынесен и на Главную",
    "why": "Спрос заметный в России (9–10% объёма) и малый в СНГ, MENA, США (2–4%); вход в платную диагностику",
-   "leaves": 63,
+   "leaves": 84,
    "demand": {
     "CIS": 3.0,
     "MENA": 4.0,
@@ -557,10 +557,10 @@
     "US": 4.2
    },
    "org_share": null,
-   "no_pair": 21,
-   "paid_pages": 8,
-   "external_pages": 3,
-   "to_operator": 15
+   "no_pair": 30,
+   "paid_pages": 9,
+   "external_pages": 4,
+   "to_operator": 22
   },
   {
    "id": "G2",
@@ -570,7 +570,7 @@
    ],
    "place": "Сервис SV02 «Найти и сравнить»; поле поиска — на Главной",
    "why": "Самая большая группа по объёму и числу страниц; плюс запросы по названию организации (от 20% в MENA до 49% в России): ежедневный возврат",
-   "leaves": 103,
+   "leaves": 120,
    "demand": {
     "CIS": 15.7,
     "MENA": 9.2,
@@ -585,10 +585,10 @@
     "RU_YA": 48.7,
     "US": 47.0
    },
-   "no_pair": 23,
+   "no_pair": 25,
    "paid_pages": 4,
    "external_pages": 2,
-   "to_operator": 59
+   "to_operator": 72
   },
   {
    "id": "G3",
@@ -598,7 +598,7 @@
    ],
    "place": "Сервис SV04 «Экзамены»",
    "why": "Соединяется с курсом (B4) и расписанием; в России и СНГ спрос 5–15%, в MENA около 3%",
-   "leaves": 29,
+   "leaves": 35,
    "demand": {
     "CIS": 12.0,
     "MENA": 2.7,
@@ -607,10 +607,10 @@
     "US": 7.3
    },
    "org_share": null,
-   "no_pair": 17,
-   "paid_pages": 5,
-   "external_pages": 3,
-   "to_operator": 22
+   "no_pair": 21,
+   "paid_pages": 9,
+   "external_pages": 4,
+   "to_operator": 25
   },
   {
    "id": "G4",
@@ -620,7 +620,7 @@
    ],
    "place": "Сервис SV03 «Поступить»",
    "why": "Объект с состояниями и сроками; много страниц, в ЛК пары частичные",
-   "leaves": 89,
+   "leaves": 98,
    "demand": {
     "CIS": 4.7,
     "MENA": 1.8,
@@ -629,10 +629,10 @@
     "US": 4.7
    },
    "org_share": null,
-   "no_pair": 8,
-   "paid_pages": 13,
-   "external_pages": 9,
-   "to_operator": 42
+   "no_pair": 9,
+   "paid_pages": 14,
+   "external_pages": 10,
+   "to_operator": 47
   },
   {
    "id": "G5",
@@ -642,7 +642,7 @@
    ],
    "place": "Сервис SV10 «Деньги» (фаза 2, отложено созвоном)",
    "why": "Объект с состояниями (дела о финансировании); платежи организациям (D1) названы получателем",
-   "leaves": 37,
+   "leaves": 38,
    "demand": {
     "CIS": 4.5,
     "MENA": 3.0,
@@ -651,7 +651,7 @@
     "US": 3.3
    },
    "org_share": null,
-   "no_pair": 14,
+   "no_pair": 13,
    "paid_pages": 3,
    "external_pages": 8,
    "to_operator": 23
@@ -664,7 +664,7 @@
    ],
    "place": "Сервис SV09 «Документы и признание» (фаза 2)",
    "why": "Дела о признании, документы; платные операции у партнёра (C3), не в корзине",
-   "leaves": 16,
+   "leaves": 17,
    "demand": {
     "CIS": 0.5,
     "MENA": 0.3,
@@ -674,9 +674,9 @@
    },
    "org_share": null,
    "no_pair": 11,
-   "paid_pages": 6,
+   "paid_pages": 7,
    "external_pages": 4,
-   "to_operator": 12
+   "to_operator": 13
   },
   {
    "id": "G7",
@@ -686,7 +686,7 @@
    ],
    "place": "Сервис SV11 «Виза и жизнь» (фаза 2)",
    "why": "Разрешения на пребывание, жильё; партнёрские платежи (C2) и платёж государству (D1)",
-   "leaves": 26,
+   "leaves": 27,
    "demand": {
     "CIS": 1.7,
     "MENA": 0.5,
@@ -696,9 +696,9 @@
    },
    "org_share": null,
    "no_pair": 1,
-   "paid_pages": 6,
-   "external_pages": 4,
-   "to_operator": 23
+   "paid_pages": 7,
+   "external_pages": 5,
+   "to_operator": 24
   },
   {
    "id": "G8",
@@ -708,7 +708,7 @@
    ],
    "place": "Сервис SV05 «Курсы и занятия» (вкладка «Мои занятия»)",
    "why": "В России (Яндекс) около 10% объёма, в остальных рынках до 2%; в ЛК пары нет у большинства страниц",
-   "leaves": 56,
+   "leaves": 58,
    "demand": {
     "CIS": 0.2,
     "MENA": 1.7,
@@ -717,20 +717,21 @@
     "US": 0.3
    },
    "org_share": null,
-   "no_pair": 33,
+   "no_pair": 35,
    "paid_pages": 9,
    "external_pages": 1,
-   "to_operator": 47
+   "to_operator": 48
   },
   {
    "id": "G9",
-   "name": "Живой контакт: события, экскурсии, консультации",
+   "name": "Живой контакт: события, экскурсии, консультации, подбор эксперта",
    "domains": [
-    "VD10"
+    "VD10",
+    "VD14"
    ],
    "place": "Сервисы SV06 «Эксперты» и SV07 «Встречи и афиша»",
    "why": "Контакт и запись; объединяется с экспертами, потому что запись одна механика",
-   "leaves": 16,
+   "leaves": 17,
    "demand": {
     "CIS": 0.0,
     "MENA": 0.0,
@@ -740,7 +741,7 @@
    },
    "org_share": null,
    "no_pair": 0,
-   "paid_pages": 2,
+   "paid_pages": 3,
    "external_pages": 0,
    "to_operator": 12
   },
@@ -754,13 +755,13 @@
    ],
    "place": "Сервис SV12 «Клуб»; виджеты Главной: баллы, семья, карта",
    "why": "Не из карты сайта: клубные механики и сторона эксперта",
-   "leaves": 1,
+   "leaves": 5,
    "demand": {},
    "org_share": null,
    "no_pair": 0,
-   "paid_pages": 1,
+   "paid_pages": 4,
    "external_pages": 0,
-   "to_operator": 0
+   "to_operator": 1
   }
  ],
  "nav_moved": [

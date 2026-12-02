@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Карта соответствия «сайт ↔ ценности ↔ личный кабинет ↔ транзакции» на одном листе (A0 по ширине, высота по содержимому).
 
-Вход: docs/site-lk/ontology.json, mapping.json, leaf-mapping-clean.json, docs/site-tree/unified.json.
+Вход: docs/site-lk/ontology.json, mapping.json, leaf-mapping-clean.json, docs/site-tree/unified-ext.json.
 Запуск: python3 scripts/build_site_lk_poster.py [выход.pdf]
 """
 import html, json, math, os, subprocess, sys
@@ -9,7 +9,7 @@ from collections import Counter, defaultdict
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 L = lambda p: json.load(open(os.path.join(ROOT, p), encoding="utf-8"))
 BRD = L("docs/site-lk/demand-by-branch.json")
-O, AGG, LEAF, UNI = L("docs/site-lk/ontology.json"), L("docs/site-lk/mapping.json"), L("docs/site-lk/leaf-mapping-clean.json"), L("docs/site-tree/unified.json")
+O, AGG, LEAF, UNI = L("docs/site-lk/ontology.json"), L("docs/site-lk/mapping.json"), L("docs/site-lk/leaf-mapping-clean.json"), L("docs/site-tree/unified-ext.json")
 LV = {l["code"]: l for l in UNI["leaves"]}
 OUT = sys.argv[1] if len(sys.argv) > 1 else os.path.join(ROOT, "vault/40-reports/2026-12-02-karta-sajt-lk-A0.pdf")
 esc = lambda s: html.escape(str(s if s is not None else ""))
@@ -20,7 +20,7 @@ W = 4494
 NAVY, BLUE, LIGHT, LINE, MUT = "#14213d", "#2b4eac", "#eaf0fd", "#d8e1f4", "#5b6b8c"
 SECCOL = {"choose": "#2a5ea6", "careers": "#9a2f63", "study": "#8a6612", "exams": "#2f6d2a", "admission": "#a2511b", "recognition": "#1f6e5d", "money": "#5b3f9a", "life": "#7c5a1e", "studying": "#3c5a76", "help": "#9a3a3a"}
 SECBG = {"choose": "#dbe8fb", "careers": "#f8dcea", "study": "#fde6a8", "exams": "#d8ebd6", "admission": "#fde0cc", "recognition": "#d9efe9", "money": "#e6dff3", "life": "#f3e6cf", "studying": "#dfe6ec", "help": "#f6d9d9"}
-TXCOL = {"A": "#7f95c4", "B": "#2b4eac", "C": "#7b5cc4", "D": "#4a5570"}
+TXCOL = {"A": "#7f95c4", "B": "#2b4eac", "C": "#7b5cc4", "D": "#4a5570", "E": "#2f8f6a"}
 GAPC = {"none": "#2b4eac", "lk_partial": "#9bb3e8", "lk_missing": "#e4572e"}
 
 # ------------------------------------------------------------------ раскладка колонок
@@ -39,12 +39,12 @@ SECS = O["sections"]; BRS = {b["code"]: b for b in O["branches"]}
 VALS = O["values"]; VAL = {v["id"]: v for v in VALS}
 SVCS = O["services"]; FUN = {f["id"]: f for f in O["functions"]}
 TXS = O["tx"]
-HMAIN = 3330; TOP = 420
+HMAIN = 3330; TOP = 420  # пересчитывается ниже по естественной высоте колонок
 BRH, SECGAP, BRGAP = 78, 34, 9
 site_items = []
 for s in SECS:
     for i, c in enumerate(s["branches"]): site_items.append((c, BRH, SECGAP if i == 0 else BRGAP))
-site_pos = stack(site_items, TOP, HMAIN)
+def _nat(items): return sum(h for _, h, _ in items) + sum(g for _, _, g in items)
 val_items = []
 DOMS = []
 for v in VALS:
@@ -53,7 +53,6 @@ for d in DOMS:
     vs = [v for v in VALS if v["domain"] == d]
     val_items.append(("D:" + d, 44, 28))
     for v in vs: val_items.append((v["id"], 66, 8))
-val_pos = stack(val_items, TOP, HMAIN)
 # ЛК: сервис — заголовок, затем функции
 lk_items = []
 svc_funcs = defaultdict(list)
@@ -66,13 +65,13 @@ for s in SVCS:
     lk_items.append(("S:" + s["id"], 52, 26))
     if tasks_by_svc.get(s["id"]): lk_items.append(("T:" + s["id"], 30, 6))
     for f in svc_funcs.get(s["id"], []): lk_items.append((f["id"], 30, 5))
-lk_pos = stack(lk_items, TOP, HMAIN)
 tx_items = []
-for c in "ABCD":
+for c in "ABCDE":
     tx_items.append(("C:" + c, 46, 30))
     for t in TXS:
         if t["cls"] == c: tx_items.append((t["id"], 70, 8))
-tx_pos = stack(tx_items, TOP, HMAIN)
+HMAIN = max(HMAIN, _nat(site_items) + 40, _nat(val_items) + 40, _nat(lk_items) + 40, _nat(tx_items) + 40)
+site_pos = stack(site_items, TOP, HMAIN); val_pos = stack(val_items, TOP, HMAIN); lk_pos = stack(lk_items, TOP, HMAIN); tx_pos = stack(tx_items, TOP, HMAIN)
 XS, WS = 60, 1010
 XV, WV = 1540, 880
 XL, WL = 2880, 900
@@ -120,7 +119,7 @@ for s in SECS:
         rect(XS + 196, y, WS - 196, BRH, "#ffffff", SECCOL[s["slug"]], 10)
         text(XS + 214, y + 30, c, 24, SECCOL[s["slug"]], 800); text(XS + 290, y + 30, cut(b["name"], 52) + (" (новая)" if b["new"] else ""), 22, NAVY, 600)
         mk_b = {x['cc'] for l2 in LV.values() if l2['branch'] == c for x in l2['countries']}; mk_t = ', '.join(n for k_, n in (('RU', 'РФ'), ('AE', 'ОАЭ'), ('US', 'США')) if k_ in mk_b) + (f' +{len(mk_b - {"RU", "AE", "US"})}' if len(mk_b - {'RU', 'AE', 'US'}) else '')
-        qv = BRD["queries"][c]; text(XS + 214, y + 62, f'{b["leaves"]} стр. · ≈{num(qv["queries"] / 1000)} тыс. запр. · {str(qv["share"]).replace(".", ",")}%', 19, MUT); text(XS + WS - 14, y + 30, mk_t or "—", 18, MUT, 400, "end")
+        qv = BRD["queries"].get(c); text(XS + 214, y + 62, (f'{b["leaves"]} стр. · ≈{num(qv["queries"] / 1000)} тыс. запр. · {str(qv["share"]).replace(".", ",")}%' if qv else f'{b["leaves"]} стр. · локальная ветвь, запросы не размечены'), 19, MUT); text(XS + WS - 14, y + 30, mk_t or "—", 18, MUT, 400, "end")
         g = b["gap"]; tot = max(1, sum(g.values())); bx = XS + 560; bw = 400; cx = bx
         for key in ("none", "lk_partial", "lk_missing"):
             w = bw * g.get(key, 0) / tot
@@ -142,8 +141,8 @@ for d in DOMS:
             cls = t[0]; tw = 44
             cx -= tw + 5; rect(cx, y + 16, tw, 30, TXCOL[cls], None, 6); text(cx + tw / 2, y + 38, t, 18, "#ffffff", 700, "middle")
 # --- колонка ЛК
-text(XL, 392, "ЛИЧНЫЙ КАБИНЕТ", 34, BLUE, 800); text(XL + 330, 392, "10 сервисов · 67 функций · 15 задач · 87 экранов · 53 листа · 156 действий", 22, MUT)
-SVCSHADE = ["#14213d", "#1b3a7a", "#2b4eac", "#3a62c4", "#1f5a8c", "#2d6f9e", "#4a5570", "#3d4f8a", "#5b6fb0", "#7f95c4"]
+text(XL, 392, "ЛИЧНЫЙ КАБИНЕТ", 34, BLUE, 800); text(XL + 330, 392, f"{len(SVCS)} групп · {len(O['functions'])} функций · 15 задач · 87 экранов · 53 листа · 156 действий прототипа v2 + {sum(1 for f in O['functions'] if f.get('proposed'))} предложенных", 21, MUT)
+SVCSHADE = ["#14213d", "#1b3a7a", "#2b4eac", "#3a62c4", "#1f5a8c", "#2d6f9e", "#4a5570", "#3d4f8a", "#5b6fb0", "#7f95c4", "#26466d", "#34588f", "#1d3c63", "#4a6fa5", "#2f4b7c", "#586a8f", "#3e5c8a", "#6b83b5"]
 for i, s in enumerate(SVCS):
     y = lk_pos["S:" + s["id"]][0]
     rect(XL, y, WL, 52, SVCSHADE[i], None, 10); text(XL + 18, y + 35, f'{s["id"]} · {s["name"]}', 24, "#ffffff", 700)
@@ -156,8 +155,8 @@ for i, s in enumerate(SVCS):
         text(XL + WL - 10, y + 21, f["lever"], 15, MUT, 400, "end")
 # --- колонка транзакций
 text(XT, 392, "ТРАНЗАКЦИИ", 34, BLUE, 800)
-CLSN = {"A": "Конверсия без оплаты", "B": "Платёж MainExperts", "C": "Платёж партнёру", "D": "Обязательный внешний платёж"}
-for c in "ABCD":
+CLSN = {"A": "Конверсия без оплаты", "B": "Платёж MainExperts", "C": "Платёж партнёру", "D": "Обязательный внешний платёж", "E": "Операция над оплаченным"}
+for c in "ABCDE":
     y = tx_pos["C:" + c][0]; rect(XT, y, WT, 46, TXCOL[c], None, 8); text(XT + 16, y + 32, f"{c} · {CLSN[c]}", 22, "#ffffff", 700)
     for t in TXS:
         if t["cls"] != c: continue
@@ -245,8 +244,8 @@ table{{width:100%;border-collapse:collapse;font-size:19px}} th{{background:{LIGH
 """
 body = f"""<div class="head"><div class="brand">MainExperts</div><div class="ver">Версия 1.0 · 2 декабря 2026 · проект соответствия, не утверждённая архитектура</div>
 <h1>Карта соответствия сайта и личного кабинета: <em>ценности → транзакции</em></h1>
-<p>Слева карта сайта (10 разделов, 27 ветвей, 436 страниц), справа личный кабинет клуба (прототип Саши v2: 87 экранов, 53 листа, 156 действий, 67 функций). Посередине ценности, которые ведут человека от бесплатного результата к подписке, разовой покупке, партнёрской транзакции или бесплатной конверсии с данными.</p>
-<div class="kp"><div><b>{st['leaves']}</b><span>страниц сайта</span></div><div><b>32</b><span>ценности</span></div><div><b>{st['lk_atoms']}</b><span>частей ЛК размечено</span></div><div><b>16</b><span>типов транзакций</span></div><div><b>{st['gap_none']}/{st['gap_partial']}/{st['gap_missing']}</b><span>страниц: ЛК принимает / частично / нет пары</span></div><div><b>{len(prop)}</b><span>предложений ЛК+</span></div></div></div>
+<p>Слева карта сайта (10 разделов, {len(O['branches'])} ветвей, {st['leaves']} страниц, из них {sum(1 for l in LV.values() if l.get('origin')=='corpus-local')} локальных кандидатов из корпуса), справа личный кабинет клуба (прототип Саши v2: 87 экранов, 53 листа, 156 действий, 67 функций; плюс {sum(1 for f in O['functions'] if f.get('proposed'))} предложенных по созвону 02.12 и прототипу v3.3). Посередине ценности, которые ведут человека от бесплатного результата к подписке, разовой покупке, партнёрской транзакции или бесплатной конверсии с данными.</p>
+<div class="kp"><div><b>{st['leaves']}</b><span>страниц сайта</span></div><div><b>{len(VALS)}</b><span>ценностей</span></div><div><b>{st['lk_atoms']}</b><span>частей ЛК размечено</span></div><div><b>{len(TXS)}</b><span>типов транзакций</span></div><div><b>{st['gap_none']}/{st['gap_partial']}/{st['gap_missing']}</b><span>страниц: ЛК принимает / частично / нет пары</span></div><div><b>{len(prop)}</b><span>предложений ЛК+</span></div></div></div>
 {legend}
 {svg_main}
 <div class="panels">{p_sum}{p_gap}{p_lk}{p_cab}{p_nav}{p_loc}{p_home}{p_paths}{p_prop}{p_crit}{p_q}</div>
