@@ -18,7 +18,7 @@ for c, r in LEAF.items():
 svf = defaultdict(list)
 for f in C["functions"]: svf[f["service"]].append(dict(id=f["id"], name=f["name"], proposed=bool(f.get("proposed")), v33=bool(f.get("proto_v33"))))
 data = dict(services=M["services"], order=M["tile_order"], states=H["states"], rules=H["rules"], tx={t["id"]: dict(name=t["name"], cls=t["cls"], payee=t["payee"]) for t in C["tx"]}, values={v["id"]: v["name"] for v in C["values"]},
-            leaves=leaves, svFuncs=svf, tariffs=C["tariffs"], stats=dict(leaves=len(LV)))
+            leaves=leaves, svFuncs=svf, tariffs=C["tariffs"], stats=dict(leaves=len(LV)), catalog=L("docs/site-lk/demo-catalog.json"))
 out = os.path.join(ROOT, "vault/40-reports/2026-12-02-prototip-lk-mainexperts.html")
 tpl = open(os.path.join(ROOT, "scripts/site_lk_prototype_template.html"), encoding="utf-8").read()
 open(out, "w", encoding="utf-8").write(tpl.replace("__DATA__", json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")))
