@@ -73,6 +73,8 @@ body.user .side{display:none}body.user #app{padding:12px;justify-content:center}
 .gbtn{width:100%;border:1px solid var(--line);background:#fff;border-radius:10px;padding:11px;font:inherit;font-weight:700;cursor:pointer;margin-bottom:8px;display:flex;align-items:center;justify-content:center;gap:8px}.gbtn.dark{background:#101010;color:#fff;border-color:#101010}.gl2{width:22px;height:22px;border-radius:50%;background:var(--gold);color:#101010;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:12px}.or{display:flex;align-items:center;gap:8px;color:var(--mut);margin:8px 0;font-size:12px}.or:before,.or:after{content:"";flex:1;height:1px;background:var(--line)}
 .role-card{border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin-bottom:8px;cursor:pointer}.role-card:hover{border-color:var(--gold);background:var(--band)}.role-card b{display:block}.role-card small{color:var(--mut)}
 .th.ph{width:58px;height:58px;flex:0 0 58px;border-radius:50%;margin:0 auto}
+.hb{position:absolute;top:5px;right:5px;width:28px;height:28px;border-radius:50%;background:rgba(255,255,255,.93);border:0;display:flex;align-items:center;justify-content:center;font-size:16px;color:#6b6b6b;cursor:pointer;line-height:1;padding:0;z-index:2}.hb.on{color:#c0462a}
+.im>.hb{top:8px;right:8px;width:34px;height:34px;font-size:19px}.th>.hb{top:5px;right:5px;width:26px;height:26px;font-size:15px}
 @media (max-width:1060px){#app{flex-direction:column;align-items:center}.side{width:410px;flex:auto;max-height:none}}
 </style></head>
 <body><div id="app">
@@ -955,6 +957,44 @@ expertBody = function () {
 
 S.ask = '';
 document.addEventListener('input', ev => { if (ev.target.dataset && ev.target.dataset.ask !== undefined) S.ask = ev.target.value; });
+
+/* ================= расширение 6: сердечко (избранное) и сравнение ================= */
+const heartBtn = (kind, id) => { const on = kind === 'p' ? S.favs.includes(id) : S.sfavs.includes(id); return `<button class="hb ${on ? 'on' : ''}" data-x="hfav" data-k="${kind}" data-id="${id}" aria-label="${on ? 'Убрать из избранного' : 'В избранное'}">${on ? '♥' : '♡'}</button>`; };
+const heartCount = () => S.favs.length + S.sfavs.length;
+// карточки: сердечко на превью
+pcard = function (p) {
+  const u = UN[p.uni], app = S.apps.find(a => a.pid === p.id && a.kind !== 'school');
+  return `<div class="pc pcw" data-x="prog" data-id="${p.id}"><div class="im th" style="${imStyle(imgOfProg(p))}">${heartBtn('p', p.id)}</div><div class="pb"><b>${esc(p.title)}</b><small>${esc(u.name)} · ${esc(u.city)}, ${esc(u.country)}</small><small>${esc(p.level)} · ${p.years} г. · ${feeTxt(p)}</small><div class="r">${dlTag(p.deadline)}${p.kind === 'college' ? '<span class="tag g">колледж</span>' : ''}${S.cmp.includes(p.id) ? '<span class="tag g">в сравнении</span>' : ''}${app ? `<span class="tag">${esc(app.status)}</span>` : ''}</div></div></div>`;
+};
+scard = function (s) { const app = S.apps.find(a => a.kind === 'school' && a.pid === s.id); return `<div class="pc pcw" data-x="school" data-id="${s.id}"><div class="im th" style="${imStyle(imgOfSchool(s))}">${heartBtn('s', s.id)}</div><div class="pb"><b>${esc(s.name)}</b><small>${esc(s.city)}, ${esc(s.country)} · ${esc(s.stage)}, ${esc(s.grades)}</small><small>${esc(s.type)} · ${feeS(s)}</small><div class="r">${dlTag(s.deadline)}${app ? `<span class="tag">${esc(app.status)}</span>` : ''}</div></div></div>`; };
+// сердечко на обложке карточки программы и школы
+const progOld12 = progScreen; progScreen = function () { const p = PG[S.params.id]; return progOld12().replace(/^(<div class="im"[^>]*>)/, `$1${heartBtn('p', p.id)}`); };
+const schoolOld12 = schoolScreen; schoolScreen = function () { const s = SCH[S.params.id]; return schoolOld12().replace(/^(<div class="im"[^>]*>)/, `$1${heartBtn('s', s.id)}`); };
+// экран «Избранное и сравнение»
+function favsScreen() {
+  const tab = S.favTab || 'fav'; setMeta(['V08', 'V07'], ['A3'], 'SV02', 'F-32 избранное и сохранённые подборки с оповещениями о сроках; F-33 сравнение до 5 программ');
+  const seg = `<div class="seg" style="margin-bottom:8px"><button class="mini" ${tab === 'fav' ? 'style="background:var(--navy);color:var(--gold)"' : ''} data-x="favtab" data-t="fav">♥ Избранное (${heartCount()})</button><button class="mini" ${tab === 'cmp' ? 'style="background:var(--navy);color:var(--gold)"' : ''} data-x="favtab" data-t="cmp">Сравнение (${S.cmp.length})</button></div>`;
+  if (tab === 'cmp') {
+    const add = S.favs.filter(id => !S.cmp.includes(id));
+    return seg + (S.cmp.length ? compareScreen() : '<div class="card"><h4>Сравнение</h4><p>Добавьте до 5 программ из избранного, чтобы увидеть их рядом.</p></div>') + (add.length ? `<div class="h2">Добавить из избранного</div>${add.map(id => `<div class="pc pcw" style="align-items:center"><div class="pb"><b>${esc(PG[id].title)}</b><small>${esc(UN[PG[id].uni].name)}</small></div><button class="mini" data-x="cmp" data-id="${id}">в сравнение</button></div>`).join('')}` : '');
+  }
+  const ps = S.favs.map(id => PG[id]), ss = S.sfavs.map(id => SCH[id]);
+  if (!ps.length && !ss.length) return seg + `<div class="card"><h4>В избранном пока пусто</h4><p>Нажмите сердечко на карточке вуза, колледжа или школы: я буду следить за сроком подачи и сообщу об изменениях.</p><button class="btn" data-go='["SV02",0,null]'>Найти программу</button></div>`;
+  return seg + (ps.length ? `<div class="h2">Вузы и колледжи (${ps.length})</div>${ps.map(p => pcard(p) + `<div style="margin:-4px 0 8px;text-align:right"><button class="mini" data-x="cmp" data-id="${p.id}">${S.cmp.includes(p.id) ? 'убрать из сравнения' : 'в сравнение'}</button> <button class="mini" data-x="apply" data-id="${p.id}">подать заявку</button></div>`).join('')}` : '') + (ss.length ? `<div class="h2">Школы (${ss.length})</div>${ss.map(scard).join('')}` : '');
+}
+const screenOld13 = screen; screen = function () { return S.screen === 'favs' ? favsScreen() : screenOld13(); };
+Object.assign(X, {
+  hfav: (d) => { const sc = $('#B').scrollTop, list = d.k === 'p' ? S.favs : S.sfavs, i = list.indexOf(d.id); if (i >= 0) list.splice(i, 1); else list.push(d.id); S.toast = i >= 0 ? 'Убрано из избранного' : 'В избранном: слежу за сроком (A3)'; render(); $('#B').scrollTop = sc; clearTimeout(say.t); say.t = setTimeout(() => { S.toast = ''; render(); }, 1800); },
+  favs: () => go(S.world === 'root' ? 'SV02' : S.world, S.world === 'root' ? 0 : S.tab, 'favs'),
+  favtab: d => { S.favTab = d.t; render(); }
+});
+// нижнее меню сервиса: сердечко между вкладками и корзиной
+const navOld14 = navHtml;
+navHtml = function () { const h = navOld14(); if (S.world === 'root' || !SV[S.world] || !h || !h.includes('data-a="cartgo"')) return h; const hb = `<button ${S.screen === 'favs' ? 'aria-current="page"' : ''} data-x="favs"><span class="gl">♥</span><span>Избранное</span>${heartCount() ? `<i class="bd" style="background:var(--gold);color:#101010">${heartCount()}</i>` : ''}</button>`; return h.replace('<button data-a="cartgo">', hb + '<button data-a="cartgo">'); };
+// сохранение прокрутки при перерисовке того же экрана
+const renderOld15 = render, scKey = () => [S.world, S.root, S.tab, S.screen, JSON.stringify(S.params), S.role, S.auth ? 1 : 0].join('|');
+let _lastKey = scKey();
+render = function () { const b = $('#B'), top = b ? b.scrollTop : 0, k = scKey(); renderOld15(); if (k === _lastKey) $('#B').scrollTop = top; _lastKey = k; };
 
 render();
 </script></body></html>
