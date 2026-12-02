@@ -17,7 +17,7 @@ p.add_argument('workspace',type=Path)
 p.add_argument('release',type=Path)
 a=p.parse_args()
 W=a.workspace.resolve(); D=W/'data'; O=a.release.resolve(); T=O/'data'; T.mkdir(parents=True,exist_ok=True)
-DATE='2026-11-29'
+DATE='2026-12-02'
 FAMILIES={
  'K072':('Q15.01','Поиск гранта, стипендии, льготы или займа'),
  'K073':('Q15.02','Право на финансирование'),
@@ -143,7 +143,7 @@ def label_payment(x):
  if v=='not_verified':return 'access_limited'
  if v=='purchase_path':return 'buy_cta_only'
  if v in ('official_application','external_aid_application_fee','official_aid_application_fee','institutional_aid_form_fee','official_fee','external_official_fee','official_exam_fee','official_paid','exam_fee','operator_fee','official_paid_operation'):return 'official_paid_operation'
- if v=='partner_terms_published':return 'public_referral'
+ if v in ('partner_terms_published','public_referral'):return 'public_referral'
  if v=='priced_checkout_observed':return 'checkout_observed'
  if v=='priced_login_required':return 'registration_gate'
  if v in ('partner_lead','affiliate_lead'):return 'partner_lead'
@@ -180,7 +180,7 @@ for r in raw_routes:
  # A listed provider is not verification of a checkout's legal payment recipient.
  row={
   'PATH_ID':r['id'],'PROJECT_ID':group,'DOMAIN':group,'PROJECT_NAME':r['project'],'REGION':r['market'],'SCOPE':scope,
-  'CLUSTERS_HINT':'|'.join(sorted({keys[o['query_id']]['CLUSTER_BASE_ID'] for o in exact_rows} or set(r.get('clusters', [])))),
+  'CLUSTERS_HINT':'|'.join(sorted({keys[o['query_id']]['CLUSTER_BASE_ID'] for o in exact_rows} or set(r.get('clusters') or r.get('cluster_ids') or []))),
   'ENTRY_URL':r['entry'],'FINAL_URL':r.get('next_url',''),'CTA_NATIVE':r.get('cta',''),'CTA_RU':r.get('cta_ru',''),
   'ACCESS_OR_INPUTS':r.get('limits',''),'FREE_OUTCOME':r.get('free',''),'PAID_PRODUCT':r.get('paid',''),
   'PRICE':r.get('price',''),'PUBLIC_PROVIDER':provider,'VERIFIED_PAYMENT_RECIPIENT':provider if mechanism in ('checkout_observed','official_paid_operation') and r.get('recipient') else '','MONETIZATION':mechanism,
