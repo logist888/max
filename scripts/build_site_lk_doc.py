@@ -107,7 +107,7 @@ for d in doms:
     vb += f'<h2>{d} · {esc(vs[0]["domain_name"])}</h2>'
     md.append(f"\n### {d} · {vs[0]['domain_name']}\n")
     for v in vs:
-        lv = sorted(leaves_by_val.get(v["id"], []), key=lambda c: -LV[c]["phrases_us"])
+        lv = sorted(leaves_by_val.get(v["id"], []), key=lambda c: c)
         at = atoms_by_val.get(v["id"], [])
         br = Counter(LV[c]["branch"] for c in lv)
         gp = Counter(LEAF[c]["gap"] for c in lv)

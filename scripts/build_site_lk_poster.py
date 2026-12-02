@@ -118,7 +118,8 @@ for s in SECS:
         b = BRS[c]; y = site_pos[c][0]
         rect(XS + 196, y, WS - 196, BRH, "#ffffff", SECCOL[s["slug"]], 10)
         text(XS + 214, y + 30, c, 24, SECCOL[s["slug"]], 800); text(XS + 290, y + 30, cut(b["name"], 52) + (" (новая)" if b["new"] else ""), 22, NAVY, 600)
-        text(XS + 214, y + 62, f'{b["leaves"]} стр.  ·  {num(b["phrases_us"])} фраз США', 19, MUT)
+        mk_b = {x['cc'] for l2 in LV.values() if l2['branch'] == c for x in l2['countries']}; mk_t = ', '.join(n for k_, n in (('RU', 'РФ'), ('AE', 'ОАЭ'), ('US', 'США')) if k_ in mk_b) + (f' +{len(mk_b - {"RU", "AE", "US"})}' if len(mk_b - {'RU', 'AE', 'US'}) else '')
+        text(XS + 214, y + 62, f'{b["leaves"]} стр.  ·  рынки: {mk_t or "—"}', 19, MUT)
         g = b["gap"]; tot = max(1, sum(g.values())); bx = XS + 560; bw = 400; cx = bx
         for key in ("none", "lk_partial", "lk_missing"):
             w = bw * g.get(key, 0) / tot
