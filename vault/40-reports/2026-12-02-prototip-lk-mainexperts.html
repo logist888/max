@@ -75,6 +75,7 @@ body.user .side{display:none}body.user #app{padding:12px;justify-content:center}
 .th.ph{width:58px;height:58px;flex:0 0 58px;border-radius:50%;margin:0 auto}
 .hb{position:absolute;top:5px;right:5px;width:28px;height:28px;border-radius:50%;background:rgba(255,255,255,.93);border:0;display:flex;align-items:center;justify-content:center;font-size:16px;color:#6b6b6b;cursor:pointer;line-height:1;padding:0;z-index:2}.hb.on{color:#c0462a}
 .im>.hb{top:8px;right:8px;width:34px;height:34px;font-size:19px}.th>.hb{top:5px;right:5px;width:26px;height:26px;font-size:15px}
+.lock{filter:blur(3.5px);opacity:.65;pointer-events:none;max-height:150px;overflow:hidden;margin-bottom:-8px;-webkit-mask-image:linear-gradient(180deg,#000 40%,transparent);mask-image:linear-gradient(180deg,#000 40%,transparent)}.gate{border:1px solid var(--gold);background:linear-gradient(180deg,#fffaf0,#fff)}
 @media (max-width:1060px){#app{flex-direction:column;align-items:center}.side{width:410px;flex:auto;max-height:none}}
 </style></head>
 <body><div id="app">
@@ -181,7 +182,7 @@ function svcView() {
   if (lv.length) {
     const q = (S.params.q || '').toLowerCase(); const mk = S.params.mk || 'all';
     const f = lv.filter(l => (!q || l.name.toLowerCase().includes(q)) && (mk === 'all' || (mk === 'loc' ? l.loc : (l.cc || []).includes(mk))));
-    h += `<div class="h2">${esc(tab.name)}: ${lv.length} страниц карты сайта</div><input class="fld" placeholder="Поиск по странице" value="${esc(S.params.q || '')}" data-q style="margin:0 0 6px"><div class="seg" style="margin-bottom:6px">${[['all', 'все'], ['RU', 'РФ'], ['AE', 'ОАЭ'], ['US', 'США'], ['loc', 'кандидаты']].map(x => `<button class="mini" ${mk === x[0] ? 'style="background:var(--blue);color:#fff"' : ''} data-mk="${x[0]}">${x[1]}</button>`).join('')}</div><div class="lst">${f.slice(0, 14).map(leafRow).join('') || '<div class="it"><small>Нет страниц по фильтру</small></div>'}</div>${f.length > 14 ? `<p style="text-align:center;color:var(--mut)">Показано 14 из ${f.length}; уточните поиск</p>` : ''}`;
+    h += `<div class="h2">Материалы: ${esc(tab.name)}<span class="sys"> · ${lv.length} страниц карты сайта</span></div><input class="fld" placeholder="Поиск по странице" value="${esc(S.params.q || '')}" data-q style="margin:0 0 6px"><div class="seg" style="margin-bottom:6px">${[['all', 'все'], ['RU', 'РФ'], ['AE', 'ОАЭ'], ['US', 'США'], ['loc', 'кандидаты']].map(x => `<button class="mini" ${mk === x[0] ? 'style="background:var(--blue);color:#fff"' : ''} data-mk="${x[0]}">${x[1]}</button>`).join('')}</div><div class="lst">${f.slice(0, 14).map(leafRow).join('') || '<div class="it"><small>Нет страниц по фильтру</small></div>'}</div>${f.length > 14 ? `<p style="text-align:center;color:var(--mut)">Показано 14 из ${f.length}; уточните поиск</p>` : ''}`;
   } else if (!sp) h += `<div class="card"><h4>${esc(tab.name)}</h4><p>${esc(tab.note)}</p></div>`;
   if (sv.phase === 2) h = `<div class="card"><h4>Фаза 2, скоро</h4><p>Сервис отложен по решению созвона. Можно оставить заявку интереса.</p><button class="btn" data-a="interest" data-sv="${sv.id}">Сообщить, когда появится</button></div>` + h;
   return h;
@@ -1054,6 +1055,25 @@ Object.assign(X, {
 });
 document.addEventListener('input', ev => { const t = ev.target; if (t.dataset && t.dataset.lq !== undefined) { S.lq.q = t.value; const pos = t.selectionStart; render(); const el = document.querySelector('[data-lq]'); if (el) { el.focus(); el.setSelectionRange(pos, pos); } } });
 // «Мои занятия»: подпись предмета
+
+/* ================= расширение 8: бесплатный предел каталога и вступление в клуб ================= */
+const FREE_LIMIT = 20, isMember = () => S.tariff && S.tariff !== 'Старт';
+catalogHtml = function () {
+  const f = S.flt, rs = filtered(), lim = isMember() ? 1e9 : FREE_LIMIT, vis = Math.min(S.shown, lim, rs.length), opt = (o, cur) => Object.entries(o).map(([k, v]) => `<option value="${k}" ${cur === k ? 'selected' : ''}>${esc(v)}</option>`).join('');
+  const locked = !isMember() && rs.length > FREE_LIMIT && vis >= FREE_LIMIT;
+  setMeta(['V07', 'V08', 'V09'], ['A3', 'A6', 'B1'], 'SV02', 'F-29 поиск, F-30 выдача; 20 результатов бесплатно, остальное для клуба (подписка B1)');
+  let h = `<div class="card"><h4>Вузы и программы</h4><div class="fl"><input data-flt="q" placeholder="Название, город, страна" value="${esc(f.q)}" style="grid-column:1/3"><select data-flt="cc"><option value="">Все страны</option>${opt(CAT.countries, f.cc)}</select><select data-flt="dir"><option value="">Все направления</option>${opt(CAT.dirs, f.dir)}</select><select data-flt="level"><option value="">Все уровни</option>${opt({'Бакалавриат': 'Бакалавриат', 'Магистратура': 'Магистратура', 'Колледж': 'Колледж'}, f.level)}</select><select data-flt="dl"><option value="">Любой срок подачи</option>${opt({30: 'до 30 дней', 60: 'до 60 дней', 120: 'до 120 дней'}, f.dl)}</select></div><label style="font-size:12px"><input type="checkbox" data-flt="free" ${f.free ? 'checked' : ''}> только бесплатное обучение</label><p style="margin:6px 0 0">Найдено: <b>${rs.length}</b> из ${CAT.programs.length}${!isMember() && rs.length > FREE_LIMIT ? ` · бесплатно показываем ${FREE_LIMIT}` : ''}</p></div>`;
+  h += rs.slice(0, vis).map(pcard).join('') || '<div class="card"><p>Ничего не найдено: ослабьте фильтры или сохраните поиск.</p><button class="btn sec" data-x="saveSearch">Сохранить поиск и сообщить о новых (A3)</button></div>';
+  if (vis < Math.min(rs.length, lim)) h += `<button class="btn sec" data-x="more">Показать ещё (${Math.min(rs.length, lim) - vis})</button>`;
+  if (locked) h += `<div class="lock">${rs.slice(FREE_LIMIT, FREE_LIMIT + 2).map(pcard).join('')}</div><div class="card gate"><h4>Ещё ${rs.length - FREE_LIMIT} программ в клубе</h4><p>Бесплатно мы показываем ${FREE_LIMIT} программ. В клубе открывается весь каталог, сравнение до 5 вариантов, напоминания о сроках за 30, 7 и 1 день и разбор с экспертом раз в квартал.</p><button class="btn" data-tariff="Клуб" data-price="29">Вступить в клуб: £29 в месяц</button><button class="btn sec" data-x="gateinfo">Что входит в клуб</button><p style="font-size:11.5px;color:var(--mut);text-align:center;margin-top:6px">Пока без клуба можно сузить поиск фильтрами.</p></div>`;
+  h += `${DISC}<div class="card"><h4>Сравнение до 5 вариантов</h4><p>Выбрано: ${S.cmp.length}. Избранное: ${S.favs.length}.</p><button class="btn sec" data-screen="compare">Открыть сравнение</button></div>`;
+  return h;
+};
+SPECIAL['SV02:0'] = catalogHtml;
+Object.assign(X, {
+  more: () => { const lim = isMember() ? 1e9 : FREE_LIMIT; S.shown = Math.min(S.shown + 10, lim); render(); },
+  gateinfo: () => go('SV12', 0, null)
+});
 
 render();
 </script></body></html>
