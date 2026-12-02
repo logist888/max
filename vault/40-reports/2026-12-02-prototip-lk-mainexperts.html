@@ -90,7 +90,7 @@ const SV = Object.fromEntries(D.services.map(s => [s.id, s])), ST = Object.fromE
 const COL = ['#101010', '#2b2b2b', '#4a3f26', '#6b5a2e', '#3a3a3a', '#8a7338', '#1f1f1f', '#574a2a', '#333333', '#7a6630', '#262626', '#5e5030', '#444444', '#9a7b2e'];
 const txc = t => `<span class="chip c${t[0]}" title="${esc((D.tx[t] || {}).name || '')}">${t}</span>`;
 const GAPC = {none: '#2b4eac', lk_partial: '#9bb3e8', lk_missing: '#e4572e'};
-const MARKETS = {RU_YA: 'РФ (Яндекс)', RU_G: 'РФ (Google)', CIS: 'СНГ без РФ', MENA: 'MENA', US: 'США'};
+const MARKETS = {RU_YA: 'Россия · спрос по данным Яндекса', RU_G: 'Россия · спрос по данным Google', CIS: 'СНГ без России', MENA: 'Ближний Восток и Северная Африка', US: 'США'};
 // ---------- состояние
 const S = {market: 'RU_YA', role: 'parent', st: 'H02', navVar: 'B', near: false, who: 'Для семьи', world: 'root', root: 'home', tab: 0, screen: null, params: {}, hist: [], cart: [], saved: [], transfers: [], toast: '', modal: null, slide: 0, lessons: {math: {left: 8, state: 'идёт'}}, expState: 0, qs: {}, scr: 0, routeBudget: 50, sched: [], notes: [], favs: [], cmp: [], apps: [], flt: {q: '', cc: '', dir: '', level: '', max: ''}, prof: {name: 'Алекс', birth: 2011, ielts: 6.0, gpa: 4.3, citizen: 'РФ', grade: '9'}, form: null, tpl: null, shown: 8};
 const KIDS = ['Для семьи', 'Алекс, 15', 'Мая, 11'];
@@ -339,7 +339,7 @@ function ontHtml() {
   return h;
 }
 function leftHtml() {
-  return `<label style="display:block;margin-bottom:8px;font-weight:700"><input type="checkbox" data-x="user" ${S.user ? 'checked' : ''}> Режим пользователя: скрыть всё системное</label><h2>Прототип ЛК по онтологии</h2><p>Меню, сервисы и страницы собраны из онтологии: ${D.stats.leaves} страниц карты, ${Object.keys(D.values).length} ценностей, ${D.services.length} сервисов. Нажимайте в телефоне. Справа видно, к каким узлам относится экран.</p>
+  return `<label style="display:block;margin-bottom:8px;font-weight:700"><input type="checkbox" data-x="user" ${S.user ? 'checked' : ''}> Режим пользователя: скрыть всё системное (по умолчанию включён)</label><h2>Прототип ЛК по онтологии</h2><p>Меню, сервисы и страницы собраны из онтологии: ${D.stats.leaves} страниц карты, ${Object.keys(D.values).length} ценностей, ${D.services.length} сервисов. Нажимайте в телефоне. Справа видно, к каким узлам относится экран.</p>
   <h3>Смотреть как</h3><div class="seg">${[['parent', 'Родитель'], ['teen', 'Подросток'], ['expert', 'Эксперт'], ['guest', 'Гость']].map(x => `<button data-role="${x[0]}" aria-pressed="${S.role === x[0]}">${x[1]}</button>`).join('')}</div>
   <h3>Рынок: порядок плиток и вес</h3><div class="seg">${Object.entries(MARKETS).map(([k, n]) => `<button data-mkt="${k}" aria-pressed="${S.market === k}">${n}</button>`).join('')}</div><label style="display:block;margin-top:5px"><input type="checkbox" data-w ${S.showW ? 'checked' : ''}> показывать вес сервиса (% объёма запросов рынка)</label>
   <h3>Состояние клиента (витрина главной)</h3><select class="sel" data-state>${D.states.map(s => `<option value="${s.id}" ${S.st === s.id ? 'selected' : ''}>${s.id} · ${esc(s.name)}</option>`).join('')}</select>
@@ -723,11 +723,11 @@ const SYS_RE = /\bF-\d{2}\b|\((?:K|R)\d+\)|вымышлен|Цены не утв
 const renderOld4 = render;
 render = function () {
   renderOld4(); document.body.classList.toggle('user', S.user);
-  const ub = $('#ub'); if (ub) ub.textContent = S.user ? 'Показать системное' : 'Режим пользователя';
+  const ub = $('#ub'); if (ub) ub.textContent = S.user ? 'Показать боковые панели' : 'Скрыть боковые панели';
   if (S.user) { document.querySelectorAll('#B p, #B small').forEach(e => { if (SYS_RE.test(e.textContent) && !e.closest('button') && !e.querySelector('.sys')) e.classList.add('sys'); }); document.querySelectorAll('#B .card').forEach(c => { if ([...c.children].every(ch => getComputedStyle(ch).display === 'none')) c.classList.add('sys'); }); }
 };
-document.body.insertAdjacentHTML('beforeend', '<button id="ub" data-x="user">Режим пользователя</button>');
-if (location.hash === '#user') S.user = true;
+document.body.insertAdjacentHTML('beforeend', '<button id="ub" data-x="user">Показать боковые панели</button>');
+S.user = location.hash !== '#sys';
 
 S.points = 120;
 /* ================= расширение 3: цены в фунтах, оплата, чеки, подписка ================= */
@@ -1221,6 +1221,13 @@ X.pickrole = function (d, el) {
   pickroleOld11(d, el);
   if (S.afterReg === 'checkout') { S.afterReg = null; S.role = 'parent'; S.root = 'home'; S.cart.forEach(c => { if (!c.who || c.who === 'Алекс') c.who = S.who; }); S.screen = null; S.hist = []; S.params = {}; S.ob.step = 3; say('Аккаунт создан, корзина сохранена'); X.checkout(); }
 };
+
+/* ================= расширение 12: баннер главной листается сам ================= */
+setInterval(() => {
+  if (document.hidden || S.world !== 'root' || S.root !== 'home' || S.screen || S.role !== 'parent' || (typeof inOb === 'function' && inOb())) return;
+  if (document.querySelector('.mod') || ['INPUT', 'TEXTAREA'].includes((document.activeElement || {}).tagName)) return;
+  S.slide = (S.slide || 0) + 1; render();
+}, 5000);
 
 render();
 </script></body></html>
