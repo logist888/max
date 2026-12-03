@@ -1,0 +1,261 @@
+n,phrase,script,assigned,conf,rule,verdict
+0,was ist eine 3- für eine note,de,G02.06,high,g02.whatis,0.5
+1,kkg lünen,de,UNK,low,unk,UNK: пропуск (тема определима)
+2,協康會幼稚園,zh,G05.01,high,g05.kind,0.5
+3,is lancaster uni good,en,G03.04,low,g03.spec,0.5
+4,nc frei,en,G07.01,high,g07.req,0.5
+5,минск митсо,ru,UNK,low,unk,UNK: пропуск (тема определима)
+6,بكالوريوس,ar,G04.02,high,g04.deg,1
+7,clasificacion de los protozoarios,es,G06.01,medium,g06.rank3,0
+8,من هي والدة مريم المهيري,ar,UNK,low,unk,UNK: верно (вне области или неясно)
+9,apprendre le français gratuitement,fr,UNK,low,unk,UNK: пропуск (тема определима)
+10,wie gesund ist,de,UNK,low,unk,UNK: верно (вне области или неясно)
+11,les province du canada,fr,NAV,medium,nav.brand,0
+12,université de comptabilité en france,fr,G03.02,medium,g03.list,1
+13,標準化測驗,zh,UNK,low,unk,UNK: пропуск (тема определима)
+14,gymnasium bad königshofen,de,G03.04,low,g03.spec2,1
+15,アメリカ 学生ローン,zh,G03.04,low,g03.spec,0
+16,число населения индии,ru,UNK,low,unk,UNK: верно (вне области или неясно)
+17,todos los grados,es,UNK,low,unk,UNK: верно (вне области или неясно)
+18,поступить на учебу в фсб,ru,G09.01,high,g09.apply,1
+19,離職祝福簡單,zh,UNK,low,unk,UNK: верно (вне области или неясно)
+20,sat exam ماهو,ar,G08.01,high,g08.name,1
+21,тракторист профессия для детей описание,ru,G01.02,low,g01.career,0.5
+22,пищевой технолог что сдавать егэ,ru,G08.01,high,g08.name,0.5
+23,apoyo para niños con discapacidad en el hogar,es,G15.04,high,g15.sup,0
+24,顯理中學好唔好,zh,G03.04,low,g03.spec2,0.5
+25,qué es el consorcio,fr,G02.06,high,g02.whatis,0
+26,que es un científico para niños de preescolar,es,G02.06,high,g02.whatis,0.5
+27,universita degli studi di milano,it,G03.02,medium,g03.list,0.5
+28,phd и кандидат наук,ru,G04.02,high,g04.deg,0.5
+29,tolc med novità,fr,G08.01,high,g08.name,0.5
+30,mba masters programs,en,G04.02,high,g04.deg,1
+31,中藥課程,zh,G04.01,medium,g04.course,1
+32,ajouter à mes favoris parcoursup,fr,G09.05,high,g09.portal,0.5
+33,medizin pädagogik,de,UNK,low,unk,UNK: пропуск (тема определима)
+34,登記護士報名,zh,G09.01,high,g09.apply,1
+35,parcoursup réinscription,fr,G09.05,high,g09.portal,0.5
+36,главный маркшейдер это,ru,UNK,low,unk,UNK: пропуск (тема определима)
+37,interview questions to ask employer,en,UNK,low,unk,UNK: верно (вне области или неясно)
+38,батюшка в церкви как называется,ru,UNK,low,unk,UNK: верно (вне области или неясно)
+39,colleges in london,en,G03.02,medium,g03.list,1
+40,毅進改名,zh,UNK,low,unk,UNK: верно (вне области или неясно)
+41,ball state indiana,en,UNK,low,unk,UNK: пропуск (тема определима)
+42,que es un contrato predoctoral,es,G02.06,high,g02.whatis,0.5
+43,top universidades de españa,es,G06.01,high,g06.rank,1
+44,sections of the sat,en,UNK,low,unk,UNK: пропуск (тема определима)
+45,amsterdam uni,en,G03.04,low,g03.spec,1
+46,como firma un licenciado con maestría,es,UNK,low,unk,UNK: верно (вне области или неясно)
+47,gebustag,en,UNK,low,unk,UNK: верно (вне области или неясно)
+48,csu thurgoona,en,UNK,low,unk,UNK: пропуск (тема определима)
+49,愚公移山 主旨,zh,UNK,low,unk,UNK: пропуск (тема определима)
+50,city university business management,en,G03.04,low,g03.spec,0.5
+51,what do you do in boarding school,en,G05.04,high,g05.priv,1
+52,海外留學,zh,G04.01,medium,g04.prog,0.5
+53,методист образовательных программ это,ru,UNK,low,unk,UNK: пропуск (тема определима)
+54,jobs in poland,en,OUT.WORK,medium,out.work,1
+55,seguro para niños nacidos en estados unidos,es,G15.02,high,g15.ins,0
+56,что нужно знать электромонтажнику,ru,UNK,low,unk,UNK: пропуск (тема определима)
+57,biaya hidup di irlandia,it,UNK,low,unk,UNK: пропуск (тема определима)
+58,直資中學 排名,zh,G05.02,medium,g05.choose,1
+59,تسجيل الطلاب المقيمين في المدارس الحكومية,ar,G09.01,high,g09.apply,0.5
+60,quando esce il bando professioni sanitarie 2023,it,G01.02,low,g01.career,0
+61,сигапур,ru,UNK,low,unk,UNK: верно (вне области или неясно)
+62,opesa,en,UNK,low,unk,UNK: верно (вне области или неясно)
+63,studium selbstständigkeit,de,G03.04,low,g03.spec,0
+64,what is an hnc,en,G02.06,high,g02.whatis,1
+65,heilpädagogik studium hamburg,de,G03.02,medium,g03.list,0.5
+66,лучшие университеты китая,ru,G06.01,high,g06.rank,1
+67,qué significa bienestar,fr,G02.06,high,g02.whatis,0
+68,香港普通話水平測試,zh,OUT.PLACE,low,out.place,0
+69,مدرسه الشارقه الدوليه الخاصه,ar,UNK,low,unk,UNK: пропуск (тема определима)
+70,смогу ли я стать врачом тест,ru,G01.05,medium,g01.become,0.5
+71,فوائد الرمل للاطفال,ar,UNK,low,unk,UNK: верно (вне области или неясно)
+72,what is social sciences major,en,G02.06,high,g02.whatis,1
+73,quando escono le graduatorie di medicina,it,UNK,low,unk,UNK: пропуск (тема определима)
+74,การเขียนเรียงความเข้ามหาลัย,th,UNK,low,unk,UNK: пропуск (тема определима)
+75,universidad de arquitectura en españa,es,G03.02,medium,g03.list,1
+76,student revision,en,G03.04,low,g03.spec,0
+77,三 省吾 身,zh,UNK,low,unk,UNK: верно (вне области или неясно)
+78,social benefits,en,UNK,low,unk,UNK: верно (вне области или неясно)
+79,uchicago rating,en,G03.06,high,g03.rev,0.5
+80,what is a pg certificate,en,G02.06,high,g02.whatis,1
+81,uwc college,en,G03.04,low,g03.spec,1
+82,มหาวิทยาลัยเพนซิลเวเนีย,th,UNK,low,unk,UNK: пропуск (тема определима)
+83,кем работать после менеджмента,ru,G01.02,low,g01.career,0.5
+84,cuidado de niños cerca de mi,es,OUT.PLACE,low,out.place,0
+85,sim bursary,en,G13.01,high,g13.find,1
+86,языковой греческий лагерь,ru,G05.06,high,g05.camp,1
+87,幼稚園報名,zh,G05.01,high,g05.kind,0.5
+88,детские сады в испании,ru,G05.01,high,g05.kind,1
+89,university of maine augusta,en,G03.04,low,g03.spec,1
+90,магистратура тихм тамбов,ru,G04.02,high,g04.deg,0.5
+91,слесарь рпс расшифровка,ru,G02.06,high,g02.whatis,1
+92,bsbcrt404,en,UNK,low,unk,UNK: пропуск (тема определима)
+93,what is colorado state university known for,en,G03.04,low,g03.spec,1
+94,куала лумпур чья столица,ru,UNK,low,unk,UNK: верно (вне области или неясно)
+95,лидс население,ru,UNK,low,unk,UNK: верно (вне области или неясно)
+96,colleges in springfield il,it,G03.04,low,g03.spec,0.5
+97,md abbreviation,en,G02.06,high,g02.whatis,1
+98,modalité de suivi du stagiaire,fr,G17.01,high,g17.intern,1
+99,fp cruz roja precios coruña,es,G12.01,high,g12.tuition,1
+100,was braucht man für innenarchitektur,de,UNK,low,unk,UNK: пропуск (тема определима)
+101,wie wird man spieleentwickler,de,UNK,low,unk,UNK: пропуск (тема определима)
+102,how many semesters per year in college,it,G02.03,high,g02.cal,1
+103,полное название кипра,ru,UNK,low,unk,UNK: верно (вне области или неясно)
+104,校長課程,zh,G04.01,medium,g04.course,1
+105,gemüsegärtner,de,UNK,low,unk,UNK: верно (вне области или неясно)
+106,docteur ingénieur,fr,UNK,low,unk,UNK: верно (вне области или неясно)
+107,life student care,en,G03.04,low,g03.spec,0.5
+108,mbbs in english in germany,en,G04.01,medium,g04.subjplace,0.5
+109,미국 유학,ja/ko,UNK,low,unk,UNK: пропуск (тема определима)
+110,emploi pour étudiant,fr,G03.04,low,g03.spec,0
+111,what does suny stand for,en,G01.03,medium,g01.whatdo2,0
+112,烤,zh,UNK,low,unk,UNK: верно (вне области или неясно)
+113,أسعار الجامعات في الإمارات للوافدين,ar,G12.01,high,g12.tuition,1
+114,copia conforme titolo di studio,it,G11.02,high,g11.apost,1
+115,staps pour devenir kiné,fr,G01.05,medium,g01.become,1
+116,紅色暴雨警告中學,zh,G03.04,low,g03.spec2,0
+117,มหาลัยอ๊อกฟอร์ด,th,UNK,low,unk,UNK: пропуск (тема определима)
+118,mejores universidades para estudiar ade en españa,es,G06.02,high,g06.rank.sub,1
+119,national honor scholarship,en,G13.01,high,g13.find,1
+120,иконопись специальность,ru,G04.01,medium,g04.prog,1
+121,product manager description,en,UNK,low,unk,UNK: пропуск (тема определима)
+122,شروط الدراسة في فرنسا,ar,G07.01,high,g07.req,1
+123,tous les métiers d'ingénieur,fr,G01.02,low,g01.career,1
+124,castro valley high school rating,en,G03.06,high,g03.rev,0.5
+125,esf 小學,zh,G05.04,high,g05.priv,0.5
+126,siu carbondale il,it,UNK,low,unk,UNK: пропуск (тема определима)
+127,cuanto cuesta la carrera de medicina en españa privada,es,G12.01,high,g12.tuition,1
+128,вшэ частный или государственный вуз,ru,G03.04,low,g03.spec,1
+129,marine biologist salary per month,it,G01.04,high,g01.sal,1
+130,formation pour infirmière,fr,G04.01,medium,g04.prog,1
+131,какие профессии связаны с биологией и обществознанием,ru,G01.05,medium,g01.career.subj,0.5
+132,امتحان ايلتس,ar,G08.01,high,g08.name,1
+133,清華大學 排名,zh,G06.01,high,g06.rank,1
+134,idp consultancy mumbai,en,G19.01,medium,g19.agency2,1
+135,hochschule schwäbisch gmünd,de,G03.04,low,g03.spec,1
+136,燕詩 體裁,zh,UNK,low,unk,UNK: верно (вне области или неясно)
+137,a two-year college is commonly known as a,en,G03.04,low,g03.spec,0.5
+138,sonderpädagogik berufsbegleitend,de,G01.02,low,g01.career,0
+139,définition epic,fr,G02.06,high,g02.whatis,0.5
+140,eliteuniversität deutschland,de,OUT.PLACE,low,out.place,0
+141,เรียงความ ขอทุนการศึกษา pdf,th,G20.03,high,g20.hw2,0.5
+142,元稹 遣悲懷,zh,UNK,low,unk,UNK: верно (вне области или неясно)
+143,дает ли словакия визы россиянам,ru,G14.01,high,g14.visa,1
+144,какой стране принадлежит город дубай,ru,UNK,low,unk,UNK: верно (вне области или неясно)
+145,アカデミック・ランキング・オブ・ワールド・ユニバーシティズ,ja/ko,UNK,low,unk,UNK: пропуск (тема определима)
+146,milli eğitim bakanlığı yurtdışı yüksek lisans bursu,de,UNK,low,unk,UNK: пропуск (тема определима)
+147,que es ciencias de la salud,es,G02.06,high,g02.whatis,1
+148,колледж вечернее обучение,ru,G04.01,medium,g04.prog,0.5
+149,kindheitspädagogik studium niedersachsen,de,G03.04,low,g03.spec,0
+150,university di jerman,it,G03.04,low,g03.spec,0.5
+151,sambasivam sangaraju,en,UNK,low,unk,UNK: верно (вне области или неясно)
+152,internship germany,en,G17.01,high,g17.intern,1
+153,good colleges in new york,en,G03.02,medium,g03.list,0.5
+154,como homologar un titulo,es,G04.02,high,g04.deg,0
+155,文理書院九龍好唔好,zh,OUT.PLACE,low,out.place,0
+156,وثيقة السلوك المهني,ar,G01.02,low,g01.career,0
+157,educational technology timeline,en,UNK,low,unk,UNK: верно (вне области или неясно)
+158,колледж педагогический москва,ru,G03.02,medium,g03.list2,1
+159,مراجع,ar,UNK,low,unk,UNK: верно (вне области или неясно)
+160,английский для детей в америке,ru,UNK,low,unk,UNK: пропуск (тема определима)
+161,höhere fachschule st. gallen,de,G03.04,low,g03.spec3,1
+162,kleidungsstück mit,de,UNK,low,unk,UNK: верно (вне области или неясно)
+163,哈囉學校,zh,G03.04,low,g03.spec2,1
+164,kellyville primary school,en,G03.04,low,g03.spec2,1
+165,鏖注音,zh,UNK,low,unk,UNK: верно (вне области или неясно)
+166,揣,zh,UNK,low,unk,UNK: верно (вне области или неясно)
+167,cahcc,en,UNK,low,unk,UNK: верно (вне области или неясно)
+168,first start child care,en,G05.01,high,g05.kind,0.5
+169,顏寶鈴中學banding,zh,G03.04,low,g03.spec2,0.5
+170,studium ökotrophologie,de,G03.04,low,g03.spec,0
+171,recensioni di st. stephen's school,it,G03.06,high,g03.rev,1
+172,學校請人,zh,G03.04,low,g03.spec2,0
+173,teachers on net,en,UNK,low,unk,UNK: верно (вне области или неясно)
+174,сколько университетов в томске и институтов,ru,G03.04,low,g03.spec,0.5
+175,holy cross university worcester,en,G03.04,low,g03.spec,1
+176,what time of day do mcat scores come out,it,G08.03,high,g08.score,0.5
+177,турагент это,ru,UNK,low,unk,UNK: пропуск (тема определима)
+178,aide de l etat pour location appartement,fr,G03.05,high,g03.contact,0
+179,free courses for seniors in singapore,en,G12.05,high,g12.free,1
+180,how much does a newly qualified teacher earn,en,G12.01,high,g12.tuition,0
+181,чем занимается генный инженер,ru,G01.03,medium,g01.whatdo2,1
+182,задают ли домашнее задание в японии,ru,G20.03,high,g20.hw2,0
+183,in-home child care rates per hour 2023,it,G05.01,high,g05.kind,0.5
+184,degree apprenticeships for law,en,G17.01,high,g17.intern,0.5
+185,nota media del expediente académico,fr,UNK,low,unk,UNK: пропуск (тема определима)
+186,u of t nurse practitioner,en,UNK,low,unk,UNK: пропуск (тема определима)
+187,que puedes estudiar,es,G04.01,medium,g04.prog,1
+188,доклад про фармацевта,ru,UNK,low,unk,UNK: пропуск (тема определима)
+189,que es esl,es,G20.04,high,g20.lang,0.5
+190,fee increase,en,G12.01,high,g12.tuition,0.5
+191,مدرتي,ar,UNK,low,unk,UNK: верно (вне области или неясно)
+192,que carrera se estudia para ser modelo,es,G04.01,medium,g04.prog,0.5
+193,университеты франции,ru,G03.04,low,g03.spec,0.5
+194,하버드대학,ja/ko,UNK,low,unk,UNK: пропуск (тема определима)
+195,контрразведка как попасть,ru,UNK,low,unk,UNK: пропуск (тема определима)
+196,бельграно буэнос айрес,ru,UNK,low,unk,UNK: верно (вне области или неясно)
+197,третий класс средней школы в японии сколько лет,ru,G03.04,low,g03.spec2,0
+198,accademia per diventare attori,it,G01.05,medium,g01.become,1
+199,暨南大學科系分數,zh,G07.02,high,g07.score,1
+200,cuantos años es la carrera de biologia marina,es,G04.08,high,g04.dur,1
+201,sozialpädagogik ausbildung,de,G03.04,low,g03.spec3,0
+202,что такое зачетные единицы в универе,ru,G02.06,high,g02.whatis,1
+203,مدرسة امباسادور الشارقة,ar,G03.02,medium,g03.school,0.5
+204,primary school fees singapore,en,G12.01,high,g12.tuition,1
+205,五月英文縮寫,zh,UNK,low,unk,UNK: верно (вне области или неясно)
+206,wie wird man magister,de,UNK,low,unk,UNK: пропуск (тема определима)
+207,военные академии в сша,ru,G03.02,medium,g03.list,1
+208,rào cản ngôn ngữ,fr,UNK,low,unk,UNK: верно (вне области или неясно)
+209,註冊費,zh,UNK,low,unk,UNK: пропуск (тема определима)
+210,cheapest online accredited msw programs,en,G06.05,high,g06.accr,0
+211,laurea magistrale secondo livello,en,G04.02,high,g04.deg,1
+212,master sportökonomie,de,G04.02,high,g04.deg,1
+213,hülya karaman,de,UNK,low,unk,UNK: верно (вне области или неясно)
+214,80000 рублей в доллары,ru,UNK,low,unk,UNK: верно (вне области или неясно)
+215,phd marketing program,en,G04.02,high,g04.deg,1
+216,escuelas de arte en españa,es,G03.02,medium,g03.school,1
+217,informatik studium in der nähe,de,G04.01,medium,g04.subjplace,0.5
+218,opt 신청 기간,ja/ko,UNK,low,unk,UNK: пропуск (тема определима)
+219,طريقة كتابة السيرة الذاتية,ar,UNK,low,unk,UNK: пропуск (тема определима)
+220,economics bsc,en,UNK,low,unk,UNK: пропуск (тема определима)
+221,繁琐的 英文,zh,UNK,low,unk,UNK: верно (вне области или неясно)
+222,como obtener residencia en canada,es,G15.01,high,g15.hous,0
+223,istituto europeo di design ied,it,UNK,low,unk,UNK: пропуск (тема определима)
+224,new zealand residency,en,UNK,low,unk,UNK: верно (вне области или неясно)
+225,que significa gpa en estados unidos,es,G16.02,high,g16.gpa,1
+226,que es el set,es,G02.06,high,g02.whatis,0.5
+227,german initials,en,UNK,low,unk,UNK: верно (вне области или неясно)
+228,fsu graduation rate,en,G06.04,high,g06.metrics,1
+229,на что влияют оценки в аттестате за 9 класс,ru,G18.03,high,g18.grad,0
+230,journée porte ouverte,fr,UNK,low,unk,UNK: пропуск (тема определима)
+231,what is sabis curriculum,en,G16.01,high,g16.tt,0.5
+232,в индии живут,ru,UNK,low,unk,UNK: верно (вне области или неясно)
+233,ملابس الامارات التقليدية,ar,OUT.PLACE,low,out.place,1
+234,best private high schools on long island,en,G05.02,medium,g05.choose,1
+235,sekolah terbaik di australia,it,OUT.PLACE,low,out.place,0
+236,издательское дело это какие профессии,ru,G01.02,low,g01.career,0.5
+237,pgu,en,UNK,low,unk,UNK: верно (вне области или неясно)
+238,meeresbiologie studium österreich,de,G03.04,low,g03.spec,0
+239,résidence evariste galois reims,fr,UNK,low,unk,UNK: пропуск (тема определима)
+240,tingkat pendidikan di amerika serikat,it,UNK,low,unk,UNK: пропуск (тема определима)
+241,ultrasound experiment giant problem brain,en,UNK,low,unk,UNK: верно (вне области или неясно)
+242,홍콩수도,ja/ko,UNK,low,unk,UNK: верно (вне области или неясно)
+243,confédération nationale des junior-entreprises,fr,UNK,low,unk,UNK: верно (вне области или неясно)
+244,ivy คือ,th,UNK,low,unk,UNK: пропуск (тема определима)
+245,university of houston tuition per semester,it,G12.01,high,g12.tuition,1
+246,como se obtiene la nota de corte,es,G07.02,high,g07.score,1
+247,université de iel,fr,G03.04,low,g03.spec,1
+248,année de césure nouvelle loi,fr,UNK,low,unk,UNK: пропуск (тема определима)
+249,un etudiant peut il demander l'asile,it,G03.04,low,g03.spec,0
+250,dse成績表正本,zh,UNK,low,unk,UNK: пропуск (тема определима)
+251,donde estudiar historia del arte en españa,es,G04.01,medium,g04.prog,1
+252,где находится город куфа,ru,UNK,low,unk,UNK: верно (вне области или неясно)
+253,définition d'intelligence artificielle,fr,G02.06,high,g02.whatis,0.5
+254,達內,zh,UNK,low,unk,UNK: пропуск (тема определима)
+255,fachgebundene hochschulreife studiengänge,de,G04.07,medium,g04.prog.org,0.5
+256,民生書院中學,zh,G03.04,low,g03.spec2,1
+257,opt to là gì,fr,UNK,low,unk,UNK: пропуск (тема определима)
+258,學生手冊,zh,G03.04,low,g03.spec,0.5
+259,scuola politecnica di design,it,G03.04,low,g03.spec2,1
