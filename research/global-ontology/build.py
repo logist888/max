@@ -9,11 +9,11 @@ DATE = '2026-12-03'
 D = os.path.join(ROOT, 'data/global-ontology-v3')
 os.makedirs(D + '/markup_observations', exist_ok=True)
 
-m = pd.read_pickle(W + '/out2/merged.pkl')
+m = pd.read_pickle(W + '/out3/merged.pkl')
 ctrl = pd.read_pickle(W + '/ctrl_final.pkl')
 tn = json.load(open(W + '/tnodes.json'))
 man = json.load(open(W + '/manifest0.json'))
-pas = pd.read_csv(W + '/out/passport.csv', dtype=str)
+pas = pd.read_csv(W + '/outall/passport.csv', dtype=str)
 qt = json.load(open(os.path.join(ROOT, 'scripts/ontology_cjm/qtree.json')))
 qname = {q['code']: q['name'] for q in qt}
 
@@ -26,9 +26,14 @@ m['sec'] = m['sec'].fillna('')
 m['src'] = m['obs'].str.split('/').str[0]
 m['row'] = m['obs'].str.split('/').str[1]
 m['urlhint'] = m['urlhint'].fillna('')
-cols = ['obs', 'src', 'row', 'system', 'market', 'lang', 'engine', 'kw', 'volume', 'url', 'leaf', 'conf', 'rule', 'sec', 'review', 'urlhint']
+cols = ['obs', 'system', 'market', 'lang', 'kw', 'volume', 'url', 'leaf', 'conf', 'rule', 'sec', 'urlhint']
+CH_ROWS = 800_000
 for sysn, g in m.groupby('system'):
-    g[cols].to_csv(f'{D}/markup_observations/{sysn}.csv.gz', index=False, compression='gzip')
+    g = g.sort_values('obs', key=lambda x: x.str.split('/').str[0] + x.str.split('/').str[1].str.zfill(8))
+    parts = max(1, -(-len(g) // CH_ROWS))
+    for i in range(parts):
+        nm = f'{sysn}.csv.gz' if parts == 1 else f'{sysn}_{i + 1}.csv.gz'
+        g.iloc[i * CH_ROWS:(i + 1) * CH_ROWS][cols].to_csv(f'{D}/markup_observations/{nm}', index=False, compression='gzip')
 ph = m.groupby(['nk','leaf']).agg(n_obs=('obs', 'size'), vol_sum=('vol', 'sum'), vol_max=('vol', 'max'),
                          conf=('conf', 'first'), rule=('rule', 'first'), sec=('sec', 'first'), first_obs=('obs', 'first'),
                          example=('kw', 'first')).reset_index().rename(columns={'nk': 'phrase_norm'})
@@ -39,7 +44,7 @@ done = set(pas.drive_id)
 unp = [x for x in man if x['mimeType'] != 'application/vnd.google-apps.folder' and x['id'] not in done
        and (x['title'].lower().endswith(('.csv', '.zip', '.xlsx', '.tsv', '.txt')) or 'spreadsheet' in x['mimeType'])]
 unp_rows = [dict(drive_id=x['id'], folder=x['folder'], file=x['title'], bytes=x['fileSize'], mime=x['mimeType'],
-                 reason='больше 10 МБ: коннектор не отдаёт файл' if int(x.get('fileSize') or 0) > 10_000_000 else 'не удалось сопоставить или разобрать') for x in unp]
+                 reason=('архив производных материалов прежних работ (пакеты evidence), не выгрузка ключевых слов' if x['mimeType'] == 'application/zip' else 'не удалось сопоставить или разобрать')) for x in unp]
 pas.to_csv(f'{D}/passport_sources.csv', index=False)
 pd.DataFrame(unp_rows).to_csv(f'{D}/unprocessed_sources.csv', index=False)
 
@@ -113,6 +118,13 @@ control = dict(size=int(len(ctrl)), assigned=int(len(a)), unk=int(len(u)),
 def spot(path):
     v = json.load(open(path)); return dict(n=len(v), strict=round(sum(1 for x in v if x == 1) / len(v), 3), mean=round(sum(v) / len(v), 3), wrong=round(sum(1 for x in v if x == 0) / len(v), 3))
 control['spot_round1'] = spot(W + '/spot_r1.json'); control['spot_round2'] = spot(W + '/spot_r2.json')
+cn = pd.read_pickle(W + '/ctrl_new_final.pkl')
+an = cn[~cn.verdict.isin(['um', 'uo'])].copy(); an['v'] = an.verdict.map({'1': 1.0, '.5': 0.5, '0': 0.0}); un = cn[cn.verdict.isin(['um', 'uo'])]
+control['new_batch'] = dict(size=int(len(cn)), assigned=int(len(an)), unk=int(len(un)), strict=round(float((an.v == 1).mean()), 3), lenient=round(float((an.v >= 0.5).mean()), 3),
+                            mean=round(float(an.v.mean()), 3), unk_correct=round(float((un.verdict == 'uo').mean()), 3), ru=int((cn.system == 'RU').sum()))
+cn2 = cn[['i', 'kw', 'system', 'leaf', 'conf', 'rule', 'verdict']].rename(columns={'i': 'n', 'kw': 'phrase', 'leaf': 'assigned'})
+cn2['verdict'] = cn2.verdict.map({'1': '1', '.5': '0.5', '0': '0', 'um': 'UNK: пропуск (тема определима)', 'uo': 'UNK: верно (вне области или неясно)'})
+cn2.to_csv(f'{D}/audit_control_sample_new_batch.csv', index=False)
 cs = ctrl[['n', 'kw', 'sc', 'leaf', 'conf', 'rule', 'verdict']].rename(columns={'n': 'n', 'kw': 'phrase', 'sc': 'script', 'leaf': 'assigned'})
 cs['verdict'] = cs.verdict.map({'1': '1', '.5': '0.5', '0': '0', 'um': 'UNK: пропуск (тема определима)', 'uo': 'UNK: верно (вне области или неясно)'})
 cs.to_csv(f'{D}/audit_control_sample.csv', index=False)
@@ -169,4 +181,4 @@ json.dump(dict(cover=cover, control=control, stats={k: {x: v[x] for x in ('count
 print(json.dumps(control, ensure_ascii=False)); print(json.dumps(checks, ensure_ascii=False)[:900])
 print('border', len(border)); print([ (b['leaf'],b['text']) for b in border])
 print('unprocessed', len(unp_rows), cover['unprocessed_bytes']/1e6)
-os.system(f'du -sh {D}/* | head; ls -la {D}/markup_observations | head -20')
+os.system(f'du -sh {D}/* | head; ls -la {D}/markup_observations')

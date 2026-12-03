@@ -3,7 +3,7 @@
 Порядок запуска (Python 3.13, pandas, reportlab; `-I` обязателен для скриптов, читающих выгрузки):
 
 ```bash
-python3 -I research/global-ontology/ingest.py <raw> <manifest.json> <work/out>   # единый корпус, паспорт источников
+python3 -I research/global-ontology/ingest.py <raw> <manifest.json> <work/out> [старт_кода]   # единый корпус, паспорт; второй прогон — старт 217, затем склейка obs.csv.gz
 python3 -I research/global-ontology/classify.py <work/out/obs.csv.gz> <work/out2> # разметка: markup.csv.gz, phrases.csv.gz, merged.pkl
 python3 -I research/global-ontology/build.py <work> <repo_root>                   # data/global-ontology-v3/, схема, счётчики, проверки
 python3 -I research/global-ontology/report.py <schema.json> <border.json> <out.md>

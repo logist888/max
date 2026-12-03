@@ -1,0 +1,91 @@
+n,phrase,system,assigned,conf,rule,verdict
+0,институты в чечне,RU,G03.04,low,g03.spec,0.5
+1,взиси институт,RU,G03.04,low,g03.spec,1
+2,preschool group names,US,G05.01,high,g05.kind,0
+3,university of arizona vs washington,US,G06.03,high,g06.cmp,1
+4,физик ядерщик девушка,RU,G20.01,medium,g20.subj,0
+5,daycares that open at 6 am,US,UNK,low,unk,UNK: пропуск (тема определима)
+6,юрист имущественного комплекса магистратура,RU,G04.02,high,g04.deg,1
+7,государственно правовая специализация в юриспруденции,RU,UNK,low,unk,UNK: пропуск (тема определима)
+8,ссузы саратова,RU,UNK,low,unk,UNK: пропуск (тема определима)
+9,family day care bundaberg,AU,G05.01,high,g05.kind,1
+10,lycee st vincent de paul bordeaux,FR,G03.02,medium,g03.school,0.5
+11,колледж царицыно официальный сайт отзывы,RU,G03.06,high,g03.rev,1
+12,мади списки поступающих,RU,G10.04,high,g10.dec,0
+13,petit early learning burdell,AU,UNK,low,unk,UNK: пропуск (тема определима)
+14,горно экономический колледж воркута официальный сайт,RU,G03.04,low,g03.spec3,1
+15,зоопсихолог профессия,RU,G01.02,low,g01.career,0.5
+16,школа 1883 бутово,RU,G03.04,low,g03.spec2,1
+17,san ysidro high school logo,US,G03.04,low,g03.spec2,0.5
+18,что такое медиация и кто такой медиатор,RU,G01.03,medium,g01.whatdo2,1
+19,институт mba,RU,G04.02,high,g04.deg,0.5
+20,татарак,RU,UNK,low,unk,UNK: верно (вне области или неясно)
+21,fachinformatik für systemintegration,DE,UNK,low,unk,UNK: пропуск (тема определима)
+22,malak family centre,AU,UNK,low,unk,UNK: верно (вне области или неясно)
+23,pourquoi les anglais conduisent à gauche,FR,UNK,low,unk,UNK: верно (вне области или неясно)
+24,савельев андрей геннадьевич,RU,UNK,low,unk,UNK: верно (вне области или неясно)
+25,колледж нижневартовска,RU,G03.04,low,g03.spec3,1
+26,добыча шахтера 4 буквы,RU,UNK,low,unk,UNK: верно (вне области или неясно)
+27,где применяются биотехнологии,RU,UNK,low,unk,UNK: пропуск (тема определима)
+28,логистика в вузах спб,RU,UNK,low,unk,UNK: пропуск (тема определима)
+29,college of siskiyous,US,G03.04,low,g03.spec,1
+30,техникум нттт в новокузнецке,RU,G03.04,low,g03.spec3,1
+31,мифы и легенды франции,RU,UNK,low,unk,UNK: верно (вне области или неясно)
+32,seconda rivoluzione industriale: schema,IT,UNK,low,unk,UNK: пропуск (тема определима)
+33,инженерные войска рф зарплата,RU,G01.04,high,g01.sal,1
+34,типография инженер,RU,UNK,low,unk,UNK: верно (вне области или неясно)
+35,is sedona az a good place to live,US,UNK,low,unk,UNK: верно (вне области или неясно)
+36,институт федеральной службы безопасности российской федерации,RU,G03.04,low,g03.spec,1
+37,top christian colleges in usa,US,G06.01,high,g06.rank,1
+38,театр щукинского училища,RU,UNK,low,unk,UNK: верно (вне области или неясно)
+39,traumberuf arzt,DE,UNK,low,unk,UNK: пропуск (тема определима)
+40,archivo de indias visita,ES,UNK,low,unk,UNK: верно (вне области или неясно)
+41,сгу сочи перевод из другого вуза,RU,G19.03,high,g19.transl,0
+42,metafora sull'autunno,IT,UNK,low,unk,UNK: верно (вне области или неясно)
+43,дефектоскопист это кто,RU,UNK,low,unk,UNK: пропуск (тема определима)
+44,cv etudiant,FR,G09.04,high,g09.write,0.5
+45,казанский музыкальный колледж,RU,G03.04,low,g03.spec3,1
+46,елена провоторова,RU,UNK,low,unk,UNK: верно (вне области или неясно)
+47,институт им плеханова официальный,RU,G03.04,low,g03.spec,1
+48,боровиков илья александрович мэи,RU,UNK,low,unk,UNK: верно (вне области или неясно)
+49,centro de valoración calle japón,ES,UNK,low,unk,UNK: верно (вне области или неясно)
+50,знаем русский язык 2024 для овз,RU,G15.04,high,g15.sup,0
+51,макеев сергей сопромат,RU,UNK,low,unk,UNK: пропуск (тема определима)
+52,sebastain florida,US,OUT.PLACE,low,out.place,1
+53,стать проводником ржд,RU,G01.05,medium,g01.become,0.5
+54,театральный колледж тольятти,RU,G03.04,low,g03.spec3,1
+55,колледж при нижегородском университете,RU,G03.04,low,g03.spec,1
+56,места целевого приема,RU,UNK,low,unk,UNK: пропуск (тема определима)
+57,наука о строении растений,RU,UNK,low,unk,UNK: пропуск (тема определима)
+58,школа шитья бурда москва,RU,G03.02,medium,g03.school,0.5
+59,amazon в россии,RU,OUT.GEN,medium,out.noise,1
+60,college mortain,FR,G03.04,low,g03.spec,1
+61,ленинградский социально педагогический колледж общежитие,RU,G15.01,high,g15.hous,1
+62,ражвиз сайт,RU,UNK,low,unk,UNK: верно (вне области или неясно)
+63,пгупс кафедра электрическая связь,RU,UNK,low,unk,UNK: пропуск (тема определима)
+64,расписание уроков с 8.30 по 45 минут с переменами,RU,G16.01,high,g16.tt,0.5
+65,cos'è la geometria scuola primaria,IT,G02.06,high,g02.whatis,0.5
+66,psat resources,US,G08.01,high,g08.name,0.5
+67,cheapest university in louisiana,US,G12.01,high,g12.tuition,0.5
+68,ap computer science b,US,G20.01,medium,g20.subj,0.5
+69,online sat prep test,US,G08.06,high,g08.prep,1
+70,москва школа 1239,RU,G03.02,medium,g03.school,0.5
+71,umich undergraduate majors,US,G04.02,high,g04.deg,0.5
+72,рабочий по благоустройству и озеленению,RU,UNK,low,unk,UNK: пропуск (тема определима)
+73,десятипальцевый набор,RU,UNK,low,unk,UNK: верно (вне области или неясно)
+74,зарплата врача на скорой,RU,G01.04,high,g01.sal,1
+75,спбгу медицинский факультет проходной балл,RU,G07.02,high,g07.score,1
+76,летный колледж в егорьевске,RU,G03.04,low,g03.spec3,1
+77,corrige hggsp 2023,FR,G20.03,high,g20.hw2,0.5
+78,кто такие судьи в рф,RU,UNK,low,unk,UNK: верно (вне области или неясно)
+79,"blythewood, south carolina",US,UNK,low,unk,UNK: верно (вне области или неясно)
+80,biografia di cristoforo colombo,IT,UNK,low,unk,UNK: верно (вне области или неясно)
+81,resultat bac de francais normandie,FR,G08.04,high,g08.res,1
+82,ecole biotechnologie lyon,FR,G03.02,medium,g03.school,0.5
+83,зайдман ирина наумовна,RU,UNK,low,unk,UNK: верно (вне области или неясно)
+84,химки музыкальный колледж,RU,G03.04,low,g03.spec3,1
+85,chi ha progettato il duomo di milano,IT,OUT.PLACE,low,out.place,1
+86,синх дистант,RU,UNK,low,unk,UNK: верно (вне области или неясно)
+87,is stafford va safe,US,G15.03,high,g15.city,0
+88,bts apres bac stl,FR,G08.01,high,g08.name,0
+89,химико технологический институт санкт петербург,RU,G04.01,medium,g04.subjplace,0

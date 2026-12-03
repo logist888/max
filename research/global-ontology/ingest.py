@@ -68,7 +68,8 @@ def read_one(path, folder):
                             url=g(r, 'Relevant URL') or g(r, 'Релевантный URL'), market='RU', lang='ru', traffic=None, engine='wordstat-' + (eng or 'unknown')))
     return out, kind
 
-def main(raw, manifest, outd):
+def main(raw, manifest, outd, start=1):
+    start = int(start)
     os.makedirs(outd, exist_ok=True)
     man = json.load(open(manifest))
     bytitle = {}
@@ -83,7 +84,7 @@ def main(raw, manifest, outd):
         m = re.search(r'(\d{4}-\d\d-\d\d_\d\d-\d\d-\d\d)', t[1]); return (t[0], m.group(1) if m else '', t[1])
     files.sort(key=key)
     allrows = []; passport = []
-    for sid, (folder, fn) in enumerate(files, start=1):
+    for sid, (folder, fn) in enumerate(files, start=start):
         p = os.path.join(raw, folder, fn)
         rows, kind = read_one(p, folder)
         code = f'S{sid:03d}'
@@ -102,4 +103,4 @@ def main(raw, manifest, outd):
     print(len(df), 'наблюдений из', len(files), 'файлов')
 
 if __name__ == '__main__':
-    main(*sys.argv[1:4])
+    main(*sys.argv[1:5])
