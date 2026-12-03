@@ -5,7 +5,7 @@
 (10 разделов, 29 ветвей, 499 страниц) и с продолжением в приложение: вход, сервисы с их статичной нижней панелью, устройства.
 
 Вход: docs/site-tree/unified-ext.json, docs/site-lk/{leaf-mapping-clean,menu,ontology,additions}.json.
-Выход: vault/40-reports/2026-12-03-karta-sajta-sloi.html (слои переключаются) и .pdf (A0: все слои и по странице на слой).
+Выход: vault/40-reports/2026-12-03-karta-sajta-sloi.html (слои переключаются) и .pdf (один лист A0 по ширине, все слои).
 Запуск: python3 scripts/build_site_layers_map.py
 
 Что известно: разделы, ветви, страницы, привязка страниц к сервисам, состав панелей сервисов (docs/site-lk).
@@ -259,13 +259,13 @@ doc = f"<!doctype html><html lang='ru'><head><meta charset='utf-8'><meta name='v
 os.makedirs(os.path.dirname(OUT_HTML), exist_ok=True)
 open(OUT_HTML, "w", encoding="utf-8").write(doc)
 
-# ------------------------------------------------------------------ PDF: A0 все слои + по странице на слой
+# ------------------------------------------------------------------ PDF: один лист, все слои
 from playwright.sync_api import sync_playwright
 tmpd = os.path.join(os.path.dirname(OUT_HTML), "_layers"); os.makedirs(tmpd, exist_ok=True)
 pdfs = []
 with sync_playwright() as pw:
     b = pw.chromium.launch(executable_path="/opt/pw-browsers/chromium", args=["--no-sandbox"])
-    for tag in (None, "web", "app", "mob", "desk"):
+    for tag in (None,):
         pg = b.new_page(viewport={"width": W, "height": 1200}); pg.set_default_timeout(0)
         pg.goto("file://" + OUT_HTML + (f"?only={tag}" if tag else "")); pg.wait_for_timeout(500)
         pg.add_style_tag(content="#bar{display:none!important}body{margin:0}.sc{overflow:visible}")
