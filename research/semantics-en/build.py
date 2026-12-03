@@ -14,11 +14,11 @@ trs = sorted(glob.glob("work/tr/shard_*.tsv"))
 print("shards", len(trs), flush=True)
 c.execute("create table tr(lang varchar, t varchar, en varchar, model varchar)")
 c.execute("insert into tr select * from read_csv($f, delim='\t', header=false, quote='', escape='', columns={'lang':'varchar','t':'varchar','en':'varchar','model':'varchar'}, auto_detect=false, strict_mode=false, null_padding=true)", {"f": trs})
-fx = sorted(glob.glob("work/tr_fix/fix_*.tsv"))
+fx = sorted(glob.glob("work/tr_fix/fix*.tsv"))
 if fx:
     c.execute("insert into tr select * from read_csv($f, delim='\t', header=false, quote='', escape='', columns={'lang':'varchar','t':'varchar','en':'varchar','model':'varchar'}, auto_detect=false, strict_mode=false, null_padding=true)", {"f": fx})
 print("glossary re-translations", len(fx), flush=True)
-c.execute("create table tru as select lang,t,arg_max(en, (model='glossary')::int) en, arg_max(model, (model='glossary')::int) model from tr group by 1,2")
+c.execute("create table tru as select lang,t,arg_max(en, (case model when 'names' then 2 when 'glossary' then 1 else 0 end)) en, arg_max(model, (case model when 'names' then 2 when 'glossary' then 1 else 0 end)) model from tr group by 1,2")
 
 # ---- флаги качества перевода ----
 INTERJ = {"mm-hmm", "yeah", "hey", "i'm sorry", "what", "no", "yes", "oh", "ugh", "wow", "huh", "okay", "i don't know", "i'm sorry. i don't know what to do", "yes, sir", "come on",
@@ -29,6 +29,7 @@ def suspect(lang, t, en):
     st = t.split()
     if len(st) <= 2 and (e in INTERJ or e.startswith("i'm gonna") or e.startswith("(signed)") or e.startswith("♪") or e.startswith("- ") or e.startswith("::")): return "interjection"
     if len(st) <= 2 and en.strip().endswith((".", "!", "?")) and not t.strip().endswith((".", "!", "?")) and len(e.split()) <= 4 and lang == "ru" and len(t) <= 8: return "sentence_from_token"
+    if re.search(r"\b(fuck\w*|shit\w*|bitch\w*|punk|asshole|dick)\b", e) and not re.search(r"fuck|shit|bitch", t.lower()): return "profanity"
     if len(t) <= 8 and len(en) > 4 * max(len(t), 3) + 6: return "length_ratio"
     return ""
 rows = c.execute("select lang,t,en,model from tru").fetchall()
@@ -57,6 +58,8 @@ c.execute("""create table f as select p.*,
          left join ov on ov.lang=p.lang and ov.t=p.phrase_original""")
 c.execute("alter table f add column phrase_en varchar")
 c.execute("update f set phrase_en = nullif(trim(regexp_replace(lower(phrase_en0), '[.!?]+$', '')), '')")
+c.execute("update f set translation_status='suspect_placeholder' where regexp_matches(phrase_en,'zorblax|quemlip|vandrux|blorvek|kintrop|glemfar|draxnol|fumprek|jandrel|wexlurp|zqa')")
+c.execute("update f set phrase_en = phrase_original where phrase_en is null")
 print(c.execute("select translation_status,count(*),round(sum(volume)) from f group by 1").fetchall(), flush=True)
 
 # ---- интент-ключ ----
@@ -91,7 +94,7 @@ def topic(e):
 
 u = c.execute("select distinct phrase_en from f where phrase_en is not null").df()
 print("unique english texts", len(u), flush=True)
-u["intent_key"] = [key(x) for x in u.phrase_en]
+u["intent_key"] = [key(x) or x.lower().strip() for x in u.phrase_en]
 u["topic"] = [topic(x) for x in u.phrase_en]
 c.register("ukey", u)
 c.execute("create table g as select f.*, ukey.intent_key exact_key, ukey.topic from f left join ukey using(phrase_en)")

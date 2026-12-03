@@ -95,5 +95,7 @@ def prepare(lang, text):
         if re.search(r"[A-Za-z]", core): out.append(tok); continue
         p = m.parse(core)[0]
         protect = (not m.word_is_known(core)) or "Abbr" in p.tag or "Orgn" in p.tag or "UNKN" in p.tag
-        out.append(tok.replace(core, translit(core)) if protect else tok)
+        if protect: out.append(tok.replace(core, translit(core)))
+        elif re.fullmatch(r"[а-яё\-]+", core) and {"Name", "Surn", "Patr", "Geox"} & set(p.tag.grammemes) and p.score >= 0.3: out.append(tok.replace(core, core.capitalize()))
+        else: out.append(tok)
     return "".join(out), subs
