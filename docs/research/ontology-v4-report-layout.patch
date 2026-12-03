@@ -1,0 +1,71 @@
+--- a/make_pdf_v4.py
++++ b/make_pdf_v4.py
+@@ -74,7 +74,13 @@
+         proportions=[.088,.398,.129,.143,.124,.118] if "Задача" in cache[0][1] else [.10,.34,.15,.11,.14,.16]
+     elif num==4:
+-        proportions=[.18,.34,.16,.32]
++        if cache[0]==["Код", "Операция", "Ожидаемый результат", "Граница"]:
++            proportions=[.10,.20,.38,.32]
++        else:
++            proportions=[.18,.34,.16,.32]
+     elif num==3:
+-        proportions=[.14,.42,.44]
++        if cache[0]==["Код", "Ветвь", "Что получает пользователь"]:
++            proportions=[.10,.37,.53]
++        else:
++            proportions=[.14,.42,.44]
+     else:
+         proportions=[1/num]*num
+--- a/make_report_v4.py
++++ b/make_report_v4.py
+@@ -1,2 +1,3 @@
++import csv
+ import re
+ from publish_v4 import ROOT,BUILD,OUT,NAME,MARKETS,FAMILIES,STATUSES,NEW_TYPES,NEW_RELATIONS,table,counter,load,num,fmt,fraction
+@@ -24,8 +25,25 @@
+         state_rows.append([item["id"]+" · "+item["label"],transition["state_from"]+" → "+transition["state_to"],transition["event"],transition["guard"]+". Основание — "+transition["evidence"]])
+ profiles=[[x["label"],x["terminology"],", ".join(x["questions"]),x["mapping_contract"]] for x in s["market_profiles"]]
++with (BUILD/"v4-tables/weighted-clusters.csv").open(encoding="utf-8-sig", newline="") as stream:
++    q19_clusters = {
++        row["cluster"]: float(row["global_weight"])
++        for row in csv.DictReader(stream)
++        if row["branch"] == "Q19"
++    }
++q19_share = next(row["v4_primary"] for row in q if row["id"] == "Q19")
++q19_overview = "Профиль профессии, стажировки и практика, вакансии по профилю обучения и маршрут трудоустройства"
++q19_detail = [
++    "**Стажировка и практика.** Q19.04 — найти место. Q19.07–Q19.11 — проверить обязательность практики, кто ищет место, оплату, зачёт и требования работодателя.",
++    "**Трудоустройство.** Q19.05 — найти вакансию, связанную с обучением. Q19.06 — разобраться, как перейти от обучения к работе. Доля трудоустроенных выпускников относится к Q07.03b, право на работу при конкретном миграционном статусе — к Q16.08.",
++    f"**Вес в корпусе.** На Q19 приходится {fmt(q19_share)} суммарного веса распознанных задач. Кластер стажировок, практики и ученичества составляет {fmt(q19_clusters['Q19:internship'])} в том же знаменателе. Совмещённый кластер профессий, зарплат и трудоустройства — {fmt(q19_clusters['Q19:career'])}.",
++]
+ atomic=[]
+ for b in s["question_branches"]:
+     leaves=[x for x in s["question_leaves"] if x["parent_id"]==b["id"]]
+-    atomic.extend([f"### {b['id']} · {b['label']}","",table(["ID","Операция","Контракт ответа"],[[l["id"],l["label"],l["answer_contract"]] for l in leaves])])
++    atomic.extend([f"### {b['id']} · {b['label']}", ""])
++    if b["id"] == "Q19":
++        for paragraph in q19_detail:
++            atomic.extend([paragraph, ""])
++    atomic.append(table(["ID","Операция","Контракт ответа"],[[l["id"],l["label"],l["answer_contract"]] for l in leaves]))
+ vals={
+  "RAW":num(n["raw_observations"]),"TERMS":num(n["unique_queries"]),"MEASURES":num(n["assignments"]),"ORIGINAL":num(n["original_rows_crosschecked"]),
+@@ -41,5 +59,7 @@
+  "STATES":table(["Носитель","Переход","Событие","Проверка"],state_rows),
+  "LEAVES_ADDED":table(["Код","Операция","Ожидаемый результат","Граница"],[[a["id"],a["label"],a["answer_contract"],a["neighbor_rule"]] for a in delta["question_leaves_add"]]),
+- "PROFILES":table(["Профиль","Термин","Ветви","Граница"],profiles),"ATOMIC":"\n".join(atomic),
++ "PROFILES":table(["Профиль","Термин","Ветви","Граница"],profiles),
++ "BRANCH_OVERVIEW":table(["Код","Ветвь","Что получает пользователь"],[[b["id"],b["label"],q19_overview if b["id"] == "Q19" else b["answer_contract"]] for b in s["question_branches"]]),
++ "ATOMIC":"\n".join(atomic),
+ }
+ text=(ROOT/"report_v4.md").read_text(encoding="utf-8")
+--- a/report_v4.md
++++ b/report_v4.md
+@@ -97,4 +97,8 @@
+ При проектировании каталога подбор списка, календарь набора, применимость допуска и шаг подачи остаются отдельными результатами. Выбор страны, формата, ступени, срока и финансирования уточняет каждую задачу. Названия учреждений полезны для поиска карточек и разрешения омонимов. Для оплаты и консультации нужны самостоятельная операция пользователя, объект услуги и доказательства конверсии. Приоритет редкой критичной проверки зависит от её применимости и цены ошибки.
+ 
++## Справочник ветвей Q01–Q22
++
++@BRANCH_OVERVIEW@
++
+ ## Полное дерево задач
+ 
