@@ -1,0 +1,801 @@
+phrase_en,vol,stratum,pred_v2,pred_src_v2,auditor_label
+terrace community middle school reviews,30.0,rule_edu,N01.02,rule,N01.02
+umich acceptance rate,27000.0,rule_top,Q07.02,rule,Q09.08
+camen helen nikolaevna,8.0,ml,OUT.GEN,ml,OUT.GEN
+uchi.ru login,65445.0,rule_top,NAV,rule,NAV
+office of pgups,1.0,rule_outgen,Q03.01,ml,Q03.01
+uci acceptance rate,14000.0,rule_top,Q07.02,rule,Q09.08
+ugntu programming,1.0,ml,Q06.02a,ml,Q04.01
+what is the highest seam,3.0,rule_outgen,OUT.GEN,ml,OUT.GEN
+els official site,1.0,ml,NAV,ml,UNK
+who's the main man in the woods,0.0,rule_outgen,Q19.01,ml,OUT.GEN
+university programs in ontario,10.0,rule_edu,Q06.02a,rule,Q06.02a
+education in saudi arabia,150.0,rule_unk,UNK,rule,Q02.01
+bowman is who,17.0,rule_outgen,OUT.GEN,ml,OUT.GEN
+irkutsk law institute address,2.0,rule_edu,Q03.03,rule,Q03.03
+rutherford county schools,6300.0,rule_top,N01.06,rule,N01.01
+petersburg economist,0.0,rule_outgen,OUT.GEN,rule,OUT.GEN
+cv core skills,70.0,ml,Q19.k01,ml,Q19.k01
+dsst conservatory green middle school,200.0,rule_edu,N01.01,rule,N01.01
+what after generation z,10.0,ml,OUT.GEN,ml,OUT.GEN
+last letter,27.0,ml,OUT.GEN,ml,OUT.GEN
+kazan military school after grade 9,9.0,rule_edu,N01.08,rule,N01.08
+god never disturbs the joy of his children,10.0,rule_outgen,OUT.GEN,ml,OUT.GEN
+motorist in mahachkala by foreign name,8.0,rule_outgen,OUT.GEN,rule,OUT.GEN
+piper high school,5200.0,rule_top,N01.01,rule,N01.01
+1c requirements developer,1.0,rule_outgen,OUT.GEN,rule,Q19.01
+moscow industrial college transport technology centre ocakow sh 26 moscow reviews,3.0,ml,Q06.01,ml,Q07.04
+wisconsin lutheran college dorms,100.0,rule_edu,Q18.01,rule,Q18.01
+2021 how to get a visa,2.0,ml,Q16.01a,ml,Q16.01a
+medical ambulance courses,4.0,rule_unk,Q06.02a,ml,Q06.02a
+how much a university teacher receives,9.0,ml,Q19.03,ml,Q19.03
+nmits it diamond in spb,9.0,rule_outgen,OUT.GEN,rule,UNK
+what forestry does,51.0,rule_outgen,Q19.01,ml,Q19.01
+school computer amicians,10.0,rule_unk,UNK,rule,OUT.GEN
+which professions with animals there are,60.0,ml,Q19.x01,ml,Q19.x01
+new siberian military command school g novosibirsk,9.0,ml,N01.08,ml,Q03.01
+wrong name in the diploma,0.0,rule_unk,UNK,rule,NEW:Correct error in diploma
+coo post decrypting,8.0,rule_outgen,OUT.GEN,rule,UNK
+mrs. ivt,25.0,rule_outgen,OUT.GEN,rule,UNK
+marriage with separation of property,60.0,ml,OUT.ADMIN,ml,OUT.ADMIN
+2 newton of task law,13.0,rule_outgen,OUT.GEN,rule,Q20.01
+renovation institute,1.0,rule_edu,Q03.01,rule,Q03.01
+ranepa spb lists of incoming 2024,1.0,rule_outgen,OUT.GEN,rule,Q09.09a
+shebalina omsk school,28.0,rule_edu,N01.01,rule,N01.01
+sakhid,21.0,ml,Q03.01,ml,UNK
+pittsburgh college acceptance rate,30.0,rule_edu,Q07.02,rule,Q09.08
+how much is msu at the medical school,4.0,rule_unk,Q14.01,ml,Q14.01
+staley,0.0,ml,OUT.GEN,ml,OUT.GEN
+serov medical college official website,79.0,rule_edu,Q03.01,rule,Q03.01
+valeolog instructor who is,7.0,ml,Q06.02a,ml,Q19.01
+chemical consultation,16.0,rule_outgen,Q19.01,ml,Q20.x01
+staropol college of art,6.0,rule_edu,Q06.01,rule,Q03.01
+auburn acceptance rate,15000.0,rule_top,Q07.02,rule,Q09.08
+college vet,169.0,rule_edu,Q03.01,rule,Q06.01
+profvygoranie r,3.0,rule_outgen,OUT.GEN,rule,OUT.GEN
+john boyle aaa,0.0,ml,OUT.GEN,ml,OUT.GEN
+a&m v osu,0.0,rule_edu,Q03.01,rule,OUT.SPORT
+grand island schools,150.0,rule_unk,UNK,rule,N01.01
+integration of the xi century school,23.0,rule_edu,N01.01,rule,N01.01
+benton preschool and childcare,10.0,rule_edu,N04.01,rule,N04.01
+"hotel business after 11th grade, which is to be turned over",6.0,rule_outgen,OUT.GEN,rule,Q06.02a
+imperial college london,27000.0,rule_top,Q03.01,rule,Q03.01
+bgtu bryansk contacts,8.0,ml,NAV,ml,Q21.01
+ap music theory units,50.0,ml,OUT.GEN,rule,Q20.01
+red mountain highschool,10.0,rule_outgen,OUT.GEN,rule,N01.01
+what is middle college,100.0,ml,Q06.01,ml,Q03.x01
+:: 111 zoltoest,13.0,ml,OUT.GEN,ml,OUT.GEN
+institute for the culture of vocals,3.0,rule_edu,Q03.01,rule,Q03.01
+programming training from zero,17.0,ml,Q06.02a,ml,Q06.02a
+coolidge scholarship,5400.0,rule_top,Q15.01,rule,Q15.01
+test nsi,0.0,rule_unk,Q10.01,ml,UNK
+chef of which is the best,13.0,ml,Q07.01,ml,OUT.GEN
+facts about travel agents,10.0,ml,Q19.01,ml,OUT.GEN
+hendrix college,6100.0,rule_top,Q03.01,rule,Q03.01
+shorten training with abitur,50.0,ml,Q06.02a,ml,Q05.06
+howard application deadline,60.0,rule_edu,Q11.02,rule,Q11.02
+how many institutions in omsk,12.0,ml,Q06.01,ml,Q06.01
+yuugppu chelyabinsk,13.0,ml,Q03.01,ml,Q03.01
+bridgewater state university,6500.0,rule_top,Q03.01,rule,Q03.01
+what to do after college uk,30.0,rule_unk,Q06.02a,ml,Q01.06
+is royal roads a good university,0.0,rule_edu,Q03.01,rule,Q07.02
+history olympics 10th grade,30.0,rule_outgen,Q10.01,ml,Q10.01
+20 chemical task,0.0,rule_outgen,OUT.GEN,rule,Q20.01
+car in avtoservise,4.0,rule_outgen,OUT.GEN,ml,OUT.GEN
+stanford acceptance rate,27000.0,rule_top,Q07.02,rule,Q09.08
+rules for the establishment of fifth-thirsty traffic,17.0,ml,OUT.GEN,ml,OUT.ADMIN
+boston male to female ratio,10.0,ml,OUT.GEN,ml,OUT.PLACE
+catholic university of lille,5500.0,rule_top,Q03.01,rule,Q03.01
+microsoft course singapore,100.0,ml,Q06.02a,ml,Q06.02a
+msu historian,2.0,ml,OUT.GEN,rule,Q04.01
+nkse novosysköskossev college,106.0,rule_edu,Q03.01,rule,Q03.01
+zemskovoy school is officially an official school,1.0,rule_unk,UNK,rule,N01.01
+moscow street small house 10,1.0,ml,N04.01,ml,OUT.PLACE
+good sat scores,4300.0,rule_edu,Q10.06b,rule,Q10.06b
+lower city medical college,5775.0,rule_top,Q03.01,rule,Q03.01
+career-oriented career tests with answers,1.0,rule_unk,Q01.02,ml,Q01.02
+international primary school shanghai,10.0,rule_edu,N01.07,rule,N01.01
+rsuh online learning,16.0,rule_unk,UNK,rule,Q05.03a
+south kingsville kinder,0.0,rule_edu,N04.01,rule,N04.01
+early arrival of hse,8.0,ml,OUT.GEN,rule,UNK
+kennard dale high school,600.0,rule_edu,N01.01,rule,N01.01
+sem manager,0.0,ml,Q19.01,ml,Q19.01
+when does internship have to be paid,30.0,rule_edu,Q19.04,rule,Q19.09
+suny oswego,12000.0,rule_top,Q03.01,rule,Q03.01
+ssmu score,9.0,ml,Q09.08,ml,Q09.07
+mslu additional education,38.0,ml,Q06.02a,ml,Q06.02a
+the role of journalism in society,4.0,rule_outgen,Q19.01,ml,OUT.GEN
+how to become a prison officer,40.0,rule_edu,Q01.05,rule,Q19.02a
+school inge paris,90.0,rule_unk,UNK,rule,Q03.01
+unc sat,90.0,rule_unk,UNK,rule,Q09.07
+military chair at the financial university under the government rf,3.0,rule_unk,UNK,rule,UNK
+the hubans of misis,2.0,ml,OUT.GEN,ml,UNK
+language errors,0.0,rule_outgen,OUT.GEN,ml,OUT.TEACH
+9th grade final interview,24.0,ml,Q10.01,ml,Q10.01
+gbpou samara choreographic college,11.0,rule_edu,Q03.01,rule,Q03.01
+phillips exeter academy,12000.0,rule_top,N01.01,rule,N01.01
+"biologist, how many students",3.0,rule_unk,UNK,rule,UNK
+camden family day care,30.0,rule_edu,N04.03,rule,N04.01
+gasu additional education,24.0,ml,Q06.02a,ml,Q06.02a
+uf acceptance rate,17000.0,rule_top,Q07.02,rule,Q09.08
+rostov's cancer is great,0.0,rule_outgen,OUT.GEN,ml,OUT.GEN
+nokk website,28.0,ml,Q03.01,ml,UNK
+"waiting for your answer, please accept",0.0,ml,OUT.GEN,ml,OUT.GEN
+grossmont college,9900.0,rule_top,Q03.01,rule,Q03.01
+hfse international school fees,0.0,rule_edu,N01.01,rule,Q14.01
+apply for college through the gosuslugi portal,2.0,rule_edu,NAV,rule,Q11.01
+how much do data analysts earn in russia,10.0,rule_edu,Q19.03,rule,Q19.03
+"faculty of law, tvgu",178.0,rule_unk,Q03.02,ml,Q03.02
+best sankt lyceums in petersburg,21.0,ml,Q07.01,ml,N01.05
+eagan knowledge beginnings,20.0,ml,N04.01,ml,N04.01
+faculty list,15.0,ml,Q07.01,ml,Q03.02
+junior senior freshman,2.0,rule_outgen,OUT.GEN,rule,Q02.03
+waterford tuition,10.0,rule_edu,Q14.01,rule,Q14.01
+training car,50.0,rule_outgen,Q06.02a,ml,OUT.GEN
+degree in it,350.0,rule_unk,UNK,rule,Q06.02a
+community colleges near me,22000.0,rule_top,Q06.01,rule,Q06.01
+is it difficult to study as a pastry cooker,4.0,rule_unk,UNK,rule,Q06.05
+the following items are required for legal assistance after 9 years,1.0,ml,OUT.ADMIN,ml,UNK
+psychologist kubstu,3.0,rule_outgen,OUT.GEN,rule,Q04.01
+ligpu main page,19.0,ml,NAV,ml,Q03.01
+department of space research,65.0,rule_outgen,OUT.GEN,rule,Q03.02
+kerouac on the road,250.0,ml,OUT.GEN,ml,OUT.GEN
+i'm the blogger test,13.0,rule_unk,OUT.GEN,ml,OUT.GEN
+education educator in bavaria salary,10.0,rule_edu,Q19.03,rule,Q19.03
+college programs for students,10.0,rule_edu,Q06.02a,rule,Q06.02a
+healy high school,10.0,rule_edu,N01.01,rule,N01.01
+or one travels a lot,10.0,ml,OUT.GEN,ml,OUT.GEN
+how much does a brow master make,8.0,rule_edu,Q19.03,rule,Q19.03
+what is the normal gpa,50.0,rule_edu,Q10.02b,rule,Q10.06b
+leti opening test dates,0.0,rule_edu,Q10.03,rule,Q10.03
+moreno valley college,13000.0,rule_top,Q03.01,rule,Q03.01
+university of east anglia,8300.0,rule_top,Q03.01,rule,Q03.01
+vanderbilt yearly tuition,80.0,rule_edu,Q14.01,rule,Q14.01
+what do mechanics make,30.0,ml,Q19.01,ml,Q19.03
+general registration,10.0,ml,Q10.04,ml,UNK
+d 1 3 access 9,4.0,rule_outgen,OUT.GEN,rule,OUT.GEN
+training period painter and painter,20.0,ml,Q06.02a,ml,Q05.06
+hazelgrove early education centre,100.0,ml,N04.01,ml,N04.01
+digital andalusia bonus request,20.0,ml,NAV,ml,Q15.04
+free courses sevilla,150.0,rule_edu,Q06.02a,rule,Q06.02a
+mechanically constructed operator,36.0,ml,Q01.05,ml,OUT.GEN
+private school what is it,19.0,rule_edu,N01.04,rule,N01.07
+find rectangular triangle catheter,10.0,rule_outgen,OUT.GEN,ml,OUT.TEACH
+44 out of 100 is what grade,6.0,rule_edu,N02.02,rule,Q10.06a
+how to become osteopath,700.0,rule_edu,Q01.05,rule,Q19.06
+samara university graphic design,14.0,rule_edu,Q03.01,rule,Q04.01
+your plan your planet,10.0,ml,OUT.GEN,ml,OUT.GEN
+qualifications of a nurse,20.0,ml,Q01.05,ml,Q19.02a
+the economist's main task,0.0,ml,Q19.01,ml,Q19.01
+i'm sure it's easier to give up on ege physics or chemistry,10.0,rule_outgen,Q10.01,ml,Q10.x02
+industrial design colleges in india,70.0,rule_edu,Q06.02a,rule,Q06.01
+3d optical measurement,60.0,ml,OUT.BRAND,ml,OUT.GEN
+which are the most difficult pro bacs,0.0,ml,Q10.x02,ml,Q10.01
+ajmera global school,450.0,rule_edu,N01.01,rule,N01.01
+how to understand what kind of field you're in,12.0,ml,Q19.01,ml,Q01.01
+gpou kmk krasnokamensk,11.0,rule_outgen,Q03.01,ml,Q03.01
+where it's best to learn how to be a psychologist,0.0,rule_edu,Q01.05,rule,Q06.02a
+moscow institute of utilities,1.0,rule_edu,Q03.01,rule,Q03.01
+health manager,400.0,ml,Q19.01,ml,Q19.01
+second higher ranepa,61.0,rule_outgen,OUT.GEN,rule,Q06.02a
+rnrmu college,29.0,rule_edu,Q03.01,rule,Q03.01
+downey high school,6500.0,rule_top,N01.01,rule,Q03.01
+best school district in md,0.0,rule_edu,N01.05,rule,N01.05
+taess00021,0.0,ml,NAV,ml,UNK
+crous scholarship,6600.0,rule_top,Q15.01,rule,Q15.01
+canada specialisations for colombians,0.0,rule_outgen,OUT.GEN,rule,Q06.02a
+university of sydney ranking in world,0.0,rule_edu,Q07.01,rule,Q07.01
+♪ i'm going to graduate school ♪ ♪ it's like,37.0,rule_unk,UNK,rule,OUT.GEN
+uni würzburg master psychology,50.0,ml,Q06.02a,ml,Q04.01
+study criminology barcelona,0.0,ml,Q06.02a,ml,Q06.02a
+medical 1 college,10137.0,rule_top,Q03.01,rule,Q03.01
+sosh 6 the official website,4.0,ml,Q03.01,ml,N01.01
+rudn university foreign division,4.0,rule_edu,Q03.01,rule,Q03.02
+italy 2023 at the beginning of school,0.0,rule_unk,UNK,rule,N02.05
+profakademiya advanced training courses,47.0,ml,Q06.02a,ml,Q06.02a
+brooklyn areas,5.0,ml,OUT.PLACE,ml,OUT.PLACE
+vtc mail,300.0,ml,NAV,ml,NAV
+kyrov polytechnic college of leningrad region official website,10.0,rule_edu,Q06.01,rule,Q03.01
+top uni aus,10.0,ml,Q07.01,ml,Q07.01
+graduate schools in europe,20.0,rule_edu,Q06.01,rule,Q06.01
+master &apos; s degree in price,17.0,rule_edu,Q06.02a,rule,UNK
+lea laps,20.0,rule_outgen,OUT.GEN,rule,OUT.GEN
+university of michigan ann arbor,5300.0,rule_top,Q03.01,rule,Q03.01
+how to write an example internship report,0.0,rule_outgen,OUT.GEN,rule,Q17.11
+what gpa do med schools look at,30.0,rule_edu,Q09.02,rule,Q09.02
+dreaming of betrayal,100.0,ml,OUT.GEN,ml,OUT.GEN
+chief of road construction equipment,0.0,ml,Q19.01,ml,OUT.GEN
+guap lists of listed 2024,1.0,rule_outgen,OUT.GEN,rule,Q09.09a
+how to learn to express your thoughts correctly and to speak beautifully,1.0,rule_unk,UNK,rule,OUT.GEN
+tald college of arts,62.0,rule_edu,Q06.01,rule,Q03.01
+what the world's largest university is,3.0,rule_unk,UNK,rule,OUT.GEN
+educator person with disabilities,0.0,ml,Q19.01,ml,Q19.02a
+dual studies public service berlin,150.0,rule_outgen,OUT.GEN,rule,Q06.02a
+seedang university,100.0,rule_edu,Q03.01,rule,Q03.01
+number of teachers in the united states,20.0,rule_unk,UNK,rule,Q07.k01
+sat results time,20.0,rule_unk,UNK,rule,Q10.x06
+carlov vitaly ivanovich,1.0,ml,OUT.GEN,ml,OUT.GEN
+todes from how many years they take children,4.0,ml,OUT.GEN,rule,UNK
+metropolitan state university of denver,5300.0,rule_top,Q03.01,rule,Q03.01
+vgna,80.0,ml,Q03.01,ml,Q03.01
+rights to tram category,6.0,rule_outgen,OUT.GEN,rule,OUT.ADMIN
+ranepa spb master &apos; s degree,498.0,ml,Q06.02a,ml,Q06.02a
+basic school nalbach,50.0,rule_edu,N01.01,rule,N01.01
+det staff portal,12000.0,rule_top,NAV,rule,NAV
+bell primary school ranking,10.0,rule_edu,N01.03,rule,N01.03
+social awareness answers to questions,1.0,rule_outgen,OUT.GEN,rule,OUT.TEACH
+cyber security salary,6100.0,rule_top,Q19.03,rule,Q19.03
+nordik it,2.0,ml,Q03.01,ml,UNK
+alexeiev's ngtu partners,2.0,ml,Q03.01,ml,UNK
+i'm sure you should give it to a diplomat at mgimo,1.0,rule_outgen,Q22.01a,ml,Q19.01
+environmental management systems,150.0,rule_outgen,OUT.GEN,rule,OUT.GEN
+land administration specialist zp,1.0,ml,Q19.01,ml,Q19.03
+sutuguina mgsu,7.0,ml,Q03.01,ml,OUT.GEN
+promotrans saint briec,0.0,rule_outgen,Q03.01,ml,UNK
+when do you have to take sat,10.0,ml,UNK,rule,Q10.03
+schools near me,108000.0,rule_top,Q06.01,rule,N01.04
+college 35 moscow,217.0,rule_edu,Q03.01,rule,Q03.01
+learning steps granby ct,10.0,rule_unk,UNK,rule,N04.01
+3 year old preschool progress report,20.0,rule_edu,N04.01,rule,N04.07
+cert 3 in fitness,600.0,ml,Q06.02a,ml,Q04.01
+improvement f,600.0,rule_outgen,OUT.GEN,ml,UNK
+rodolfo 2,30.0,ml,OUT.GEN,ml,OUT.GEN
+nickiforov mountain,14.0,ml,OUT.PLACE,ml,OUT.GEN
+the main role of the teacher in organizing children &apos; s musical development,7.0,rule_unk,N04.01,ml,OUT.TEACH
+seventh heaven meaning,30.0,rule_outgen,OUT.GEN,ml,OUT.GEN
+apex high school,5500.0,rule_top,N01.01,rule,N01.01
+marina victorovna's bone,4.0,ml,OUT.GEN,ml,OUT.GEN
+daycare price utah,20.0,rule_edu,N04.04,rule,N04.04
+best school districts philadelphia,10.0,rule_edu,N01.05,rule,N01.05
+pediatric university spb official website,6202.0,rule_top,Q03.01,rule,Q03.01
+westwood high school,9700.0,rule_top,N01.01,rule,N01.01
+harvard medical school,29000.0,rule_top,Q03.01,rule,Q03.02
+estranged students,60.0,rule_unk,UNK,rule,OUT.GEN
+cancellation of ege 2026,304.0,rule_outgen,OUT.GEN,rule,Q10.01
+why is art important in schools,60.0,rule_unk,UNK,rule,OUT.GEN
+mississippi college,9200.0,rule_top,Q03.01,rule,Q03.01
+international institutions are,3.0,ml,Q06.01,ml,OUT.GEN
+rgup spb vacancy,10.0,ml,Q07.03b,ml,Q19.05
+medical college 1 in moscow official website,18.0,rule_edu,Q03.01,rule,Q03.01
+richard mayer multimedia training,1.0,ml,Q06.02a,ml,OUT.TEACH
+sirius 8th grade olympics,24.0,ml,N01.03,ml,Q10.01
+begas balga,2.0,rule_outgen,OUT.PLACE,ml,OUT.GEN
+bears svetlana nikolaevna,19.0,ml,OUT.GEN,ml,OUT.GEN
+imperfect verb,600.0,ml,OUT.TEACH,ml,OUT.TEACH
+the form of learning distance what is,9.0,ml,Q05.03a,ml,Q05.03a
+georgia gwinnet college,10.0,rule_edu,Q03.01,rule,Q03.01
+forms chromosomes,300.0,ml,OUT.TEACH,ml,OUT.TEACH
+gcse results day 2026,42000.0,rule_top,Q12.x01,rule,Q10.x06
+technical supervision of construction training,4.0,ml,Q06.01,ml,Q06.02a
+bauman mstu portal,6250.0,rule_top,NAV,rule,NAV
+lycee honors estienne d'orves,30.0,rule_outgen,OUT.GEN,rule,N01.01
+vyatgu statements,1.0,rule_outgen,OUT.GEN,rule,Q09.09a
+higher education aichi,23.0,rule_unk,Q06.02a,ml,Q02.01
+west running brook middle school,100.0,rule_edu,N01.01,rule,N01.01
+english language competitions for schoolchildren 2025,0.0,ml,Q06.02a,ml,Q10.01
+ukrainian state university g yekaterinburg,1.0,rule_edu,Q03.01,rule,Q03.01
+accept cookies,60.0,ml,NAV,ml,OUT.GEN
+sikh people,400.0,ml,OUT.GEN,ml,OUT.GEN
+southeast middle school,5100.0,rule_top,N01.01,rule,N01.01
+tech lead job description,0.0,rule_edu,Q19.01,rule,Q19.01
+eduard meerovich bazelyan,5.0,ml,OUT.GEN,ml,OUT.GEN
+74 gardens,1.0,rule_outgen,OUT.PLACE,ml,N04.02
+types of doctors and their salaries,3.0,ml,Q19.03,ml,Q19.03
+police guard,12.0,rule_outgen,Q19.01,ml,OUT.GEN
+art universities in belarus,2.0,rule_edu,Q06.02a,rule,Q06.01
+biola university,11000.0,rule_top,Q03.01,rule,Q03.01
+who is a brown jordanian,150.0,rule_unk,OUT.GEN,ml,OUT.GEN
+phd in psychology usa,20.0,rule_edu,Q06.02a,rule,Q06.02a
+white week february,10.0,ml,OUT.GEN,ml,OUT.GEN
+what state is purdue global university in,10.0,rule_edu,Q03.03,rule,Q03.01
+armawair medical school,8.0,rule_unk,Q06.02a,ml,Q03.01
+analytic verbs,60.0,rule_outgen,OUT.TEACH,ml,OUT.TEACH
+santa clara university quarter or semester,10.0,rule_edu,Q03.01,rule,Q02.03
+"barnaul polytechnic college altai, official website",3.0,rule_edu,Q03.01,rule,Q03.01
+elizarovski police school,0.0,rule_edu,N01.01,rule,Q03.01
+conditions for admission to the ph.d,2.0,ml,Q11.03a,ml,Q09.01
+sat exam,26000.0,rule_top,Q10.01,rule,Q10.01
+rudn university university,7131.0,rule_top,Q03.01,rule,Q03.01
+how many school years are there,40.0,ml,Q05.06,ml,Q02.01
+misercordia university,70.0,rule_edu,Q03.01,rule,Q03.01
+ylae,20.0,rule_outgen,OUT.GEN,rule,UNK
+uni of wisconsin madison,60.0,ml,Q06.01,ml,Q03.01
+jobtest prep,60.0,ml,Q20.04,ml,Q20.04
+when oge begins,13.0,rule_outgen,OUT.GEN,rule,Q10.03
+university of bradford ranking uk,10.0,rule_edu,Q07.01,rule,Q07.01
+jose marti mast,700.0,ml,OUT.GEN,ml,UNK
+i'm sure you need to turn in the east side,2.0,ml,Q03.03,ml,OUT.GEN
+joining chinese university,23.0,rule_edu,Q03.01,rule,Q11.k02
+law school concentrations,90.0,rule_unk,UNK,rule,Q04.03
+john monash science school,1700.0,rule_edu,N01.01,rule,N01.01
+casabianca giocante,30.0,ml,OUT.GEN,rule,OUT.GEN
+university of portsmouth england,9900.0,rule_top,Q03.01,rule,Q03.01
+spanish college of arts,4.0,rule_edu,Q06.01,rule,Q06.01
+what is the minimum pay rate in australia,40.0,ml,Q19.03,ml,OUT.ADMIN
+what occupations can be acquired after the ninth grade of a girl's list of occupations,18.0,rule_edu,Q19.x01,rule,Q06.02a
+hospitality management possible jobs,30.0,rule_unk,Q19.06,ml,Q19.06
+barabinski zhd college,37.0,rule_edu,Q03.01,rule,Q03.01
+"ege, part one, russian",51.0,ml,Q10.01,ml,Q10.02a
+experience of studying abroad in the united states,60.0,rule_edu,Q06.02a,rule,Q07.04
+mfts roat mite,15.0,ml,NAV,ml,UNK
+how to calculate relative frequency,10.0,ml,OUT.GEN,rule,OUT.TEACH
+penn state acceptance rate,34000.0,rule_top,Q07.02,rule,Q09.08
+how much does the train make,14.0,rule_edu,Q19.03,rule,Q19.03
+3 schools of the city of dedovsk,39.0,rule_unk,UNK,rule,N01.01
+alvernia montessori school,70.0,rule_edu,N04.01,rule,N01.01
+i'm sure they'll be rounding up the certificate,0.0,rule_edu,Q06.02a,rule,UNK
+radiologist studies,150.0,rule_outgen,OUT.GEN,rule,Q19.06
+american sports games,30.0,ml,OUT.SPORT,ml,OUT.SPORT
+vocational education in fkis,0.0,rule_edu,Q06.01,rule,UNK
+concerts today in cordoba,100.0,ml,OUT.GEN,ml,OUT.PLACE
+petrov valeria igorna jaroslavl,0.0,rule_outgen,OUT.GEN,rule,OUT.GEN
+foundayschen,10.0,ml,OUT.GEN,ml,UNK
+idp education vietnam,80.0,rule_unk,UNK,rule,Q03.01
+woodley hills,100.0,ml,OUT.PLACE,ml,OUT.PLACE
+dstu after the ninth grade of rostov's specialty in dona,17.0,ml,Q06.02a,ml,Q06.02a
+web design day,5.0,ml,OUT.GEN,ml,OUT.GEN
+mba graduate,100.0,rule_edu,Q06.02a,rule,UNK
+guide plan,0.0,ml,Q20.05,ml,OUT.GEN
+how long should a cv personal statement be,90.0,rule_edu,Q11.x05,rule,Q11.x05
+conclusion of the ege essay on russian,4.0,rule_outgen,Q10.01,ml,OUT.TEACH
+master of teaching early childhood cdu,20.0,rule_edu,Q06.02a,rule,Q04.01
+amazonca width,100.0,rule_outgen,OUT.GEN,ml,OUT.GEN
+the shortest education,1.0,rule_unk,UNK,rule,Q05.06
+cyberbezopasnosti training,2.0,rule_outgen,Q06.01,ml,Q06.02a
+how ege delivery will take place in 2020,1.0,rule_outgen,OUT.GEN,rule,Q10.01
+"is bayonne, nj ghetto",100.0,ml,OUT.BRAND,ml,OUT.PLACE
+the sharqa special education,60.0,rule_unk,Q06.02a,ml,Q18.05
+drambeach poster 2026,350.0,ml,OUT.BRAND,ml,OUT.GEN
+jeweller as a profession,2.0,ml,Q19.01,ml,Q19.01
+owis singapore fees,10.0,rule_outgen,OUT.GEN,rule,Q14.01
+galiev kgasu,15.0,ml,Q03.01,ml,OUT.GEN
+kostrom regional medical college,46.0,rule_edu,Q03.01,rule,Q03.01
+school certificate series and number,19.0,rule_edu,Q06.02a,rule,Q13.03
+ludwig maximilian university of munich,6500.0,rule_top,Q03.01,rule,Q03.01
+all-wedd poltavtseva carpentry school,23.0,rule_unk,Q06.01,ml,Q03.01
+school holiday 2026,127000.0,rule_top,N02.05,rule,N02.05
+lotus bridge international school,20.0,rule_edu,N01.01,rule,N01.01
+liverpool hope university,6900.0,rule_top,Q03.01,rule,Q03.01
+ucla,307000.0,rule_top,Q03.01,rule,Q03.01
+csu sat scores,10.0,rule_edu,Q09.08,rule,Q09.07
+the course of training in vuze is,249.0,ml,Q06.02a,ml,Q04.03
+st olaf college,8200.0,rule_top,Q03.01,rule,Q03.01
+number one community college in california,50.0,rule_edu,Q06.01,rule,Q07.01
+math tutoring services,250.0,rule_edu,Q20.x01,rule,Q20.x01
+what can you do with a science degree,60.0,rule_edu,Q19.06,rule,Q19.06
+to whom to approach after 11,314.0,rule_outgen,OUT.GEN,rule,Q01.06
+military space academy spb,15.0,ml,N01.08,ml,Q03.01
+purdue university ranking us news,80.0,rule_edu,Q07.01,rule,Q07.01
+msu ogareva isi,66.0,ml,Q03.01,ml,UNK
+what items are needed to get into the driver's office,3.0,ml,Q11.03a,ml,OUT.ADMIN
+michigan state university us news,30.0,rule_edu,Q03.01,rule,Q07.01
+the teacher school,1.0,rule_unk,Q19.01,ml,Q06.02a
+rudn university what a subway is next to,32.0,rule_edu,Q03.01,rule,Q03.03
+is university of bedfordshire good,30.0,ml,Q03.01,ml,Q07.02
+stankin is a university rating,33.0,rule_edu,Q03.01,rule,Q07.01
+northern illinois university,9700.0,rule_top,Q03.01,rule,Q03.01
+specialist in the public prosecutor &apos; s office,16.0,ml,Q19.01,ml,Q19.01
+riverview high school,7200.0,rule_top,N01.01,rule,N01.01
+"crisis psychologist, higher education",0.0,ml,Q06.02a,ml,Q06.02a
+how many primary points in russian ege,13.0,rule_outgen,Q10.06a,ml,Q10.06a
+what to do with a ferry,30.0,rule_outgen,OUT.GEN,ml,OUT.GEN
+college of the sequoias,7800.0,rule_top,Q06.01,rule,Q03.01
+guilford college,9700.0,rule_top,Q03.01,rule,Q03.01
+moscow zootechnic institute,0.0,rule_edu,Q03.01,rule,Q03.01
+academy rkhbz kostrom,193.0,rule_unk,UNK,rule,Q03.01
+skilled trades training near me,20.0,rule_edu,Q06.01,rule,Q06.02a
+reduction sncf student,200.0,rule_unk,UNK,rule,OUT.ADMIN
+calculate perimeter circle with diameter,20.0,ml,OUT.TEACH,ml,OUT.TEACH
+fsj training,50.0,rule_outgen,OUT.GEN,rule,UNK
+ege social studies 2026,176.0,ml,Q10.01,ml,Q10.01
+german holiday for schoolchildren,28.0,rule_outgen,Q06.02a,ml,N02.05
+the chimezov horse,3.0,ml,OUT.GEN,ml,OUT.GEN
+paps,10.0,ml,Q03.01,ml,UNK
+sparta school on the youth official website,2.0,rule_edu,N01.11,rule,N01.01
+medical school in railway,1.0,rule_edu,Q06.02a,rule,Q03.01
+idiatulin arthur wagizovich,8.0,ml,OUT.GEN,ml,OUT.GEN
+what is called 9th grade,40.0,rule_outgen,OUT.GEN,rule,Q02.02
+mgutu sound official website,425.0,ml,Q03.01,ml,Q03.01
+georgia university,5200.0,rule_top,Q03.01,rule,Q03.01
+e cubed,90.0,rule_outgen,OUT.GEN,rule,UNK
+clemson university,72000.0,rule_top,Q03.01,rule,Q03.01
+the easiest job for girls,0.0,rule_unk,UNK,rule,UNK
+military school,24000.0,rule_top,N01.08,rule,N01.08
+how to know the date of beginning of training in vuze,37.0,rule_outgen,OUT.GEN,rule,Q05.04
+public relations and advertising in moscow,34.0,rule_outgen,OUT.GEN,rule,Q06.02a
+mystudent,30.0,rule_outgen,OUT.GEN,ml,NAV
+top nj colleges,50.0,rule_edu,Q07.01,rule,Q06.01
+"i'm sorry, but it's not like the academy is writing in english",1.0,rule_unk,UNK,rule,OUT.GEN
+map andalucia político muto,10.0,rule_outgen,OUT.GEN,ml,OUT.PLACE
+william penn university campus,170.0,rule_edu,Q03.01,rule,Q03.01
+sankt university of the mountain,12690.0,rule_top,Q03.01,rule,Q03.01
+example letter of motivation for 3rd internship,150.0,ml,Q11.x05,ml,Q11.x05
+pk operator where to learn,1.0,ml,Q19.01,ml,Q06.02a
+who to learn to work in the sanepidemstantsii,2.0,rule_unk,Q01.05,ml,Q19.06
+government financial university rf,23431.0,rule_top,Q03.01,rule,Q03.01
+uags,44.0,ml,Q03.01,ml,Q03.01
+konserzhnaya room,5.0,ml,Q18.01,ml,OUT.GEN
+umfn,1.0,ml,Q03.01,ml,UNK
+how to go foreign after school,2.0,rule_edu,N04.08,rule,Q16.x01
+pnu edu,0.0,ml,NAV,ml,Q03.01
+national university of research branch perm higher school of economics,2.0,rule_unk,Q06.01,ml,Q03.02
+orthodontist career,150.0,rule_unk,UNK,rule,Q19.01
+kfen svfu yakutsk,11.0,ml,Q03.01,ml,Q03.02
+pgnius perm dormitory,94.0,rule_edu,Q18.01,rule,Q18.01
+mpgu philology cost of training,0.0,ml,Q14.01,ml,Q14.01
+manchester high school,5500.0,rule_top,N01.01,rule,N01.01
+st edward's university,5200.0,rule_top,Q03.01,rule,Q03.01
+ucas point calculator,8200.0,rule_top,Q11.06,rule,Q10.06a
+cassidy school,100.0,rule_edu,N01.01,rule,N01.01
+it universities,5300.0,rule_top,Q06.01,rule,Q06.01
+woodlin elementary school,800.0,rule_edu,N01.01,rule,N01.01
+little avengers academy,40.0,rule_edu,N01.01,rule,N04.01
+where is vcu,1600.0,ml,Q03.03,ml,Q03.01
+become an expert in disaster insurance,0.0,rule_edu,Q01.05,rule,Q06.02a
+royal palace in madrid,1.0,rule_outgen,OUT.PLACE,ml,OUT.PLACE
+mechatronic career,20.0,rule_unk,UNK,rule,Q19.01
+drury university,5400.0,rule_top,Q03.01,rule,Q03.01
+science jobs of the future,0.0,rule_edu,Q19.03,rule,Q19.01
+winchester university,5900.0,rule_top,Q03.01,rule,Q03.01
+guap legal,5.0,rule_outgen,OUT.GEN,rule,Q03.02
+gcse exam,3.0,ml,Q10.01,ml,Q10.01
+jcc suny,50.0,rule_edu,Q03.01,rule,Q03.01
+little squiggles bentonville,250.0,ml,N04.01,ml,N04.01
+universities of connecticut,10.0,rule_edu,Q06.01,rule,Q06.01
+university of pennsylvania acceptance rate,7300.0,rule_top,Q07.02,rule,Q09.08
+clinical pharmacy diploma,40.0,rule_unk,UNK,rule,Q04.01
+full length practice sat,150.0,rule_edu,Q20.02b,rule,Q20.02b
+mvd rf official website sankt petersburg,49.0,ml,Q03.01,ml,OUT.ADMIN
+lower merion high school,6900.0,rule_top,N01.01,rule,N01.01
+bibleysko theological institute sv the apostle andrei,9.0,rule_edu,Q03.01,rule,Q03.01
+melitopol of the university,28.0,rule_edu,Q03.01,rule,Q03.01
+northern state medical university of trinity prosp 51 archangelsk reviews,14.0,ml,Q06.01,ml,Q07.04
+how long does bwl study,50.0,rule_unk,UNK,rule,Q05.06
+yufu school of law,0.0,rule_edu,N01.01,rule,Q03.02
+polytech institute address,2.0,rule_edu,Q03.03,rule,Q03.01
+schamanismus schweiz,10.0,ml,OUT.GEN,ml,OUT.GEN
+wichita high school,40.0,rule_edu,N01.01,rule,N01.01
+nazareth college,8800.0,rule_top,Q03.01,rule,Q03.01
+physics in the oil and gas industry,1.0,rule_outgen,OUT.GEN,rule,UNK
+physical education teacher,479.0,rule_unk,UNK,rule,Q19.01
+northshore school district,5900.0,rule_top,N01.06,rule,N01.06
+auburn university acceptance rate,4900.0,rule_top,Q07.02,rule,Q09.08
+ngtu neti college after 11,1.0,rule_edu,Q03.01,rule,Q03.02
+student loan,58000.0,rule_top,Q15.01,rule,Q15.01
+young people are taking off their clothes on camera,96.0,ml,OUT.BRAND,ml,OUT.GEN
+writing and running,70.0,rule_outgen,OUT.GEN,rule,OUT.GEN
+basic general level of education,7.0,rule_edu,Q02.05,rule,Q02.02
+serrano middle school highland,10.0,rule_edu,N01.01,rule,N01.01
+gkri,9.0,ml,Q03.01,ml,UNK
+rgsu is what,74.0,ml,Q03.01,ml,Q03.01
+catherine's lyceum of himki reviews,10.0,ml,N01.02,ml,N01.02
+i don't know which countries don't like russians,6.0,rule_outgen,OUT.GEN,ml,OUT.GEN
+"moscow in america, where",9.0,rule_outgen,OUT.PLACE,ml,OUT.PLACE
+massachusetts child care,20.0,rule_edu,N04.01,rule,N04.02
+good high schools in brooklyn,60.0,rule_edu,N01.04,rule,N01.05
+milwaukee uw,110.0,ml,Q03.01,ml,Q03.01
+school sophie lecomte,20.0,rule_unk,Q03.01,ml,N01.01
+wake forest,55000.0,rule_top,Q03.01,rule,Q03.01
+abraham lincoln high school,5100.0,rule_top,N01.01,rule,N01.01
+spo power university of tambov,14.0,rule_edu,Q03.01,rule,Q03.01
+rutgers neuroscience phd,70.0,ml,Q06.02a,ml,Q04.01
+old persian names,40.0,ml,OUT.GEN,ml,OUT.GEN
+administrative staff municipal administration training,20.0,ml,N01.11,ml,Q06.02a
+decontamination of soils,50.0,rule_outgen,OUT.GEN,ml,OUT.GEN
+colleges surrounded by nature,0.0,rule_edu,Q03.01,rule,Q06.01
+is community college free in ca,50.0,rule_unk,Q06.01,ml,Q14.01
+sazhin yuri,4.0,rule_outgen,Q03.01,ml,OUT.GEN
+university in nebraska,90.0,rule_edu,Q03.01,rule,Q06.01
+cal state apply,25000.0,rule_top,Q11.06,rule,Q11.01
+bac st2s specialisations,0.0,ml,Q04.01,ml,Q04.01
+what time azan,30.0,ml,OUT.GEN,ml,OUT.GEN
+phillips exeter ranking,40.0,rule_edu,Q07.01,rule,Q07.01
+radmirović,1.0,rule_outgen,OUT.GEN,ml,OUT.GEN
+list of admissions bac 2023,0.0,rule_unk,UNK,rule,Q12.01
+taganroge higher education,12.0,rule_unk,Q06.02a,ml,Q06.01
+veiasa sherez,30.0,rule_outgen,OUT.GEN,rule,UNK
+mtusi post-college appointment,0.0,rule_edu,Q03.01,rule,UNK
+csu summer tuition,30.0,rule_edu,Q14.01,rule,Q14.01
+suny,23000.0,rule_top,Q03.01,rule,Q03.01
+newcastle college,18100.0,rule_top,Q03.01,rule,Q03.01
+mrsu official site,126.0,rule_outgen,Q03.01,ml,Q03.01
+master &apos; s degree in technology and design,3.0,rule_edu,Q06.02a,rule,Q06.02a
+borodikhin,10.0,rule_outgen,OUT.GEN,rule,OUT.GEN
+educationtrack,210.0,rule_outgen,Q03.01,ml,UNK
+whale spb personal entrance,3.0,ml,OUT.GEN,rule,NAV
+master's degree after law degree,90.0,rule_edu,Q06.02a,rule,Q02.05
+oklahoma state university,20000.0,rule_top,Q03.01,rule,Q03.01
+best universities for physics uk,150.0,rule_edu,Q07.01,rule,Q06.01
+how to start your own childcare business,20.0,rule_edu,N05.02,rule,N05.02
+mythological figure,70.0,ml,OUT.GEN,ml,OUT.GEN
+national business academy,20.0,rule_edu,N01.01,rule,Q03.01
+university governance,10.0,rule_edu,Q03.01,rule,UNK
+vehicle diagnostic engineer,0.0,ml,Q19.01,ml,Q19.01
+highest paid degree,10.0,rule_unk,Q19.03,ml,Q19.03
+working in the open air,10.0,rule_outgen,OUT.GEN,rule,UNK
+cornell university price,50.0,rule_edu,Q03.01,rule,Q14.01
+assistant university professor,50.0,rule_edu,Q03.01,rule,Q19.01
+mitcham girls high school reviews,30.0,rule_edu,N01.02,rule,N01.02
+serendipity mundelein,20.0,ml,OUT.GEN,ml,UNK
+how to spell sosh correctly,4.0,rule_outgen,OUT.GEN,rule,OUT.GEN
+survey study,10.0,rule_unk,UNK,rule,OUT.GEN
+newmichurinsk 1,91.0,rule_outgen,Q03.01,ml,UNK
+little eden daycare,30.0,rule_edu,N04.01,rule,N04.01
+solent university,7600.0,rule_top,Q03.01,rule,Q03.01
+maintenance permit daymother,10.0,ml,OUT.GEN,rule,N05.02
+raymond terrace early education centre,50.0,ml,N04.01,ml,N04.01
+writing a personal statement for a cv,150.0,rule_edu,Q11.x05,rule,Q19.k01
+sylvan learning center new orleans,30.0,rule_edu,N04.01,rule,Q03.01
+cmu address pittsburgh,60.0,rule_edu,Q03.01,rule,Q03.01
+med schools in europe,30.0,rule_edu,Q06.02a,rule,Q06.01
+"tatiana fedorovna, blacksmith",13.0,rule_outgen,OUT.GEN,rule,OUT.GEN
+best coed schools melbourne,10.0,rule_edu,Q07.01,rule,N01.05
+pinnacle montessori pflugerville,0.0,rule_edu,N04.01,rule,N04.01
+university of south florida,61000.0,rule_top,Q03.01,rule,Q03.01
+arcadia university,21000.0,rule_top,Q03.01,rule,Q03.01
+school 5 sunnygorsk website,3.0,rule_edu,N01.11,rule,N01.01
+purdue university ranking,6400.0,rule_top,Q07.01,rule,Q07.01
+k12 online school,18000.0,rule_top,N03.03,rule,N03.03
+penn state university acceptance rate,5000.0,rule_top,Q07.02,rule,Q09.08
+stellenbosch university,24000.0,rule_top,Q03.01,rule,Q03.01
+moscow school 806 official website 2 division,5.0,rule_edu,N01.11,rule,N01.01
+best public schools in new hampshire,10.0,rule_edu,N01.05,rule,N01.05
+how many points can you get for ege in english,12.0,rule_outgen,Q10.06a,ml,Q10.02b
+u of m duluth tuition,30.0,rule_edu,Q14.01,rule,Q14.01
+acceptance rate lmu,30.0,rule_edu,Q07.02,rule,Q09.08
+boarding school grants,150.0,rule_edu,N01.08,rule,Q15.01
+what gpa do u need to pass high school,10.0,rule_edu,Q09.02,rule,N03.02
+el savador,60.0,rule_outgen,OUT.GEN,rule,OUT.PLACE
+iu mgsu,6.0,ml,Q03.01,ml,Q03.02
+university selection assistance,20.0,rule_edu,Q03.01,rule,Q06.01
+luxembourg area,90.0,ml,OUT.PLACE,ml,OUT.PLACE
+veterinary medicine cambridge,80.0,ml,Q06.02a,ml,Q04.01
+kenareva irina,173.0,rule_outgen,OUT.GEN,rule,OUT.GEN
+flight attendant where to learn,22.0,rule_unk,Q20.x01,ml,Q06.02a
+mpgu what to rent,2.0,ml,Q18.01,ml,UNK
+sheffield.hallam university,40.0,rule_edu,Q03.01,rule,Q03.01
+what is a 3.33 gpa,100.0,rule_edu,Q10.02b,rule,Q10.06b
+trader for certification,10.0,rule_edu,Q06.02a,rule,UNK
+providence college,29000.0,rule_top,Q03.01,rule,Q03.01
+polytechnic college,14615.0,rule_top,Q03.01,rule,Q03.01
+soluyanov irina,3.0,rule_outgen,OUT.GEN,ml,OUT.GEN
+where is queen mary university located,10.0,rule_edu,Q03.03,rule,Q03.01
+spbu law with in-depth chinese language studies,16.0,rule_outgen,OUT.GEN,rule,Q04.01
+what is mcat exam in canada,30.0,rule_edu,Q10.01,rule,Q10.01
+enough as you write,60.0,ml,OUT.GEN,ml,OUT.GEN
+mtk where is,3.0,ml,Q03.01,ml,Q03.01
+russian schools rating 2020,1.0,rule_edu,N01.05,rule,N01.03
+sports management course in australia,0.0,rule_edu,Q06.02a,rule,Q06.02a
+trinity college,32000.0,rule_top,Q03.01,rule,Q03.06
+area in louisville,10.0,ml,OUT.PLACE,ml,OUT.PLACE
+average income in dubai,0.0,rule_edu,Q19.03,rule,OUT.PLACE
+where is baylor university,7700.0,rule_top,Q03.03,rule,Q03.01
+latin phrases first declination and verb sum,60.0,ml,OUT.TEACH,ml,OUT.GEN
+netherlands job offers,60.0,rule_unk,UNK,rule,Q19.05
+phoenix upper school,20.0,rule_edu,N01.01,rule,N01.01
+training for jeweller,150.0,ml,Q06.02a,ml,Q06.02a
+training in psychology at krasnoyarsk,4.0,ml,Q06.02a,ml,Q06.02a
+who can learn at 50 years old for a man,2.0,ml,Q01.05,ml,Q01.05
+feed the bite technique,0.0,ml,OUT.GEN,ml,OUT.GEN
+formula for calculating the volume,200.0,ml,OUT.TEACH,ml,OUT.TEACH
+princeton high school,8100.0,rule_top,N01.01,rule,N01.01
+how to get a gold medal in grade 11,13.0,rule_outgen,OUT.GEN,rule,UNK
+term 1 dates vic 2024,0.0,rule_outgen,N02.05,ml,N02.05
+disney paper,50.0,rule_outgen,OUT.GEN,ml,OUT.GEN
+ministry of finance and credit novosibirsk,0.0,rule_unk,Q03.01,ml,OUT.ADMIN
+inspector gai education,0.0,rule_unk,UNK,rule,Q19.01
+can you pay back your tuition money at the institute on zaochke,24.0,rule_edu,Q14.01,rule,Q14.08a
+lusty circle,0.0,ml,OUT.GEN,ml,OUT.GEN
+what language to know in dubai,1.0,ml,OUT.GEN,rule,OUT.GEN
+academy pszh,92.0,rule_unk,Q03.01,ml,Q03.01
+synergy university website official site,12404.0,rule_top,Q03.01,rule,Q03.01
+accounting experts,150.0,ml,Q19.01,ml,OUT.GEN
+sulaberidze,8.0,ml,OUT.GEN,ml,OUT.GEN
+solihull college,7300.0,rule_top,Q03.01,rule,Q03.01
+mchs school after grade 9 for girls where there is,11.0,rule_edu,N01.03,rule,Q06.01
+hispanic heritage month school ideas,10.0,rule_edu,N01.01,rule,OUT.TEACH
+who are the florists,74.0,ml,Q19.01,ml,Q19.01
+düsseldorf master,40.0,ml,Q06.02a,ml,Q06.02a
+memorial high school,10000.0,rule_top,N01.01,rule,N01.01
+northampton community college,14000.0,rule_top,Q03.01,rule,Q03.01
+automation in transport,17.0,rule_outgen,OUT.GEN,rule,UNK
+fair lawn high school,2000.0,rule_edu,N01.01,rule,N01.01
+biomedical engineering pay,80.0,ml,Q19.03,ml,Q19.03
+university of berlin 19th century,0.0,rule_edu,Q03.01,rule,OUT.GEN
+mesi non-skin 7,1.0,rule_outgen,OUT.GEN,rule,UNK
+high point university,96000.0,rule_top,Q03.01,rule,Q03.01
+upm ranking,200.0,rule_edu,Q07.01,rule,Q07.01
+what is a profession profile,1.0,ml,Q19.01,ml,Q19.01
+columbia mba program acceptance rate,80.0,rule_edu,Q07.02,rule,Q09.08
+editorial assistant jobs,1100.0,rule_unk,UNK,rule,Q19.05
+felinology is a profession,2.0,ml,Q19.01,ml,Q19.01
+future leaders scholarship rmit,10.0,rule_edu,Q15.01,rule,Q15.01
+ashford university,5700.0,rule_top,Q03.01,rule,Q03.01
+junction park state school reviews,10.0,rule_edu,N01.02,rule,N01.02
+minaev nikolai victorovich,4.0,ml,OUT.GEN,ml,OUT.GEN
+self service princeton,0.0,rule_edu,Q03.01,rule,NAV
+military wage prosecutor &apos; s office,2.0,ml,Q19.03,ml,OUT.ADMIN
+motivation writing snup teaching,80.0,ml,Q11.x05,ml,Q11.x05
+certificate iv in train driving,250.0,rule_edu,Q06.02a,rule,Q04.01
+technology used in classrooms,50.0,rule_outgen,OUT.GEN,rule,OUT.TEACH
+how many school days in a year,6800.0,rule_top,N02.05,rule,N02.05
+howard norman elementary,200.0,rule_edu,N01.01,rule,N01.01
+clown language,0.0,ml,OUT.GEN,ml,OUT.GEN
+how to get admission in stanford university,200.0,ml,Q11.03a,ml,Q09.01
+medium official career,40.0,rule_unk,UNK,rule,OUT.GEN
+edmondson park public school ranking,10.0,rule_edu,N01.03,rule,N01.03
+institute of legal ufa,210.0,rule_edu,Q03.01,rule,Q03.01
+fairview high school,7200.0,rule_top,N01.01,rule,N01.01
+swarthmore acceptance rate,4900.0,rule_top,Q07.02,rule,Q09.08
+princeton nj,9400.0,rule_top,Q03.01,rule,OUT.PLACE
+select the resource manual for silent illness,20.0,ml,Q06.02a,ml,OUT.GEN
+master fashion design,40.0,rule_edu,Q06.02a,rule,Q06.02a
+that's tambov,21.0,rule_outgen,OUT.GEN,ml,OUT.PLACE
+semikopenko igor alexandrovich bgtu,6.0,rule_outgen,OUT.GEN,rule,Q03.04
+toddler hyper before bed,20.0,rule_edu,N04.01,rule,OUT.GEN
+how to become a police force,11.0,rule_edu,Q01.05,rule,Q19.01
+colleges of the great ostüg,49.0,rule_edu,Q06.01,rule,Q06.01
+additional health care staff,0.0,ml,OUT.ADMIN,ml,OUT.GEN
+best aerospace engineering universities europe,0.0,rule_edu,Q07.01,rule,Q06.01
+best courses to do in australia,10.0,ml,Q06.02a,ml,Q06.02a
+president mmu university,8.0,rule_edu,Q03.01,rule,Q03.04
+main hull nvgu,9.0,ml,Q03.01,ml,Q03.03
+university of bristol,29000.0,rule_top,Q03.01,rule,Q03.01
+military chair of the tyumgu,70.0,rule_outgen,N01.08,ml,Q03.02
+stylistic study,90.0,rule_unk,UNK,rule,OUT.GEN
+mchs where they learn,9.0,ml,N04.01,ml,Q06.02a
+university of richmond law school ranking,350.0,rule_edu,Q07.01,rule,Q07.01
+what is the level of knowledge required for an investigator,1.0,ml,Q01.05,ml,Q19.01
+ucl clearing number,250.0,ml,OUT.GEN,rule,Q12.k01
+the point where the third score starts in oge math,9.0,ml,Q10.02b,ml,Q10.06b
+lower novgorod physics,4.0,rule_outgen,OUT.GEN,rule,UNK
+lycee don bosco nice,10.0,rule_outgen,N01.01,ml,N01.01
+matveyev oleg vladimirovich kirov,1.0,ml,OUT.GEN,ml,OUT.GEN
+city american school,1900.0,rule_edu,N01.01,rule,N01.01
+raba elementary,350.0,rule_edu,N01.01,rule,N01.01
+dutchtown high school ga,70.0,rule_edu,N01.01,rule,N01.01
+the st. petersburg list of art students,5.0,rule_unk,UNK,rule,UNK
+who are cadets in school these days,22.0,rule_unk,Q06.02a,ml,N01.08
+examples for the architect portfolio,12.0,ml,Q11.x08,ml,Q11.x08
+school gendarmerie fountainbleau,200.0,rule_unk,UNK,rule,N01.01
+university of north dakota,11000.0,rule_top,Q03.01,rule,Q03.01
+"oh, the great kindergarten",40.0,rule_edu,N04.01,rule,N04.01
+unique things about princeton,10.0,rule_edu,Q03.01,rule,OUT.PLACE
+university of arizona online,10000.0,rule_top,Q03.01,rule,Q05.03a
+kipp obras,40.0,ml,Q03.01,ml,N01.01
+us news and world report,7800.0,rule_top,NAV,rule,Q07.01
+harvard university is for which stream,20.0,rule_edu,Q03.01,rule,UNK
+kumukhska sosh,4.0,ml,Q03.01,ml,N01.01
+patriot high school,5600.0,rule_top,N01.01,rule,N01.01
+nitrogen,15.0,ml,OUT.GEN,rule,OUT.GEN
+i'm sending it,100.0,ml,OUT.GEN,ml,OUT.GEN
+mirea stromery,282.0,rule_outgen,Q03.01,ml,UNK
+touro university,15000.0,rule_top,Q03.01,rule,Q03.01
+mit campus tour,350.0,rule_edu,Q03.x02,rule,Q03.03
+how many teachers in moscow earn,17.0,ml,Q19.03,ml,Q19.03
+private school little rock,30.0,rule_edu,N01.04,rule,N01.04
+minsk higher education,301.0,ml,Q06.01,ml,Q06.01
+perm institutions after grade 9,32.0,rule_outgen,Q06.01,ml,Q06.01
+how long does it take to train to be a vet,60.0,ml,Q01.05,ml,Q05.06
+ap macroeconomics practice test multiple choice,40.0,rule_edu,Q20.03,rule,Q20.02b
+sat question bank,33000.0,rule_top,Q10.02a,rule,Q20.02b
+prek centers,50.0,rule_edu,N04.01,rule,N04.02
+university of nis serbia,30.0,rule_edu,Q03.01,rule,Q03.01
+rra saransk,15.0,rule_outgen,Q03.01,ml,Q03.01
+prairie central high school,250.0,rule_edu,N01.01,rule,N01.01
+♪ carpenco irina anatolevna ♪,1.0,rule_outgen,OUT.GEN,ml,OUT.GEN
+lch ngueu,3.0,ml,Q03.01,ml,UNK
+schattenmann high school,0.0,rule_edu,N01.01,rule,N01.01
+turkish burslari,15.0,rule_outgen,OUT.GEN,rule,Q15.01
+what's needed for the photographer,23.0,rule_outgen,Q19.01,ml,Q19.01
+degree animation,20.0,rule_unk,Q06.02a,ml,Q06.02a
+white grape specialist,0.0,ml,Q19.01,ml,OUT.GEN
+dimboola high school,20.0,rule_edu,N01.01,rule,N01.01
+vsaa school,0.0,rule_edu,N01.01,rule,Q03.01
+school webmarketing lille,0.0,rule_unk,UNK,rule,Q03.01
+cushing academy,5300.0,rule_top,N01.01,rule,Q03.01
+ikhf france official website moscow,5.0,ml,Q03.01,ml,Q03.01
+new road signs,150.0,ml,OUT.BRAND,ml,OUT.ADMIN
+ephrata high school,900.0,rule_edu,N01.01,rule,N01.01
+precious cargo marion,150.0,rule_outgen,OUT.GEN,ml,N04.01
+how much oge math is worth,4.0,ml,OUT.GEN,rule,Q10.02b
+ritual for luck,30.0,ml,OUT.GEN,ml,OUT.GEN
+north surry high school,600.0,rule_edu,N01.01,rule,N01.01
+yeshiva university,14000.0,rule_top,Q03.01,rule,Q03.01
+masters in construction management australia,10.0,rule_edu,Q06.02a,rule,Q06.02a
+montessori's near me,40.0,rule_edu,N04.02,rule,N04.02
+texas tech acceptance rate,8900.0,rule_top,Q07.02,rule,Q09.08
+best university of florida,10.0,rule_edu,Q03.01,rule,Q06.01
+ap lit and lang,50.0,ml,OUT.GEN,rule,Q20.01
+hispanic scholarship fund,6200.0,rule_top,Q15.01,rule,Q15.01
+what is rolling admission,7500.0,rule_top,Q11.x11,rule,Q11.x11
+hiram college,7700.0,rule_top,Q03.01,rule,Q03.01
+list of students expelled . . . . . . . . .,0.0,rule_unk,UNK,rule,UNK
+11 with good pay,12.0,ml,Q19.03,ml,Q19.03
+svar eto,23.0,rule_outgen,OUT.GEN,rule,UNK
+primary school concession card,100.0,rule_edu,N01.01,rule,Q14.03
+where the series is in the diploma,8.0,rule_unk,Q13.09,ml,Q13.09
+forensic psychology college programs,10.0,rule_edu,Q03.01,rule,Q06.02a
+tamu student demographics,30.0,rule_unk,N01.10,ml,Q07.02
+photographer who can learn,1.0,rule_unk,Q01.05,ml,Q06.02a
+engineer study university,10.0,rule_edu,Q03.01,rule,Q06.02a
+rare skin diseases,150.0,ml,OUT.GEN,rule,OUT.GEN
+infant care.org,20.0,rule_edu,NAV,rule,N04.02
+the softest climate in russia for living,4.0,rule_outgen,OUT.GEN,rule,OUT.PLACE
+what is a personal statement on a cv,60.0,rule_edu,Q11.x05,rule,Q19.k01
+bauman university economics faculty,25.0,rule_edu,Q03.01,rule,Q03.02
+ukrainian training institute 21st century lower tagil,10.0,rule_edu,Q03.01,rule,Q03.01
+polytech isf,2.0,ml,Q03.01,ml,Q03.02
+canada young professionals visa,10.0,ml,Q16.01a,ml,Q16.01a
+what the russian police department is doing in russia,7.0,ml,Q19.01,ml,OUT.GEN
+north central high school,5300.0,rule_top,N01.01,rule,N01.01
+lafayette high school,6000.0,rule_top,N01.01,rule,N01.01
+the swan of tatiana evgenyevna,21.0,ml,OUT.GEN,ml,OUT.GEN
+charles maikish,30.0,ml,OUT.GEN,ml,OUT.GEN
+high school paul louis courier,400.0,rule_unk,UNK,rule,N01.01
+i don't know where to go,7.0,ml,Q19.01,ml,Q01.01
+camping in malaga,20.0,rule_outgen,OUT.PLACE,ml,OUT.PLACE
+morgans academy,10.0,rule_edu,N01.01,rule,Q03.01
+ekb agrarian university,54.0,rule_edu,Q03.01,rule,Q03.01
+sim knows,9.0,ml,Q03.01,ml,OUT.GEN
+the most beautiful words for christmas,0.0,ml,OUT.GEN,ml,OUT.GEN
+college gives you a break from the army after 11th grade,15.0,rule_unk,Q06.02a,ml,OUT.ADMIN
+technical college 24 polymer 7a,1.0,rule_edu,Q06.01,rule,Q03.01
+occidental college,5500.0,rule_top,Q03.01,rule,Q03.01
+psychology of the arts at the master &apos; s level,2.0,ml,Q06.02a,ml,Q06.02a
+havard college,100.0,rule_edu,Q03.01,rule,Q03.01
+computer information processing master monthly wage,1.0,ml,Q19.03,ml,Q19.03
+vehicle mechanic &apos; s duties,32.0,ml,Q19.01,ml,Q19.01
+foundry worker,80.0,ml,Q19.01,ml,Q19.01
+art universities uk,200.0,rule_edu,Q03.01,rule,Q06.01
+world of learning algester,20.0,rule_unk,Q06.02a,ml,Q03.01
+grade school,9800.0,rule_top,N01.03,rule,N01.07
+workplace abuse singapore,10.0,ml,OUT.ADMIN,ml,OUT.ADMIN
+river park elementary,60.0,rule_edu,N01.01,rule,N01.01
+training site directory bayern,20.0,rule_outgen,NAV,ml,Q06.01
+knaug lk,1.0,rule_outgen,NAV,ml,NAV
+mtusi in moscow university rating,11.0,rule_edu,Q03.01,rule,Q07.01
+bachelor of community service in australia,20.0,rule_edu,Q06.02a,rule,Q04.01
+arnold gesell,1000.0,rule_outgen,OUT.GEN,ml,OUT.GEN
+what's a gn,30.0,rule_outgen,OUT.GEN,rule,UNK
+the longest subway in the world,187.0,ml,OUT.GEN,ml,OUT.GEN
+grayson high school,8100.0,rule_top,N01.01,rule,N01.01
+uva acceptance rate,25000.0,rule_top,Q07.02,rule,Q09.08
+jakutia flight school,1.0,rule_edu,Q06.01,rule,Q03.01
+morehouse,250.0,rule_edu,Q03.01,rule,Q03.01
+kindergarten no. 1 address,3.0,rule_edu,N04.01,rule,N04.01
+northwestern undergraduate student population,0.0,rule_edu,Q03.01,rule,Q07.02
+moldovan academy,70.0,rule_edu,N01.01,rule,Q03.01
+sentences with explicit subordinates,0.0,ml,OUT.GEN,rule,OUT.TEACH
+national research institute for supplementary education,42.0,rule_edu,Q03.01,rule,Q03.01
+north australian city,5.0,ml,OUT.PLACE,ml,OUT.PLACE
+finance major,4900.0,rule_top,Q04.02b,rule,Q04.01
+dodchenko pavel pavlovich,1.0,ml,OUT.GEN,ml,OUT.GEN
+aguadulce library,90.0,rule_outgen,OUT.GEN,rule,OUT.PLACE
+utah state university admissions,20.0,rule_edu,Q03.01,rule,Q09.01
+walden university,87000.0,rule_top,Q03.01,rule,Q03.01
+veterinary nursing degree,150.0,rule_edu,Q06.02a,rule,Q04.01
+trinton,10.0,ml,OUT.PLACE,ml,UNK
+is criminology a good degree,150.0,ml,UNK,rule,Q01.13
+best chemical engineering colleges in india,250.0,rule_edu,Q07.01,rule,Q06.01
+fort mill school district,5700.0,rule_top,N01.06,rule,N01.06
+alto park elementary school,80.0,rule_edu,N01.01,rule,N01.01
+high schools in sarasota,70.0,rule_edu,N01.04,rule,N01.04
+brain builders learning center,10.0,rule_edu,N04.01,rule,Q03.01
+private schools gold coast,100.0,rule_edu,N01.04,rule,N01.04
+schools girls,10.0,ml,Q06.02a,ml,N01.04
+daycare in rocky mount nc,20.0,rule_edu,N04.02,rule,N04.02
+is james madison test optional,30.0,rule_edu,Q11.03a,rule,Q09.01
+psea courses,90.0,ml,Q06.02a,ml,Q06.02a
+second tertiary education as a means of obtaining,264.0,rule_unk,Q06.01,ml,Q02.13
+csu fullerton,6900.0,rule_top,Q03.01,rule,Q03.01
+exeter university,20000.0,rule_top,Q03.01,rule,Q03.01
+what is high school called in germany,30.0,ml,Q06.02a,ml,Q02.01
+minister krabtsov promised to remove the concept of educational services from the law,1.0,rule_unk,OUT.ADMIN,ml,OUT.ADMIN
+hse university is a big score for the budget,9.0,rule_unk,Q06.02a,ml,Q09.08
+cherman-wide crime district,9.0,rule_edu,N01.06,rule,OUT.GEN
+phismat university of long-term,6.0,rule_edu,Q03.01,rule,Q03.02
+higher education institutions in mahachkala after 11th grade,15.0,ml,Q06.01,ml,Q06.01
+child care aware kansas,70.0,rule_edu,N04.05,rule,N04.02
+stephenville university,5400.0,rule_top,Q03.01,rule,Q03.01
+best universities in nigeria to study computer science,10.0,rule_edu,Q07.01,rule,Q06.01
