@@ -1,0 +1,184 @@
+[
+ {
+  "code": "U03.02",
+  "node_ok": true,
+  "verdict": "agree",
+  "better_q": null,
+  "comment": "Узел об уровнях apprenticeship; место уровня в рамке совпадает, интеграция степени ближе к Q04.08"
+ },
+ {
+  "code": "U03.03",
+  "node_ok": true,
+  "verdict": "should_be_null",
+  "better_q": null,
+  "comment": "Граница узла: отрасль не даёт работодателя/место; Q19.05 — вакансия, результат иной"
+ },
+ {
+  "code": "U06.04",
+  "node_ok": true,
+  "verdict": "agree",
+  "better_q": null,
+  "comment": "Predicted grades — прогноз учителя для допуска; листа с таким результатом нет"
+ },
+ {
+  "code": "U08.06",
+  "node_ok": true,
+  "verdict": "agree",
+  "better_q": null,
+  "comment": "Clearing — составная процедура доп. размещения; Q05.05/Q06.02b покрывают лишь часть"
+ },
+ {
+  "code": "U08.07",
+  "node_ok": true,
+  "verdict": "agree",
+  "better_q": null,
+  "comment": "UCAS Extra/Adjustment — отдельная процедура доп. выбора; Q11.05 о правилах выбора не равен"
+ },
+ {
+  "code": "U09.05",
+  "node_ok": true,
+  "verdict": "agree",
+  "better_q": null,
+  "comment": "Банковские услуги студента вне финансирования и оплаты обучения; листа нет"
+ },
+ {
+  "code": "U14.02",
+  "node_ok": true,
+  "verdict": "agree",
+  "better_q": null,
+  "comment": "Graduate scheme — конкретная рабочая возможность у работодателя после учёбы, как в Q19.05"
+ },
+ {
+  "code": "U14.04",
+  "node_ok": true,
+  "verdict": "agree",
+  "better_q": null,
+  "comment": "CV и собеседование при найме; Q11.x10 только для вступительного интервью"
+ },
+ {
+  "code": "U14.05",
+  "node_ok": true,
+  "verdict": "agree",
+  "better_q": null,
+  "comment": "Поиск вакансии; Q19.05 даёт тот же результат, хотя сужен до связи с обучением"
+ },
+ {
+  "code": "U15.02",
+  "node_ok": true,
+  "verdict": "agree",
+  "better_q": null,
+  "comment": "Навигационный переход к сайту; содержательного листа нет"
+ },
+ {
+  "code": "U15.03",
+  "node_ok": true,
+  "verdict": "agree",
+  "better_q": null,
+  "comment": "Вход в кабинет портала; Q17.10 — доступ действующего участника к учебной среде"
+ },
+ {
+  "code": "U04.03",
+  "node_ok": true,
+  "verdict": "agree",
+  "better_q": null,
+  "comment": "Список вузов по месту = подбор организаций по критериям Q06.01"
+ },
+ {
+  "code": "U02.04",
+  "node_ok": true,
+  "verdict": "wrong_q",
+  "better_q": "Q02.02",
+  "comment": "Основной пример hnd vs hnc — уровни внутри рамки RQF; Q02.07 лишь для межсистемных случаев"
+ },
+ {
+  "code": "U03.05",
+  "node_ok": true,
+  "verdict": "agree",
+  "better_q": null,
+  "comment": "Оплата и договор apprentice — условия вознаграждения по норме/договору, Q19.09"
+ },
+ {
+  "code": "U03.01",
+  "node_ok": true,
+  "verdict": "agree",
+  "better_q": null,
+  "comment": "Apprenticeship как связка работодателя, провайдера и квалификации — Q04.08 (альт. Q02.03)"
+ },
+ {
+  "code": "U06.01",
+  "node_ok": true,
+  "verdict": "agree",
+  "better_q": null,
+  "comment": "Пересчёт оценок в тарифные баллы — калькулятор Q10.06a"
+ },
+ {
+  "code": "U07.04",
+  "node_ok": true,
+  "verdict": "agree",
+  "better_q": null,
+  "comment": "Основной пример bmat date — календарь сессий; регистрация частично в Q10.04"
+ },
+ {
+  "code": "U07.07",
+  "node_ok": true,
+  "verdict": "agree",
+  "better_q": null,
+  "comment": "Идентификация школьного экзамена как испытания — карточка Q10.01"
+ },
+ {
+  "code": "U07.06",
+  "node_ok": true,
+  "verdict": "agree",
+  "better_q": null,
+  "comment": "IELTS, UCAT, LNAT — карточка испытания Q10.01"
+ },
+ {
+  "code": "U10.01",
+  "node_ok": true,
+  "verdict": "agree",
+  "better_q": null,
+  "comment": "CAS и документы для студенческой визы — список подтверждений Q16.03"
+ },
+ {
+  "code": "U02.02",
+  "node_ok": true,
+  "verdict": "agree",
+  "better_q": null,
+  "comment": "Тип и место GCSE/A-level в системе — определение вида квалификации Q13.01"
+ },
+ {
+  "code": "U06.03",
+  "node_ok": true,
+  "verdict": "agree",
+  "better_q": null,
+  "comment": "Условия приёма и минимальные оценки — условия допуска Q09.01 (порог — Q09.07)"
+ },
+ {
+  "code": "U05.04",
+  "node_ok": true,
+  "verdict": "agree",
+  "better_q": null,
+  "comment": "Открытый день вуза — Q21.02"
+ },
+ {
+  "code": "U13.03",
+  "node_ok": true,
+  "verdict": "agree",
+  "better_q": null,
+  "comment": "Зарплата и спрос по роли — статистика труда и дохода Q19.03"
+ },
+ {
+  "code": "U02.01",
+  "node_ok": true,
+  "verdict": "agree",
+  "better_q": null,
+  "comment": "Устройство школы, FE и HE — рамка системы образования Q02.01"
+ },
+ {
+  "code": "U03.04",
+  "node_ok": true,
+  "verdict": "agree",
+  "better_q": null,
+  "comment": "Вакансии apprenticeship — учебно-трудовое место с отбором и условиями Q19.04"
+ }
+]

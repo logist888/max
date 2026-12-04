@@ -1,0 +1,212 @@
+[
+ {
+  "code": "DE-Q01-03",
+  "node_ok": true,
+  "verdict": "agree",
+  "better_q": null,
+  "comment": "Заявка и договор на место в Kita; N02.01 только про школу, в N04 листа записи нет"
+ },
+ {
+  "code": "DE-Q01-04",
+  "node_ok": true,
+  "verdict": "agree",
+  "better_q": null,
+  "comment": "Право на место в Kita и действия при отказе; Q09.12 о школьном распределении, не о праве на место"
+ },
+ {
+  "code": "DE-Q02-05",
+  "node_ok": true,
+  "verdict": "wrong_q",
+  "better_q": "N01.04",
+  "comment": "Узел — поиск школ с IB/билингвальным профилем («ib schools berlin»), это поиск по типу, а не справка о типах"
+ },
+ {
+  "code": "DE-Q02-11",
+  "node_ok": true,
+  "verdict": "unsure",
+  "better_q": null,
+  "comment": "Узел смешан: школьный обмен (листа нет) и летний учебный лагерь (частично N04.08); 5 записей"
+ },
+ {
+  "code": "DE-Q03-01",
+  "node_ok": true,
+  "verdict": "wrong_q",
+  "better_q": "Q02.01",
+  "comment": "Общее устройство профподготовки и сравнение с вузом — рамка системы; Q02.03 лишь про один режим"
+ },
+ {
+  "code": "DE-Q03-10",
+  "node_ok": true,
+  "verdict": "agree",
+  "better_q": null,
+  "comment": "Смесь: договор, испытательный срок, экзамены, сокращение, прерывание; ни один лист Q17/Q22 не покрывает целиком"
+ },
+ {
+  "code": "DE-Q03-14",
+  "node_ok": true,
+  "verdict": "agree",
+  "better_q": null,
+  "comment": "BVJ, Einstiegsqualifizierung, FSJ — подготовительная ступень перед профессиональным маршрутом"
+ },
+ {
+  "code": "DE-Q04-02",
+  "node_ok": true,
+  "verdict": "agree",
+  "better_q": null,
+  "comment": "Переобучение как путь к другой квалификации: маршрут от желаемой роли к обучению"
+ },
+ {
+  "code": "DE-Q04-03",
+  "node_ok": true,
+  "verdict": "wrong_q",
+  "better_q": "Q01.05",
+  "comment": "«Как получить Meister/Fachwirt» — путь к квалификации, а не подбор реализаций по условиям поиска"
+ },
+ {
+  "code": "DE-Q05-06",
+  "node_ok": true,
+  "verdict": "has_q",
+  "better_q": "Q02.01",
+  "comment": "Устройство докторантуры (индивидуальная/структурированная) — описание ступени системы, как Q05-01→Q02.01"
+ },
+ {
+  "code": "DE-Q05-07",
+  "node_ok": true,
+  "verdict": "agree",
+  "better_q": null,
+  "comment": "Учебный календарь, семестры и каникулы — план учебных периодов"
+ },
+ {
+  "code": "DE-Q07-04",
+  "node_ok": true,
+  "verdict": "agree",
+  "better_q": null,
+  "comment": "Учебные стратегии и научное письмо; Q17.11 — только передача работы, листа о методах учёбы нет"
+ },
+ {
+  "code": "DE-Q07-05",
+  "node_ok": true,
+  "verdict": "agree",
+  "better_q": null,
+  "comment": "«Was ist BWL» — объяснение дисциплины; Q04.03 про учебный план версии программы, Q04.02b про код классификатора"
+ },
+ {
+  "code": "DE-Q08-04",
+  "node_ok": true,
+  "verdict": "agree",
+  "better_q": null,
+  "comment": "Erasmus и академическая мобильность; Q16.13 миграционный, подходящего листа нет"
+ },
+ {
+  "code": "DE-Q14-01",
+  "node_ok": true,
+  "verdict": "has_q",
+  "better_q": "Q03.01",
+  "comment": "Навигационный запрос к организации/сервису («daad», «kita de») — найти конкретную организацию"
+ },
+ {
+  "code": "DE-Q04-05",
+  "node_ok": true,
+  "verdict": "wrong_q",
+  "better_q": "Q11.04",
+  "comment": "Примеры — Bewerbung и Lebenslauf для Weiterbildung/Meisterschule: подготовка документа, а не выбор канала"
+ },
+ {
+  "code": "DE-Q09-04",
+  "node_ok": true,
+  "verdict": "agree",
+  "better_q": null,
+  "comment": "Запросы — названия испытаний (TestAS, TMS, Feststellungsprüfung): карточка экзамена"
+ },
+ {
+  "code": "DE-Q05-01",
+  "node_ok": true,
+  "verdict": "agree",
+  "better_q": null,
+  "comment": "Обзор системы высшего образования Германии — рамка системы"
+ },
+ {
+  "code": "DE-Q05-03",
+  "node_ok": true,
+  "verdict": "agree",
+  "better_q": null,
+  "comment": "Смысл Bachelor/Master/Diplom/Staatsexamen — вид квалификации и её место в рамке"
+ },
+ {
+  "code": "DE-Q02-08",
+  "node_ok": true,
+  "verdict": "wrong_q",
+  "better_q": "Q13.01",
+  "comment": "Abitur, FHR, MSA и что они дают — вид квалификации и эффект; N03.02 о требованиях для получения аттестата"
+ },
+ {
+  "code": "DE-Q06-13",
+  "node_ok": true,
+  "verdict": "wrong_q",
+  "better_q": "Q06.01",
+  "comment": "Подбор вузов по типу/форме управления — подбор организаций по критерию; сравнение типов исключено границей"
+ },
+ {
+  "code": "DE-Q08-02",
+  "node_ok": true,
+  "verdict": "agree",
+  "better_q": null,
+  "comment": "Методы и материалы для изучения немецкого — поиск учебного материала (смежно Q20.05)"
+ },
+ {
+  "code": "DE-Q03-08",
+  "node_ok": true,
+  "verdict": "wrong_q",
+  "better_q": "Q11.04",
+  "comment": "Ядро — «bewerbung ausbildung», резюме и письмо: подготовка документа заявки, а не способ подачи"
+ },
+ {
+  "code": "DE-Q09-01",
+  "node_ok": true,
+  "verdict": "agree",
+  "better_q": null,
+  "comment": "HZB/anabin: даёт ли конкретный аттестат доступ — проверка критерия допуска по профилю"
+ },
+ {
+  "code": "DE-Q03-15",
+  "node_ok": true,
+  "verdict": "agree",
+  "better_q": null,
+  "comment": "Выбор профессии/Ausbildung по интересам и тестам; смежно Q01.02 для запросов-тестов"
+ },
+ {
+  "code": "DE-Q10-04",
+  "node_ok": true,
+  "verdict": "agree",
+  "better_q": null,
+  "comment": "Крайний срок и календарь подачи; смежно Q05.04 по наборам"
+ },
+ {
+  "code": "DE-Q02-07",
+  "node_ok": true,
+  "verdict": "agree",
+  "better_q": null,
+  "comment": "Einschulung и зачисление; Schulwechsel частично в N02.04"
+ },
+ {
+  "code": "DE-Q10-01",
+  "node_ok": true,
+  "verdict": "agree",
+  "better_q": null,
+  "comment": "Канал подачи: uni-assist, DoSV, прямой — способ подачи"
+ },
+ {
+  "code": "DE-Q01-02",
+  "node_ok": true,
+  "verdict": "agree",
+  "better_q": null,
+  "comment": "Поиск Kita по городу и доступности — поиск центра по месту"
+ },
+ {
+  "code": "DE-Q11-04",
+  "node_ok": true,
+  "verdict": "agree",
+  "better_q": null,
+  "comment": "Подача на стипендию, эссе и дедлайн — заявка на финансирование"
+ }
+]

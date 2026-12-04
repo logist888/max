@@ -1,0 +1,23 @@
+[
+{"code":"Q03.05","node_ok":true,"verdict":"agree","better_q":null,"comment":"Общие перечни школ без ступени — поиск школ; профильная часть узла ближе к N01.01."},
+{"code":"Q05.01","node_ok":true,"verdict":"agree","better_q":null,"comment":"Листа записи в детсад нет; N04.07 даёт лишь возраст входа, не процедуру регистрации."},
+{"code":"Q06.06","node_ok":true,"verdict":"agree","better_q":null,"comment":"Описание программы без ступени соответствует карточке программы; связь слабая, примеры смешанные."},
+{"code":"Q07.02","node_ok":true,"verdict":"agree","better_q":null,"comment":"Примеры «ai course hong kong» — поиск курсов, результат — список реализаций."},
+{"code":"Q07.04","node_ok":true,"verdict":"agree","better_q":null,"comment":"Подбор летних и обменных программ — Q06.02a; N04.08 про уход за детьми, не учебную цель."},
+{"code":"Q09.04","node_ok":true,"verdict":"agree","better_q":null,"comment":"Вопрос о процедуре подачи без канала («hku mbbs admission») — определить способ подачи."},
+{"code":"Q05.02","node_ok":true,"verdict":"agree","better_q":null,"comment":"Подача в P1 — запись ребёнка в начальную школу, действие и результат совпадают."},
+{"code":"Q08.04","node_ok":true,"verdict":"wrong_q","better_q":"Q11.03a","comment":"Узел шире портфолио: документы, подтверждения, SLP для JUPAS — это состав пакета."},
+{"code":"Q13.02","node_ok":true,"verdict":"agree","better_q":null,"comment":"Переход HD→университет (senior-year entry) — правило перехода к следующему предложению."},
+{"code":"Q12.04","node_ok":true,"verdict":"wrong_q","better_q":"Q19.04","comment":"Примеры «香港實習», «part time internship» — поиск стажировки, а не правовые условия работы."},
+{"code":"Q03.02","node_ok":true,"verdict":"agree","better_q":null,"comment":"Подбор средней школы — поиск школ по типу; профили отдельных школ ближе к N01.01."},
+{"code":"Q01.03","node_ok":true,"verdict":"agree","better_q":null,"comment":"Типы школ по устройству и финансированию (直資, частные) — совпадает с N01.07."},
+{"code":"Q04.01","node_ok":true,"verdict":"wrong_q","better_q":"N01.05","comment":"Примеры «香港中學排名», «band 1» — списки лучших школ, а не сравнение выбранных школ."},
+{"code":"Q05.04","node_ok":true,"verdict":"agree","better_q":null,"comment":"Перевод и подача вне основного распределения — смена школы вне схемы; часть примеров о возрасте."},
+{"code":"Q09.03","node_ok":true,"verdict":"agree","better_q":null,"comment":"Как подать заявку в VTC — способ подачи; сроки в узле также относятся к Q11.02."},
+{"code":"Q06.02","node_ok":true,"verdict":"agree","better_q":null,"comment":"Поиск бакалавриата и top-up («top up degree hk») — подбор реализаций программ."},
+{"code":"Q04.02","node_ok":true,"verdict":"agree","better_q":null,"comment":"Info day и день открытых дверей — тот же поиск датированного события."},
+{"code":"Q10.02","node_ok":true,"verdict":"wrong_q","better_q":"Q12.05","comment":"Примеры «中學註冊», «中一註冊文件» — документы и шаги регистрации, а не принятие оффера."},
+{"code":"Q08.02","node_ok":true,"verdict":"agree","better_q":null,"comment":"Входные требования («收生要求», «入學條件») — условия допуска."},
+{"code":"Q05.06","node_ok":true,"verdict":"agree","better_q":null,"comment":"School net (校網) — школьный округ и территория распределения."},
+{"code":"Q10.01","node_ok":true,"verdict":"agree","better_q":null,"comment":"«jupas 放榜» — результат распределения по заявке, совпадает с Q12.01."}
+]

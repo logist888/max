@@ -1,0 +1,128 @@
+{
+ "code": "P22",
+ "title": "Сопровождение перевода и смены программы",
+ "date": "30 ноября 2026 года",
+ "iso_date": "2026-11-30",
+ "branch": "Q22 · J09 · R14",
+ "hero_sub": "Перевод между вузами, смена формата, перерыв, восстановление, перезачёт кредитов, прекращение обучения и требования к завершению.",
+ "families": {
+  "K104": [
+   "Q22.01a",
+   "Межвузовский перевод",
+   "I01"
+  ],
+  "K105": [
+   "Q22.02",
+   "Смена формата обучения",
+   "I04"
+  ],
+  "K106": [
+   "Q22.03",
+   "Перерыв в обучении",
+   "I04"
+  ],
+  "K107": [
+   "Q22.10",
+   "Восстановление обучения",
+   "I04"
+  ],
+  "K108": [
+   "Q22.12",
+   "Перенос кредитов при переводе",
+   "I04"
+  ],
+  "K109": [
+   "Q22.16",
+   "Прекращение обучения по заявлению",
+   "I15"
+  ],
+  "K110": [
+   "Q22.05a",
+   "Требования завершения программы",
+   "I04"
+  ]
+ },
+ "seed_families": [
+  "K104",
+  "K105",
+  "K106",
+  "K107",
+  "K108",
+  "K109",
+  "K110"
+ ],
+ "rules": [
+  [
+   "K108",
+   "(?:credit transfer|transfer (?:of )?credits?|transferring credits|ects (?:transfer|conversion)|credit (?:recognition|equivalen\\w+)|advanced standing|recognition of prior learning|перезач[её]т\\w*|перезачесть|зач[её]т дисциплин|reconnaissance des cr[ée]dits|[ée]quivalence des cr[ée]dits|anrechnung (?:von )?(?:studienleistungen|leistungen|credits)|convalidaci[óo]n (?:de asignaturas|de cr[ée]ditos)|riconoscimento (?:dei )?crediti|学分转换|学分互认|نقل (?:الساعات|الاعتمادات))"
+  ],
+  [
+   "K109",
+   "(?:withdraw(?:al)? (?:from|my) (?:university|college|course|program|programme|studies|enrol(?:l)?ment)|drop out|dropping out|quit (?:university|college)|leave university|отчислени\\w+ по собственному|отчислиться|академическ\\w+ отчислени\\w+|abandonner (?:ses )?[ée]tudes|se d[ée]sinscrire|exmatrikulation|studienabbruch|abandono de estudios|baja (?:voluntaria|en la universidad)|ritiro dagli studi|rinuncia agli studi|退学|办理退学|انسحاب من الجامعة)"
+  ],
+  [
+   "K107",
+   "(?:reinstat(?:e|ement)|readmission|re-?enrol(?:l)?|return to (?:university|college|school) after|go back to (?:university|college)|восстановление (?:в вузе|в университете|на учёбу|студента)|восстановиться (?:в|на)|r[ée]int[ée]gration|r[ée]inscription apr[èe]s|wiedereinschreibung|wiederaufnahme des studiums|reincorporaci[óo]n|reingreso|riammissione|ripresa degli studi|复学|恢复学籍|إعادة قيد)"
+  ],
+  [
+   "K106",
+   "(?:leave of absence|deferr?(?:al|ing|ed) (?:admission|enrol(?:l)?ment|entry|offer|my place)|defer (?:a |my )?(?:place|offer)|suspend (?:my )?studies|take a break from (?:university|college|studies)|academic leave|академическ\\w+ отпуск|годичный перерыв|cong[ée] (?:d'[ée]tudes|sabbatique [ée]tudiant)|ann[ée]e de c[ée]sure|urlaubssemester|beurlaubung|reserva de matr[íi]cula|licencia (?:estudiantil|acad[ée]mica)|aplazamiento|aspettativa|sospensione degli studi|休学|保留学籍|إجازة (?:دراسية|أكاديمية)|تأجيل (?:القبول|الدراسة))"
+  ],
+  [
+   "K110",
+   "(?:graduation (?:requirements|checklist|audit|application|deadline)|degree requirements|requirements to graduate|credits to graduate|completion requirements|требования к выпускник\\w+|допуск к (?:защите|госэкзамен\\w+)|conditions d'obtention du dipl[ôo]me|cr[ée]dits pour valider|abschlussvoraussetzungen|voraussetzungen f[üu]r den abschluss|requisitos de graduaci[óo]n|requisiti di laurea|毕业要求|毕业条件|شروط التخرج)"
+  ],
+  [
+   "K105",
+   "(?:change (?:of )?(?:study )?(?:mode|format|major|course|programme|program)|switch(?:ing)? (?:to )?(?:part-?time|full-?time|online|major)|part-?time to full-?time|смен\\w+ (?:формы обучения|направления|специальности|факультета)|перевод на (?:заочн|очн|дистанц)|changement de fili[èe]re|r[ée]orientation|studiengangwechsel|fachwechsel|cambio de (?:carrera|grado|titulaci[óo]n)|cambio di (?:corso|facolt[àa])|转专业|换专业|تغيير (?:التخصص|الكلية))"
+  ],
+  [
+   "K104",
+   "(?:transfer (?:to|between|from)? ?(?:another |a different )?(?:university|college|uni)\\b|transfer (?:student|admission|application)|transferring (?:universities|colleges|schools)|university transfer|перевод (?:в другой|из|между) (?:вуз|университет|колледж)|перевестись (?:в|на)|перевод студент\\w+|transfert (?:universitaire|d'universit[ée])|universit[äa]tswechsel|hochschulwechsel|traslado (?:de universidad|universitario)|cambio de universidad|trasferimento (?:universitario|ad altra universit[àa])|转学|转校|转入|انتقال (?:جامعي|بين الجامعات))"
+  ]
+ ],
+ "exclude_study": "(?i)(?:bank transfer|wire transfer|money transfer|airport transfer|transfer window|football|ownership transfer)",
+ "exclude": "bank transfer|wire transfer|money transfer|airport transfer|transfer window|football|ownership transfer",
+ "exclude_note": "Денежный перевод или иной перевод вне образования",
+ "context": "student|study|studies|studying|universit|college|school|campus|course|degree|academic|undergrad|graduate|master|bachelor|phd|semester|admission|студент|учеб|учёб|обучен|вуз|университет|колледж|школ|поступ|étudiant|études|école|ecole|studium|studieren|hochschule|universidad|estudiante|estudios|studente|università|大学|学生|留学|学校|大學|學生|جامع|طالب|دراس",
+ "tool": "calculator|checker|equivalen|converter|calculat|калькулятор|проверить|simulat",
+ "action": "^\\s*(?:apply|request|submit|withdraw|подать|запросить)|online form|portal",
+ "guide": "^(?:how|what|when|why|which|как|когда|что|почему)\\b|meaning|requirements",
+ "paid": "",
+ "paid_clusters": [],
+ "scope": "P22 · Сопровождение перевода и смены программы. Оценка гипотезы в каталоге v4: Волна 2 для узких комбинаций учебных систем. Самостоятельный путь пользователя: Собрать академическую выписку и правила принимающей стороны. Триггер делегирования: Сложно оценить перенос кредитов и потери срока. Платный результат по гипотезе: Матрица сопоставления дисциплин, вопросы к приёмной и развилки. Конкурент из бесплатных: Координаторы перевода и официальные регламенты.",
+ "recommendation": "Строить бесплатный вход и официальный переход (собрать академическую выписку и правила принимающей стороны), а платное предложение показывать только после полезного результата и при наличии триггера: сложно оценить перенос кредитов и потери срока. Гипотеза каталога: матрица сопоставления дисциплин, вопросы к приёмной и развилки; исполнение — сверка учебных планов и ручная проверка, решение принимает учреждение.",
+ "method_note": "Разметка v4 (query_labels) при пересборке базы из первоисточников не воспроизведена: закрытые правила классификатора недоступны. Отбор выполнен лексическими правилами точки (spec.json) и пошаговой адъюдикацией; число кандидатов может отличаться от прежнего среза и оценивается как нижняя граница по языкам, для которых правила составлены. Публичные страницы прочитаны автоматически (первый экран, без входа, форм и оплаты); многошаговые сценарии и независимая ручная проверка не проводились.",
+ "levels_note": "D1 означает справку о задаче. D2 означает запрос на инструмент или переход к действию. D3 присваивается только явному запросу платной помощи или специалиста. Объявленная цена, наблюдавшееся оформление, покупка и прибыльность — самостоятельные факты.",
+ "caveats": [
+  "Риск из каталога v4: Обещание перезачёта или сокращения срока обучения.",
+  "Поисковый спрос на справку не равен готовности платить; D3 в корпусе редок и требует отдельной проверки по каждому проекту.",
+  "Часть сайтов не открылась автоматическому браузеру: статус «ограничен доступ» не означает отсутствие сервиса."
+ ],
+ "mx_routes": [
+  [
+   "C-P22-F · E13",
+   "Чек-лист переноса: академическая выписка, правила принимающей стороны, вопросы к приёмной",
+   "«Подготовить перевод»"
+  ],
+  [
+   "C-P22-O · E03",
+   "Регламент координатора перевода у принимающего учреждения",
+   "«Открыть регламент»"
+  ],
+  [
+   "C-P22-A · R14 · E21",
+   "Матрица сопоставления дисциплин и ручная сверка планов (волна 2, решение принимает учреждение)",
+   "«Заказать сверку программ»"
+  ]
+ ],
+ "free_value": "Собрать академическую выписку и правила принимающей стороны.",
+ "paid_value": "Матрица сопоставления дисциплин, вопросы к приёмной и развилки. Для эксперимента учитывать отдельно показ предложения, открытие оформления, оплаченный заказ и время исполнителя.",
+ "review_ontology": "Онтологическая проверка разделила классы задач: справка, инструмент, официальное действие и платная помощь. Исключающие правила убирают смежные предметы (см. exclude в spec.json).",
+ "review_commercial": "Коммерческая проверка: бесплатный конкурент — координаторы перевода и официальные регламенты. Спрос на справку не приравнивается к готовности платить. Цена на витрине и факт оплаты установлены не были.",
+ "failures": [
+  "Бесплатные официальные и открытые сервисы закрывают задачу полностью (координаторы перевода и официальные регламенты).",
+  "Ответственность и риск: обещание перезачёта или сокращения срока обучения.",
+  "Стоимость исполнения (сверка учебных планов и ручная проверка, решение принимает учреждение) при органическом трафике может превысить готовность платить."
+ ]
+}

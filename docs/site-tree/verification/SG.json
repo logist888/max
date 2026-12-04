@@ -1,0 +1,114 @@
+[
+ {
+  "code": "Q13.03",
+  "node_ok": true,
+  "verdict": "agree",
+  "better_q": null,
+  "comment": "Узел о сторонe провайдера (TPGateway, регистрация, SSG-финансирование); листа для поставщика в дереве нет"
+ },
+ {
+  "code": "Q03.02",
+  "node_ok": true,
+  "verdict": "agree",
+  "better_q": null,
+  "comment": "IP, SAP, GEP, международная и домашняя форма — виды школ и форматов; N01.07 «Типы школ» совпадает"
+ },
+ {
+  "code": "Q06.02",
+  "node_ok": true,
+  "verdict": "agree",
+  "better_q": null,
+  "comment": "Примеры «wsq courses», «pdvl course» — поиск курса, не порядок допуска; Q06.02a верен"
+ },
+ {
+  "code": "Q02.02",
+  "node_ok": true,
+  "verdict": "agree",
+  "better_q": null,
+  "comment": "EYDF, NEL, SPARK, AOP/POP — рамки и модели центра; ближе всего N04.03, лицензия (N04.06) за границей узла"
+ },
+ {
+  "code": "Q04.01",
+  "node_ok": true,
+  "verdict": "agree",
+  "better_q": null,
+  "comment": "Школы SPED и программы для особых потребностей прямо соответствуют N03.04"
+ },
+ {
+  "code": "Q10.05",
+  "node_ok": true,
+  "verdict": "agree",
+  "better_q": null,
+  "comment": "Ядро узла — SFC claim, то есть подача заявки на списание; баланс и срок вторичны (Q15.12)"
+ },
+ {
+  "code": "Q11.03",
+  "node_ok": true,
+  "verdict": "agree",
+  "better_q": null,
+  "comment": "Summer school и обмен ищутся как учебные предложения; результат — список реализаций, Q06.02a"
+ },
+ {
+  "code": "Q07.03",
+  "node_ok": true,
+  "verdict": "wrong_q",
+  "better_q": "Q10.02b",
+  "comment": "Узел о том, как устроены PSLE AL, L1R5 и уровни, — это шкала оценивания, а не расчёт личного балла"
+ },
+ {
+  "code": "Q05.04",
+  "node_ok": true,
+  "verdict": "agree",
+  "better_q": null,
+  "comment": "Вопрос «какие программы бакалавриата есть» — подбор программ, Q06.02a подходит"
+ },
+ {
+  "code": "Q05.03",
+  "node_ok": true,
+  "verdict": "agree",
+  "better_q": null,
+  "comment": "Каталог и сравнение вузов — подбор организаций; примеры-навигация по SMU тянут к Q03.01, но заголовок шире"
+ },
+ {
+  "code": "Q06.01",
+  "node_ok": true,
+  "verdict": "agree",
+  "better_q": null,
+  "comment": "Поиск короткого курса или CET — подбор реализаций программ, Q06.02a верен"
+ },
+ {
+  "code": "Q08.02",
+  "node_ok": true,
+  "verdict": "agree",
+  "better_q": null,
+  "comment": "IGP и cut-off — профиль прошлого набора, то есть исторический результат отбора Q09.08"
+ },
+ {
+  "code": "Q11.01",
+  "node_ok": true,
+  "verdict": "agree",
+  "better_q": null,
+  "comment": "«Нужен ли и как оформить Student’s Pass» — установление применимой процедуры разрешения, Q16.01a"
+ },
+ {
+  "code": "Q12.01",
+  "node_ok": true,
+  "verdict": "agree",
+  "better_q": null,
+  "comment": "Примеры — скачивание сертификатов SkillsFuture и WSQ, то есть получение документа Q13.03"
+ },
+ {
+  "code": "Q09.03",
+  "node_ok": true,
+  "verdict": "agree",
+  "better_q": null,
+  "comment": "Портал подачи, ABA и порядок шагов — способ подачи заявления, Q11.01"
+ },
+ {
+  "code": "Q13.01",
+  "node_ok": true,
+  "verdict": "agree",
+  "better_q": null,
+  "comment": "Регистрация PEI и список аккредитованных провайдеров — право организации вести обучение, Q08.01"
+ }
+]

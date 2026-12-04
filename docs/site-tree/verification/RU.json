@@ -1,0 +1,324 @@
+[
+ {
+  "code": "RU01.03.01",
+  "node_ok": true,
+  "verdict": "unsure",
+  "better_q": null,
+  "comment": "Узел сводит оценку пользы обучения и смену цели; Q01.12 покрывает только пересмотр плана"
+ },
+ {
+  "code": "RU02.04.01",
+  "node_ok": true,
+  "verdict": "wrong_q",
+  "better_q": "Q05.06",
+  "comment": "Ответ — срок обучения, а не место ступени в рамке; ближе продолжительность"
+ },
+ {
+  "code": "RU02.04.02",
+  "node_ok": true,
+  "verdict": "wrong_q",
+  "better_q": "Q05.06",
+  "comment": "Длительность и учебный период — это срок, а не положение ступени в рамке"
+ },
+ {
+  "code": "RU02.04.03",
+  "node_ok": true,
+  "verdict": "wrong_q",
+  "better_q": "Q05.06",
+  "comment": "Ответ — срок медицинской подготовки, а не место ступени в рамке"
+ },
+ {
+  "code": "RU02.04.06",
+  "node_ok": true,
+  "verdict": "should_be_null",
+  "better_q": null,
+  "comment": "История ступени — историческая справка; положение ступени в рамке иной ответ"
+ },
+ {
+  "code": "RU05.05.04",
+  "node_ok": true,
+  "verdict": "agree",
+  "better_q": null,
+  "comment": "Узел в ветви подбора RU05: список вариантов СПО по специализации и месту"
+ },
+ {
+  "code": "RU05.05.05",
+  "node_ok": true,
+  "verdict": "unsure",
+  "better_q": null,
+  "comment": "«Форматы» может быть объяснением видов делового образования, а не списком реализаций"
+ },
+ {
+  "code": "RU05.06.11",
+  "node_ok": true,
+  "verdict": "agree",
+  "better_q": null,
+  "comment": "Подбор вариантов MBA в группе «подбор по учреждению и профилю» — список реализаций"
+ },
+ {
+  "code": "RU07.02.01",
+  "node_ok": true,
+  "verdict": "agree",
+  "better_q": null,
+  "comment": "Ветвь RU07 — способ освоения; самостоятельный маршрут даёт план шагов"
+ },
+ {
+  "code": "RU07.02.02",
+  "node_ok": true,
+  "verdict": "agree",
+  "better_q": null,
+  "comment": "Учебные навыки и продуктивность — листа с таким результатом в дереве нет"
+ },
+ {
+  "code": "RU08.01.01",
+  "node_ok": true,
+  "verdict": "agree",
+  "better_q": null,
+  "comment": "Проверка уровня языка даёт подтверждение текущего уровня, как в Q20.06"
+ },
+ {
+  "code": "RU09.01.05",
+  "node_ok": true,
+  "verdict": "wrong_q",
+  "better_q": "Q10.06b",
+  "comment": "«Разобраться» в среднем балле — понять значение показателя, а не проверить критерий"
+ },
+ {
+  "code": "RU09.07.01",
+  "node_ok": true,
+  "verdict": "agree",
+  "better_q": null,
+  "comment": "Целевой приём — особое основание участия; ответ — правило и область его применения"
+ },
+ {
+  "code": "RU10.02.02",
+  "node_ok": true,
+  "verdict": "should_be_null",
+  "better_q": null,
+  "comment": "Нужен перечень олимпиад, а Q10.01 — карточка одного мероприятия; тип ответа иной"
+ },
+ {
+  "code": "RU11.01.01",
+  "node_ok": true,
+  "verdict": "wrong_q",
+  "better_q": "Q11.04",
+  "comment": "Академическое резюме ≠ портфолио (портфолио — отдельный узел RU11.01.02)"
+ },
+ {
+  "code": "RU12.03.01",
+  "node_ok": true,
+  "verdict": "should_be_null",
+  "better_q": null,
+  "comment": "Последовательность шагов поступления — не канал подачи; общего листа порядка нет"
+ },
+ {
+  "code": "RU14.03.05",
+  "node_ok": true,
+  "verdict": "wrong_q",
+  "better_q": "Q12.x01",
+  "comment": "Нужна дата зачисления (срок решения), а не доказательство оформления"
+ },
+ {
+  "code": "RU15.01.01",
+  "node_ok": true,
+  "verdict": "agree",
+  "better_q": null,
+  "comment": "Диссертация как путь к учёной степени — определение вида квалификации"
+ },
+ {
+  "code": "RU15.02.02",
+  "node_ok": true,
+  "verdict": "should_be_null",
+  "better_q": null,
+  "comment": "Объяснение терминов признания — не выбор процедуры; листа-глоссария нет"
+ },
+ {
+  "code": "RU17.01.02",
+  "node_ok": true,
+  "verdict": "wrong_q",
+  "better_q": "Q15.03",
+  "comment": "Порядок получения стипендии — правила и способ назначения, а не факт перечисления"
+ },
+ {
+  "code": "RU18.01.01",
+  "node_ok": true,
+  "verdict": "agree",
+  "better_q": null,
+  "comment": "Источник относит маршрут до точки к логистике; листа с маршрутом проезда нет"
+ },
+ {
+  "code": "RU18.05.01",
+  "node_ok": true,
+  "verdict": "has_q",
+  "better_q": "Q18.03",
+  "comment": "Q18.03 прямо даёт доступность транспорта по месту обучения"
+ },
+ {
+  "code": "RU18.06.01",
+  "node_ok": true,
+  "verdict": "wrong_q",
+  "better_q": "Q18.03",
+  "comment": "Узел о повседневных условиях; страховка — лишь часть, бытовые услуги в Q18.03"
+ },
+ {
+  "code": "RU19.01.02",
+  "node_ok": true,
+  "verdict": "wrong_q",
+  "better_q": "Q05.06",
+  "comment": "Ответ — срок подготовки к профессии, а не маршрут от роли к обучению"
+ },
+ {
+  "code": "RU19.02.07",
+  "node_ok": true,
+  "verdict": "agree",
+  "better_q": null,
+  "comment": "Обзор профессий по точке входа — ближе всего карта профессиональных областей"
+ },
+ {
+  "code": "RU21.03.01",
+  "node_ok": true,
+  "verdict": "agree",
+  "better_q": null,
+  "comment": "Навыки поиска работы: Q19.05 даёт конкретную вакансию, не навык; листа нет"
+ },
+ {
+  "code": "RU21.03.02",
+  "node_ok": true,
+  "verdict": "agree",
+  "better_q": null,
+  "comment": "Резюме для работодателя: листов о найме, кроме вакансий, в дереве нет"
+ },
+ {
+  "code": "RU21.03.03",
+  "node_ok": true,
+  "verdict": "agree",
+  "better_q": null,
+  "comment": "Собеседование при найме; Q11.x10 — вступительное интервью, не найм"
+ },
+ {
+  "code": "RU22.02.01",
+  "node_ok": true,
+  "verdict": "wrong_q",
+  "better_q": "Q21.04",
+  "comment": "Ветвь RU22 «выбрать формат помощи»; Q21.11 — отправка вопроса, другое действие"
+ },
+ {
+  "code": "RU23.02.01",
+  "node_ok": true,
+  "verdict": "should_be_null",
+  "better_q": null,
+  "comment": "Ведущая операция RU23 «открыть ресурс»; карточка организации — иной результат"
+ },
+ {
+  "code": "RU23.02.02",
+  "node_ok": true,
+  "verdict": "should_be_null",
+  "better_q": null,
+  "comment": "Переход на официальный сайт, а не идентификация организации"
+ },
+ {
+  "code": "RU05.01.01",
+  "node_ok": true,
+  "verdict": "wrong_q",
+  "better_q": "Q20.04",
+  "comment": "Курсы подготовки к поступлению — подготовительная реализация к целевому входу"
+ },
+ {
+  "code": "RU09.06.01",
+  "node_ok": true,
+  "verdict": "agree",
+  "better_q": null,
+  "comment": "Требования к мотивационному тексту совпадают с требованиями к эссе"
+ },
+ {
+  "code": "RU05.03.03",
+  "node_ok": true,
+  "verdict": "agree",
+  "better_q": null,
+  "comment": "Исторический код T03 — подбор организаций по стартовой точке"
+ },
+ {
+  "code": "RU05.01.06",
+  "node_ok": true,
+  "verdict": "agree",
+  "better_q": null,
+  "comment": "Подбор учебных предложений — список реализаций"
+ },
+ {
+  "code": "RU08.05.01",
+  "node_ok": true,
+  "verdict": "agree",
+  "better_q": null,
+  "comment": "Результат вступительного испытания — итог конкретной попытки"
+ },
+ {
+  "code": "RU05.06.08",
+  "node_ok": true,
+  "verdict": "agree",
+  "better_q": null,
+  "comment": "Программы MBA по вузу и географии — подбор реализаций"
+ },
+ {
+  "code": "RU05.07.02",
+  "node_ok": true,
+  "verdict": "wrong_q",
+  "better_q": "Q06.02a",
+  "comment": "Действие — найти программы списком, а не проверить пригодность одного варианта"
+ },
+ {
+  "code": "RU05.04.02",
+  "node_ok": true,
+  "verdict": "agree",
+  "better_q": null,
+  "comment": "Подбор организаций по стоимости и поддержке (исторический код T03)"
+ },
+ {
+  "code": "RU05.01.07",
+  "node_ok": true,
+  "verdict": "agree",
+  "better_q": null,
+  "comment": "Подбор программ переподготовки — список реализаций"
+ },
+ {
+  "code": "RU19.02.05",
+  "node_ok": true,
+  "verdict": "agree",
+  "better_q": null,
+  "comment": "Подбор профессий по области — карта профессиональных областей"
+ },
+ {
+  "code": "RU05.02.02",
+  "node_ok": true,
+  "verdict": "agree",
+  "better_q": null,
+  "comment": "Вузы в городе — подбор организаций по критерию места"
+ },
+ {
+  "code": "RU14.03.04",
+  "node_ok": true,
+  "verdict": "agree",
+  "better_q": null,
+  "comment": "Проверка факта зачисления — подтверждение оформленного зачисления"
+ },
+ {
+  "code": "RU08.06.02",
+  "node_ok": true,
+  "verdict": "agree",
+  "better_q": null,
+  "comment": "Формат и состав заданий — состав испытания"
+ },
+ {
+  "code": "RU09.01.08",
+  "node_ok": true,
+  "verdict": "agree",
+  "better_q": null,
+  "comment": "Нормативный минимум — минимальный установленный порог"
+ },
+ {
+  "code": "RU13.01.03",
+  "node_ok": true,
+  "verdict": "agree",
+  "better_q": null,
+  "comment": "Исторический проходной балл — исторический результат отбора"
+ }
+]

@@ -1,0 +1,1968 @@
+{
+ "US01.01": [
+  {
+   "p": "P01",
+   "role": "main"
+  },
+  {
+   "p": "P19",
+   "role": "secondary"
+  }
+ ],
+ "US01.02": [
+  {
+   "p": "P01",
+   "role": "secondary"
+  },
+  {
+   "p": "P19",
+   "role": "secondary"
+  }
+ ],
+ "US01.03": [
+  {
+   "p": "P01",
+   "role": "secondary"
+  },
+  {
+   "p": "P19",
+   "role": "main"
+  }
+ ],
+ "US01.05": [
+  {
+   "p": "P01",
+   "role": "secondary"
+  },
+  {
+   "p": "P19",
+   "role": "main"
+  }
+ ],
+ "US01.06": [
+  {
+   "p": "P19",
+   "role": "secondary"
+  }
+ ],
+ "US01.07": [
+  {
+   "p": "P19",
+   "role": "secondary"
+  }
+ ],
+ "US01.08": [
+  {
+   "p": "P01",
+   "role": "secondary"
+  },
+  {
+   "p": "P19",
+   "role": "main"
+  }
+ ],
+ "US01.04": [
+  {
+   "p": "P19",
+   "role": "main"
+  }
+ ],
+ "US02.01": [],
+ "US02.02": [],
+ "US02.03": [
+  {
+   "p": "P02",
+   "role": "secondary"
+  }
+ ],
+ "US02.04": [
+  {
+   "p": "P06",
+   "role": "secondary"
+  }
+ ],
+ "US02.05": [
+  {
+   "p": "P06",
+   "role": "secondary"
+  },
+  {
+   "p": "P07",
+   "role": "secondary"
+  }
+ ],
+ "US02.06": [
+  {
+   "p": "P01",
+   "role": "secondary"
+  },
+  {
+   "p": "P06",
+   "role": "main"
+  }
+ ],
+ "US02.09": [
+  {
+   "p": "P01",
+   "role": "main"
+  },
+  {
+   "p": "P07",
+   "role": "secondary"
+  }
+ ],
+ "US02.07": [
+  {
+   "p": "P06",
+   "role": "main"
+  },
+  {
+   "p": "P09",
+   "role": "secondary"
+  }
+ ],
+ "US02.08": [
+  {
+   "p": "P07",
+   "role": "main"
+  }
+ ],
+ "US03.06": [
+  {
+   "p": "P06",
+   "role": "secondary"
+  },
+  {
+   "p": "P07",
+   "role": "main"
+  }
+ ],
+ "US03.07": [
+  {
+   "p": "P04",
+   "role": "secondary"
+  }
+ ],
+ "US03.08": [
+  {
+   "p": "P04",
+   "role": "main"
+  },
+  {
+   "p": "P09",
+   "role": "secondary"
+  }
+ ],
+ "US03.01": [],
+ "US03.02": [
+  {
+   "p": "P01",
+   "role": "secondary"
+  }
+ ],
+ "US03.03": [
+  {
+   "p": "P01",
+   "role": "main"
+  },
+  {
+   "p": "P06",
+   "role": "secondary"
+  }
+ ],
+ "US03.04": [
+  {
+   "p": "P01",
+   "role": "secondary"
+  },
+  {
+   "p": "P19",
+   "role": "main"
+  }
+ ],
+ "US03.05": [
+  {
+   "p": "P06",
+   "role": "main"
+  }
+ ],
+ "US04.01": [
+  {
+   "p": "P01",
+   "role": "secondary"
+  },
+  {
+   "p": "P02",
+   "role": "main"
+  }
+ ],
+ "US04.04": [
+  {
+   "p": "P01",
+   "role": "main"
+  },
+  {
+   "p": "P02",
+   "role": "secondary"
+  }
+ ],
+ "US04.02": [
+  {
+   "p": "P02",
+   "role": "secondary"
+  }
+ ],
+ "US04.03": [
+  {
+   "p": "P02",
+   "role": "secondary"
+  }
+ ],
+ "US04.05": [
+  {
+   "p": "P01",
+   "role": "secondary"
+  },
+  {
+   "p": "P07",
+   "role": "main"
+  },
+  {
+   "p": "P19",
+   "role": "secondary"
+  }
+ ],
+ "US05.01": [
+  {
+   "p": "P01",
+   "role": "secondary"
+  }
+ ],
+ "US05.02": [
+  {
+   "p": "P01",
+   "role": "secondary"
+  },
+  {
+   "p": "P07",
+   "role": "main"
+  }
+ ],
+ "US05.03": [
+  {
+   "p": "P02",
+   "role": "secondary"
+  }
+ ],
+ "US05.04": [
+  {
+   "p": "P01",
+   "role": "secondary"
+  },
+  {
+   "p": "P04",
+   "role": "secondary"
+  },
+  {
+   "p": "P06",
+   "role": "main"
+  }
+ ],
+ "US06.07": [
+  {
+   "p": "P01",
+   "role": "secondary"
+  },
+  {
+   "p": "P09",
+   "role": "main"
+  }
+ ],
+ "US06.01": [
+  {
+   "p": "P02",
+   "role": "secondary"
+  }
+ ],
+ "US06.02": [],
+ "US06.03": [
+  {
+   "p": "P09",
+   "role": "secondary"
+  },
+  {
+   "p": "P13",
+   "role": "main"
+  }
+ ],
+ "US06.04": [
+  {
+   "p": "P11",
+   "role": "main"
+  }
+ ],
+ "US06.05": [
+  {
+   "p": "P11",
+   "role": "main"
+  },
+  {
+   "p": "P25",
+   "role": "secondary"
+  }
+ ],
+ "US06.06": [
+  {
+   "p": "P11",
+   "role": "secondary"
+  }
+ ],
+ "US07.05": [
+  {
+   "p": "P05",
+   "role": "secondary"
+  },
+  {
+   "p": "P10",
+   "role": "main"
+  }
+ ],
+ "US07.06": [
+  {
+   "p": "P10",
+   "role": "main"
+  }
+ ],
+ "US07.08": [
+  {
+   "p": "P10",
+   "role": "main"
+  }
+ ],
+ "US07.09": [
+  {
+   "p": "P10",
+   "role": "main"
+  }
+ ],
+ "US07.10": [
+  {
+   "p": "P10",
+   "role": "main"
+  },
+  {
+   "p": "P26",
+   "role": "secondary"
+  }
+ ],
+ "US07.01": [
+  {
+   "p": "P01",
+   "role": "secondary"
+  },
+  {
+   "p": "P10",
+   "role": "secondary"
+  }
+ ],
+ "US07.02": [
+  {
+   "p": "P01",
+   "role": "secondary"
+  },
+  {
+   "p": "P07",
+   "role": "main"
+  }
+ ],
+ "US07.03": [
+  {
+   "p": "P06",
+   "role": "secondary"
+  },
+  {
+   "p": "P09",
+   "role": "main"
+  }
+ ],
+ "US07.04": [
+  {
+   "p": "P10",
+   "role": "main"
+  },
+  {
+   "p": "P20",
+   "role": "secondary"
+  }
+ ],
+ "US07.07": [
+  {
+   "p": "P10",
+   "role": "main"
+  },
+  {
+   "p": "P14",
+   "role": "secondary"
+  }
+ ],
+ "US07.11": [
+  {
+   "p": "P10",
+   "role": "main"
+  }
+ ],
+ "US07.12": [
+  {
+   "p": "P10",
+   "role": "main"
+  },
+  {
+   "p": "P20",
+   "role": "secondary"
+  }
+ ],
+ "US07.13": [
+  {
+   "p": "P10",
+   "role": "main"
+  },
+  {
+   "p": "P15",
+   "role": "secondary"
+  }
+ ],
+ "US07.14": [
+  {
+   "p": "P10",
+   "role": "main"
+  },
+  {
+   "p": "P11",
+   "role": "secondary"
+  }
+ ],
+ "US08.01": [
+  {
+   "p": "P10",
+   "role": "secondary"
+  },
+  {
+   "p": "P20",
+   "role": "main"
+  }
+ ],
+ "US08.02": [
+  {
+   "p": "P10",
+   "role": "secondary"
+  },
+  {
+   "p": "P20",
+   "role": "main"
+  }
+ ],
+ "US08.03": [
+  {
+   "p": "P20",
+   "role": "secondary"
+  }
+ ],
+ "US08.05": [
+  {
+   "p": "P10",
+   "role": "main"
+  },
+  {
+   "p": "P20",
+   "role": "main"
+  }
+ ],
+ "US08.07": [
+  {
+   "p": "P10",
+   "role": "secondary"
+  },
+  {
+   "p": "P20",
+   "role": "main"
+  }
+ ],
+ "US08.04": [
+  {
+   "p": "P10",
+   "role": "secondary"
+  },
+  {
+   "p": "P20",
+   "role": "main"
+  }
+ ],
+ "US08.06": [
+  {
+   "p": "P17",
+   "role": "secondary"
+  },
+  {
+   "p": "P20",
+   "role": "main"
+  }
+ ],
+ "US09.01": [
+  {
+   "p": "P05",
+   "role": "secondary"
+  },
+  {
+   "p": "P10",
+   "role": "secondary"
+  }
+ ],
+ "US09.02": [
+  {
+   "p": "P10",
+   "role": "secondary"
+  }
+ ],
+ "US09.03": [
+  {
+   "p": "P07",
+   "role": "secondary"
+  },
+  {
+   "p": "P09",
+   "role": "secondary"
+  }
+ ],
+ "US09.04": [
+  {
+   "p": "P09",
+   "role": "secondary"
+  },
+  {
+   "p": "P10",
+   "role": "secondary"
+  }
+ ],
+ "US09.05": [
+  {
+   "p": "P09",
+   "role": "main"
+  },
+  {
+   "p": "P10",
+   "role": "secondary"
+  }
+ ],
+ "US09.06": [
+  {
+   "p": "P05",
+   "role": "secondary"
+  },
+  {
+   "p": "P09",
+   "role": "main"
+  }
+ ],
+ "US09.07": [
+  {
+   "p": "P10",
+   "role": "secondary"
+  },
+  {
+   "p": "P11",
+   "role": "main"
+  },
+  {
+   "p": "P26",
+   "role": "secondary"
+  }
+ ],
+ "US09.08": [
+  {
+   "p": "P10",
+   "role": "secondary"
+  }
+ ],
+ "US10.03": [
+  {
+   "p": "P01",
+   "role": "secondary"
+  },
+  {
+   "p": "P07",
+   "role": "main"
+  }
+ ],
+ "US10.05": [
+  {
+   "p": "P10",
+   "role": "main"
+  },
+  {
+   "p": "P20",
+   "role": "secondary"
+  }
+ ],
+ "US10.01": [
+  {
+   "p": "P01",
+   "role": "secondary"
+  },
+  {
+   "p": "P02",
+   "role": "main"
+  }
+ ],
+ "US10.02": [
+  {
+   "p": "P01",
+   "role": "secondary"
+  },
+  {
+   "p": "P06",
+   "role": "main"
+  }
+ ],
+ "US10.04": [
+  {
+   "p": "P09",
+   "role": "secondary"
+  },
+  {
+   "p": "P22",
+   "role": "main"
+  }
+ ],
+ "US10.06": [
+  {
+   "p": "P11",
+   "role": "secondary"
+  }
+ ],
+ "US11.01": [
+  {
+   "p": "P09",
+   "role": "secondary"
+  },
+  {
+   "p": "P11",
+   "role": "main"
+  },
+  {
+   "p": "P26",
+   "role": "secondary"
+  }
+ ],
+ "US11.02": [
+  {
+   "p": "P11",
+   "role": "main"
+  },
+  {
+   "p": "P25",
+   "role": "secondary"
+  }
+ ],
+ "US11.06": [
+  {
+   "p": "P11",
+   "role": "main"
+  },
+  {
+   "p": "P26",
+   "role": "secondary"
+  }
+ ],
+ "US11.07": [
+  {
+   "p": "P11",
+   "role": "main"
+  },
+  {
+   "p": "P26",
+   "role": "secondary"
+  }
+ ],
+ "US11.08": [
+  {
+   "p": "P11",
+   "role": "secondary"
+  },
+  {
+   "p": "P23",
+   "role": "main"
+  }
+ ],
+ "US11.10": [
+  {
+   "p": "P20",
+   "role": "main"
+  },
+  {
+   "p": "P21",
+   "role": "secondary"
+  }
+ ],
+ "US11.03": [
+  {
+   "p": "P11",
+   "role": "main"
+  },
+  {
+   "p": "P23",
+   "role": "secondary"
+  }
+ ],
+ "US11.04": [
+  {
+   "p": "P11",
+   "role": "secondary"
+  },
+  {
+   "p": "P23",
+   "role": "main"
+  }
+ ],
+ "US11.05": [
+  {
+   "p": "P11",
+   "role": "secondary"
+  },
+  {
+   "p": "P23",
+   "role": "main"
+  }
+ ],
+ "US11.09": [
+  {
+   "p": "P23",
+   "role": "secondary"
+  }
+ ],
+ "US12.04": [
+  {
+   "p": "P11",
+   "role": "main"
+  },
+  {
+   "p": "P26",
+   "role": "secondary"
+  }
+ ],
+ "US12.06": [
+  {
+   "p": "P05",
+   "role": "main"
+  },
+  {
+   "p": "P26",
+   "role": "secondary"
+  }
+ ],
+ "US12.01": [
+  {
+   "p": "P01",
+   "role": "secondary"
+  },
+  {
+   "p": "P02",
+   "role": "main"
+  },
+  {
+   "p": "P05",
+   "role": "secondary"
+  }
+ ],
+ "US12.02": [
+  {
+   "p": "P05",
+   "role": "main"
+  },
+  {
+   "p": "P26",
+   "role": "secondary"
+  }
+ ],
+ "US12.03": [
+  {
+   "p": "P05",
+   "role": "main"
+  },
+  {
+   "p": "P26",
+   "role": "secondary"
+  }
+ ],
+ "US12.05": [
+  {
+   "p": "P11",
+   "role": "secondary"
+  },
+  {
+   "p": "P14",
+   "role": "secondary"
+  },
+  {
+   "p": "P15",
+   "role": "main"
+  }
+ ],
+ "US12.07": [
+  {
+   "p": "P12",
+   "role": "main"
+  },
+  {
+   "p": "P26",
+   "role": "secondary"
+  }
+ ],
+ "US12.08": [
+  {
+   "p": "P11",
+   "role": "secondary"
+  },
+  {
+   "p": "P12",
+   "role": "main"
+  },
+  {
+   "p": "P21",
+   "role": "secondary"
+  }
+ ],
+ "US12.09": [
+  {
+   "p": "P11",
+   "role": "secondary"
+  },
+  {
+   "p": "P12",
+   "role": "main"
+  },
+  {
+   "p": "P21",
+   "role": "secondary"
+  }
+ ],
+ "US12.10": [
+  {
+   "p": "P06",
+   "role": "secondary"
+  },
+  {
+   "p": "P07",
+   "role": "main"
+  }
+ ],
+ "US12.11": [
+  {
+   "p": "P11",
+   "role": "secondary"
+  },
+  {
+   "p": "P14",
+   "role": "main"
+  },
+  {
+   "p": "P15",
+   "role": "secondary"
+  }
+ ],
+ "US13.01": [
+  {
+   "p": "P09",
+   "role": "secondary"
+  },
+  {
+   "p": "P11",
+   "role": "secondary"
+  },
+  {
+   "p": "P22",
+   "role": "main"
+  }
+ ],
+ "US13.02": [
+  {
+   "p": "P04",
+   "role": "secondary"
+  },
+  {
+   "p": "P22",
+   "role": "main"
+  }
+ ],
+ "US13.03": [
+  {
+   "p": "P05",
+   "role": "secondary"
+  },
+  {
+   "p": "P12",
+   "role": "main"
+  },
+  {
+   "p": "P26",
+   "role": "secondary"
+  }
+ ],
+ "US13.04": [
+  {
+   "p": "P12",
+   "role": "main"
+  },
+  {
+   "p": "P26",
+   "role": "secondary"
+  }
+ ],
+ "US13.05": [
+  {
+   "p": "P12",
+   "role": "main"
+  }
+ ],
+ "US13.06": [
+  {
+   "p": "P17",
+   "role": "secondary"
+  }
+ ],
+ "US14.02": [
+  {
+   "p": "P14",
+   "role": "secondary"
+  }
+ ],
+ "US14.04": [
+  {
+   "p": "P14",
+   "role": "main"
+  }
+ ],
+ "US14.06": [
+  {
+   "p": "P14",
+   "role": "main"
+  },
+  {
+   "p": "P15",
+   "role": "secondary"
+  }
+ ],
+ "US14.01": [
+  {
+   "p": "P14",
+   "role": "main"
+  }
+ ],
+ "US14.03": [
+  {
+   "p": "P14",
+   "role": "main"
+  },
+  {
+   "p": "P21",
+   "role": "secondary"
+  }
+ ],
+ "US14.05": [
+  {
+   "p": "P14",
+   "role": "main"
+  },
+  {
+   "p": "P18",
+   "role": "secondary"
+  }
+ ],
+ "US15.01": [
+  {
+   "p": "P15",
+   "role": "secondary"
+  }
+ ],
+ "US15.02": [
+  {
+   "p": "P15",
+   "role": "main"
+  }
+ ],
+ "US15.03": [
+  {
+   "p": "P15",
+   "role": "secondary"
+  }
+ ],
+ "US15.08": [
+  {
+   "p": "P14",
+   "role": "main"
+  },
+  {
+   "p": "P15",
+   "role": "secondary"
+  }
+ ],
+ "US15.04": [
+  {
+   "p": "P15",
+   "role": "secondary"
+  }
+ ],
+ "US15.05": [
+  {
+   "p": "P15",
+   "role": "main"
+  }
+ ],
+ "US15.06": [
+  {
+   "p": "P11",
+   "role": "secondary"
+  },
+  {
+   "p": "P15",
+   "role": "secondary"
+  },
+  {
+   "p": "P23",
+   "role": "main"
+  },
+  {
+   "p": "P24",
+   "role": "main"
+  }
+ ],
+ "US15.07": [
+  {
+   "p": "P05",
+   "role": "main"
+  },
+  {
+   "p": "P26",
+   "role": "secondary"
+  }
+ ],
+ "US16.01": [
+  {
+   "p": "P14",
+   "role": "secondary"
+  },
+  {
+   "p": "P15",
+   "role": "secondary"
+  }
+ ],
+ "US16.04": [
+  {
+   "p": "P05",
+   "role": "main"
+  },
+  {
+   "p": "P26",
+   "role": "secondary"
+  }
+ ],
+ "US16.06": [
+  {
+   "p": "P14",
+   "role": "main"
+  },
+  {
+   "p": "P15",
+   "role": "secondary"
+  }
+ ],
+ "US16.08": [
+  {
+   "p": "P12",
+   "role": "main"
+  },
+  {
+   "p": "P14",
+   "role": "secondary"
+  }
+ ],
+ "US16.10": [
+  {
+   "p": "P05",
+   "role": "main"
+  },
+  {
+   "p": "P26",
+   "role": "secondary"
+  }
+ ],
+ "US16.02": [
+  {
+   "p": "P11",
+   "role": "secondary"
+  },
+  {
+   "p": "P24",
+   "role": "main"
+  }
+ ],
+ "US16.03": [
+  {
+   "p": "P09",
+   "role": "secondary"
+  },
+  {
+   "p": "P15",
+   "role": "main"
+  }
+ ],
+ "US16.05": [
+  {
+   "p": "P15",
+   "role": "main"
+  },
+  {
+   "p": "P24",
+   "role": "secondary"
+  }
+ ],
+ "US16.07": [
+  {
+   "p": "P24",
+   "role": "main"
+  },
+  {
+   "p": "P26",
+   "role": "secondary"
+  }
+ ],
+ "US16.09": [
+  {
+   "p": "P11",
+   "role": "secondary"
+  },
+  {
+   "p": "P24",
+   "role": "main"
+  }
+ ],
+ "US16.11": [
+  {
+   "p": "P15",
+   "role": "main"
+  }
+ ],
+ "US17.01": [
+  {
+   "p": "P14",
+   "role": "main"
+  },
+  {
+   "p": "P15",
+   "role": "secondary"
+  }
+ ],
+ "US17.02": [
+  {
+   "p": "P14",
+   "role": "main"
+  }
+ ],
+ "US17.03": [
+  {
+   "p": "P14",
+   "role": "secondary"
+  },
+  {
+   "p": "P15",
+   "role": "main"
+  }
+ ],
+ "US17.04": [
+  {
+   "p": "P11",
+   "role": "secondary"
+  },
+  {
+   "p": "P15",
+   "role": "main"
+  }
+ ],
+ "US17.05": [
+  {
+   "p": "P14",
+   "role": "secondary"
+  },
+  {
+   "p": "P21",
+   "role": "main"
+  }
+ ],
+ "US17.06": [
+  {
+   "p": "P05",
+   "role": "main"
+  },
+  {
+   "p": "P14",
+   "role": "secondary"
+  }
+ ],
+ "US18.01": [
+  {
+   "p": "P01",
+   "role": "main"
+  },
+  {
+   "p": "P02",
+   "role": "main"
+  },
+  {
+   "p": "P06",
+   "role": "secondary"
+  },
+  {
+   "p": "P16",
+   "role": "secondary"
+  }
+ ],
+ "US18.02": [
+  {
+   "p": "P01",
+   "role": "main"
+  },
+  {
+   "p": "P06",
+   "role": "main"
+  },
+  {
+   "p": "P07",
+   "role": "secondary"
+  },
+  {
+   "p": "P14",
+   "role": "secondary"
+  }
+ ],
+ "US18.03": [
+  {
+   "p": "P09",
+   "role": "secondary"
+  },
+  {
+   "p": "P11",
+   "role": "main"
+  }
+ ],
+ "US18.04": [
+  {
+   "p": "P08",
+   "role": "secondary"
+  },
+  {
+   "p": "P09",
+   "role": "secondary"
+  },
+  {
+   "p": "P13",
+   "role": "main"
+  }
+ ],
+ "US18.05": [
+  {
+   "p": "P11",
+   "role": "secondary"
+  },
+  {
+   "p": "P14",
+   "role": "secondary"
+  },
+  {
+   "p": "P16",
+   "role": "main"
+  }
+ ],
+ "US18.06": [
+  {
+   "p": "P16",
+   "role": "main"
+  },
+  {
+   "p": "P19",
+   "role": "secondary"
+  }
+ ],
+ "US19.02": [
+  {
+   "p": "P06",
+   "role": "secondary"
+  },
+  {
+   "p": "P07",
+   "role": "secondary"
+  }
+ ],
+ "US19.03": [
+  {
+   "p": "P06",
+   "role": "secondary"
+  },
+  {
+   "p": "P07",
+   "role": "main"
+  }
+ ],
+ "US19.04": [
+  {
+   "p": "P14",
+   "role": "secondary"
+  },
+  {
+   "p": "P18",
+   "role": "main"
+  }
+ ],
+ "US19.05": [
+  {
+   "p": "P18",
+   "role": "secondary"
+  }
+ ],
+ "US19.07": [
+  {
+   "p": "P17",
+   "role": "main"
+  },
+  {
+   "p": "P21",
+   "role": "secondary"
+  }
+ ],
+ "US19.01": [
+  {
+   "p": "P06",
+   "role": "secondary"
+  }
+ ],
+ "US19.06": [
+  {
+   "p": "P14",
+   "role": "secondary"
+  }
+ ],
+ "US20.01": [
+  {
+   "p": "P03",
+   "role": "secondary"
+  },
+  {
+   "p": "P07",
+   "role": "main"
+  }
+ ],
+ "US20.02": [
+  {
+   "p": "P03",
+   "role": "secondary"
+  },
+  {
+   "p": "P07",
+   "role": "main"
+  }
+ ],
+ "US20.04": [
+  {
+   "p": "P06",
+   "role": "secondary"
+  },
+  {
+   "p": "P19",
+   "role": "main"
+  }
+ ],
+ "US20.05": [
+  {
+   "p": "P07",
+   "role": "main"
+  },
+  {
+   "p": "P19",
+   "role": "secondary"
+  }
+ ],
+ "US20.07": [
+  {
+   "p": "P07",
+   "role": "main"
+  },
+  {
+   "p": "P14",
+   "role": "main"
+  }
+ ],
+ "US20.03": [
+  {
+   "p": "P19",
+   "role": "main"
+  }
+ ],
+ "US20.06": [
+  {
+   "p": "P07",
+   "role": "secondary"
+  }
+ ],
+ "US21.01": [
+  {
+   "p": "P04",
+   "role": "secondary"
+  },
+  {
+   "p": "P06",
+   "role": "main"
+  },
+  {
+   "p": "P20",
+   "role": "secondary"
+  }
+ ],
+ "US21.02": [
+  {
+   "p": "P04",
+   "role": "secondary"
+  },
+  {
+   "p": "P06",
+   "role": "main"
+  },
+  {
+   "p": "P19",
+   "role": "secondary"
+  }
+ ],
+ "US21.03": [
+  {
+   "p": "P04",
+   "role": "secondary"
+  },
+  {
+   "p": "P06",
+   "role": "main"
+  },
+  {
+   "p": "P08",
+   "role": "main"
+  }
+ ],
+ "US21.04": [
+  {
+   "p": "P03",
+   "role": "secondary"
+  },
+  {
+   "p": "P06",
+   "role": "main"
+  },
+  {
+   "p": "P08",
+   "role": "secondary"
+  },
+  {
+   "p": "P19",
+   "role": "secondary"
+  }
+ ],
+ "US21.05": [
+  {
+   "p": "P05",
+   "role": "secondary"
+  },
+  {
+   "p": "P06",
+   "role": "main"
+  }
+ ],
+ "US21.06": [
+  {
+   "p": "P01",
+   "role": "main"
+  },
+  {
+   "p": "P19",
+   "role": "secondary"
+  }
+ ],
+ "US21.07": [
+  {
+   "p": "P03",
+   "role": "secondary"
+  },
+  {
+   "p": "P06",
+   "role": "main"
+  },
+  {
+   "p": "P14",
+   "role": "secondary"
+  }
+ ],
+ "US22.01": [
+  {
+   "p": "P03",
+   "role": "secondary"
+  },
+  {
+   "p": "P08",
+   "role": "secondary"
+  }
+ ],
+ "US22.02": [
+  {
+   "p": "P03",
+   "role": "main"
+  },
+  {
+   "p": "P04",
+   "role": "secondary"
+  },
+  {
+   "p": "P08",
+   "role": "main"
+  }
+ ],
+ "US22.03": [
+  {
+   "p": "P06",
+   "role": "main"
+  },
+  {
+   "p": "P08",
+   "role": "secondary"
+  }
+ ],
+ "US23.01": [
+  {
+   "p": "P06",
+   "role": "secondary"
+  },
+  {
+   "p": "P09",
+   "role": "main"
+  }
+ ],
+ "US23.02": [
+  {
+   "p": "P01",
+   "role": "secondary"
+  },
+  {
+   "p": "P02",
+   "role": "main"
+  },
+  {
+   "p": "P09",
+   "role": "main"
+  }
+ ],
+ "US23.03": [
+  {
+   "p": "P02",
+   "role": "secondary"
+  },
+  {
+   "p": "P09",
+   "role": "main"
+  }
+ ],
+ "US23.04": [
+  {
+   "p": "P06",
+   "role": "secondary"
+  },
+  {
+   "p": "P07",
+   "role": "main"
+  },
+  {
+   "p": "P09",
+   "role": "secondary"
+  }
+ ],
+ "US23.05": [
+  {
+   "p": "P01",
+   "role": "secondary"
+  },
+  {
+   "p": "P23",
+   "role": "main"
+  }
+ ],
+ "US24.02": [
+  {
+   "p": "P03",
+   "role": "main"
+  },
+  {
+   "p": "P07",
+   "role": "secondary"
+  }
+ ],
+ "US24.03": [
+  {
+   "p": "P03",
+   "role": "secondary"
+  },
+  {
+   "p": "P07",
+   "role": "main"
+  }
+ ],
+ "US24.09": [
+  {
+   "p": "P14",
+   "role": "main"
+  },
+  {
+   "p": "P15",
+   "role": "secondary"
+  }
+ ],
+ "US24.10": [
+  {
+   "p": "P03",
+   "role": "secondary"
+  },
+  {
+   "p": "P07",
+   "role": "main"
+  }
+ ],
+ "US24.01": [
+  {
+   "p": "P03",
+   "role": "main"
+  },
+  {
+   "p": "P08",
+   "role": "secondary"
+  }
+ ],
+ "US24.04": [
+  {
+   "p": "P06",
+   "role": "main"
+  }
+ ],
+ "US24.05": [
+  {
+   "p": "P06",
+   "role": "main"
+  },
+  {
+   "p": "P07",
+   "role": "secondary"
+  }
+ ],
+ "US24.06": [
+  {
+   "p": "P02",
+   "role": "main"
+  },
+  {
+   "p": "P06",
+   "role": "secondary"
+  }
+ ],
+ "US24.07": [
+  {
+   "p": "P01",
+   "role": "secondary"
+  },
+  {
+   "p": "P02",
+   "role": "main"
+  }
+ ],
+ "US24.08": [
+  {
+   "p": "P03",
+   "role": "secondary"
+  },
+  {
+   "p": "P06",
+   "role": "main"
+  },
+  {
+   "p": "P14",
+   "role": "secondary"
+  }
+ ],
+ "US24.11": [
+  {
+   "p": "P03",
+   "role": "secondary"
+  }
+ ],
+ "US24.12": [
+  {
+   "p": "P01",
+   "role": "secondary"
+  },
+  {
+   "p": "P07",
+   "role": "main"
+  }
+ ],
+ "US25.03": [
+  {
+   "p": "P05",
+   "role": "secondary"
+  },
+  {
+   "p": "P06",
+   "role": "secondary"
+  },
+  {
+   "p": "P10",
+   "role": "main"
+  },
+  {
+   "p": "P11",
+   "role": "main"
+  }
+ ],
+ "US25.01": [
+  {
+   "p": "P02",
+   "role": "secondary"
+  },
+  {
+   "p": "P05",
+   "role": "secondary"
+  },
+  {
+   "p": "P11",
+   "role": "main"
+  }
+ ],
+ "US25.02": [
+  {
+   "p": "P02",
+   "role": "main"
+  },
+  {
+   "p": "P09",
+   "role": "secondary"
+  }
+ ],
+ "US25.04": [
+  {
+   "p": "P02",
+   "role": "main"
+  },
+  {
+   "p": "P06",
+   "role": "secondary"
+  },
+  {
+   "p": "P15",
+   "role": "secondary"
+  },
+  {
+   "p": "P22",
+   "role": "main"
+  }
+ ],
+ "US25.05": [
+  {
+   "p": "P05",
+   "role": "secondary"
+  }
+ ],
+ "US26.01": [
+  {
+   "p": "P02",
+   "role": "secondary"
+  },
+  {
+   "p": "P04",
+   "role": "main"
+  },
+  {
+   "p": "P06",
+   "role": "secondary"
+  }
+ ],
+ "US26.02": [
+  {
+   "p": "P02",
+   "role": "main"
+  }
+ ],
+ "US26.03": [
+  {
+   "p": "P02",
+   "role": "main"
+  },
+  {
+   "p": "P06",
+   "role": "main"
+  },
+  {
+   "p": "P08",
+   "role": "secondary"
+  },
+  {
+   "p": "P14",
+   "role": "secondary"
+  }
+ ],
+ "US26.04": [
+  {
+   "p": "P06",
+   "role": "main"
+  },
+  {
+   "p": "P17",
+   "role": "secondary"
+  },
+  {
+   "p": "P21",
+   "role": "main"
+  }
+ ],
+ "US26.05": [
+  {
+   "p": "P02",
+   "role": "main"
+  },
+  {
+   "p": "P06",
+   "role": "secondary"
+  },
+  {
+   "p": "P10",
+   "role": "main"
+  },
+  {
+   "p": "P14",
+   "role": "secondary"
+  }
+ ],
+ "US26.06": [
+  {
+   "p": "P02",
+   "role": "main"
+  },
+  {
+   "p": "P10",
+   "role": "secondary"
+  }
+ ],
+ "US27.02": [
+  {
+   "p": "P06",
+   "role": "main"
+  }
+ ],
+ "US27.05": [
+  {
+   "p": "P14",
+   "role": "secondary"
+  },
+  {
+   "p": "P15",
+   "role": "main"
+  },
+  {
+   "p": "P24",
+   "role": "secondary"
+  }
+ ],
+ "US27.07": [
+  {
+   "p": "P01",
+   "role": "secondary"
+  },
+  {
+   "p": "P02",
+   "role": "main"
+  }
+ ],
+ "US27.01": [
+  {
+   "p": "P03",
+   "role": "main"
+  },
+  {
+   "p": "P08",
+   "role": "secondary"
+  }
+ ],
+ "US27.03": [
+  {
+   "p": "P06",
+   "role": "secondary"
+  },
+  {
+   "p": "P07",
+   "role": "main"
+  }
+ ],
+ "US27.04": [
+  {
+   "p": "P14",
+   "role": "main"
+  }
+ ],
+ "US27.06": [
+  {
+   "p": "P03",
+   "role": "secondary"
+  },
+  {
+   "p": "P08",
+   "role": "main"
+  }
+ ],
+ "US27.08": [
+  {
+   "p": "P06",
+   "role": "main"
+  }
+ ],
+ "US28.02": [
+  {
+   "p": "P14",
+   "role": "secondary"
+  },
+  {
+   "p": "P21",
+   "role": "main"
+  }
+ ],
+ "US28.03": [
+  {
+   "p": "P19",
+   "role": "secondary"
+  }
+ ],
+ "US28.01": [
+  {
+   "p": "P06",
+   "role": "secondary"
+  },
+  {
+   "p": "P09",
+   "role": "main"
+  },
+  {
+   "p": "P10",
+   "role": "secondary"
+  },
+  {
+   "p": "P19",
+   "role": "main"
+  }
+ ]
+}
