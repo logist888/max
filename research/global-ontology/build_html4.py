@@ -42,7 +42,7 @@ if(f&&!bm&&!(l.name+' '+l.need).toLowerCase().includes(f)&&!l.id.toLowerCase().i
 const m=mat[l.id]||{};
 lh+=`<div class="leaf"><span class="g">${l.id}</span> <span class="n">${l.name}</span><span class="tag">${l.class||'-'}</span><div class="m">${l.need} Из v3.0: ${l.from_v3.join(', ')}. Фраз: ${l.phrases.toLocaleString('ru')}, рынков: ${l.markets_ge3}.</div><div class="heat">${mk.map(r=>`<span style="background:${col(m[r])}" title="${r}: ${m[r]||0}">${r}</span>`).join('')}</div></div>`}
 if(lh)bh+=`<details ${f?'open':''}><summary><span class="g">${b.id}</span> ${b.name} <span class="m">· фраз ${b.phrases.toLocaleString('ru')}, рынков ≥30 фраз: ${b.markets_ge30}/14</span></summary><div class="m">${b.act}</div>${lh}</details>`}
-if(bh)h+=`<details ${f?'open':''}><summary>Домен ${dm.id}. ${dm.name} <span class="m">· ${dm.desc}</span></summary>${bh}</details>`}
+if(bh)h+=`<details ${f?'open':''}><summary>Домен ${dm.id}. ${dm.name} <span class="m">· ${dm.verbs.join('; ')}</span></summary><div class="m">${dm.desc}</div>${bh}</details>`}
 t.innerHTML=h||'<p class="m">Ничего не найдено</p>'}
 render('');document.getElementById('q').addEventListener('input',e=>render(e.target.value));
 </script></body></html>"""

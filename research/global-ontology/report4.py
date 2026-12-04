@@ -276,7 +276,7 @@ schema = {
     'version': '4.0', 'date': '2026-12-04',
     'basis': 'английская семантика PR 19 (docs 36-37), 14 рынков-источников',
     'principle': 'ветвь = универсальный акт над универсальным объектом; страновые сущности — экземпляры',
-    'domains': [{'id': a, 'name': b, 'desc': c} for a, b, c in T.DOMAINS],
+    'domains': [{'id': a, 'name': b, 'desc': c, 'verbs': T.DOMAIN_VERBS[a]} for a, b, c in T.DOMAINS],
     'branches': [{'id': b[0], 'domain': b[1], 'name': b[2], 'act': b[3], 'phrases': int(byb.get(b[0], 0)), 'markets_ge30': int(nm30.get(b[0], 0))} for b in T.BRANCHES],
     'leaves': [{'id': l[0], 'branch': l[1], 'name': l[2], 'need': l[3], 'from_v3': l[4],
                 'markets_ge3': int(u.loc[l[0], 'markets_ge3']) if l[0] in u.index else 0,

@@ -22,7 +22,7 @@ DIV = {r["market"]: float(r["jsd_to_mean"]) for r in csv.DictReader(open(os.path
 PALOF = {"A": "choose", "B": "study", "C": "careers", "D": "admission", "E": "recognition", "F": "money", "G": "studying", "H": "help"}
 K = 3; LW = 262; HW = 8.0; HEATW = HW * 14 + 6; GAPC = 14
 SLOT = 20.0
-CW = dict(root=120, dom=170, br=210)
+CW = dict(root=120, dom=250, br=210)
 CG = 36
 DOM_GAP, BR_GAP = 26.0, 10.0
 TOPH, BOTH = 300.0, 70.0
@@ -44,6 +44,19 @@ def measure():
             h += bh(b) + (BR_GAP if bi < len(bs) - 1 else 0)
         h += DOM_GAP if di < len(domains) - 1 else 0
     return h
+
+def dom_node(doc, x, cy, w, d, nph, pal):
+    """ячейка домена: название, три инфинитива, число фраз"""
+    c = doc.c; fill, edge, acc = P.PALTAB[pal]; h = 84.0; y = cy - h / 2
+    c.setFillColor(HexColor("#b9c4bd")); c.roundRect(x + 1.5, y - 1.5, w, h, 5, stroke=0, fill=1)
+    c.setFillColor(fill); c.setStrokeColor(edge); c.setLineWidth(1); c.roundRect(x, y, w, h, 5, stroke=1, fill=1)
+    c.setFillColor(P.INK); c.setFont("FB", 12.5); c.drawString(x + 9, y + h - 17, d["name"])
+    c.setFillColor(acc); c.setFont("MB", 6.8); c.drawString(x + w - 9 - P.SW(f"{d['id']}", "MB", 6.8), y + h - 16, d["id"])
+    c.setFillColor(P.INK); c.setFont("F", 9.6)
+    for i, v in enumerate(d["verbs"]):
+        c.drawString(x + 9, y + h - 33 - i * 12, "· " + v)
+    c.setFillColor(acc); c.setFont("MB", 6.8); c.drawString(x + 9, y + 6, f"{fm(nph)} фраз")
+
 
 def heat(c, x, y, h, m):
     """полоса из 14 клеток: насыщенность по log10 числа фраз; ≥30 — тёмная рамка точки"""
@@ -122,7 +135,7 @@ def main():
     for d, bp in dpos:
         pal = PALOF[d["id"]]
         nph = sum(b["phrases"] for b, _, _ in bp)
-        doc.node(xs_dom, dcen((d, bp)) - 28, CW["dom"], 56, d["name"], f"{d['id']} · {fm(nph)} фраз", pal, size=12.5)
+        dom_node(doc, xs_dom, dcen((d, bp)), CW["dom"], d, nph, pal)
         for b, top, hh in bp:
             nodeh = min(46, max(28, hh - 3))
             doc.node(xs_br, top - hh / 2 - nodeh / 2, CW["br"], nodeh, b["name"], f"{b['id']} · {fm(b['phrases'])} · рынков {b['markets_ge30']}/14", pal, size=11)
