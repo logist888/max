@@ -21,11 +21,11 @@ print('фраз', len(df))
 def v_of_g(l):
     return T.LEAF_BY_G.get(l) if l not in ('UNK', 'NAV') and not str(l).startswith('OUT') else None
 
-gv = df['g_leaf'].map(v_of_g)
+gv = df['g_leaf'].map(v_of_g).astype(object)
 dv = df['leaf'].map(map37.to_v)
 final, src = [], []
 for a, b, gl, dl in zip(gv.tolist(), dv.tolist(), df['g_leaf'].tolist(), df['leaf'].tolist()):
-    if a:
+    if isinstance(a, str):
         final.append(a); src.append('G')
     elif b and not b.startswith('X.'):
         final.append(b); src.append('D37')
@@ -36,6 +36,16 @@ for a, b, gl, dl in zip(gv.tolist(), dv.tolist(), df['g_leaf'].tolist(), df['lea
     else:
         final.append('X.UNK'); src.append('-')
 df['v_leaf'] = final; df['v_src'] = src
+# поправки по итогам первой контрольной выборки (раздел отчёта «Точность»)
+_ph = df['phrase_en']
+_m1 = (df['v_leaf'] == 'V14.01') & _ph.str.contains(r'\b(salary|salaries|paid|earn|earns|wage|wages|pay)\b', regex=True)
+df.loc[_m1, 'v_leaf'] = 'V02.02'
+_m2 = (df['v_leaf'] == 'V03.03') & _ph.str.contains(r'\bonline\b', regex=True) & ~_ph.str.contains(r'\b(vs|versus|difference|distance|format|learning)\b', regex=True) & (_ph.str.split().str.len() >= 3)
+df.loc[_m2, 'v_leaf'] = 'V06.01'
+_m3 = (df['v_leaf'] == 'V03.05') & ~_ph.str.contains(r'\b(school|college|degree|diploma|bachelor|master|ects|credit|credits|gpa|grade|grades|semester|faculty|institute|accreditation)\b', regex=True)
+df.loc[_m3, 'v_leaf'] = 'V19.01'
+df['v_corr'] = np.select([_m1, _m2, _m3], ['salary', 'online', 'term'], default='')
+print('поправки', int(_m1.sum()), int(_m2.sum()), int(_m3.sum()))
 df['v_branch'] = df['v_leaf'].map(lambda x: x[:3] if x.startswith('V') else x)
 df['domain'] = df['v_branch'].map(lambda x: T.DOMAIN_OF.get(x, x))
 df['d37_v'] = dv

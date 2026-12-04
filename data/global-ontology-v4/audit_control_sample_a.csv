@@ -1,0 +1,121 @@
+i,phrase_en,v_leaf,v_src,verdict,v_branch
+0,how to write cv for teaching job,V01.02,G,0,V01
+1,occupational deterrator,V01.02,G,0,V01
+2,what to do after a bts communication,V01.03,G,2,V01
+3,what to do after a sti2d,V01.03,G,2,V01
+4,softcat careers,V01.02,G,0,V01
+5,occupation related to medicine,V01.02,G,2,V01
+6,mechanics what it is,V02.01,D37,2,V02
+7,how to find a job for a student without working experience,V02.03,G,0,V02
+8,does a lawyer need an economy,V02.02,D37,1,V02
+9,the nurse is what,V02.01,D37,2,V02
+10,integration developer,V02.01,D37,1,V02
+11,financial analyst is,V02.01,D37,2,V02
+12,online wedding decor school,V03.03,G,0,V03
+13,fine-motor skills definition,V03.05,G,0,V03
+14,what is concept development in early childhood,V03.05,G,0,V03
+15,master of medicine online,V03.03,G,0,V03
+16,online re-training,V03.03,G,0,V03
+17,i'm not sure what is better than mcu or mpgu,V03.05,G,0,V03
+18,tomorrow is a national holiday,V04.01,G,0,V04
+19,schooling in the middle of the school year,V04.01,G,1,V04
+20,next holidays for children,V04.01,G,2,V04
+21,postcard text holiday,V04.01,G,0,V04
+22,september 2023 holidays,V04.01,G,1,V04
+23,university pre-registration dates 2023,V04.02,G,2,V04
+24,curtin university physiotherapy,V05.01,G,1,V05
+25,trickum middle school rating,V05.09,G,1,V05
+26,kchmk college of cherkesk,V05.01,G,2,V05
+27,siberian academy of novosibirsk,V05.05,D37,1,V05
+28,sankt petersburg military institute of internal forces of the ministry of internal affairs of the russian federation,V05.04,D37,1,V05
+29,moscow school 1552 official website main,V05.01,G,1,V05
+30,second degree inequality formula,V06.02,G,0,V06
+31,moscow mba,V06.02,G,2,V06
+32,do you need to learn about master tattoos,V06.02,G,0,V06
+33,can you re-sell the course,V06.01,G,0,V06
+34,middle and adult education,V06.01,D37,1,V06
+35,fashion designing in australia,V06.01,D37,2,V06
+36,singapore al score,V07.01,D37,0,V07
+37,aston university ranking in uk,V07.01,G,2,V07
+38,birmingham university world ranking,V07.01,G,2,V07
+39,ranking the list is,V07.01,G,1,V07
+40,efc vs sai,V07.03,G,1,V07
+41,best neighborhoods in phoenix,V07.01,G,0,V07
+42,bryant college acceptance rate,V08.02,G,2,V08
+43,what's the difference between rolling admission and regular decision,V08.01,G,2,V08
+44,icahn acceptance rate,V08.02,G,2,V08
+45,what is the acceptance rate for university of chicago,V08.02,G,2,V08
+46,murray state acceptance rate,V08.02,G,2,V08
+47,nyc selective high schools,V08.02,G,1,V08
+48,from how much we have the bac,V09.05,G,0,V09
+49,oge social studies class 9 how long they write,V09.01,D37,2,V09
+50,how long is the apush ap test,V09.01,D37,2,V09
+51,do you think it's possible to write ege in math,V09.01,G,1,V09
+52,the site will see the results of oge,V09.04,D37,2,V09
+53,ege score math,V09.03,G,2,V09
+54,how many people applied to stanford,V10.01,D37,1,V10
+55,ap studio art portfolio examples,V10.03,D37,2,V10
+56,how to enroll university,V10.01,G,2,V10
+57,maximum number of points per essay and oge presentation,V10.03,G,1,V10
+58,longmont school district,V10.05,G,1,V10
+59,document ptu,V10.02,G,2,V10
+60,to be admitted to a programmer in belarus,V11.04,G,1,V11
+61,regular decision meaning college,V11.04,G,1,V11
+62,samgtu matriculation,V11.03,G,2,V11
+63,how many absences you have to do to be rejected,V11.04,G,0,V11
+64,john moores clearing,V11.04,G,2,V11
+65,what's freshers week,V11.03,G,1,V11
+66,or to make a law license,V12.04,G,1,V12
+67,who accredits nursing programs,V12.04,G,2,V12
+68,online mba accredited by aacsb,V12.04,G,2,V12
+69,texas a&m ap credit,V12.01,D37,1,V12
+70,training packages and accredited courses,V12.04,G,2,V12
+71,toga license,V12.04,G,1,V12
+72,d visa germany,V13.01,G,2,V13
+73,france study visa,V13.01,G,2,V13
+74,do you need a russian visa in hong kong,V13.01,G,2,V13
+75,visa de trabajo canadá,V13.01,G,1,V13
+76,how many consuls receive,V13.01,D37,0,V13
+77,new zealand student visa funds requirements,V13.01,G,2,V13
+78,university of west florida tuition,V14.01,G,2,V14
+79,how much for 3 on oge computer,V14.01,G,0,V14
+80,how much do uk teachers get paid,V14.01,G,0,V14
+81,donation of the body to science price,V14.01,G,0,V14
+82,how much is a librarian's salary,V14.01,G,0,V14
+83,how much oil is produced oae,V14.01,G,0,V14
+84,efc estimate,V15.03,D37,1,V15
+85,limit of scholarship,V15.01,G,1,V15
+86,yurgu chelabinski fellowship,V15.01,G,2,V15
+87,government funding for interest classes,V15.01,G,2,V15
+88,borrowing money for foreign studies,V15.01,D37,1,V15
+89,bourse chinoise,V15.01,G,2,V15
+90,participation points,V16.03,D37,0,V16
+91,russia's most favourable climate,V16.03,G,0,V16
+92,is greenspoint houston safe,V16.03,G,2,V16
+93,living in newberg oregon,V16.03,G,2,V16
+94,tekhnosferna safety ugu,V16.03,G,1,V16
+95,restaurant growth,V16.03,G,0,V16
+96,the hague pathway college,V17.07,G,0,V17
+97,graduate certificate data analytics,V17.06,G,0,V17
+98,final exam schedule cnu,V17.01,G,2,V17
+99,agz mchs russia schedule,V17.01,G,2,V17
+100,barnaul college schedule,V17.01,G,2,V17
+101,mipt computer science and computing curriculum,V17.01,G,1,V17
+102,adult apprenticeship scotland,V18.01,G,1,V18
+103,cosmetology internship in chelyabinsk,V18.01,G,2,V18
+104,places to do work experience,V18.01,G,2,V18
+105,position student job,V18.02,G,2,V18
+106,introduction stage 3rd,V18.01,G,0,V18
+107,vacancy and post,V18.03,D37,0,V18
+108,bsc in biomedical science,V19.01,G,0,V19
+109,oge literature evaluation criteria 2025,V19.01,G,0,V19
+110,1 c programming olympics,V19.01,G,1,V19
+111,oral part of the english examination,V19.01,G,0,V19
+112,unix basic commands pdf,V19.01,G,2,V19
+113,biology of olympics 7th grade,V19.01,G,1,V19
+114,skills for tutoring,V20.02,G,0,V20
+115,free career advisor melbourne,V20.01,G,2,V20
+116,social services agency and malaga dependency,V20.01,G,0,V20
+117,canada consultants near me,V20.01,G,1,V20
+118,consulting report template,V20.01,G,0,V20
+119,i don't know how to go to the tutor,V20.02,G,1,V20
