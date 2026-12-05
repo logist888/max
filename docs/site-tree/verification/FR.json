@@ -1,0 +1,128 @@
+[
+ {
+  "code": "Q15.02",
+  "node_ok": true,
+  "verdict": "agree",
+  "better_q": null,
+  "comment": "Согласование обмена и входящей мобильности; Q16.13 про разрешение, Q13.06 про зачёт — пары нет"
+ },
+ {
+  "code": "Q16.01",
+  "node_ok": true,
+  "verdict": "agree",
+  "better_q": null,
+  "comment": "Вход, создание аккаунта, восстановление пароля; Q17.10 лишь статус доступа к учебной среде"
+ },
+ {
+  "code": "Q16.02",
+  "node_ok": true,
+  "verdict": "agree",
+  "better_q": null,
+  "comment": "Поиск официального сервиса по бренду; учебное заведение (Q03.01) границей исключено"
+ },
+ {
+  "code": "Q04.03",
+  "node_ok": true,
+  "verdict": "agree",
+  "better_q": null,
+  "comment": "Выбрать программу первого цикла из категории — список реализаций, как в Q06.02a"
+ },
+ {
+  "code": "Q03.04",
+  "node_ok": true,
+  "verdict": "agree",
+  "better_q": null,
+  "comment": "Репетиция, прошлые варианты и упражнения к экзамену — учебный материал; Q20.02b уже"
+ },
+ {
+  "code": "Q07.05",
+  "node_ok": true,
+  "verdict": "agree",
+  "better_q": null,
+  "comment": "Через какой конкурсный отбор подать — результат канал подачи, как в Q11.01"
+ },
+ {
+  "code": "Q14.01",
+  "node_ok": true,
+  "verdict": "agree",
+  "better_q": null,
+  "comment": "Вопрос узла — какие документы нужны для въезда и пребывания; совпадает с Q16.03"
+ },
+ {
+  "code": "Q07.03",
+  "node_ok": true,
+  "verdict": "agree",
+  "better_q": null,
+  "comment": "Как подаваться по международной процедуре — маршрут иностранного заявителя, Q16.x01"
+ },
+ {
+  "code": "Q03.03",
+  "node_ok": true,
+  "verdict": "agree",
+  "better_q": null,
+  "comment": "Примеры узла — смена лицея и dérogation; N02.04 точнее, чем запись N02.01"
+ },
+ {
+  "code": "Q07.04",
+  "node_ok": true,
+  "verdict": "agree",
+  "better_q": null,
+  "comment": "Как подать напрямую или вне платформы — выбор канала подачи, Q11.01"
+ },
+ {
+  "code": "Q14.03",
+  "node_ok": true,
+  "verdict": "agree",
+  "better_q": null,
+  "comment": "Какая поддержка и адаптации доступны учащемуся — совпадает с Q18.05"
+ },
+ {
+  "code": "Q04.04",
+  "node_ok": true,
+  "verdict": "agree",
+  "better_q": null,
+  "comment": "Выбрать программу магистратуры по типу — подбор реализаций, Q06.02a"
+ },
+ {
+  "code": "Q01.01",
+  "node_ok": true,
+  "verdict": "wrong_q",
+  "better_q": "Q04.x01",
+  "comment": "Узел — подобрать сферу по интересам (квизы); Q01.01 лишь формулирует запрос, Q04.x01 даёт список"
+ },
+ {
+  "code": "Q08.05",
+  "node_ok": true,
+  "verdict": "agree",
+  "better_q": null,
+  "comment": "Как оформить зачисление после места — условия перехода к зачислению, Q12.05"
+ },
+ {
+  "code": "Q13.02",
+  "node_ok": true,
+  "verdict": "agree",
+  "better_q": null,
+  "comment": "Найти работодателя под учебный контракт — учебно-трудовое место, Q19.04"
+ },
+ {
+  "code": "Q14.02",
+  "node_ok": true,
+  "verdict": "agree",
+  "better_q": null,
+  "comment": "Где жить во время учёбы — вариант проживания; гарантии и субсидии вторичны (Q18.02a)"
+ },
+ {
+  "code": "Q01.02",
+  "node_ok": true,
+  "verdict": "agree",
+  "better_q": null,
+  "comment": "Какое образование нужно для профессии — маршрут от роли к обучению, Q01.05"
+ },
+ {
+  "code": "Q02.01",
+  "node_ok": true,
+  "verdict": "agree",
+  "better_q": null,
+  "comment": "Какие школы доступны и где — поиск школ по месту и типу, N01.04"
+ }
+]

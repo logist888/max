@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Карта весов по рынкам: онтология V4, ценность, кабинет, транзакция</title>
+<style>
+:root{--ink:#16313a;--mut:#5a6a66;--bg:#f4f6f8;--line:#c4cdc9}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:"Liberation Sans",Arial,"Helvetica Neue",sans-serif;padding-bottom:300px}
+header,#info{padding:10px 24px 4px}#tabsbar{position:sticky;top:0;z-index:20;background:rgba(244,246,248,.97);border-bottom:1px solid var(--line);padding:8px 24px}
+.kick{font-size:12px;letter-spacing:.2em;color:var(--mut);font-weight:700}
+h1{margin:2px 0 8px;font-size:24px}
+.tabs{display:flex;flex-wrap:wrap;gap:6px}
+.tab{border:1px solid #9fb0ac;background:#fff;border-radius:8px;padding:5px 10px;font-size:13px;cursor:pointer;color:var(--ink);line-height:1.2}
+.tab small{display:block;color:var(--mut);font-size:10.5px}
+.tab.on{background:#2f5aa8;color:#fff;border-color:#2f5aa8}.tab.on small{color:#dbe7fb}
+.tab.low small::before{content:"▲ "}
+.stats{display:flex;flex-wrap:wrap;gap:28px;margin:10px 0 4px}
+.stat b{display:block;font-size:22px;color:#2f5aa8}.stat span{font-size:12px;color:var(--mut)}
+.note{font-size:12.5px;color:#3a4a46;margin:2px 0;max-width:1700px;line-height:1.35}
+#wrap{padding:8px 16px 0;overflow-x:auto}
+svg{display:block;min-width:1700px;width:100%;height:auto}
+.n{cursor:pointer}.n,.e{transition:opacity .1s}
+#panel{position:fixed;left:0;right:0;bottom:0;height:280px;background:#fff;border-top:2px solid #2f5aa8;z-index:30;display:grid;grid-template-columns:1fr 360px 1fr;gap:0;font-size:13px}
+#panel>div{padding:10px 16px;overflow:auto;border-right:1px solid #e3e8ea}#panel>div:last-child{border:0}
+#panel h3{margin:0 0 6px;font-size:12px;letter-spacing:.08em;color:var(--mut);text-transform:uppercase}
+.row{display:grid;grid-template-columns:1fr auto;gap:8px;padding:3px 0;border-bottom:1px dotted #dfe5e6;align-items:center}
+.row .b{height:4px;border-radius:2px;margin-top:2px}.row .v{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+.row .t{cursor:pointer}.row .t:hover{text-decoration:underline}
+.card .big{font-size:22px;font-weight:700;margin:4px 0}.card .nm{font-weight:700;font-size:15px}.card .sub{color:var(--mut);margin-top:4px;font-size:12.5px;line-height:1.35}
+.hint{color:var(--mut);font-size:12.5px;line-height:1.45}
+.close{float:right;cursor:pointer;color:#2f5aa8;font-size:12px}
+@media (max-width:900px){#panel{grid-template-columns:1fr;height:320px}#panel>div:nth-child(2){order:-1}}
+</style></head><body>
+<header>
+ <div class="kick">MAINEXPERTS / ВЕСА ПО РЫНКАМ</div>
+ <h1 id="ttl">Карта весов</h1>
+</header>
+<div id="tabsbar"><div class="tabs" id="tabs"></div></div>
+<div id="info">
+ <div class="stats" id="stats"></div>
+ <div class="note" id="n1"></div><div class="note" id="n2"></div><div class="note" id="n3"></div>
+ <div class="note" style="color:var(--mut)">Наблюдение — пара «фраза × рынок» из семантики; количество у листа точное, у ценностей, функций, сервисов и транзакций (знак ≈) — расчётное по цепочке лист → ценность → функция → транзакция (вывод, привязка листьев к ценностям — разметка автора, не наблюдение). Проценты — доля узла в своей колонке (сумма колонки = 100 %). На вкладке «Все 14 рынков» проценты — среднее по рынкам поровну, количества — сумма по рынкам.</div>
+</div>
+<div id="wrap"><svg id="svg"></svg></div>
+<div id="panel"><div id="pl"></div><div class="card" id="pc"></div><div id="pr"></div></div>
+<script>
+const D=/*DATA*/null;
+const NS='http://www.w3.org/2000/svg';const svg=document.getElementById('svg');svg.setAttribute('viewBox','0 0 '+D.W+' '+D.H);
+const byId={};D.nodes.forEach(n=>byId[n.id]=n);
+const fmtp=s=>(100*s).toFixed(1).replace('.',',')+' %';
+const fmtn=n=>Math.round(n).toLocaleString('ru-RU');
+const esc=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;');
+const tr=(s,n)=>s.length<=n?s:s.slice(0,n-1).trimEnd()+'…';
+const TABS=D.tabs.map(t=>t[0]);let cur='ALL',pin=null;
+const KINDS={leaf:'лист онтологии V4',value:'ценность',func:'функция кабинета',service:'сервис кабинета',tx:'транзакция',hdr:'группа'};
+// максимумы по рынкам для общей шкалы
+const gn={leaf:0,value:0,func:0,service:0,tx:0},ge={lv:0,vf:0,st:0};
+TABS.slice(1).forEach(c=>{const d=D.data[c];D.nodes.forEach(n=>{const x=d.node[n.id];if(x&&gn[n.kind]!==undefined)gn[n.kind]=Math.max(gn[n.kind],x[0])});D.edges.forEach((e,i)=>{ge[e[2]]=Math.max(ge[e[2]],d.edge[i])})});
+const hasAny={};D.nodes.forEach(n=>{hasAny[n.id]=TABS.some(c=>D.data[c].node[n.id])});
+function el(t,a,txt){const e=document.createElementNS(NS,t);for(const k in a)e.setAttribute(k,a[k]);if(txt!==undefined)e.textContent=txt;return e}
+// связи (рисуем первыми)
+const gE=el('g',{});svg.appendChild(gE);const edges=[];const fw={},bw={};
+D.edges.forEach((e,i)=>{const a=byId[e[0]],b=byId[e[1]];const x1=a.x+a.w,y1=a.y+a.h/2,x2=b.x,y2=b.y+b.h/2,m=(x1+x2)/2;
+ const col=e[2]==='lv'?D.domc[D.bd[e[0].slice(0,3)]][1]:e[2]==='vf'?D.vdc[e[0]&&D_valueDomain(e[0])]:D.txc[D.txcls[e[1]]];
+ const p=el('path',{d:`M${x1},${y1} C${m},${y1} ${m},${y2} ${x2},${y2}`,fill:'none',stroke:col,'stroke-width':1,opacity:.4,class:'e'});gE.appendChild(p);
+ const o={s:e[0],t:e[1],k:e[2],i,el:p};edges.push(o);(fw[o.s]=fw[o.s]||[]).push(o);(bw[o.t]=bw[o.t]||[]).push(o)});
+function D_valueDomain(v){return v.length?'VD'+ (window._vd&&window._vd[v]||'') :''}
+// узлы
+const ref={};const gN=el('g',{});svg.appendChild(gN);
+D.nodes.forEach(n=>{const g=el('g',{class:'n','data-id':n.id});
+ const t=el('title',{},n.code+'  '+n.name+(n.sub?'\n'+n.sub:''));g.appendChild(t);
+ if(n.kind==='hdr'){g.appendChild(el('rect',{x:n.x,y:n.y,width:n.w,height:n.h,rx:7,fill:n.fill}));g.appendChild(el('text',{x:n.x+12,y:n.y+19,'font-size':14,'font-weight':700,fill:'#fff'},(n.code?n.code+'  ':'')+tr(n.name,70)));g.style.cursor='default';g.classList.add('h')}
+ else if(n.kind==='service'){g.appendChild(el('rect',{x:n.x,y:n.y,width:n.w,height:n.h,rx:7,fill:n.fill}));g.appendChild(el('text',{x:n.x+12,y:n.y+19,'font-size':14,'font-weight':700,fill:'#fff'},n.code+'  '+tr(n.name,48)));
+  const p=el('text',{x:n.x+n.w-12,y:n.y+19,'text-anchor':'end','font-size':13,'font-weight':700,fill:'#e7ebff'});g.appendChild(p);ref[n.id]={p}}
+ else if(n.kind==='leaf'){g.appendChild(el('rect',{x:n.x,y:n.y,width:n.w,height:n.h,rx:6,fill:n.fill,stroke:n.stroke,'stroke-width':1.6}));
+  g.appendChild(el('text',{x:n.x+8,y:n.y+16,'font-size':11,'font-family':'Liberation Mono,monospace','font-weight':700,fill:n.dark},n.code));
+  g.appendChild(el('text',{x:n.x+62,y:n.y+16,'font-size':12.3,'font-weight':600,fill:'#1c2b2f'},tr(n.name,46)));
+  const p=el('text',{x:n.x+n.w-8,y:n.y+16,'text-anchor':'end','font-size':11.5,'font-weight':700,fill:n.dark});const b=el('rect',{x:n.x+62,y:n.y+20,width:0,height:3,rx:1.5,fill:n.dark});g.appendChild(p);g.appendChild(b);ref[n.id]={p,b,w:340}}
+ else if(n.kind==='value'){g.appendChild(el('rect',{x:n.x,y:n.y,width:n.w,height:n.h,rx:8,fill:hasAny[n.id]?'#fff':'#f6f3fa',stroke:n.stroke,'stroke-width':2,'stroke-dasharray':hasAny[n.id]?'':'6 4'}));
+  g.appendChild(el('text',{x:n.x+12,y:n.y+20,'font-size':13.8,'font-weight':700,fill:'#16313a'},n.code+'  '+tr(n.name,46)));
+  g.appendChild(el('text',{x:n.x+12,y:n.y+38,'font-size':11.3,fill:'#4a5a56'},tr(n.sub,88)));
+  const p=el('text',{x:n.x+n.w-10,y:n.y+19,'text-anchor':'end','font-size':12.5,'font-weight':700,fill:n.dark},hasAny[n.id]?'':'нет листа');const b=el('rect',{x:n.x+12,y:n.y+43,width:0,height:4,rx:2,fill:n.dark});g.appendChild(p);g.appendChild(b);ref[n.id]={p,b,w:n.w-24}}
+ else if(n.kind==='func'){g.appendChild(el('rect',{x:n.x,y:n.y,width:n.w,height:n.h,rx:4,fill:n.fill,stroke:n.stroke,'stroke-width':1.2,'stroke-dasharray':n.stroke==='#e0894a'?'5 3':''}));
+  g.appendChild(el('text',{x:n.x+8,y:n.y+12.4,'font-size':10.8,'font-family':'Liberation Mono,monospace','font-weight':700,fill:n.dark},n.code));
+  g.appendChild(el('text',{x:n.x+54,y:n.y+12.4,'font-size':11.2,fill:'#2b3b3f'},tr(n.name,74)));
+  const p=el('text',{x:n.x+n.w-8,y:n.y+12.4,'text-anchor':'end','font-size':10.8,'font-weight':700,fill:n.dark});const b=el('rect',{x:n.x+n.w-300,y:n.y+6,width:0,height:4.5,rx:2,fill:n.dark});g.appendChild(p);g.appendChild(b);ref[n.id]={p,b,w:110,bx:n.x+n.w-300}}
+ else if(n.kind==='tx'){g.appendChild(el('rect',{x:n.x,y:n.y,width:n.w,height:n.h,rx:9,fill:n.fill,stroke:n.stroke,'stroke-width':2}));
+  g.appendChild(el('text',{x:n.x+12,y:n.y+22,'font-size':14,'font-weight':700,fill:n.dark},n.code+'  '+tr(n.name,38)));
+  g.appendChild(el('text',{x:n.x+12,y:n.y+39,'font-size':11.3,fill:'#3a4a46'},tr(n.sub,86)));
+  const p=el('text',{x:n.x+n.w-10,y:n.y+22,'text-anchor':'end','font-size':12.5,'font-weight':700,fill:n.dark});const b=el('rect',{x:n.x+12,y:n.y+46,width:0,height:4,rx:2,fill:n.dark});g.appendChild(p);g.appendChild(b);ref[n.id]={p,b,w:n.w-24}}
+ gN.appendChild(g)});
+// заголовки колонок
+[['01   ОНТОЛОГИЯ V4','Что человек ищет: 14 ветвей, 70 листьев',40],['02   ЦЕННОСТЬ','Что получает человек: 14 групп, 36 ценностей',700],['03   ЛИЧНЫЙ КАБИНЕТ','Где это происходит: 18 сервисов, 90 функций',1440],['04   ТРАНЗАКЦИЯ','Чем завершается действие: классы A–E',2420]].forEach(h=>{
+ svg.appendChild(el('text',{x:h[2],y:D.TOP-46,'font-size':30,'font-weight':700,fill:'#16313a'},h[0]));svg.appendChild(el('text',{x:h[2],y:D.TOP-22,'font-size':16,fill:'#5a6a66'},h[1]))});
+// вкладки
+const tabsEl=document.getElementById('tabs');
+D.tabs.forEach(t=>{const b=document.createElement('button');b.className='tab'+(t[0]!=='ALL'&&t[2]<50000?' low':'');b.dataset.t=t[0];b.innerHTML=esc(t[1])+'<small>'+fmtn(t[2])+' набл.</small>';b.onclick=()=>setTab(t[0]);tabsEl.appendChild(b)});
+function nodeVal(id,c){const x=D.data[c||cur].node[id];return x||[0,0]}
+function setTab(c){cur=c;location.hash=c;[...tabsEl.children].forEach(b=>b.classList.toggle('on',b.dataset.t===c));const d=D.data[c];const nm=D.tabs.find(t=>t[0]===c)[1];
+ document.getElementById('ttl').textContent=c==='ALL'?'Все 14 рынков (среднее по рынкам поровну)':nm;
+ D.nodes.forEach(n=>{const r=ref[n.id];if(!r)return;const x=d.node[n.id];const g=gn[n.kind];const s=x?x[0]:0;
+  const approx=n.kind==='leaf'?'':'≈ ';
+  if(n.kind!=='value'||hasAny[n.id]){r.p.textContent=x&&x[1]>0?fmtp(s)+'  ·  '+approx+fmtn(x[1]):(n.kind==='func'?'—':'0,0 %')}
+  if(r.b){const w=Math.min(1,Math.sqrt(s/g||0))*r.w;r.b.setAttribute('width',w.toFixed(1))}
+  r.p.parentNode.style.opacity=(s>0||!hasAny[n.id])?1:.5});
+ edges.forEach(e=>{const s=d.edge[e.i];e.el.setAttribute('stroke-width',s>0?(e.k==='lv'?.4+6.5:e.k==='vf'?.3+5:.4+7)*Math.sqrt(s/ge[e.k])*(1):0);if(e.k==='lv')e.el.setAttribute('stroke-width',s>0?.4+6.5*Math.sqrt(s/ge.lv):0);if(e.k==='vf')e.el.setAttribute('stroke-width',s>0?.3+5*Math.sqrt(s/ge.vf):0);if(e.k==='st')e.el.setAttribute('stroke-width',s>0?.4+7*Math.sqrt(s/ge.st):0);e.el.style.display=s>0?'':'none'});
+ stats(c);refresh()}
+function topv(c){return Object.entries(D.data[c].node).filter(([k])=>/^V\d/.test(k)).sort((a,b)=>b[1][0]-a[1][0])}
+function stats(c){const d=D.data[c];const tv=topv(c);const top3=tv.slice(0,3).reduce((a,x)=>a+x[1][0],0);
+ const s=[[fmtn(d.obs),c==='ALL'?'наблюдений на 14 рынках':'наблюдений в 70 листьях'],[fmtp(1-d.out),'доля спроса, вошедшая в 70 листьев'],[tv[0][0]+'  '+fmtp(tv[0][1][0]),D.vnames[tv[0][0]]],[fmtp(top3),'на три главные ценности'],[fmtp((d.node.A3||[0])[0]),'транзакция A3 (сохранение) через сервисы']];
+ document.getElementById('stats').innerHTML=s.map(x=>`<div class="stat"><b>${esc(x[0])}</b><span>${esc(x[1])}</span></div>`).join('');
+ const nm=n=>n+' '+D.vnames[n];
+ document.getElementById('n1').textContent='Пять главных ценностей: '+tv.slice(0,5).map(x=>nm(x[0])+' ('+fmtp(x[1][0])+', ≈ '+fmtn(x[1][1])+')').join('; ')+'.';
+ if(c==='ALL'){document.getElementById('n2').textContent='Рынки различаются сильно: выберите вкладку рынка, чтобы увидеть, какие ценности весят там больше или меньше среднего.';document.getElementById('n3').textContent=''}
+ else{const A=D.data.ALL.node;const r=tv.filter(x=>A[x[0]]&&A[x[0]][0]>.005&&x[1][0]>.003).map(x=>[x[0],x[1][0]/A[x[0]][0]]);
+  const up=r.filter(x=>x[1]>=1.4).sort((a,b)=>b[1]-a[1]).slice(0,4),dn=r.filter(x=>x[1]<=.6).sort((a,b)=>a[1]-b[1]).slice(0,4);
+  const f=x=>x.toFixed(1).replace('.',',');
+  document.getElementById('n2').textContent='Выше среднего по рынкам: '+(up.map(x=>nm(x[0])+' (в '+f(x[1])+' раза)').join('; ')||'нет ценностей выше среднего более чем в 1,4 раза')+'.';
+  document.getElementById('n3').textContent='Ниже среднего: '+(dn.map(x=>nm(x[0])+' (реже в '+f(1/x[1])+' раза)').join('; ')||'нет ценностей реже среднего более чем в 1,7 раза')+'.'+(d.obs<50000?'  Внимание: наблюдений менее 50 000, профиль рынка шумный.':'')}}
+// выбор и подсветка
+function reach(id,m,k){const seen=new Set([id]),es=new Set(),q=[id];while(q.length){const x=q.pop();(m[x]||[]).forEach(e=>{es.add(e.el);const y=e[k];if(!seen.has(y)){seen.add(y);q.push(y)}});
+  if(m===fw&&byId[x]&&byId[x].kind==='func'){const s=byId[x].svc;if(!seen.has(s)){seen.add(s);q.push(s)}}
+  if(m===bw&&byId[x]&&byId[x].kind==='service'){D.nodes.forEach(n=>{if(n.kind==='func'&&n.svc===x&&!seen.has(n.id)){seen.add(n.id);q.push(n.id)}})}}return[seen,es]}
+function highlight(id){if(!id){edges.forEach(e=>{e.el.style.opacity='';});[...gN.children].forEach(g=>g.style.opacity=g.classList.contains('h')?'':(g.dataset.base||''));return}
+ const [a,ea]=reach(id,fw,'t'),[b,eb]=reach(id,bw,'s');const ns=new Set([...a,...b]);const es=new Set([...ea,...eb]);
+ edges.forEach(e=>{e.el.style.opacity=es.has(e.el)?.95:.04});
+ [...gN.children].forEach(g=>{const i=g.dataset.id;g.style.opacity=ns.has(i)||g.classList.contains('h')&&false?1:.15})}
+function refresh(){const id=pin||hov;if(!pin&&!hov){highlight(null);fresh();return}highlight(id);panel(id)}
+function fresh(){document.getElementById('pl').innerHTML='<h3>Складывается из</h3><div class="hint">Наведите курсор на лист, ценность, функцию, сервис или транзакцию — подсветится вся цепочка слева и справа. Щелчок закрепляет выбор; щелчок по пустому месту снимает.</div>';document.getElementById('pc').innerHTML='<h3>Выбранный узел</h3><div class="hint">Здесь — доля узла на выбранной вкладке и количество наблюдений.</div>';document.getElementById('pr').innerHTML='<h3>Раскладывается на</h3><div class="hint">Справа — куда уходит вес узла: у листа в ценности, у ценности в функции, у сервиса в транзакции.</div>'}
+let hov=null;
+function rowsHTML(list,total,col){if(!list.length)return '<div class="hint">нет связей</div>';return list.map(x=>{const p=total>0?x.s/total:0;return `<div class="row"><div><div class="t" data-go="${x.id}">${esc(x.id)}  ${esc(tr(byId[x.id].name,x.k==='f'?60:54))}</div><div class="b" style="width:${Math.max(2,p*100)}%;background:${col}"></div></div><div class="v"><b>${fmtp(p)}</b>  ·  ${x.n>0?'≈ ':''}${fmtn(x.n)}</div></div>`}).join('')}
+function panel(id){const n=byId[id];if(!n||n.kind==='hdr'){fresh();return}const d=D.data[cur];const x=d.node[id]||[0,0];const col=n.dark||n.fill;
+ const inc=(bw[id]||[]).map(e=>({id:e.s,s:d.edge[e.i],n:d.edgen[e.i]})).filter(e=>e.s>0).sort((a,b)=>b.s-a.s);
+ let out=(fw[id]||[]).map(e=>({id:e.t,s:d.edge[e.i],n:d.edgen[e.i]})).filter(e=>e.s>0).sort((a,b)=>b.s-a.s);
+ let leftTitle='Складывается из',rightTitle='Раскладывается на',leftHTML,rightHTML;
+ const sum=l=>l.reduce((a,e)=>a+e.s,0);
+ if(n.kind==='leaf'){leftHTML='<div class="hint">Фразы рынка, отнесённые к листу: '+fmtn(x[1])+' наблюдений ('+fmtp(x[0])+' от 70 листьев). Лист — вход; источник — семантика рынка.</div>'}
+ else if(n.kind==='service'){const kids=D.nodes.filter(q=>q.kind==='func'&&q.svc===id).map(q=>({id:q.id,s:(d.node[q.id]||[0])[0],n:(d.node[q.id]||[0,0])[1],k:'f'})).filter(e=>e.s>0).sort((a,b)=>b.s-a.s);leftTitle='Состав: функции сервиса (по весу)';leftHTML=rowsHTML(kids,sum(kids),col)+'<div class="hint" style="margin-top:6px">Вес сервиса считается отдельно (по счёту атомов образца) и может не совпадать с суммой функций.</div>'}
+ else leftHTML=rowsHTML(inc.map(e=>({...e,k:n.kind==='func'?'v':'x'})),sum(inc),col);
+ if(n.kind==='func'){const sv=byId[n.svc];rightHTML='<div class="row"><div><div class="t" data-go="'+sv.id+'">Входит в сервис '+esc(sv.code+'  '+sv.name)+'</div></div><div class="v"><b>'+fmtp((d.node[sv.id]||[0])[0])+'</b></div></div><div class="hint" style="margin-top:6px">Дальше вес идёт от сервиса к транзакциям (выберите сервис). Статус функции: '+esc(n.sub)+'.</div>'}
+ else if(n.kind==='tx'){rightHTML='<div class="hint">Конечная точка. '+esc(n.sub)+'</div>'}
+ else rightHTML=rowsHTML(out.map(e=>({...e,k:n.kind==='value'?'f':'x'})),sum(out),col);
+ document.getElementById('pl').innerHTML='<h3>'+leftTitle+'</h3>'+leftHTML;document.getElementById('pr').innerHTML='<h3>'+rightTitle+'</h3>'+rightHTML;
+ const approx=n.kind==='leaf'?'':'≈ ';document.getElementById('pc').innerHTML=(pin?'<span class="close" onclick="unpin()">снять выбор</span>':'')+'<h3>'+KINDS[n.kind]+'</h3><div class="nm" style="color:'+col+'">'+esc(n.code+'  '+n.name)+'</div><div class="big">'+fmtp(x[0])+'  ·  '+approx+fmtn(x[1])+'</div><div class="sub">'+(n.sub&&n.kind!=='func'?esc(n.sub)+'<br>':'')+'доля в колонке на вкладке «'+esc(D.tabs.find(t=>t[0]===cur)[1])+'» · наблюдений'+(approx?' (расчётно)':'')+'</div>';
+ document.querySelectorAll('[data-go]').forEach(e=>e.onclick=ev=>{ev.stopPropagation();pin=e.dataset.go;refresh()})}
+function unpin(){pin=null;refresh()}
+gN.addEventListener('mouseover',e=>{const g=e.target.closest('.n');if(g&&!g.classList.contains('h')){hov=g.dataset.id;if(!pin)refresh()}});
+gN.addEventListener('mouseleave',()=>{hov=null;if(!pin)refresh()});
+gN.addEventListener('click',e=>{const g=e.target.closest('.n');if(g&&!g.classList.contains('h')){pin=pin===g.dataset.id?null:g.dataset.id;refresh();e.stopPropagation()}});
+svg.addEventListener('click',()=>{if(pin){pin=null;refresh()}});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')unpin()});
+window._vd={};D.nodes.forEach(n=>{});
+// цвет связей ценность -> функция: по домену ценности
+const VDOM={};D.nodes.forEach(n=>{if(n.kind==='value')VDOM[n.id]=n.dark});
+edges.forEach(e=>{if(e.k==='vf')e.el.setAttribute('stroke',VDOM[e.s]||'#999')});
+setTab(TABS.includes(location.hash.slice(1))?location.hash.slice(1):'ALL');
+</script></body></html>

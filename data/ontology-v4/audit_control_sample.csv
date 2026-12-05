@@ -1,0 +1,981 @@
+id,country,phrase,gold,gold_sec,gold_conf,pred1,pred2,pred3,p1,ok_leaf,ok_branch,ok_top3
+a00000,HK,xiao ji jong's morning school,W04.03,-,medium,W04.03,OUT.GEN,UNK,0.6347417,True,True,True
+a00001,CA,omsas sketch,W06.06,-,low,W06.06,OUT.GEN,UNK,0.26660493,True,True,True
+a00002,HK,the school of the north cape,W04.03,-,medium,W04.03,UNK,OUT.GEN,0.7507763,True,True,True
+a00003,AE,ferndale high school fees,W09.01,-,high,W09.01,W06.04,W13.02,0.96520317,True,True,True
+a00004,FR,goal interior architecture,W05.01,-,low,W05.01,W01.04,UNK,0.66876054,True,True,True
+a00005,SG,cka exam,W07.01,-,low,W07.01,W07.04,UNK,0.4375585,True,True,True
+a00006,FR,champagne high school on seine,W04.03,-,medium,W04.03,W04.11,W04.07,0.90799403,True,True,True
+a00007,CA,can we work after completion of study,W10.02,-,high,W02.04,W01.04,W01.05,0.5514348,False,False,False
+a00008,CA,queens health,UNK,-,low,OUT.GEN,W05.07,W05.01,0.32531318,False,False,False
+a00009,IT,the first rain analysis,W13.03,-,low,W13.01,OUT.GEN,W13.03,0.31935287,False,True,True
+a00010,CH,acting,W05.01,-,low,W01.02,UNK,OUT.GEN,0.4764548,False,False,False
+a00011,FR,work in a sports room salary,W01.03,-,medium,W01.03,W05.01,W05.05,0.6990319,True,True,True
+a00012,AU,treasure island daycare,W04.03,-,high,W04.03,W03.01,OUT.GEN,0.58425146,True,True,True
+a00013,UK,bristol law requirements,W06.01,-,high,OUT.GEN,W05.01,W01.04,0.22601913,False,False,False
+a00014,RU,romanev alexey borisovich surgeon,OUT.GEN,-,high,OUT.GEN,W01.02,W05.01,0.8945449,True,True,True
+a00015,CH,bodyguard beruf,W01.02,-,medium,W01.02,OUT.GEN,UNK,0.7887099,True,True,True
+a00016,IT,parliamentary republic meaning,OUT.GEN,-,medium,OUT.GEN,W13.01,W02.01,0.9664337,True,True,True
+a00017,DE,chirrirgi,W01.02,-,low,OUT.GEN,UNK,W01.02,0.6689239,False,False,True
+a00018,US,bentley gpa requirements,W06.01,-,high,W06.01,W12.02,W01.04,0.7338566,True,True,True
+a00019,SG,funnel meaning in marketing,OUT.GEN,-,medium,OUT.GEN,W13.01,UNK,0.34905028,True,True,True
+a00020,US,xavier university of louisiana campus,W04.11,-,high,W04.03,UNK,W04.11,0.77645135,False,True,True
+a00021,US,best universities in ohio,W04.07,W04.01,medium,W04.07,W04.02,W04.01,0.9603013,True,True,True
+a00022,CA,where to find ouac reference number,W06.04,-,medium,OUT.GEN,W04.04,W05.06,0.47799566,False,False,False
+a00023,RU,school 1329,W04.03,-,medium,W04.03,UNK,OUT.GEN,0.7020454,True,True,True
+a00024,US,tf south high school,W04.03,-,medium,W04.03,UNK,W04.02,0.9665277,True,True,True
+a00025,HK,bba ba,W05.03,-,low,W05.01,UNK,W04.03,0.37127525,False,True,False
+a00026,SG,digital marketing strategy tips,OUT.GEN,-,medium,OUT.WORK,OUT.GEN,W05.04,0.55878514,False,True,True
+a00027,HK,colleges for early childhood education,W05.01,-,medium,W04.02,W05.01,W04.03,0.716879,False,False,True
+a00028,HK,"oh, no",UNK,-,high,UNK,OUT.GEN,W04.10,0.6674932,True,True,True
+a00029,ES,córdoba concerts this weekend,OUT.GEN,-,high,OUT.GEN,OUT.ENT,W02.02,0.7378294,True,True,True
+a00030,SG,journalism degree singapore,W05.01,W05.02,medium,W05.01,W01.02,W05.02,0.81323653,True,True,True
+a00031,CN,international elementary school in korea,W04.02,-,medium,W04.03,W04.01,W04.02,0.32620597,False,True,True
+a00032,FR,days review learning,UNK,-,low,W04.05,UNK,W03.04,0.6122948,False,False,True
+a00033,RU,evanovian energotechhnikum,W04.03,-,medium,W04.03,UNK,W05.01,0.518638,True,True,True
+a00034,CH,experience education,UNK,-,low,W05.04,UNK,W05.01,0.49697423,False,False,True
+a00035,US,jcu financial aid,W09.03,-,medium,W09.03,W04.03,W09.04,0.5938242,True,True,True
+a00036,FR,cover letter bts nrc,W06.05,-,medium,OUT.GEN,OUT.WORK,W06.05,0.27221948,False,False,True
+a00037,CH,behavioral science,W05.01,-,low,W05.01,UNK,W13.01,0.7332316,True,True,True
+a00038,CH,occupational geography,W13.01,-,low,W01.02,W13.01,W05.01,0.61809325,False,False,True
+a00039,CA,viu application,W06.04,-,medium,W05.07,OUT.WORK,W05.01,0.6412249,False,False,False
+a00040,CH,master of advanced studies schweiz,W05.02,-,medium,W05.01,W05.02,W05.07,0.53264296,False,True,True
+a00041,AU,goodstart early learning nollamara,W04.03,-,high,W04.03,W03.01,W07.04,0.87119293,True,True,True
+a00042,CH,locomotive guide,W01.02,-,low,W13.03,UNK,OUT.GEN,0.50840896,False,False,False
+a00043,RU,i'm sure you should give up to get on the web designer,W01.04,-,low,OUT.WORK,W04.06,W04.04,0.32970992,False,False,False
+a00044,ES,authorisation representation,UNK,-,low,OUT.GEN,UNK,W01.02,0.35863408,False,False,True
+a00045,UK,cost of living in birmingham uk,W09.02,-,high,W09.02,OUT.GEN,W10.03,0.44370618,True,True,True
+a00046,AU,glass street kindergarten,W04.03,-,high,W04.03,UNK,W03.01,0.9102232,True,True,True
+a00047,CA,canada's newest province,OUT.GEN,-,high,OUT.GEN,UNK,W02.01,0.9804161,True,True,True
+a00048,SG,sutd world ranking,W04.07,-,high,W04.07,W01.01,UNK,0.9849066,True,True,True
+a00049,CH,techniker,W01.02,-,low,W01.02,W05.05,UNK,0.8580389,True,True,True
+a00050,AE,pray before ramadan's breakfast,OUT.GEN,-,high,OUT.GEN,W13.04,W07.04,0.9583995,True,True,True
+a00051,ES,course sage,W05.04,-,low,UNK,NAV,OUT.GEN,0.33117342,False,False,False
+a00052,AE,"loyola college, melbourne reviews",W04.05,-,high,W04.05,W05.02,W04.07,0.98995775,True,True,True
+a00053,AE,school vacation 2025,W02.02,-,high,W02.02,OUT.GEN,UNK,0.9445756,True,True,True
+a00054,CA,online degree programs canada,W05.02,-,high,W05.02,W05.01,W05.04,0.9952987,True,True,True
+a00055,CA,masters degree in canada,W05.02,-,medium,W05.02,W05.01,W05.03,0.91486204,True,True,True
+a00056,FR,radiotherapeutic salary,W01.03,-,high,W01.03,W01.04,OUT.WORK,0.98587763,True,True,True
+a00057,RU,i've been studying law since college,UNK,-,low,W05.01,UNK,OUT.GEN,0.4757646,False,False,True
+a00058,AU,485 visa conditions,W10.02,-,high,W10.02,W10.01,OUT.GEN,0.9873002,True,True,True
+a00059,CH,mediamatic snooze teaching,W05.05,-,low,W07.04,UNK,W13.01,0.39950454,False,False,False
+a00060,ES,higher degree journalism,W05.01,-,medium,W05.01,W01.02,W05.02,0.560968,True,True,True
+a00061,SG,psle grading system singapore,W07.03,-,medium,W07.01,W07.03,W07.02,0.68948066,False,True,True
+a00062,CA,estudiar ingles canada,W13.05,W02.03,medium,W02.03,W10.02,W05.02,0.9227748,False,False,False
+a00063,SG,home based learning singapore,W03.04,-,medium,W05.04,W03.04,W05.02,0.47812295,False,False,True
+a00064,HK,the union has a nursery,W04.03,-,low,OUT.GEN,UNK,W04.03,0.5164621,False,False,True
+a00065,AE,le eskolar,UNK,-,low,OUT.GEN,UNK,W04.03,0.51213974,False,False,True
+a00066,AU,trinity catholic primary school narre warren,W04.03,-,high,W04.03,OUT.GEN,UNK,0.9751084,True,True,True
+a00067,SG,community centre courses,W05.04,-,medium,W05.04,W05.01,W05.03,0.57283986,True,True,True
+a00068,AU,what does oosh mean,W03.04,-,low,OUT.GEN,W04.10,UNK,0.72141373,False,False,False
+a00069,US,how many people go to usf,W04.09,-,high,W04.09,UNK,W06.03,0.34673977,True,True,True
+a00070,SG,pkf cap,UNK,-,low,UNK,OUT.GEN,W04.03,0.56973773,True,True,True
+a00071,AE,a written algerian joke,OUT.GEN,-,high,OUT.GEN,UNK,W12.04,0.9693822,True,True,True
+a00072,FR,bumblebee high school montauban,W04.03,-,medium,W04.03,OUT.GEN,UNK,0.9546283,True,True,True
+a00073,ES,join courses,W05.04,-,medium,W05.03,W05.04,UNK,0.44615224,False,True,True
+a00074,SG,maris stella high,W04.03,-,high,W04.03,OUT.GEN,UNK,0.57283825,True,True,True
+a00075,HK,the stupid migration of mountain languages,OUT.GEN,-,medium,OUT.GEN,UNK,W13.01,0.4773376,True,True,True
+a00076,CA,does waterloo care about summer school,W06.01,-,medium,W02.02,W10.03,W04.05,0.26639187,False,False,False
+a00077,IT,the post-war period in italy,W13.01,-,medium,W13.01,OUT.GEN,W13.03,0.9005696,True,True,True
+a00078,US,low tuition colleges in canada,W09.05,W09.01,high,W09.05,W04.02,W04.01,0.8255837,True,True,True
+a00079,HK,btec level 3,W08.02,-,low,W05.05,W08.02,W07.02,0.48713517,False,False,True
+a00080,DE,isabel la catolica instituteo,W04.03,-,medium,W04.03,W04.01,UNK,0.5626207,True,True,True
+a00081,IT,sarmatic low-plan,UNK,-,low,OUT.GEN,UNK,W06.02,0.6466217,False,False,True
+a00082,RU,rossyski belarusian university in minsk,W04.03,-,medium,W04.03,W04.01,W04.07,0.9707035,True,True,True
+a00083,IT,volcanoes summarized,W13.03,-,medium,OUT.GEN,W13.01,W13.03,0.7940908,False,False,True
+a00084,CN,british school bilbao,W04.03,-,medium,W04.03,W04.01,W04.02,0.95673263,True,True,True
+a00085,US,best places to raise a family in virginia,OUT.GEN,-,medium,OUT.GEN,OUT.WORK,W03.01,0.92457664,True,True,True
+a00086,FR,lp aubry,W04.03,-,medium,UNK,OUT.ENT,OUT.GEN,0.6707195,False,False,False
+a00087,HK,first mate's salary,W01.03,-,medium,OUT.GEN,W01.03,UNK,0.68041885,False,False,True
+a00088,HK,legal administrator,W01.02,-,medium,W01.02,OUT.GEN,UNK,0.8944704,True,True,True
+a00089,AE,westminster fees,W09.01,-,medium,W09.01,W10.01,OUT.GEN,0.9103521,True,True,True
+a00090,UK,nursing mental health courses,W05.01,-,medium,W05.01,W05.04,W08.03,0.56567276,True,True,True
+a00091,IT,summary of didone in love,W13.03,-,high,W13.03,OUT.GEN,W13.01,0.94910717,True,True,True
+a00092,ES,scholarship 6000,W09.03,-,medium,W09.03,W04.03,W10.01,0.99460584,True,True,True
+a00093,DE,germany student visa,W10.01,-,high,W10.01,W02.03,W11.02,0.90169877,True,True,True
+a00094,AE,khalid faisal's hair of friendship,OUT.GEN,-,high,OUT.GEN,UNK,W04.03,0.9887566,True,True,True
+a00095,CA,trade courses in canada for international students,W05.05,W10.01,high,W05.04,W05.05,W02.03,0.48429006,False,True,True
+a00096,CN,city university ranking,W04.07,-,medium,W04.07,W04.09,W10.03,0.9809459,True,True,True
+a00097,IT,roma schools closed,W02.02,-,medium,W04.02,W13.01,W02.02,0.3710441,False,False,True
+a00098,AU,cardinia lakes elc,W04.03,-,high,OUT.GEN,W04.03,UNK,0.40951374,False,False,True
+a00099,AE,looking for mother's day,OUT.GEN,-,high,OUT.GEN,W02.02,W04.11,0.9962192,True,True,True
+a00100,AU,livingstone christian college,W04.03,-,high,W04.03,W04.06,W04.11,0.9694932,True,True,True
+a00101,UK,preston university uk,W04.03,-,medium,W04.03,W05.07,UNK,0.94770306,True,True,True
+a00102,SG,school holidays 2026,W02.02,-,high,W02.02,OUT.GEN,UNK,0.9928109,True,True,True
+a00103,IT,parsifal explained to children,W13.03,-,low,W13.01,OUT.GEN,W04.03,0.41274384,False,True,False
+a00104,SG,bachelor of science in marketing,W05.01,-,medium,W05.01,W01.04,W05.02,0.92507696,True,True,True
+a00105,FR,energy adviser,W01.02,-,medium,W01.02,OUT.WORK,W05.01,0.96085894,True,True,True
+a00106,AU,kangan essendon,W04.03,-,medium,OUT.GEN,W04.03,UNK,0.768908,False,False,True
+a00107,UK,university of nb,W04.03,-,medium,W04.03,UNK,W04.02,0.95734376,True,True,True
+a00108,UK,chef job description uk,W01.02,-,high,W01.02,W01.04,OUT.WORK,0.34718978,True,True,True
+a00109,ES,montojaque,OUT.GEN,-,high,UNK,OUT.GEN,W04.03,0.592144,False,False,True
+a00110,ES,as a working staff of the andalusian board,OUT.WORK,-,medium,OUT.WORK,UNK,W01.02,0.67196983,True,True,True
+a00111,RU,lawyer habarovsk,OUT.WORK,-,low,W01.02,UNK,OUT.GEN,0.47130775,False,False,False
+a00112,RU,federal research centre for sociology of the russian academy of sciences,W04.03,-,medium,W04.03,W05.07,W05.01,0.5789723,True,True,True
+a00113,CH,life cycle pattern,W13.01,-,low,W13.01,UNK,OUT.GEN,0.6401793,True,True,True
+a00114,FR,bac + 5 what level,W08.02,-,high,W08.02,W13.01,W05.04,0.60969067,True,True,True
+a00115,DE,college mittweida,W04.03,-,medium,W04.03,W05.02,UNK,0.98622686,True,True,True
+a00116,IT,hydrates,W13.01,-,medium,OUT.GEN,W13.01,UNK,0.5933647,False,False,True
+a00117,IT,who accompanies dante in paradise,W13.02,-,medium,W13.03,OUT.GEN,W13.01,0.79848486,False,True,False
+a00118,AU,best school in tarneit,W03.02,-,high,W04.07,W04.03,W04.05,0.8734023,False,False,False
+a00119,CA,distance education courses,W05.04,-,medium,W05.02,W05.04,W05.01,0.7999241,False,True,True
+a00120,DE,uni recklinghausen,W04.03,-,medium,W05.07,W04.03,UNK,0.3568132,False,False,True
+a00121,UK,gis analyst salary,W01.03,-,high,W01.03,OUT.WORK,W01.02,0.9007432,True,True,True
+a00122,CA,durham hairstylist academy,W04.03,-,medium,W04.03,W04.04,W05.05,0.40215728,True,True,True
+a00123,CH,studying business law,W05.01,-,medium,W05.01,UNK,W13.01,0.8647971,True,True,True
+a00124,HK,www hacs edu hk,NAV,-,medium,NAV,W05.07,W04.04,0.21649171,True,True,True
+a00125,IT,bucephalus the horse of alexander greek version,W13.02,-,medium,W13.03,OUT.GEN,W13.01,0.9014665,False,True,False
+a00126,HK,web font size,OUT.GEN,-,high,OUT.GEN,W04.09,UNK,0.8139603,True,True,True
+a00127,SG,radiographer course singapore,W05.01,-,high,W05.04,W05.01,W01.02,0.547448,False,True,True
+a00128,DE,anthropolgia,W05.01,-,low,W13.01,OUT.GEN,W05.01,0.7242294,False,False,True
+a00129,SG,subjet,UNK,-,high,UNK,W01.02,OUT.GEN,0.7324388,True,True,True
+a00130,CN,september english initials,OUT.GEN,-,medium,OUT.GEN,UNK,W04.10,0.77844137,True,True,True
+a00131,IT,composition of the atmosphere,W13.01,-,medium,OUT.GEN,W13.01,W13.04,0.58141845,False,False,True
+a00132,CN,chinese visa requirements,OUT.GEN,-,medium,W10.01,W10.02,OUT.GEN,0.58129805,False,False,True
+a00133,AU,gracelands early education centre,W04.03,-,high,W04.03,W03.01,UNK,0.92005754,True,True,True
+a00134,SG,real estate private equity,OUT.GEN,-,medium,OUT.GEN,W13.01,W04.03,0.6248744,True,True,True
+a00135,DE,how long does the technician last,W05.06,-,medium,W05.06,OUT.GEN,UNK,0.7055415,True,True,True
+a00136,AU,1442,UNK,-,high,UNK,OUT.GEN,W10.01,0.94456124,True,True,True
+a00137,RU,mchs college after 9th grade barnaul,W04.03,W05.02,medium,W04.03,W05.07,W04.02,0.91944695,True,True,True
+a00138,AE,a house that felt like a teacher,UNK,-,high,W04.03,UNK,OUT.GEN,0.4680995,False,False,True
+a00139,RU,tagir raphailović,OUT.GEN,-,high,OUT.GEN,W14.01,W04.03,0.9886514,True,True,True
+a00140,IT,tropic of the capricorn where it is,W13.01,-,low,OUT.GEN,W13.01,UNK,0.60118383,False,False,True
+a00141,FR,mozart high school,W04.03,-,medium,W04.03,W05.02,W04.01,0.9099882,True,True,True
+a00142,AU,mernda central p-12 college,W04.03,-,high,W04.03,W05.07,W09.01,0.9769816,True,True,True
+a00143,AU,templestowe park primary,W04.03,-,high,OUT.GEN,W04.03,UNK,0.6476048,False,False,True
+a00144,AU,360 early education north ryde reviews,W04.05,-,high,W04.05,W04.03,W05.06,0.85909504,True,True,True
+a00145,AU,lalor primary school kindergarten,W04.03,-,high,W04.03,W03.02,OUT.WORK,0.9641616,True,True,True
+a00146,DE,marketing management training,W05.05,-,medium,W05.04,W05.01,W05.05,0.9825737,False,True,True
+a00147,ES,deep tech,OUT.GEN,-,medium,W04.03,UNK,W05.01,0.44749573,False,False,False
+a00148,IT,6 periodic,W13.01,-,low,W13.01,W13.04,OUT.GEN,0.34233347,True,True,True
+a00149,RU,post-9 or 11,W02.04,-,medium,OUT.GEN,UNK,W02.04,0.5173646,False,False,True
+a00150,AU,enrolled nurse community jobs,OUT.WORK,-,medium,OUT.WORK,W01.05,W01.04,0.8479487,True,True,True
+a00151,CH,swiss crew salary,W01.03,-,medium,OUT.WORK,W01.03,W01.02,0.58657324,False,False,True
+a00152,UK,overseas student fees uk,W09.01,-,high,W09.01,W10.01,W11.02,0.79497784,True,True,True
+a00153,UK,how long is college in canada,W05.06,-,medium,W02.01,W02.02,W05.06,0.5095295,False,False,True
+a00154,AU,good shepherd lutheran school fees,W09.01,-,high,W09.01,W09.05,W01.03,0.96586955,True,True,True
+a00155,CA,seneca college dental assistant program,W05.07,-,high,W05.05,W05.07,W05.01,0.31260705,False,True,True
+a00156,ES,what time is the solar eclipse,OUT.GEN,-,high,OUT.GEN,W13.01,W02.02,0.9908517,True,True,True
+a00157,CN,dawn house is a projected,UNK,-,medium,UNK,OUT.GEN,OUT.ENT,0.2643402,True,True,True
+a00158,AU,ku-ring-gai high school reviews,W04.05,-,high,W04.05,W04.07,W04.03,0.96671104,True,True,True
+a00159,SG,capital iq,OUT.ENT,-,medium,OUT.GEN,W04.03,UNK,0.65963316,False,True,False
+a00160,CH,audio-acoustician,W01.02,-,medium,W01.02,UNK,W05.01,0.8409259,True,True,True
+a00161,AE,gems legacy school contact number,W04.04,-,high,W04.03,OUT.GEN,W04.04,0.3003717,False,True,True
+a00162,DE,mfa study,W05.01,-,medium,W05.01,UNK,W05.02,0.4025593,True,True,True
+a00163,AE,apple international school abu dhabi,W04.03,-,high,W04.03,UNK,W04.01,0.9074562,True,True,True
+a00164,AE,yuquan preschool,W04.03,-,high,W04.03,W03.01,UNK,0.5587911,True,True,True
+a00165,SG,synapxe,OUT.ENT,-,low,UNK,OUT.ENT,OUT.GEN,0.82545364,False,False,True
+a00166,AE,today fajr time faisalabad,OUT.GEN,-,high,OUT.GEN,W07.02,W02.02,0.98341745,True,True,True
+a00167,US,fashion institute of technology gpa requirements,W06.01,-,high,W06.01,W04.02,W04.03,0.38572237,True,True,True
+a00168,DE,dm dual studies,W05.07,-,medium,W05.02,W05.01,W05.07,0.61172605,False,True,True
+a00169,AE,"maldives, where is it",OUT.GEN,-,high,OUT.GEN,W02.03,OUT.WORK,0.9810932,True,True,True
+a00170,CA,plar credits ontario,W08.02,-,low,UNK,OUT.GEN,W04.03,0.270903,False,False,False
+a00171,US,best schools in oregon,W04.07,-,medium,W04.07,W04.01,W03.02,0.9835609,True,True,True
+a00172,RU,international relations universities abroad,W05.01,W05.02,medium,W05.02,W04.01,W04.02,0.35338804,False,True,False
+a00173,HK,msc building surveying,W05.01,-,medium,W05.04,W05.01,OUT.GEN,0.45089358,False,True,True
+a00174,DE,mtr - medicine,W06.01,-,low,OUT.GEN,UNK,W07.01,0.45736903,False,False,False
+a00175,SG,tdvl application,UNK,-,medium,UNK,W04.06,W06.04,0.32274693,True,True,True
+a00176,RU,russians in malaysia,OUT.GEN,-,high,OUT.GEN,UNK,W04.01,0.8336729,True,True,True
+a00177,CN,international college shanghai puxi,W04.03,-,medium,W04.03,W04.02,W05.01,0.9209801,True,True,True
+a00178,ES,prison of the border,OUT.GEN,-,high,OUT.GEN,UNK,W01.04,0.7990054,True,True,True
+a00179,DE,nursing assistant application,W06.04,-,medium,W01.04,W06.04,W05.07,0.4328186,False,False,True
+a00180,CH,legal basis,OUT.GEN,-,low,UNK,OUT.GEN,W06.05,0.63756394,False,False,True
+a00181,CN,international schools in buenos aires,W04.01,-,high,W04.01,W04.02,W03.02,0.8787775,True,True,True
+a00182,RU,trained as a tech-tech pastry engineer,W01.04,-,low,W05.05,W01.04,W01.02,0.7785609,False,False,True
+a00183,DE,daa wirtschaftsakademie düsseldorf,W04.03,-,high,W04.03,W05.02,W05.01,0.4027731,True,True,True
+a00184,CN,international schools in bahrain,W04.01,-,high,W04.01,W04.02,W05.02,0.7851048,True,True,True
+a00185,CN,escola internacional de alphaville mensalidade,W09.01,-,high,W04.03,W05.01,OUT.WORK,0.5702393,False,False,False
+a00186,CA,is secondary school college,W02.01,-,medium,W02.01,W04.02,W05.05,0.56786764,True,True,True
+a00187,RU,can a child not study after grade 9,W02.04,-,medium,W02.04,W02.01,W13.01,0.7885977,True,True,True
+a00188,IT,better economics,UNK,-,low,UNK,W05.01,OUT.GEN,0.3632597,True,True,True
+a00189,RU,"simpheropole, vehicle",UNK,-,high,UNK,OUT.GEN,W13.04,0.40646297,True,True,True
+a00190,CH,felix pfäffli,OUT.GEN,-,high,OUT.GEN,W01.02,W04.03,0.9104592,True,True,True
+a00191,AU,rii30115,W05.05,-,medium,W05.06,UNK,W05.07,0.56266546,False,True,False
+a00192,AU,high voltage switching course,W05.05,-,high,W05.04,W05.05,W05.02,0.44923908,False,True,True
+a00193,FR,erea montpellier,W04.03,-,medium,OUT.GEN,W04.03,W05.07,0.35698855,False,False,True
+a00194,CA,how many years is masters in canada,W05.06,-,high,W05.02,W02.01,W05.01,0.83235216,False,True,False
+a00195,ES,juanta of andalucia,UNK,-,low,OUT.GEN,UNK,W04.03,0.82661074,False,False,True
+a00196,CH,kosmetiker,W01.02,-,medium,W01.02,UNK,OUT.GEN,0.8674975,True,True,True
+a00197,CH,a doctor's,W01.02,-,low,OUT.GEN,UNK,W01.02,0.5877254,False,False,True
+a00198,AU,tiny town daycare,W04.03,-,high,W04.03,W03.01,OUT.GEN,0.6335385,True,True,True
+a00199,RU,what items need to be sold on mchs,W06.01,-,low,OUT.WORK,OUT.ENT,UNK,0.12268064,False,False,False
+a00200,AE,durham school fees,W09.01,-,high,W09.01,W09.05,W04.09,0.9819115,True,True,True
+a00201,AE,acs independent school fees,W09.01,-,high,W09.01,W09.05,W09.04,0.96946186,True,True,True
+a00202,DE,ada-scheme requirements,UNK,-,low,W06.01,W05.01,W05.07,0.78790534,False,False,False
+a00203,AU,catholic girls school brisbane,W04.02,-,medium,W04.03,W04.02,W04.01,0.7735015,False,True,True
+a00204,HK,kowloon shinichi high school vs shinkai school,W04.08,-,high,W02.01,W04.03,W04.07,0.24134742,False,False,False
+a00205,CN,bocconi university ranking,W04.07,-,high,W04.07,W07.02,W01.03,0.9779961,True,True,True
+a00206,SG,suss club,W11.02,-,low,W04.03,UNK,W05.04,0.32681996,False,False,False
+a00207,ES,monday is a party,OUT.GEN,-,high,OUT.GEN,OUT.ENT,UNK,0.92892385,True,True,True
+a00208,CN,ucla ranking,W04.07,-,high,W04.07,W04.08,UNK,0.98196757,True,True,True
+a00209,IT,wars of religion in france summarized,W13.03,-,high,OUT.GEN,W13.01,W13.03,0.38120118,False,False,True
+a00210,HK,index game limited,OUT.ENT,-,medium,UNK,W06.02,OUT.GEN,0.34829354,False,False,False
+a00211,US,pre-kinder 3 años cerca de mi,W03.01,W04.01,high,W04.03,W03.01,OUT.GEN,0.39164895,False,False,True
+a00212,IT,iliad summary scheme,W13.03,-,high,W13.03,W13.01,UNK,0.98778605,True,True,True
+a00213,UK,university of economics,W04.03,-,low,W04.03,W05.01,W05.07,0.8164102,True,True,True
+a00214,SG,social worker,W01.02,-,medium,W01.02,W05.01,OUT.WORK,0.98175,True,True,True
+a00215,AU,canterbury college (waterford) reviews,W04.05,-,high,W04.05,W05.07,W04.09,0.8797186,True,True,True
+a00216,ES,junta de andalucía bonus,UNK,-,low,OUT.WORK,UNK,OUT.GEN,0.62026155,False,False,True
+a00217,SG,last day of school 2026,W02.02,-,high,W02.02,OUT.GEN,UNK,0.8395605,True,True,True
+a00218,AU,485 visa meaning,W10.02,-,medium,W10.02,OUT.GEN,W10.01,0.90714926,True,True,True
+a00219,FR,onisep personality test,W01.01,-,high,W01.01,W07.01,W07.04,0.89614344,True,True,True
+a00220,UK,how to fill out ucas as an american,W06.04,-,high,W06.04,W06.01,W09.03,0.92547673,True,True,True
+a00221,AE,pray after dawn,OUT.GEN,-,high,OUT.GEN,UNK,W13.01,0.9589335,True,True,True
+a00222,SG,free lawyer service in singapore,OUT.GEN,-,high,OUT.WORK,OUT.GEN,W09.05,0.61632144,False,True,True
+a00223,AU,air traffic controller course melbourne,W05.05,-,medium,W05.04,W05.05,W04.03,0.54957396,False,True,True
+a00224,RU,quantum mathematical centre,W04.03,-,medium,OUT.GEN,W04.03,UNK,0.33447808,False,False,True
+a00225,CN,uci ranking in the world,W04.07,-,high,W04.07,OUT.GEN,W05.01,0.99735355,True,True,True
+a00226,SG,junior college singapore,W02.01,-,medium,W04.03,W04.01,W05.02,0.8655911,False,False,False
+a00227,CA,school degrees,W02.01,-,low,W02.01,W05.03,UNK,0.44870764,True,True,True
+a00228,DE,how many christmas markets there are in germany,OUT.GEN,-,high,OUT.GEN,OUT.ENT,W02.02,0.7174988,True,True,True
+a00229,HK,director of the broadcasting school,W04.03,-,low,W04.03,UNK,W01.02,0.36831978,True,True,True
+a00230,CA,equivalency diploma outside quebec,W08.02,-,medium,W08.02,W05.02,W08.01,0.2636709,True,True,True
+a00231,ES,fine for not having chip the dog,OUT.GEN,-,high,OUT.GEN,UNK,W10.01,0.9852129,True,True,True
+a00232,IT,status review links,UNK,-,high,UNK,NAV,W05.06,0.628408,True,True,True
+a00233,CH,lean agile,OUT.GEN,-,medium,UNK,W05.04,OUT.GEN,0.48318106,False,False,True
+a00234,CN,list of private schools in qatar,W04.01,-,high,W04.01,W04.02,W03.02,0.8139565,True,True,True
+a00235,ES,andalusian provinces,OUT.GEN,-,high,OUT.GEN,UNK,W05.02,0.990256,True,True,True
+a00236,RU,society secondary points,UNK,-,low,UNK,W02.01,W04.03,0.20294924,True,True,True
+a00237,CN,ibs school in egypt,W04.03,-,medium,W04.03,W04.02,W04.01,0.5965933,True,True,True
+a00238,HK,luac,UNK,-,medium,UNK,W04.03,W07.01,0.48258406,True,True,True
+a00239,FR,faculty of medicine toulouse rangueil,W04.03,-,medium,W04.03,W05.01,W05.07,0.5319388,True,True,True
+a00240,UK,best design schools in the world,W04.07,-,high,W04.07,W04.02,W05.01,0.5876655,True,True,True
+a00241,CN,congratulations on leaving,OUT.GEN,-,high,OUT.GEN,UNK,W02.04,0.76058215,True,True,True
+a00242,UK,hnd uk,W02.01,-,medium,W05.01,UNK,W05.02,0.40718517,False,False,False
+a00243,HK,the real kindergarten,W04.03,-,low,W04.03,W03.01,UNK,0.7053741,True,True,True
+a00244,AU,mini masterminds melrose park,W04.03,-,medium,OUT.GEN,UNK,OUT.ENT,0.7696747,False,False,False
+a00245,CA,esecondary school,NAV,-,medium,W04.03,W09.03,W04.02,0.86883974,False,False,False
+a00246,FR,n ine,UNK,-,high,UNK,W04.03,W03.02,0.8728769,True,True,True
+a00247,CN,top medical schools in the world,W04.07,-,high,W04.07,W04.02,W04.01,0.9829354,True,True,True
+a00248,US,georgia college rankings,W04.07,-,high,W04.07,W04.09,W06.02,0.9325332,True,True,True
+a00249,AU,trade school toowoomba,W04.02,-,medium,W04.03,W05.05,W05.07,0.6683475,False,True,False
+a00250,AU,university of sunshine coast location,W04.04,-,medium,W04.04,W04.03,NAV,0.7960109,True,True,True
+a00251,CA,life sciences u of t,W05.07,-,medium,W04.03,W05.07,W05.01,0.4973034,False,False,True
+a00252,RU,russian literature in the world,W13.01,-,low,OUT.GEN,W13.01,W05.02,0.79572165,False,False,True
+a00253,HK,the difference between applied psychology and practical psychology,W05.06,-,low,W05.01,OUT.GEN,UNK,0.26012743,False,True,False
+a00254,IT,cineca scalerie medicina,W06.02,-,low,OUT.GEN,W06.02,W04.03,0.17609973,False,False,True
+a00255,HK,the truth baptist kindergarten,W04.03,-,high,W04.03,OUT.GEN,W03.01,0.8783277,True,True,True
+a00256,HK,"i'm sorry, but i'm not sure if you're gonna be here",UNK,-,high,OUT.GEN,UNK,W04.03,0.9717525,False,False,True
+a00257,ES,international high school spain,W04.01,-,medium,W04.03,W04.01,W02.01,0.551934,False,True,True
+a00258,UK,ucas clearing medicine,W06.04,W06.08,medium,W06.04,W05.07,W05.01,0.9471181,True,True,True
+a00259,FR,physical chemistry coefficient,W13.01,-,medium,W13.04,W13.01,UNK,0.45921353,False,True,True
+a00260,HK,"six kingdoms, central",UNK,-,high,OUT.GEN,W13.01,W04.03,0.92151934,False,False,False
+a00261,AE,the princes school for driving education,OUT.GEN,-,low,W04.03,UNK,W05.05,0.8829797,False,False,False
+a00262,HK,west travel,OUT.ENT,-,medium,OUT.GEN,UNK,W05.04,0.52627265,False,True,False
+a00263,IT,the infinite meaning,OUT.GEN,-,high,OUT.GEN,UNK,W04.10,0.7425591,True,True,True
+a00264,IT,epistle 47 seneca,W13.03,-,medium,W13.03,OUT.GEN,W04.03,0.7995504,True,True,True
+a00265,HK,social worker guidance,W01.02,-,low,W05.01,W05.04,W01.02,0.33958292,False,False,True
+a00266,AU,korayn birralee family centre,W04.03,-,medium,W04.03,W03.01,UNK,0.8752219,True,True,True
+a00267,RU,ege russian,W07.01,-,medium,UNK,OUT.GEN,W13.05,0.38050896,False,False,False
+a00268,AU,master of suicidology,W05.01,-,medium,W05.01,W05.07,W01.02,0.8493383,True,True,True
+a00269,US,almost grandmas,OUT.ENT,-,high,OUT.GEN,W04.03,W03.01,0.67814726,False,True,False
+a00270,US,how many students get suspended each year,OUT.GEN,-,medium,W04.09,W02.02,W12.03,0.7265004,False,False,False
+a00271,RU,peter's gymnasium,W04.03,-,medium,W04.03,W05.02,UNK,0.8609025,True,True,True
+a00272,US,easy pie chart generator,OUT.GEN,-,high,OUT.GEN,UNK,W13.03,0.5167664,True,True,True
+a00273,ES,decree on child education in andalusia,W02.01,-,low,OUT.GEN,W03.01,UNK,0.3259732,False,False,False
+a00274,DE,college for television and film munich,W04.02,-,medium,W05.01,W04.03,W05.02,0.6397945,False,False,False
+a00275,CH,compliance,OUT.GEN,-,low,UNK,OUT.GEN,OUT.WORK,0.88705325,False,False,True
+a00276,CA,human resources degree ontario,W05.01,-,high,W05.01,W05.07,W01.04,0.89049166,True,True,True
+a00277,FR,interpret sign language,W13.05,-,low,W13.01,W01.02,OUT.GEN,0.2451398,False,True,False
+a00278,SG,aml certification,W05.04,-,medium,W05.04,W08.03,W07.01,0.58600944,True,True,True
+a00279,CN,british school alicante,W04.03,-,medium,W04.03,W04.02,W02.03,0.8428855,True,True,True
+a00280,CA,what degree does an artist need,W01.04,-,high,W01.04,W05.01,W02.04,0.8039758,True,True,True
+a00281,DE,audio training stuttgart,W05.05,-,medium,W05.05,W05.04,W05.02,0.8722129,True,True,True
+a00282,US,baptist foundation of illinois,UNK,-,low,W04.03,UNK,OUT.GEN,0.93209606,False,False,True
+a00283,AU,maintenance planner job description,W01.02,-,high,W01.02,OUT.WORK,UNK,0.9447585,True,True,True
+a00284,FR,master's reindeer ethology,W05.01,-,medium,W13.03,OUT.GEN,UNK,0.27596468,False,False,False
+a00285,DE,occupational generator,W01.01,-,medium,W01.02,W05.05,UNK,0.57921106,False,True,False
+a00286,CH,dominique von matt,W04.03,-,low,OUT.GEN,UNK,W04.03,0.8645193,False,False,True
+a00287,IT,primary sector india,OUT.GEN,-,high,OUT.GEN,W01.02,UNK,0.91808313,True,True,True
+a00288,CA,legal resident of canada,W13.01,-,medium,W10.02,OUT.GEN,W02.03,0.8443309,False,False,False
+a00289,UK,postgraduate degree in counselling,OUT.GEN,-,medium,W05.01,W05.02,W14.01,0.68114907,False,False,False
+a00290,DE,100 water total school rostock,W05.01,-,high,UNK,W04.03,W09.01,0.5108726,False,False,False
+a00291,CH,diplomated nurse,W01.02,-,low,W01.02,W05.07,W01.04,0.8008947,True,True,True
+a00292,AE,mulberry academy shoreditch reviews,W04.05,-,high,W04.05,W04.03,W05.07,0.9200852,True,True,True
+a00293,CA,physical and environmental sciences,W05.01,-,medium,W05.01,W13.01,OUT.GEN,0.7577067,True,True,True
+a00294,IT,universitaly contacts,W04.04,-,medium,W04.01,W06.04,W04.04,0.23614118,False,True,True
+a00295,ES,montefrio inhabitants,OUT.GEN,-,high,OUT.GEN,UNK,W03.01,0.9119658,True,True,True
+a00296,AU,3708,UNK,-,high,UNK,OUT.GEN,W10.01,0.9261434,True,True,True
+a00297,UK,485 visa ielts general or academic,W10.02,W07.01,medium,W10.02,W10.01,W07.02,0.6967453,True,True,True
+a00298,US,crack epidemic nyc,OUT.GEN,-,high,OUT.GEN,UNK,W05.07,0.7770822,True,True,True
+a00299,DE,fh health professionals oö,W04.03,-,medium,W01.02,W05.05,W05.07,0.5449853,False,False,False
+a00300,AE,kelston boys' high school reviews,W04.05,-,high,W04.05,UNK,W04.07,0.97314173,True,True,True
+a00301,AU,bluebird childcare margaret river,W04.03,-,high,W04.03,W03.01,UNK,0.50368536,True,True,True
+a00302,ES,carval formation,UNK,-,low,UNK,W13.01,OUT.GEN,0.6194518,True,True,True
+a00303,RU,why is a midwife in the health centre,W01.02,-,low,OUT.GEN,W01.02,W01.04,0.3101896,False,False,True
+a00304,CH,kursleiter,W01.02,-,low,W01.02,UNK,OUT.GEN,0.47303042,True,True,True
+a00305,DE,public transportation in germany,OUT.GEN,-,high,OUT.GEN,W05.05,W01.02,0.6947794,True,True,True
+a00306,SG,cet,W05.04,-,low,UNK,OUT.GEN,W05.04,0.963061,False,False,True
+a00307,CH,swiss physiotherapy training,W05.01,-,medium,W05.05,W01.04,W05.04,0.732381,False,True,False
+a00308,CH,picture system swiss simply explained,W02.01,-,medium,OUT.GEN,UNK,W02.01,0.3319741,False,False,True
+a00309,CN,british school in cairo,W04.03,-,medium,W04.03,W04.01,W04.02,0.8332759,True,True,True
+a00310,HK,jung's kindergarten,W04.03,-,medium,W04.03,W13.03,OUT.GEN,0.78801143,True,True,True
+a00311,DE,job advertisements training,W05.05,-,low,OUT.WORK,W05.05,W01.05,0.28781915,False,False,True
+a00312,UK,opt/cpt,W10.02,-,medium,UNK,W07.01,OUT.GEN,0.8354349,False,False,False
+a00313,DE,how long do you study business computer science,W05.06,-,high,W05.06,W05.04,W05.01,0.82233506,True,True,True
+a00314,DE,elsensee gymnasium,W04.03,-,high,W04.03,W04.01,W04.02,0.608531,True,True,True
+a00315,DE,filter bubble definition,OUT.GEN,-,high,OUT.GEN,W13.01,W01.02,0.8336692,True,True,True
+a00316,IT,melons study title,UNK,-,high,UNK,W13.01,OUT.GEN,0.48794398,True,True,True
+a00317,ES,industrial engineering zaragoza,W05.07,-,medium,W05.01,W04.03,OUT.GEN,0.2544718,False,True,False
+a00318,RU,gymnasium 2 spb reviews,W04.05,-,high,W04.05,W03.02,W05.05,0.45782813,True,True,True
+a00319,SG,trading basics,OUT.GEN,-,medium,OUT.GEN,W13.01,UNK,0.5273948,True,True,True
+a00320,AU,timboon p-12,W04.03,-,high,UNK,OUT.GEN,OUT.ENT,0.53597206,False,False,False
+a00321,AE,hayat school qatar,W04.03,-,high,W04.03,W04.01,W04.04,0.94919395,True,True,True
+a00322,SG,hotel management course in singapore,W05.01,-,high,W05.04,W05.01,W03.04,0.825833,False,True,True
+a00323,RU,rsuh college in moscow after the ninth grade,W04.03,W05.02,medium,W04.03,W05.05,W02.04,0.9140899,True,True,True
+a00324,CN,st andrew bangkok,W04.03,-,medium,W04.03,OUT.GEN,W04.01,0.89491403,True,True,True
+a00325,UK,uel social work,W05.07,-,medium,W05.01,W05.07,W05.02,0.533682,False,True,True
+a00326,IT,carlo v conceptual map,W13.03,-,medium,W13.03,W13.01,UNK,0.3663992,True,True,True
+a00327,SG,phd psychology singapore,W05.01,-,high,W05.01,W05.02,W05.07,0.7220495,True,True,True
+a00328,AE,seeing scorpion in the sleep,OUT.GEN,-,high,OUT.GEN,W13.01,UNK,0.95470953,True,True,True
+a00329,IT,watering,OUT.GEN,-,high,OUT.GEN,UNK,W13.01,0.80106413,True,True,True
+a00330,SG,rainbow centre margaret drive,W04.03,-,medium,W04.03,W04.04,W03.01,0.91018647,True,True,True
+a00331,AU,diploma in legal studies online,W05.01,-,medium,W05.02,W05.01,W05.04,0.50456476,False,True,True
+a00332,US,saint andrews tuition,W09.01,-,high,W09.01,W04.03,W09.03,0.9824202,True,True,True
+a00333,CN,hebei university,W04.03,-,high,W04.03,W04.02,W05.02,0.96271694,True,True,True
+a00334,US,how did the ice age start,W13.01,-,low,W13.01,OUT.GEN,UNK,0.7441727,True,True,True
+a00335,CH,transverse entry informatics,W06.01,-,medium,W05.06,W05.05,W05.01,0.17879479,False,False,False
+a00336,IT,endomembrane,W13.01,-,medium,W13.01,OUT.GEN,OUT.WORK,0.38793898,True,True,True
+a00337,ES,prauna inhabitants,OUT.GEN,-,high,OUT.GEN,W10.02,UNK,0.9373702,True,True,True
+a00338,IT,the maple of pierce plot,W13.03,-,medium,W13.01,W13.03,OUT.GEN,0.6298566,False,True,True
+a00339,ES,the school graduate is equivalent to that,W08.02,-,medium,UNK,W06.05,W08.02,0.6596095,False,False,True
+a00340,CH,phenomena,W13.01,-,low,W13.01,OUT.GEN,W05.01,0.5831487,True,True,True
+a00341,ES,help has a disabled person,OUT.GEN,-,low,OUT.GEN,UNK,OUT.ENT,0.5506471,True,True,True
+a00342,SG,master of engineering,W05.01,-,medium,W05.01,W05.02,UNK,0.798909,True,True,True
+a00343,AE,do kids go to school on good friday,W02.02,-,medium,OUT.GEN,W02.02,UNK,0.5240294,False,False,True
+a00344,FR,it school betting,W04.02,-,low,W05.05,UNK,W04.03,0.3065362,False,False,False
+a00345,DE,mbbs university in germany,W05.02,-,medium,W04.03,W05.01,W05.02,0.21180919,False,False,True
+a00346,CA,algoma mississauga campus,W04.04,-,medium,W04.03,W04.04,W04.01,0.49320418,False,True,True
+a00347,CN,hust map,W04.11,-,low,UNK,OUT.GEN,W04.03,0.49192604,False,False,False
+a00348,CA,federal correctional officer canada,W01.04,-,low,W01.04,W01.02,OUT.WORK,0.5952558,True,True,True
+a00349,AE,words about christmas are short,OUT.GEN,-,high,OUT.GEN,W02.02,UNK,0.9708034,True,True,True
+a00350,RU,andreev vyacheslav viktorovich,OUT.GEN,-,high,OUT.GEN,UNK,OUT.WORK,0.8279095,True,True,True
+a00351,UK,australia student visa news,W10.01,-,medium,W10.01,OUT.GEN,W02.03,0.882907,True,True,True
+a00352,CN,the building,UNK,-,high,UNK,OUT.GEN,W04.03,0.8690467,True,True,True
+a00353,RU,the world's most famous languages,OUT.GEN,-,high,OUT.GEN,W01.03,W13.01,0.9842333,True,True,True
+a00354,CA,scholarships canada,W09.03,-,high,W09.03,W10.01,W09.04,0.997951,True,True,True
+a00355,HK,the king's kindergarten,W04.03,-,high,W04.03,W03.01,OUT.GEN,0.64608526,True,True,True
+a00356,CH,coaching beratung,W14.01,-,medium,W14.01,W01.02,W05.04,0.8433395,True,True,True
+a00357,RU,mt13,UNK,-,high,UNK,OUT.GEN,W04.03,0.9378604,True,True,True
+a00358,HK,outing activities,OUT.GEN,-,low,OUT.GEN,W03.04,UNK,0.7920893,True,True,True
+a00359,UK,ntu uk ranking,W04.07,-,high,W04.07,W04.09,W05.07,0.98193663,True,True,True
+a00360,SG,local school holidays,W02.02,-,high,W02.02,OUT.GEN,W04.01,0.95693547,True,True,True
+a00361,CA,online study canada,W05.02,-,medium,W05.02,W02.03,W05.04,0.69916743,True,True,True
+a00362,UK,publishing studies,W05.01,-,medium,W05.01,OUT.GEN,UNK,0.43036926,True,True,True
+a00363,US,a to z urdu alphabets in hindi,W13.04,-,medium,OUT.GEN,W13.04,UNK,0.84304494,False,False,True
+a00364,CA,canada provences,OUT.GEN,-,high,OUT.GEN,UNK,W04.01,0.9382668,True,True,True
+a00365,AE,today asr time in islamabad,OUT.GEN,-,high,OUT.GEN,W14.01,W02.02,0.99322695,True,True,True
+a00366,UK,european university institute of florence,W04.03,-,high,W04.03,W04.01,W04.02,0.8609886,True,True,True
+a00367,IT,status examination subjects 2026,W07.01,-,medium,W07.01,W07.02,W06.04,0.5448601,True,True,True
+a00368,HK,big dosage,OUT.GEN,-,high,OUT.GEN,UNK,W05.06,0.43345124,True,True,True
+a00369,CA,st ouis,UNK,-,high,W04.03,UNK,W05.07,0.8581559,False,False,True
+a00370,RU,schools in the moscow railway region of balashija,W04.01,-,high,W04.01,W04.03,UNK,0.54483837,True,True,True
+a00371,FR,molar mass h2o,W13.02,-,medium,OUT.GEN,UNK,W13.01,0.34591728,False,False,False
+a00372,SG,edca,UNK,-,high,UNK,NAV,W04.03,0.5335339,True,True,True
+a00373,DE,bankkaufmann practical,W01.02,-,low,UNK,W01.02,W05.01,0.35863817,False,False,True
+a00374,CN,fontenebro international school,W04.03,-,high,W04.03,W04.02,W04.04,0.9661632,True,True,True
+a00375,CN,global international school fee structure,W09.01,-,high,W09.01,W09.05,W09.03,0.97725326,True,True,True
+a00376,RU,police university in moscow,W04.03,-,medium,W04.03,W05.01,W05.02,0.35157296,True,True,True
+a00377,UK,online degrees,W05.02,-,medium,W05.02,W05.04,W05.01,0.95028925,True,True,True
+a00378,US,westphalia mo,OUT.GEN,-,high,W04.03,OUT.GEN,UNK,0.57962525,False,False,True
+a00379,HK,st joes college,W04.03,-,medium,W04.03,W04.01,UNK,0.9936998,True,True,True
+a00380,CN,international school of the hague reviews,W04.05,-,high,W04.05,W04.03,W02.03,0.7386066,True,True,True
+a00381,US,lincoln technical institute paramus reviews,W04.05,-,high,W04.05,W04.03,W05.06,0.9901349,True,True,True
+a00382,CA,education consultancy,W14.01,-,high,W14.01,W05.04,W01.02,0.7281939,True,True,True
+a00383,SG,leather crafting workshop singapore,W05.04,-,low,W05.04,OUT.GEN,OUT.ENT,0.99061346,True,True,True
+a00384,AE,words of grief and loneliness,OUT.GEN,-,high,OUT.GEN,UNK,OUT.ENT,0.96378464,True,True,True
+a00385,UK,masters in commerce in canada,W05.02,-,medium,W05.01,W05.02,W06.04,0.5161536,False,True,True
+a00386,DE,education first,W04.03,-,low,W02.04,W02.01,UNK,0.5338039,False,False,False
+a00387,FR,student fair bordeaux,W04.11,-,medium,W04.03,W04.11,UNK,0.38106427,False,True,True
+a00388,DE,fh deggendorf,W04.03,-,high,UNK,W04.03,OUT.GEN,0.4386471,False,False,True
+a00389,ES,the distribution of the malaga,OUT.GEN,-,low,OUT.GEN,UNK,W13.01,0.98859555,True,True,True
+a00390,CN,french secondary school,W04.02,-,low,W04.02,W04.03,W02.01,0.5035138,True,True,True
+a00391,ES,upper grade notes,UNK,-,low,W12.02,W13.03,W13.01,0.92538077,False,False,False
+a00392,ES,concerts sevilla plaza spain,OUT.GEN,-,high,OUT.GEN,OUT.ENT,W04.01,0.9746303,True,True,True
+a00393,FR,continuous control note bac,W07.03,-,medium,UNK,W13.04,W13.01,0.25766107,False,False,False
+a00394,FR,dissertation the onu strengths and weaknesses pdf,W13.03,-,medium,W05.07,W04.05,W05.02,0.5656471,False,False,False
+a00395,IT,order and chaos nietzsche,W13.03,-,low,OUT.GEN,W13.01,W01.02,0.47742394,False,False,False
+a00396,ES,college alfonso x the wise ranking,W04.07,-,high,W04.07,W04.03,W06.03,0.990947,True,True,True
+a00397,US,master's degree no letters of recommendation,W06.01,-,medium,W06.01,W01.04,W05.02,0.66914827,True,True,True
+a00398,US,texas public high school rankings,W04.07,-,high,W04.07,W03.03,W13.02,0.99446255,True,True,True
+a00399,AU,tss prep book,W07.04,-,low,UNK,W13.03,W04.03,0.28645295,False,False,False
+a00400,RU,speed of running home cat,OUT.GEN,-,high,W05.02,W13.03,W05.06,0.32246295,False,False,False
+a00401,CN,mandarin,W13.05,-,medium,W13.05,UNK,OUT.GEN,0.5857773,True,True,True
+a00402,CN,and,UNK,-,high,UNK,OUT.GEN,W13.04,0.9646015,True,True,True
+a00403,SG,singapore secondary school,W04.02,-,low,W04.03,W04.02,W04.01,0.28770497,False,True,True
+a00404,RU,how many gypsy students have studied since 9:00,OUT.GEN,-,high,W04.09,W02.03,UNK,0.5888001,False,False,False
+a00405,AU,hvtc astute,UNK,-,high,UNK,OUT.GEN,OUT.WORK,0.7195173,True,True,True
+a00406,FR,the metamorphoses of the self,OUT.GEN,-,low,OUT.GEN,W04.03,W13.01,0.84853303,True,True,True
+a00407,DE,the training place cancels by agreement,W12.03,-,low,W12.03,OUT.GEN,W06.04,0.29885313,True,True,True
+a00408,AU,ku killarney heights,W04.03,-,medium,W04.03,OUT.GEN,UNK,0.73253304,True,True,True
+a00409,HK,governor ho myung-hwa,OUT.GEN,-,high,OUT.GEN,W01.02,UNK,0.49328226,True,True,True
+a00410,RU,responsibilities of various nurses,W01.02,-,medium,W01.02,OUT.WORK,W01.04,0.77118826,True,True,True
+a00411,HK,hearing impairment,OUT.GEN,-,medium,OUT.GEN,UNK,W05.01,0.36159575,True,True,True
+a00412,SG,skbi,UNK,-,high,UNK,W04.03,OUT.GEN,0.8740902,True,True,True
+a00413,CH,digital marketing,W05.01,-,low,W05.01,W05.04,UNK,0.6543219,True,True,True
+a00414,CN,lycee francais valence,W04.03,-,medium,W04.03,W04.07,W04.05,0.16804,True,True,True
+a00415,DE,business law study programme,W05.01,-,medium,W05.01,W05.02,W05.07,0.9050288,True,True,True
+a00416,ES,how much selectividad note is stored,W07.03,-,low,W07.03,W06.02,OUT.GEN,0.43406302,True,True,True
+a00417,FR,castella high school,W04.03,-,medium,W04.03,W09.01,W04.07,0.970831,True,True,True
+a00418,CN,international school of choueifat abu dhabi,W04.03,-,high,W04.03,UNK,W03.02,0.98459923,True,True,True
+a00419,AU,hennessy young,UNK,-,high,UNK,OUT.GEN,W04.03,0.28063995,True,True,True
+a00420,DE,alternative to retail trade,W01.01,-,low,OUT.WORK,W05.05,W01.02,0.8900101,False,False,False
+a00421,UK,minecraft portals,OUT.ENT,-,high,OUT.GEN,W04.06,UNK,0.49323237,False,True,False
+a00422,DE,media and cultural sciences professions,W01.02,-,medium,W01.02,W05.01,W01.03,0.8570696,True,True,True
+a00423,FR,subject comment de texte baccaure français 2023,W07.04,-,medium,W10.01,W02.03,W06.04,0.1350375,False,False,False
+a00424,IT,x august pasture analysis,W13.03,-,low,UNK,OUT.GEN,W13.03,0.58143187,False,False,True
+a00425,CH,psychologie studieren ohne matura,W06.01,-,high,W05.07,W05.01,W01.02,0.33069333,False,False,False
+a00426,HK,territory english,UNK,-,high,OUT.GEN,UNK,W13.05,0.80914223,False,False,True
+a00427,UK,languages personal statement,W06.05,-,high,W06.05,W13.04,W13.05,0.67999727,True,True,True
+a00428,FR,higher normal school bets,W04.03,-,low,UNK,OUT.GEN,W04.03,0.44214275,False,False,True
+a00429,FR,funny business,OUT.GEN,-,high,OUT.GEN,UNK,OUT.WORK,0.59541035,True,True,True
+a00430,AE,a wisdom of work and success,OUT.GEN,-,high,OUT.GEN,W13.03,UNK,0.31837255,True,True,True
+a00431,CN,hatikva colegio,W04.03,-,medium,W04.03,UNK,OUT.GEN,0.5762149,True,True,True
+a00432,IT,poet of recanati,W13.02,-,medium,OUT.GEN,W01.02,W13.03,0.7725617,False,False,False
+a00433,DE,asw vocational academy saarland,W04.03,-,high,W04.03,W05.02,W05.07,0.9703936,True,True,True
+a00434,CA,colleges with radiology programs,W05.01,W04.02,medium,W05.01,W04.02,W04.03,0.56305605,True,True,True
+a00435,UK,bedfordshire university location,W04.04,-,high,W04.04,W04.03,W04.01,0.73317486,True,True,True
+a00436,CH,alessandra ruggero,OUT.GEN,-,high,OUT.GEN,UNK,OUT.ENT,0.92142177,True,True,True
+a00437,AE,pakistani community welfare school,W04.03,-,medium,W04.03,W09.04,OUT.GEN,0.77756923,True,True,True
+a00438,DE,muds' slip a8,UNK,-,high,UNK,OUT.GEN,W04.03,0.75604635,True,True,True
+a00439,HK,international school of the happy bay,W04.03,-,medium,W04.03,UNK,W09.01,0.9917773,True,True,True
+a00440,SG,application development singapore,W05.04,-,low,OUT.WORK,W06.04,W05.04,0.4993169,False,False,True
+a00441,AU,sdn chippendale,UNK,-,low,W04.03,UNK,OUT.GEN,0.4123918,False,False,True
+a00442,DE,science journalism,W05.01,-,medium,W01.02,W05.01,W13.01,0.8602712,False,False,True
+a00443,UK,what does a levels mean in sex,UNK,-,low,W02.01,W08.02,OUT.GEN,0.75266093,False,False,False
+a00444,RU,legal work 11,UNK,-,high,UNK,W05.01,OUT.GEN,0.6631733,True,True,True
+a00445,AU,masters in australia,W05.02,-,medium,W05.02,W05.01,W02.01,0.9334175,True,True,True
+a00446,CA,rpn to rn bridging program,W05.01,-,medium,W05.01,W01.04,W05.06,0.22666733,True,True,True
+a00447,AE,poetic fathers of science,OUT.GEN,-,high,OUT.GEN,W13.01,W01.02,0.53708005,True,True,True
+a00448,SG,sls log in,W04.06,-,medium,W04.06,NAV,UNK,0.9794276,True,True,True
+a00449,ES,educational community,UNK,-,low,UNK,W04.03,W03.04,0.6023685,True,True,True
+a00450,ES,the skills of a clinical psychologist,W01.02,-,medium,W01.02,OUT.GEN,W01.04,0.51019186,True,True,True
+a00451,AU,ictict532,W05.06,-,low,UNK,OUT.GEN,W04.03,0.69927317,False,False,False
+a00452,SG,asrjc new campus,W04.11,-,medium,W04.03,UNK,W04.11,0.65903103,False,True,True
+a00453,FR,motivation letter parcoursup example,W06.05,-,high,W06.05,OUT.WORK,W13.03,0.99525565,True,True,True
+a00454,AU,marrickville public school,W04.03,-,high,W04.03,UNK,W03.01,0.96655524,True,True,True
+a00455,FR,school cc,UNK,-,high,UNK,W04.03,W05.04,0.73505414,True,True,True
+a00456,FR,subject physics-chemistry baccalaureate 2026,W07.04,-,medium,W05.01,W05.07,W13.01,0.20909761,False,False,False
+a00457,CN,our own english high school dubai,W04.03,-,low,W04.03,W05.04,W13.05,0.8762088,True,True,True
+a00458,ES,aid young andalusian bonus,W09.04,-,low,OUT.GEN,W09.04,UNK,0.4865958,False,False,True
+a00459,AE,tamkeen abu dhabi,W09.03,-,low,OUT.GEN,W04.03,UNK,0.56477326,False,False,False
+a00460,RU,the only people who have clinical psychologists working with,UNK,-,high,W01.02,W01.04,W05.01,0.76322985,False,False,False
+a00461,CH,disponent,W01.02,-,medium,OUT.GEN,UNK,W01.02,0.21701244,False,False,True
+a00462,CA,how to become a lawyer,W01.04,-,high,W01.04,W06.01,W05.01,0.9948968,True,True,True
+a00463,DE,documents required for german student visa from india,W10.01,-,high,W10.01,W02.03,OUT.GEN,0.90790564,True,True,True
+a00464,US,hilo university,W04.03,-,high,W04.03,W04.04,UNK,0.94421965,True,True,True
+a00465,US,east wilkes high school,W04.03,-,high,W04.03,OUT.GEN,W04.04,0.98420703,True,True,True
+a00466,AE,fajr azan riyadh,OUT.GEN,-,high,OUT.GEN,UNK,W04.03,0.80347383,True,True,True
+a00467,UK,a levels,W07.01,-,medium,W07.01,W02.01,UNK,0.34172225,True,True,True
+a00468,IT,famine,OUT.GEN,-,high,OUT.GEN,UNK,W02.02,0.87717766,True,True,True
+a00469,AU,child care queensland,W03.01,-,medium,W03.01,W04.03,UNK,0.85985017,True,True,True
+a00470,RU,how to go about the designer after 9:00,W01.04,W02.04,medium,W01.04,OUT.GEN,W05.04,0.3837174,True,True,True
+a00471,IT,you who listen in rhymes spread the sound explanation,W13.03,-,medium,W13.01,OUT.GEN,UNK,0.5380937,False,True,False
+a00472,AE,the million is zero,OUT.GEN,-,high,OUT.GEN,UNK,OUT.ENT,0.92297626,True,True,True
+a00473,IT,applications for public law,W06.04,-,low,W06.05,W06.04,OUT.GEN,0.2690458,False,True,True
+a00474,US,emirates aviation university fees,W09.01,-,high,W09.01,W09.05,W04.09,0.98319775,True,True,True
+a00475,FR,big data,OUT.GEN,-,low,OUT.GEN,UNK,W05.01,0.43417192,True,True,True
+a00476,FR,apprenticeship aid driving licence,W09.04,-,medium,W08.03,W05.05,W05.04,0.20024501,False,False,False
+a00477,US,best theology phd programs,W05.01,-,medium,W04.07,W05.01,W05.02,0.5610852,False,False,True
+a00478,CN,chinese government scholarship,W09.03,-,high,W09.03,W04.03,W09.05,0.9340344,True,True,True
+a00479,FR,medical and paramedical,W05.01,-,low,W05.01,W01.01,W01.02,0.58560073,True,True,True
+a00480,SG,trading course singapore skillsfuture,W05.04,W09.03,high,W05.04,W05.05,W01.04,0.9837261,True,True,True
+a00481,DE,fasching theme,OUT.GEN,-,high,OUT.GEN,W13.01,W05.01,0.33279645,True,True,True
+a00482,AE,statement on arabic,UNK,-,low,OUT.GEN,W13.04,UNK,0.74057096,False,False,True
+a00483,AE,praying for the facilitation of childbirth,OUT.GEN,-,high,OUT.GEN,UNK,NAV,0.78049177,True,True,True
+a00484,RU,i'm not sure what pombuurs do,W01.02,-,low,OUT.GEN,W01.02,UNK,0.36801532,False,False,True
+a00485,CA,which masters degree is most in demand in canada,W01.03,W05.02,medium,W05.02,W05.01,W05.03,0.8352791,False,False,False
+a00486,AE,alasala university,W04.03,-,high,W04.03,W04.04,NAV,0.9698117,True,True,True
+a00487,AE,school ranking adelaide,W04.07,-,high,W04.07,W03.02,W07.02,0.9660528,True,True,True
+a00488,DE,remote university hagen courses,W05.07,-,high,W05.04,W05.02,W05.01,0.44465148,False,True,False
+a00489,CA,ut application portal,W06.06,-,medium,W06.04,W04.04,W04.06,0.48203948,False,True,False
+a00490,HK,gender gardens,UNK,-,high,OUT.GEN,W04.03,W01.02,0.8663948,False,False,False
+a00491,FR,draughtsman bd salary,W01.03,-,high,W01.03,W05.01,W01.02,0.9858941,True,True,True
+a00492,IT,monitoring and punishing summary,W13.03,-,high,UNK,OUT.GEN,W13.03,0.7011884,False,False,True
+a00493,CA,all states in canada,OUT.GEN,-,high,OUT.GEN,W04.01,W06.01,0.8692786,True,True,True
+a00494,CH,management studium,W05.01,-,medium,W05.01,UNK,OUT.WORK,0.9476794,True,True,True
+a00495,RU,novgu training certificate,UNK,-,low,W04.03,W05.04,W07.01,0.411515,False,False,False
+a00496,CA,waterloo mechanical engineering admission average,W06.02,-,high,W04.07,W06.02,W06.01,0.36125946,False,False,True
+a00497,IT,how to do a paper,W12.04,-,medium,UNK,OUT.GEN,W12.04,0.7913236,False,False,True
+a00498,CN,seoul international school tuition,W09.01,-,high,W09.01,OUT.GEN,W09.03,0.9829894,True,True,True
+a00499,US,how many ged test are there,W07.01,-,medium,W07.01,W07.03,W06.07,0.69352525,True,True,True
+a00500,DE,best architecture uni germany,W04.07,-,medium,W04.07,W10.03,W05.01,0.26061812,True,True,True
+a00501,DE,pittler,UNK,-,high,OUT.GEN,UNK,W01.02,0.52787167,False,False,True
+a00502,FR,massault placement,UNK,-,high,W06.04,UNK,W13.01,0.17919147,False,False,True
+a00503,ES,communities of andalusia,OUT.GEN,-,high,OUT.GEN,W04.09,UNK,0.9980952,True,True,True
+a00504,US,top msw programs,W04.07,-,medium,W04.07,W05.01,OUT.ENT,0.4563534,True,True,True
+a00505,US,patrick elementary school,W04.03,-,high,W04.03,OUT.GEN,UNK,0.9708329,True,True,True
+a00506,SG,boat license,OUT.GEN,-,medium,UNK,W08.03,W01.04,0.53988755,False,False,False
+a00507,RU,how to interview a flight attendant,OUT.WORK,-,medium,OUT.WORK,W01.04,W07.04,0.6367877,True,True,True
+a00508,IT,thesis eighth average animals,W13.03,-,low,OUT.GEN,W13.03,W13.01,0.27428117,False,False,True
+a00509,CA,why learn french in canada,W13.05,-,low,W13.05,W02.03,OUT.GEN,0.64685786,True,True,True
+a00510,RU,lisovskiy mipt,OUT.GEN,-,low,W04.03,UNK,OUT.GEN,0.7741369,False,False,True
+a00511,DE,earnings bundeswehr basic training,W01.03,-,low,W01.03,W05.05,W09.04,0.5850347,True,True,True
+a00512,UK,msc business analytics canada,W05.02,-,medium,W05.01,W05.04,W05.07,0.5126648,False,True,False
+a00513,AE,public school fees uk table,W09.01,-,high,W09.01,W01.03,W13.02,0.9757273,True,True,True
+a00514,HK,librarian,W01.02,-,medium,W01.02,OUT.GEN,UNK,0.8965927,True,True,True
+a00515,AE,qatar international school reviews,W04.05,-,high,W04.05,W04.07,W04.09,0.9957058,True,True,True
+a00516,CN,al rowad international school,W04.03,-,high,W04.03,W04.02,W04.01,0.9881472,True,True,True
+a00517,AE,salah time athens,OUT.GEN,-,high,OUT.GEN,W13.01,W05.07,0.9350626,True,True,True
+a00518,CH,hhb,UNK,-,high,UNK,OUT.ENT,W04.10,0.95764124,True,True,True
+a00519,CH,accreditation,W04.09,-,low,UNK,W04.09,W05.04,0.6040948,False,False,True
+a00520,DE,siemens healhineers duales study,W05.07,-,medium,W05.07,W07.03,W05.01,0.6467737,True,True,True
+a00521,SG,giro form,UNK,-,low,UNK,OUT.GEN,W13.01,0.7102044,True,True,True
+a00522,RU,requirements to become a judge,W01.04,-,high,W01.04,W06.01,W08.03,0.8160323,True,True,True
+a00523,CH,ems switzerland medicine,W07.01,-,high,W01.02,W05.01,UNK,0.26213497,False,False,False
+a00524,IT,topics covered by the third medium,W13.01,-,medium,W13.01,UNK,OUT.GEN,0.56147027,True,True,True
+a00525,ES,itv phone,OUT.GEN,-,high,OUT.GEN,UNK,OUT.ENT,0.99815494,True,True,True
+a00526,CH,life course word template,W06.05,-,low,W06.05,W13.03,UNK,0.89942664,True,True,True
+a00527,SG,skill future fund,W09.03,-,medium,W09.03,W04.03,UNK,0.8584712,True,True,True
+a00528,US,msc journalism,W05.01,-,medium,W05.01,W01.02,W05.02,0.9371487,True,True,True
+a00529,US,auditory perception meaning,OUT.GEN,-,medium,OUT.GEN,W13.01,UNK,0.46951702,True,True,True
+a00530,ES,current,UNK,-,high,UNK,OUT.GEN,W13.04,0.8588383,True,True,True
+a00531,UK,what is your qualification sample answer,W07.04,-,low,UNK,W06.05,W05.06,0.43600854,False,False,False
+a00532,CN,university of hull ranking,W04.07,-,high,W04.07,W06.02,W05.07,0.97811335,True,True,True
+a00533,AE,substitute missing secondary degree,W08.02,-,medium,W12.03,W05.02,W05.01,0.2758112,False,False,False
+a00534,ES,unemployment,OUT.GEN,-,high,OUT.WORK,UNK,OUT.GEN,0.41914287,False,True,True
+a00535,US,is washington college a party school,W04.05,-,medium,W04.03,W04.09,OUT.GEN,0.30269763,False,True,False
+a00536,AU,australia captial,OUT.GEN,-,high,UNK,OUT.GEN,OUT.WORK,0.46995154,False,False,True
+a00537,US,medical doctorate programs,W05.01,-,medium,W05.02,W05.01,W05.03,0.6568489,False,True,True
+a00538,DE,housing allowance for students from 18,W09.04,-,medium,W11.01,W09.04,W09.02,0.39906716,False,False,True
+a00539,AU,chatterbox early learning,W04.03,-,high,UNK,W05.05,W04.03,0.22848327,False,False,True
+a00540,UK,what to do with a bio degree,W02.04,W01.02,medium,W05.01,W01.04,W05.03,0.7350378,False,False,False
+a00541,SG,co curricular activities,W03.04,-,medium,UNK,W03.04,W11.02,0.3200957,False,False,True
+a00542,AE,canada school name,UNK,-,low,W04.03,UNK,OUT.GEN,0.57106173,False,False,True
+a00543,RU,penza graphic designer,W05.05,-,low,OUT.WORK,W04.03,OUT.GEN,0.291552,False,False,False
+a00544,FR,notary clerk,W01.02,-,medium,W01.02,OUT.WORK,OUT.GEN,0.95167285,True,True,True
+a00545,FR,skills acquired in training courses,UNK,-,low,W05.05,W05.04,W05.06,0.49937132,False,False,False
+a00546,ES,means to enter the teaching profession,W01.04,-,high,W01.04,UNK,OUT.GEN,0.7794995,True,True,True
+a00547,FR,associate executive officer,OUT.WORK,-,low,W01.02,OUT.WORK,UNK,0.4762496,False,False,True
+a00548,DE,www.studentspracticum.de,NAV,-,medium,W05.01,W13.03,NAV,0.53309065,False,False,True
+a00549,FR,ieseh,W04.03,-,medium,UNK,W04.03,OUT.GEN,0.51053023,False,False,True
+a00550,SG,chen jing liang,OUT.GEN,-,high,OUT.GEN,UNK,W04.03,0.92049026,True,True,True
+a00551,UK,mba management university bangor university,W05.07,-,medium,W05.01,W05.07,W04.03,0.51681805,False,True,True
+a00552,DE,what are there for jobs in the hotel,W01.02,-,medium,OUT.WORK,W01.02,W05.05,0.6242022,False,False,True
+a00553,ES,which is the curriculum vitae,OUT.WORK,-,medium,W05.06,UNK,W02.01,0.5046779,False,False,False
+a00554,AU,kingaroy to childers,OUT.GEN,-,high,W04.03,W03.01,OUT.GEN,0.39189544,False,False,True
+a00555,CH,describe occupations,W01.02,-,medium,W01.02,UNK,OUT.GEN,0.950203,True,True,True
+a00556,SG,media courses,W05.04,-,medium,W05.04,W05.01,UNK,0.59847164,True,True,True
+a00557,UK,universities in ireland for international students,W04.01,-,high,W04.01,W04.02,W02.03,0.71321005,True,True,True
+a00558,CH,scrum oder kanban,OUT.GEN,-,high,OUT.WORK,W01.02,OUT.GEN,0.41660953,False,True,True
+a00559,ES,burning of stubble andalucia,OUT.GEN,-,high,OUT.GEN,W05.01,W13.01,0.9450895,True,True,True
+a00560,US,physiotherapist course,W05.01,-,medium,W05.01,W05.04,W01.04,0.54495794,True,True,True
+a00561,CA,certificate scholarships,W09.03,-,medium,W09.03,W09.04,W08.01,0.96838725,True,True,True
+a00562,US,sam barlow high school photos,W04.04,-,high,W04.04,W04.03,W13.03,0.9017578,True,True,True
+a00563,AU,list of colleges in sydney,W04.01,-,high,W04.01,W04.02,W04.07,0.9086662,True,True,True
+a00564,ES,admission law,W06.01,-,low,W06.01,W06.04,UNK,0.43665564,True,True,True
+a00565,HK,"""acquisitor of the psychiatry of pseudo.""",UNK,-,high,W04.03,UNK,OUT.GEN,0.29435357,False,False,True
+a00566,FR,ifeth opinion,W04.05,-,medium,W04.05,UNK,OUT.GEN,0.89172226,True,True,True
+a00567,CA,como emigrar a canada desde colombia,W10.02,-,low,W10.02,OUT.GEN,W05.01,0.603315,True,True,True
+a00568,HK,specific language impairment,OUT.GEN,-,high,OUT.GEN,W05.01,UNK,0.3457017,True,True,True
+a00569,US,virginia college huntsville,W04.03,-,medium,W04.03,NAV,UNK,0.95258725,True,True,True
+a00570,CN,invictus international school fees,W09.01,-,high,W09.01,W09.05,W09.03,0.9945208,True,True,True
+a00571,DE,ton engineer,W01.02,-,medium,W01.02,UNK,OUT.WORK,0.5056185,True,True,True
+a00572,AU,macarthur kids,W04.03,-,low,W04.03,UNK,OUT.GEN,0.66303396,True,True,True
+a00573,CH,which profession suits me,W01.01,-,high,W01.01,W01.02,W01.04,0.91576093,True,True,True
+a00574,DE,test of which course to study,W01.01,-,high,W07.01,W05.03,W01.01,0.3131765,False,False,True
+a00575,HK,wesley,W04.03,-,low,OUT.GEN,UNK,W04.03,0.5124634,False,False,True
+a00576,SG,how to check psea account,W09.04,-,low,OUT.GEN,W10.01,W04.06,0.3806911,False,False,False
+a00577,AU,scholarship letter,W06.05,W09.03,medium,W09.03,W06.05,W09.04,0.9799936,False,False,True
+a00578,SG,atera water,OUT.ENT,-,high,OUT.GEN,UNK,W04.03,0.5464707,False,True,False
+a00579,CN,the gaokao,W07.01,-,medium,UNK,OUT.GEN,OUT.ENT,0.6347993,False,False,False
+a00580,ES,fairgrounds,OUT.GEN,-,high,UNK,OUT.GEN,W04.03,0.39842826,False,False,True
+a00581,RU,what percentage of students enrols in higher education,W04.09,-,low,W04.09,W04.07,W01.05,0.84217757,True,True,True
+a00582,UK,law degree entry requirements,W06.01,-,high,W06.01,W01.04,W05.01,0.85972357,True,True,True
+a00583,HK,hong kong english department,UNK,-,high,W04.03,W04.02,W05.07,0.5693183,False,False,False
+a00584,CA,waterloo applicant portal,W04.06,-,medium,W06.04,W06.08,W04.04,0.47718555,False,False,False
+a00585,DE,what you need to become a civil engineer,W01.04,-,high,W01.04,W06.01,W05.01,0.9113702,True,True,True
+a00586,CN,university of kentucky ranking,W04.07,-,high,W04.07,W06.02,W04.08,0.9933264,True,True,True
+a00587,DE,advertising road guards,UNK,-,high,OUT.WORK,OUT.GEN,W01.02,0.88891554,False,False,False
+a00588,AE,oxford international school of tunis,W04.03,-,medium,W04.03,W04.01,W04.02,0.89899033,True,True,True
+a00589,CN,what's the department,UNK,-,high,W04.03,UNK,OUT.GEN,0.32307884,False,False,True
+a00590,US,act testing dates 2026,W07.02,-,high,W07.02,W07.01,W02.02,0.89961725,True,True,True
+a00591,CN,chinese visa for bangladeshi,OUT.GEN,-,medium,W10.01,OUT.GEN,W10.02,0.8607645,False,False,True
+a00592,CN,university of shanghai for science and technology,W04.03,-,medium,W04.03,W04.01,W05.01,0.80497956,True,True,True
+a00593,UK,is goldsmiths a good university,W04.05,-,medium,W04.07,W05.07,W04.05,0.372479,False,True,True
+a00594,DE,the practical partners of the iu,W05.07,-,low,W04.03,UNK,W05.07,0.558125,False,False,True
+a00595,US,west babylon junior high school,W04.03,-,high,W04.03,W04.07,W06.03,0.9945209,True,True,True
+a00596,CH,continuing education business analyst,W05.04,-,medium,W01.02,W05.04,W05.01,0.3350857,False,False,True
+a00597,CN,chulalongkorn university world ranking,W04.07,-,high,W04.07,W02.01,W01.03,0.9951127,True,True,True
+a00598,RU,how long have you been a bartender,OUT.WORK,-,high,W01.04,UNK,W05.06,0.70705456,False,False,False
+a00599,CH,formations continues,W05.04,-,medium,UNK,W05.04,OUT.GEN,0.5510952,False,False,True
+a00600,AU,pimpama childcare,W04.03,-,medium,W04.03,W03.01,UNK,0.48297614,True,True,True
+a00601,RU,school olympics in history 7th grade,W03.05,-,medium,W03.05,W13.03,OUT.GEN,0.7972481,True,True,True
+a00602,US,pmma polymer,OUT.GEN,-,high,OUT.GEN,W13.01,W07.01,0.3770557,True,True,True
+a00603,UK,usc admission rate,W06.02,-,medium,W06.02,W06.03,W04.09,0.85799634,True,True,True
+a00604,AU,lawson public school,W04.03,-,high,W04.03,UNK,W04.02,0.9515447,True,True,True
+a00605,FR,icn business school - nancy,W04.03,-,medium,W04.03,UNK,W01.05,0.94546264,True,True,True
+a00606,CN,virginia international university ranking,W04.07,-,high,W04.07,W06.03,W06.02,0.9644047,True,True,True
+a00607,IT,1 year from how many weeks is composed,OUT.GEN,-,high,W05.06,OUT.GEN,W04.09,0.39426968,False,False,True
+a00608,ES,diabetes - definitive cure,OUT.GEN,-,high,OUT.GEN,OUT.ENT,UNK,0.84682083,True,True,True
+a00609,UK,120 tariff points in grades,W06.02,-,medium,W06.02,W12.02,W07.03,0.41328266,True,True,True
+a00610,RU,how nice to pass your 9th grade exam,W07.04,-,medium,OUT.GEN,W07.04,W02.04,0.2449501,False,False,True
+a00611,ES,sevilla cut note biomedical engineering,W06.02,-,high,W06.02,W05.01,W05.07,0.8989038,True,True,True
+a00612,UK,australian permanent residency,W10.02,-,medium,W10.02,W10.01,OUT.GEN,0.98047537,True,True,True
+a00613,SG,sommelier course singapore,W05.04,-,high,W05.04,W04.03,W05.02,0.944578,True,True,True
+a00614,RU,psych therapist how to learn from him,W01.04,-,medium,W01.02,W01.04,W14.01,0.334393,False,True,True
+a00615,CH,sbb training,W05.05,-,low,UNK,W05.06,W05.04,0.4920763,False,False,False
+a00616,CN,thames british school czesne,W09.01,-,high,W04.03,W04.05,W04.02,0.902637,False,False,False
+a00617,CA,nursing courses in bc,W05.01,-,high,W05.01,W05.04,W05.02,0.8362314,True,True,True
+a00618,CA,canada pr file,W10.02,-,low,W10.02,UNK,W04.04,0.98634493,True,True,True
+a00619,HK,♪ goose goose songs ♪,OUT.GEN,-,high,OUT.GEN,UNK,W04.03,0.921417,True,True,True
+a00620,AU,minaret,OUT.GEN,-,high,UNK,OUT.GEN,W07.01,0.61823744,False,False,True
+a00621,FR,example of an english essay pdf,W13.03,-,medium,W13.03,W12.04,W06.05,0.8607847,True,True,True
+a00622,AU,what are some traditions in australia,OUT.GEN,-,high,OUT.GEN,W10.03,W02.01,0.83955413,True,True,True
+a00623,AU,academic integrity definition,W12.03,-,low,OUT.GEN,UNK,W12.02,0.4882702,False,False,False
+a00624,IT,the author of the novel red and black,W13.02,-,medium,OUT.GEN,W13.03,UNK,0.39806214,False,False,False
+a00625,FR,english interpreter,W01.02,-,low,W01.02,W13.05,W01.04,0.85598755,True,True,True
+a00626,ES,andalusian health system,OUT.GEN,-,high,OUT.GEN,W05.01,UNK,0.8016777,True,True,True
+a00627,IT,charles darwin,OUT.GEN,-,high,OUT.GEN,W13.01,W13.03,0.96078247,True,True,True
+a00628,UK,model personal statement,W06.05,-,high,W06.05,UNK,W13.04,0.98404735,True,True,True
+a00629,AU,hlt40213,W05.04,-,low,UNK,W05.06,W05.04,0.5294725,False,False,True
+a00630,US,arcadia university pennsylvania,W04.03,-,medium,W04.03,W04.02,W12.04,0.9768053,True,True,True
+a00631,RU,mvd vladivostok institute,W04.03,-,medium,W04.03,W04.04,UNK,0.96178114,True,True,True
+a00632,CH,communication design,W05.01,-,medium,W05.01,UNK,W13.01,0.6825904,True,True,True
+a00633,DE,photoconf,UNK,-,high,UNK,W04.03,W05.05,0.6691808,True,True,True
+a00634,CA,2 year nursing programs in ontario,W05.01,-,high,W05.02,W05.01,W02.01,0.58024126,False,True,True
+a00635,CA,online programs,W05.02,-,medium,W05.02,W05.04,W05.03,0.84269357,True,True,True
+a00636,UK,caq,W10.01,-,medium,UNK,OUT.GEN,W04.03,0.90602803,False,False,False
+a00637,CA,colleges in canada for indian students,W04.01,-,medium,W04.01,W04.02,W04.09,0.54876864,True,True,True
+a00638,AE,5 waqt namaz time in bangladesh,OUT.GEN,-,high,OUT.GEN,W02.02,W10.02,0.93823826,True,True,True
+a00639,AE,edoxi training institute,W04.03,-,medium,W04.03,W05.04,W04.04,0.96331346,True,True,True
+a00640,DE,what you need to study,W06.01,-,medium,W06.01,W05.01,W13.01,0.64681095,True,True,True
+a00641,UK,best sonography schools in the us,W04.07,-,high,W04.07,W05.01,W04.03,0.413172,True,True,True
+a00642,CA,software engineering uottawa,W05.07,-,high,W05.07,W05.01,W04.03,0.8222012,True,True,True
+a00643,DE,health psychology study berlin,W05.01,-,medium,W05.01,OUT.GEN,W10.03,0.9244235,True,True,True
+a00644,ES,royal city campus,UNK,-,high,W04.03,W04.11,W04.01,0.36239168,False,False,False
+a00645,ES,uoc pharmacy,W05.07,-,medium,W04.02,W05.01,W05.07,0.3000976,False,False,True
+a00646,FR,licensed history,W05.01,-,medium,UNK,W05.01,W08.03,0.5771748,False,False,True
+a00647,AU,montessori ballan road,W04.03,-,medium,W04.03,W03.01,UNK,0.9333536,True,True,True
+a00648,CH,social media kurs,W05.04,-,high,OUT.GEN,W05.04,UNK,0.25947347,False,False,True
+a00649,FR,hardy,UNK,-,high,OUT.GEN,UNK,W01.02,0.909045,False,False,True
+a00650,CN,public schools in egypt,W04.01,-,medium,W04.01,W04.02,W02.03,0.8144522,True,True,True
+a00651,HK,"the anglican episcopal society, lee moo-joon",W04.03,-,low,W04.03,OUT.GEN,UNK,0.4386093,True,True,True
+a00652,RU,financial university under government rf cellabin branch,W04.03,-,medium,W04.03,W09.03,W05.07,0.89170074,True,True,True
+a00653,US,brookings harbor high school,W04.03,-,high,W04.03,W04.01,W04.02,0.96882933,True,True,True
+a00654,AE,brilliant school sharjah fees,W09.01,-,high,W09.01,W04.03,W09.04,0.6943658,True,True,True
+a00655,ES,aid to rent andalucia,W09.04,-,low,OUT.GEN,UNK,W09.04,0.81988055,False,False,True
+a00656,ES,spanish masters,W05.02,-,low,W05.02,W05.01,W08.01,0.8254785,True,True,True
+a00657,US,holy angels catholic school,W04.03,-,medium,W04.03,W04.02,UNK,0.9533783,True,True,True
+a00658,HK,"master, so preaching, profane, disciplining",UNK,-,high,OUT.GEN,UNK,W14.01,0.6159386,False,False,True
+a00659,CN,international baccalaureate barcelona,W04.01,-,medium,W05.01,W05.02,W04.03,0.3817714,False,False,False
+a00660,CH,manager,W01.02,-,low,W01.02,UNK,OUT.WORK,0.86069065,True,True,True
+a00661,US,discourse,OUT.GEN,-,high,UNK,W12.04,W13.01,0.68873286,False,False,False
+a00662,RU,how to solve 18 of the ege chemistry task,W13.02,-,high,W13.02,UNK,W13.01,0.44909322,True,True,True
+a00663,UK,royal agricultural university,W04.03,-,medium,W04.03,W05.07,W05.02,0.8490356,True,True,True
+a00664,HK,credit officer,W01.02,-,medium,W01.02,W01.04,UNK,0.8923584,True,True,True
+a00665,CH,building school aarau,W04.03,-,medium,W04.03,UNK,W03.02,0.601205,True,True,True
+a00666,ES,moodle almond,W04.06,-,low,OUT.GEN,W04.03,UNK,0.76400554,False,False,False
+a00667,DE,librarian training,W01.04,-,medium,W05.05,W05.04,W13.01,0.21017814,False,False,False
+a00668,US,sanbornton nh,OUT.GEN,-,high,W04.03,OUT.GEN,W03.01,0.40903926,False,False,True
+a00669,AE,4 hours part time job in abu dhabi,OUT.WORK,-,high,W01.05,OUT.WORK,W05.04,0.54322004,False,False,True
+a00670,US,leyden high school district 212,W04.03,-,high,W04.03,W04.04,UNK,0.48667958,True,True,True
+a00671,HK,canadian international school,W04.03,-,medium,W04.03,W04.02,W05.02,0.79871833,True,True,True
+a00672,AE,asr prayer time today,OUT.GEN,-,high,OUT.GEN,UNK,W04.11,0.9879681,True,True,True
+a00673,AU,spreyton primary school,W04.03,-,high,W04.03,W04.01,W04.02,0.81744045,True,True,True
+a00674,FR,devops engineer,W01.02,-,medium,W01.02,W05.04,OUT.WORK,0.8814301,True,True,True
+a00675,US,legacy academy smyrna reviews,W04.05,-,high,W04.05,OUT.ENT,W04.03,0.9768565,True,True,True
+a00676,US,top 5 colleges in south carolina,W04.07,-,medium,W04.07,W04.01,W06.02,0.7072725,True,True,True
+a00677,AU,construction manager,W01.02,-,medium,W01.02,OUT.WORK,W05.05,0.93285865,True,True,True
+a00678,CH,psychomotorik therapie,W05.01,-,low,W01.02,UNK,OUT.GEN,0.47253236,False,False,False
+a00679,AE,malaysia university of science and technology,W04.03,-,medium,W04.03,W04.01,W05.01,0.5216107,True,True,True
+a00680,FR,vocational high school safety baccalaureate,W05.05,-,medium,W05.05,W05.01,W05.07,0.8252891,True,True,True
+a00681,HK,east china nursing points,W06.02,-,low,W04.03,W06.02,W07.01,0.17928234,False,False,True
+a00682,HK,theme park,OUT.GEN,-,high,OUT.GEN,UNK,W05.01,0.6356201,True,True,True
+a00683,SG,user testing singapore,OUT.GEN,-,medium,OUT.WORK,UNK,W07.04,0.48138437,False,True,False
+a00684,HK,the society is in the north,UNK,-,high,OUT.GEN,UNK,W04.03,0.5540378,False,False,True
+a00685,DE,best real school nürnberg,W04.07,-,medium,W04.03,W04.07,UNK,0.8331776,False,True,True
+a00686,CA,full scholarships for international students,W09.03,-,high,W09.03,W09.05,W09.04,0.99382716,True,True,True
+a00687,US,easterbrook discovery school,W04.03,-,high,W04.03,W03.01,UNK,0.98843145,True,True,True
+a00688,US,pre calc problems,W13.02,-,medium,W13.04,W13.01,W13.02,0.5729017,False,True,True
+a00689,AE,calvary school,W04.03,-,medium,W04.03,UNK,W04.02,0.8966852,True,True,True
+a00690,FR,financing permitted,W09.04,-,low,UNK,OUT.GEN,W09.04,0.46168435,False,False,True
+a00691,IT,bands,UNK,-,high,UNK,OUT.GEN,OUT.ENT,0.575938,True,True,True
+a00692,US,manhattan school district,W04.01,-,medium,W04.03,UNK,OUT.GEN,0.6944883,False,True,False
+a00693,RU,mfua phone number,W04.04,-,high,OUT.GEN,W04.04,OUT.ENT,0.4989786,False,False,True
+a00694,RU,ppk dogs college,W04.03,-,low,W04.03,W04.10,W05.07,0.9323396,True,True,True
+a00695,CH,maitre de cabine,W01.02,-,medium,OUT.GEN,W01.02,UNK,0.6990603,False,False,True
+a00696,CN,nakayama social sciences department,W04.03,-,low,W04.03,W05.07,UNK,0.38338748,True,True,True
+a00697,IT,• plauto and terence compared,W13.03,-,medium,OUT.GEN,W13.03,W13.01,0.3670708,False,False,True
+a00698,HK,ningbo college,W04.03,-,medium,W04.03,W04.02,UNK,0.9935923,True,True,True
+a00699,UK,finance undergraduate,W05.01,-,medium,W05.01,W05.07,W05.04,0.43184438,True,True,True
+a00700,US,las vegas academy of the arts acceptance rate,W06.02,-,medium,W06.03,W06.01,W06.02,0.5308848,False,True,True
+a00701,ES,de facto dependency saver,UNK,-,high,UNK,OUT.GEN,W13.01,0.47334832,True,True,True
+a00702,CN,smu ranking,W04.07,-,high,W04.07,UNK,NAV,0.99039865,True,True,True
+a00703,ES,gypsy neighbourhoods in malaga,OUT.GEN,-,high,OUT.GEN,OUT.WORK,W11.01,0.9881662,True,True,True
+a00704,IT,longer italian word,OUT.GEN,-,high,OUT.GEN,W13.05,UNK,0.7566272,True,True,True
+a00705,CN,strait international school,W04.03,-,medium,W04.03,W04.02,W04.06,0.9682348,True,True,True
+a00706,ES,reservoir of the twitch,UNK,-,high,OUT.GEN,UNK,W04.03,0.39263222,False,False,True
+a00707,IT,verga poetry,W13.03,-,low,OUT.GEN,W13.03,W13.01,0.4859517,False,False,True
+a00708,SG,skillsfuture training allowance,W09.03,-,medium,W01.03,W09.04,W09.01,0.53470874,False,False,False
+a00709,ES,higher fp registration,W06.04,-,high,W05.05,W10.02,W08.02,0.34849322,False,False,False
+a00710,CN,letter of application in english,W06.05,-,medium,W06.05,W06.04,OUT.WORK,0.9430393,True,True,True
+a00711,DE,bold & nail limbach-oberfrohna,OUT.ENT,-,medium,OUT.GEN,W13.03,UNK,0.6576577,False,True,False
+a00712,CH,drawing subject architecture wage,W01.03,-,medium,W01.03,W05.01,OUT.WORK,0.873976,True,True,True
+a00713,HK,the von wong pil's ranking,W04.07,-,low,W04.07,UNK,W04.03,0.9470567,True,True,True
+a00714,HK,the sunshine is in the original,UNK,-,high,OUT.GEN,UNK,W04.03,0.7226127,False,False,True
+a00715,SG,singapore classroom,UNK,-,high,W05.04,W04.03,W03.04,0.4019265,False,False,False
+a00716,CH,christine dürr,OUT.GEN,-,high,OUT.GEN,UNK,W04.03,0.5682835,True,True,True
+a00717,IT,history of veneto,W13.01,-,medium,OUT.GEN,W13.03,W13.01,0.78981614,False,False,True
+a00718,UK,living expense calculator,W09.02,-,high,W09.02,UNK,OUT.GEN,0.6121003,True,True,True
+a00719,RU,oge score chemistry for each assignment,W07.03,-,high,W07.03,W04.07,W13.02,0.6273632,True,True,True
+a00720,FR,idelca,UNK,-,high,UNK,OUT.GEN,W14.01,0.6537851,True,True,True
+a00721,RU,vgiik,W04.03,-,medium,OUT.GEN,UNK,W04.03,0.62554675,False,False,True
+a00722,UK,healthcare science courses,W05.01,-,high,W05.01,W05.04,W05.03,0.80855846,True,True,True
+a00723,UK,mmu mental health nursing,W05.07,-,high,W05.07,W04.03,W05.01,0.5921801,True,True,True
+a00724,CH,life run present swiss word,W06.05,-,low,UNK,OUT.GEN,W10.02,0.8768693,False,False,False
+a00725,CH,chemie und pharmatechnologe,W01.02,-,medium,W01.02,W01.04,W05.01,0.59410584,True,True,True
+a00726,CA,que moneda se maneja en canada,OUT.GEN,-,high,W02.03,W10.01,OUT.GEN,0.33332893,False,False,True
+a00727,FR,red trade school,W04.03,-,low,W04.03,W05.05,W05.07,0.6852816,True,True,True
+a00728,CN,"shorrowsbury, the term",UNK,-,high,OUT.GEN,UNK,W04.03,0.7449083,False,False,True
+a00729,SG,singapore university scholarships,W09.03,-,high,W09.03,W09.04,W09.01,0.97678125,True,True,True
+a00730,ES,options high school,W02.04,-,low,W02.04,W05.03,W02.01,0.29204,True,True,True
+a00731,FR,100 g cl,OUT.GEN,-,high,UNK,OUT.GEN,W09.01,0.74946666,False,False,True
+a00732,CA,scholarships for studying english in canada for colombians,W09.03,W13.05,high,W09.03,W10.01,W09.05,0.962832,True,True,True
+a00733,CA,permanent residence for foreign student,W10.02,-,high,W10.02,W10.01,OUT.GEN,0.5701692,True,True,True
+a00734,CH,swiss police salary,W01.03,-,high,W01.03,OUT.WORK,W01.02,0.94712657,True,True,True
+a00735,IT,i thought it was a good idea,UNK,-,high,OUT.GEN,UNK,W04.05,0.9697291,False,False,True
+a00736,AU,heathdale school fees,W09.01,-,high,W09.01,W13.06,W01.03,0.94659823,True,True,True
+a00737,CH,leisure management,W05.01,-,low,W05.01,UNK,W01.02,0.97534275,True,True,True
+a00738,HK,customs staff,W01.02,-,low,UNK,OUT.WORK,OUT.GEN,0.31793672,False,False,False
+a00739,IT,cold war conceptual map,W13.03,-,medium,OUT.GEN,W13.01,W13.03,0.44699317,False,False,True
+a00740,ES,juniperus oxycedrus subsp macrocarpa,OUT.GEN,-,high,W04.03,W13.01,W13.04,0.27848268,False,False,False
+a00741,US,chiropractic colleges in california,W04.02,-,medium,W04.02,W04.01,W04.09,0.36533388,True,True,True
+a00742,HK,australian international school hong kong,W04.03,-,medium,W04.03,W04.01,W04.02,0.8831735,True,True,True
+a00743,UK,swansea university paramedic science,W05.07,-,high,W05.01,W05.07,W04.03,0.6569116,False,True,True
+a00744,AE,ma in english,W05.01,-,medium,UNK,W04.03,OUT.GEN,0.61862874,False,False,False
+a00745,CH,marketing manager training,W05.01,-,low,W05.04,W01.04,W05.05,0.85490185,False,True,False
+a00746,AU,mgs fees,W09.01,-,high,W09.01,OUT.GEN,W10.01,0.87810874,True,True,True
+a00747,CH,dentalassistent lohn,W01.03,-,high,W01.03,OUT.GEN,W04.03,0.57529086,True,True,True
+a00748,CH,theologiestudium,W05.01,-,medium,W13.01,OUT.GEN,UNK,0.3012782,False,False,False
+a00749,UK,king abdulaziz university,W04.03,-,medium,W04.03,W14.01,OUT.GEN,0.947347,True,True,True
+a00750,DE,lotsen content,UNK,-,high,UNK,OUT.GEN,W05.06,0.4176189,True,True,True
+a00751,US,media studies degree,W05.01,-,medium,W05.01,UNK,W01.04,0.98447,True,True,True
+a00752,DE,what a chamber hunter deserves,W01.03,-,medium,OUT.GEN,W01.04,W13.03,0.56353825,False,False,False
+a00753,AE,international schools in muscat,W04.01,-,high,W04.01,W04.02,W04.03,0.67934805,True,True,True
+a00754,SG,secondary 3 subject combination,W05.03,-,low,W07.01,W13.01,W02.01,0.23754774,False,False,False
+a00755,CN,nps singapore fees,W09.01,-,high,W09.01,OUT.WORK,W10.01,0.8882513,True,True,True
+a00756,CA,renal dialysis technician,W01.02,-,medium,W01.02,W01.04,W05.01,0.8722836,True,True,True
+a00757,RU,surdopedagogic education,W05.01,-,medium,W02.01,W05.01,UNK,0.3876449,False,False,True
+a00758,IT,text on cyberbullying,W13.03,-,low,OUT.GEN,UNK,OUT.ENT,0.9880294,False,False,False
+a00759,CH,should i study psychology,W05.03,W01.01,low,W05.01,W01.04,W01.01,0.7862865,False,True,False
+a00760,IT,importance of dialogue,OUT.GEN,-,high,OUT.GEN,UNK,W13.04,0.85091656,True,True,True
+a00761,ES,calculator note selectividad basque country,W07.03,-,high,W12.02,W06.02,W07.03,0.3352763,False,False,True
+a00762,SG,nanyang technological university,W04.03,-,high,W04.03,UNK,W04.04,0.976776,True,True,True
+a00763,UK,law school,W05.01,-,low,W05.01,W04.02,W04.03,0.600769,True,True,True
+a00764,HK,government measuresr,UNK,-,high,W01.02,OUT.GEN,UNK,0.83703095,False,False,True
+a00765,SG,postgraduate education,W05.02,-,low,W05.02,W05.01,W02.01,0.42626998,True,True,True
+a00766,CN,igcse schools in riyadh,W04.01,-,high,W04.02,W04.03,W04.01,0.36430958,False,True,True
+a00767,AE,call it a relief,UNK,-,high,OUT.GEN,UNK,W01.01,0.8880704,False,False,True
+a00768,RU,higher economic education in absentia in moscow,W05.02,-,medium,W05.02,W05.05,W02.01,0.5718957,True,True,True
+a00769,HK,hong kong rocks,OUT.GEN,-,high,UNK,OUT.GEN,W04.03,0.5547931,False,False,True
+a00770,AE,rgs school dubai,W04.03,-,medium,W04.03,UNK,W04.05,0.98620796,True,True,True
+a00771,ES,cbd marijuana is legal,OUT.GEN,-,high,OUT.GEN,W05.01,UNK,0.76683,True,True,True
+a00772,AE,the dream of the dead,OUT.GEN,-,high,OUT.GEN,UNK,OUT.ENT,0.91789263,True,True,True
+a00773,RU,ped college kursk,W04.03,-,medium,W04.03,UNK,NAV,0.9652705,True,True,True
+a00774,SG,data science courses singapore,W05.04,-,high,W05.04,W05.01,W05.07,0.7412823,True,True,True
+a00775,RU,beautiful cities in japan,OUT.GEN,-,high,OUT.GEN,UNK,OUT.ENT,0.9912122,True,True,True
+a00776,CN,satit bilingual school of rangsit university,W04.03,-,medium,W04.03,W05.02,W13.05,0.9368458,True,True,True
+a00777,CA,commercial flight school,W04.02,-,medium,W04.03,W04.02,W05.05,0.5703432,False,True,True
+a00778,AU,prestige training,W04.03,-,low,W05.04,UNK,W05.05,0.2538982,False,False,False
+a00779,CN,i wish you a good recovery,OUT.GEN,-,high,OUT.GEN,W12.03,W02.04,0.99124056,True,True,True
+a00780,CN,hong kong postal number,OUT.GEN,-,high,OUT.GEN,W04.04,OUT.ENT,0.82310224,True,True,True
+a00781,DE,john-lennon-gymnasium reviews,W04.05,-,high,W04.05,OUT.GEN,UNK,0.6913143,True,True,True
+a00782,CN,1g/cm3 em kg/m3,W13.04,-,low,OUT.GEN,OUT.ENT,UNK,0.98365873,False,False,False
+a00783,ES,middle-level andalucia matriculation,W06.04,-,medium,W05.02,W02.01,W13.01,0.20779851,False,False,False
+a00784,SG,castomize,UNK,-,high,OUT.GEN,UNK,W05.01,0.5354109,False,False,True
+a00785,FR,medano metier,UNK,-,high,OUT.GEN,W04.03,UNK,0.3375393,False,False,True
+a00786,HK,dse class,W07.01,-,low,W07.01,UNK,W07.04,0.8656557,True,True,True
+a00787,IT,stoic logos,OUT.GEN,-,high,W13.01,W13.03,OUT.GEN,0.6715903,False,False,True
+a00788,AE,anahuac mexico city,W04.03,-,medium,OUT.GEN,W04.03,UNK,0.69766134,False,False,True
+a00789,US,french characters,W13.04,-,low,OUT.GEN,W13.04,W13.05,0.7074494,False,False,True
+a00790,IT,7 wonders of the natural world,OUT.GEN,-,high,OUT.GEN,W13.01,W04.03,0.85534966,True,True,True
+a00791,IT,a day in ancient rome,W13.01,-,low,OUT.GEN,W13.01,W13.03,0.6750676,False,False,True
+a00792,CA,accelerated nursing programs ontario,W05.01,-,high,W05.02,W05.01,W08.03,0.565801,False,True,True
+a00793,SG,self-regulation games,UNK,-,high,OUT.GEN,UNK,W03.04,0.8211987,False,False,True
+a00794,US,master of science degree,W05.03,-,low,W05.01,W05.02,W05.03,0.48973283,False,True,True
+a00795,DE,varied jobs,W01.02,-,low,OUT.WORK,W01.02,W01.05,0.78481126,False,False,True
+a00796,SG,evidence based practice,OUT.GEN,-,medium,W07.04,UNK,W02.03,0.7247715,False,False,False
+a00797,UK,red brick universities vs russell group,W04.08,-,high,W04.09,W05.07,W05.02,0.5300383,False,True,False
+a00798,CA,high school age range,W02.01,-,high,W02.01,OUT.GEN,W05.05,0.59265995,True,True,True
+a00799,CN,dawn,UNK,-,high,UNK,OUT.GEN,OUT.ENT,0.92088467,True,True,True
+a00800,HK,kowloon tong school,W04.03,-,medium,W04.03,W04.01,UNK,0.90589297,True,True,True
+a00801,UK,university of york chemistry,W05.07,-,high,W05.07,W04.03,UNK,0.79653424,True,True,True
+a00802,FR,systems administrator engineer,W01.02,-,medium,W01.02,W01.04,OUT.WORK,0.95812196,True,True,True
+a00803,UK,cheapest mba in uk,W09.05,-,high,W09.05,W09.01,W05.02,0.7653317,True,True,True
+a00804,UK,undergraduate courses in uk,W05.02,-,medium,W05.02,W05.01,W05.07,0.9502183,True,True,True
+a00805,UK,how much revision for a levels,W07.04,-,high,W12.03,W07.04,W07.03,0.16717432,False,False,True
+a00806,US,kidz academy hopkinsville ky,W04.03,-,high,W04.03,W04.02,UNK,0.99324363,True,True,True
+a00807,US,top 10 universities in illinois,W04.07,-,high,W04.07,W04.01,W04.02,0.8817994,True,True,True
+a00808,ES,uex badajoz,W04.03,-,medium,OUT.ENT,W04.03,UNK,0.3162578,False,False,True
+a00809,UK,best consultant for canada,W14.01,-,high,W14.01,OUT.WORK,W01.02,0.30828485,True,True,True
+a00810,UK,coventry university pharmacy,W05.07,-,high,W04.03,W05.07,W04.04,0.57465947,False,False,True
+a00811,AU,north ringwood preschool,W04.03,-,high,W04.03,W03.01,UNK,0.7626058,True,True,True
+a00812,AE,new indian model school reviews,W04.05,-,high,W04.05,W04.03,UNK,0.96434075,True,True,True
+a00813,IT,which means apayaye,UNK,-,high,OUT.GEN,UNK,W04.10,0.5526516,False,False,True
+a00814,AE,colleges in uae,W04.01,-,high,W04.01,W04.02,W04.09,0.91161686,True,True,True
+a00815,AU,cert iii electrotechnology electrician,W05.05,-,medium,W05.05,W05.04,W05.07,0.36325127,True,True,True
+a00816,FR,college paul verlaine saint nicolas,W04.03,-,medium,W04.03,UNK,W09.01,0.95746744,True,True,True
+a00817,HK,i'm going back to work,OUT.GEN,-,high,OUT.GEN,UNK,W02.02,0.88027656,True,True,True
+a00818,US,hollywood preschool & kindergarten,W04.03,-,high,W04.03,W03.01,W05.04,0.5424372,True,True,True
+a00819,SG,mba part time,W05.02,-,medium,W05.02,W01.05,W05.01,0.6401544,True,True,True
+a00820,SG,sal citation guide,W12.04,-,high,UNK,W05.06,W12.04,0.36514357,False,False,True
+a00821,FR,work in 3d animation,W01.02,-,medium,W05.01,W01.02,W05.06,0.40059483,False,False,True
+a00822,DE,how much does an air traffic controller deserve,W01.03,-,high,W01.03,OUT.GEN,W08.03,0.99859077,True,True,True
+a00823,CN,international baccalaureate toronto,W04.01,-,medium,W07.01,W04.03,UNK,0.33019775,False,False,False
+a00824,SG,votes,OUT.GEN,-,high,UNK,OUT.GEN,W05.03,0.9375602,False,False,True
+a00825,HK,the western traveler read the report,OUT.GEN,-,high,OUT.GEN,UNK,W13.03,0.39725748,True,True,True
+a00826,CH,numbererus clausus application,W06.07,-,medium,W06.04,W06.02,UNK,0.23885624,False,True,False
+a00827,FR,family mediation,OUT.GEN,-,low,OUT.GEN,UNK,W13.01,0.6798782,True,True,True
+a00828,ES,validations cfgs,W08.02,-,medium,UNK,OUT.GEN,W08.03,0.59406483,False,False,False
+a00829,ES,app health responds,OUT.GEN,-,high,OUT.GEN,UNK,W06.02,0.7216257,True,True,True
+a00830,IT,all conjunctions,W13.04,-,medium,W13.04,OUT.GEN,UNK,0.4086532,True,True,True
+a00831,ES,cut-off marks lugo,W06.02,-,high,W06.02,UNK,OUT.GEN,0.85698205,True,True,True
+a00832,AE,how many pages of the koran,OUT.GEN,-,high,OUT.GEN,W13.03,W13.01,0.7739359,True,True,True
+a00833,AE,mehdi the merchant,OUT.GEN,-,high,UNK,OUT.GEN,OUT.ENT,0.5809777,False,False,True
+a00834,CA,bolsa canada,W09.03,-,medium,W09.03,UNK,W05.02,0.4446182,True,True,True
+a00835,ES,junta de andalucía couple de facto,OUT.GEN,-,high,OUT.GEN,W05.02,UNK,0.7456471,True,True,True
+a00836,RU,cossigin college results,W04.09,-,low,W07.02,W04.07,W06.02,0.31881472,False,False,False
+a00837,UK,ucas clearing courses,W06.04,-,medium,W06.04,W05.04,W05.07,0.94138104,True,True,True
+a00838,SG,misrepresentation act singapore,OUT.GEN,-,high,OUT.GEN,UNK,OUT.WORK,0.57683474,True,True,True
+a00839,CH,amna,UNK,-,high,UNK,OUT.GEN,W01.02,0.83468485,True,True,True
+a00840,AE,zuhar namaz time lahore,OUT.GEN,-,high,OUT.GEN,W02.02,UNK,0.99292976,True,True,True
+a00841,CH,selvicoltore,W01.02,-,medium,W04.03,UNK,W13.01,0.57341284,False,False,False
+a00842,CA,vet tech courses ontario,W05.01,-,medium,W05.04,W05.01,W05.05,0.3650709,False,True,True
+a00843,AE,pacembs,UNK,-,high,UNK,OUT.GEN,W04.03,0.5732068,True,True,True
+a00844,CA,online college programs,W05.02,-,medium,W05.02,W13.06,W09.05,0.9279599,True,True,True
+a00845,IT,the appeal of oenia summarized,W13.03,-,medium,W13.03,W04.05,UNK,0.8556069,True,True,True
+a00846,RU,basic and applied linguistics of moscow university,W05.07,-,medium,W13.04,W05.01,W05.07,0.42745876,False,False,True
+a00847,AU,north brighton kindergarten,W04.03,-,high,W04.03,W03.01,W04.01,0.83473927,True,True,True
+a00848,CH,social assistance wage,W01.03,-,low,OUT.GEN,W01.03,W09.04,0.6847573,False,False,True
+a00849,AE,allen institute dubai,W04.03,-,medium,W04.03,W04.02,UNK,0.96479744,True,True,True
+a00850,CN,arab international academy reviews,W04.05,-,high,W04.05,W04.03,W04.07,0.9846244,True,True,True
+a00851,SG,confine space course,W05.04,-,medium,W05.04,W13.01,UNK,0.4353153,True,True,True
+a00852,AU,berry cottage childcare naremburn,W04.03,-,high,W04.03,W03.01,UNK,0.6804877,True,True,True
+a00853,RU,north australia 5,UNK,-,high,UNK,OUT.GEN,W04.03,0.40985492,True,True,True
+a00854,DE,publication,UNK,-,high,UNK,OUT.GEN,W12.04,0.539202,True,True,True
+a00855,CH,education nurse swiss,W01.04,-,low,W01.04,W02.01,W01.02,0.4982125,True,True,True
+a00856,CH,lerncoaching,W14.01,-,medium,UNK,W05.01,W01.02,0.30187097,False,False,False
+a00857,CN,how long before international flights are off-duty,OUT.GEN,-,high,OUT.GEN,W05.05,W01.05,0.8272174,True,True,True
+a00858,RU,where to go after rzhd college,W02.04,-,medium,W04.03,W02.04,W05.03,0.27068895,False,False,True
+a00859,ES,income threshold scholarship 6000,W09.03,-,medium,W09.03,W06.02,W09.04,0.97012335,True,True,True
+a00860,FR,bts cjn,W05.01,-,low,W05.01,UNK,W04.03,0.5801168,True,True,True
+a00861,FR,literary current in france,W13.01,-,low,W13.01,W05.01,W13.03,0.34455818,True,True,True
+a00862,AE,degree,UNK,-,high,W05.03,W02.01,UNK,0.6717805,False,False,True
+a00863,AE,home grown nursery,W04.03,-,medium,W04.03,OUT.GEN,UNK,0.75174296,True,True,True
+a00864,IT,the case of anna; or,UNK,-,high,OUT.GEN,UNK,W04.03,0.5757982,False,False,True
+a00865,CA,université de canada,W04.01,-,low,W04.03,W04.01,W05.02,0.36638337,False,True,True
+a00866,CN,dar jana international school,W04.03,-,medium,W04.03,UNK,W09.01,0.99160236,True,True,True
+a00867,CN,rice university chemistry ranking,W04.07,-,high,W04.07,W01.03,W06.03,0.9934876,True,True,True
+a00868,HK,victoria,UNK,-,high,OUT.GEN,UNK,W04.03,0.7432779,False,False,True
+a00869,SG,award,UNK,-,high,UNK,OUT.GEN,W09.03,0.9803634,True,True,True
+a00870,HK,less focused teaching strategy,OUT.GEN,-,low,W13.01,UNK,W05.05,0.5709835,False,False,False
+a00871,CH,corinne moser,OUT.GEN,-,high,OUT.GEN,UNK,W04.03,0.6827353,True,True,True
+a00872,UK,new brunswick community college,W04.03,-,medium,W04.03,W04.02,W04.09,0.97307014,True,True,True
+a00873,HK,automobile maintenance,W05.05,-,low,UNK,W05.01,W01.02,0.3882993,False,False,False
+a00874,ES,button red social security,OUT.GEN,-,high,OUT.GEN,W04.04,UNK,0.9080766,True,True,True
+a00875,FR,type of sector of activity,OUT.GEN,-,medium,UNK,OUT.GEN,W05.01,0.43720925,False,False,True
+a00876,CA,universidad en canadá,W04.01,-,low,W04.03,W04.01,W02.03,0.4266586,False,True,True
+a00877,SG,naval base secondary school photos,W04.04,-,high,W04.04,UNK,W04.03,0.95831966,True,True,True
+a00878,US,usfca nursing acceptance rate,W06.02,-,high,W06.03,W04.09,W06.02,0.69559777,False,True,True
+a00879,IT,gabriel's epiphany,W13.03,-,low,OUT.GEN,UNK,W04.03,0.4773663,False,False,False
+a00880,RU,tashkent branch rkhtu,W04.03,-,medium,W04.03,W01.04,OUT.GEN,0.5567064,True,True,True
+a00881,US,county line elementary school,W04.03,-,high,W04.03,W04.01,W04.02,0.7247593,True,True,True
+a00882,AE,fajr namaz time faisalabad,OUT.GEN,-,high,OUT.GEN,UNK,W13.01,0.99017555,True,True,True
+a00883,CA,work with animals,W01.01,W01.02,low,W01.02,OUT.WORK,W01.05,0.80826473,False,True,False
+a00884,AE,number of components of the periodic scale,W13.01,-,low,OUT.GEN,W13.04,W13.01,0.50227726,False,False,True
+a00885,RU,summary for change of profession,OUT.WORK,-,medium,OUT.WORK,UNK,W01.04,0.19601947,True,True,True
+a00886,FR,study accounting expertise,W05.01,-,medium,W01.04,W01.02,W05.01,0.30455545,False,False,True
+a00887,FR,optical moonlight bts,W05.01,-,medium,W05.01,OUT.GEN,UNK,0.25168642,True,True,True
+a00888,CN,warwick ranking uk,W04.07,-,high,W04.07,W06.03,UNK,0.9460037,True,True,True
+a00889,CN,maple leaf kingsley international school reviews,W04.05,-,high,W04.05,W04.03,W06.03,0.9962458,True,True,True
+a00890,HK,shirata mi-sun kindergarten,W04.03,-,high,W04.03,W03.01,UNK,0.96676785,True,True,True
+a00891,DE,bugenhagenschule alsterdorf,W04.03,-,high,W04.03,W04.01,W05.02,0.7763606,True,True,True
+a00892,ES,free legal consultations,OUT.GEN,-,high,OUT.GEN,W09.05,UNK,0.38559547,True,True,True
+a00893,CA,3.87 gpa to percentage canada,W12.02,-,medium,W12.02,W06.02,W04.09,0.9027293,True,True,True
+a00894,CH,kalaidos university of applied sciences,W04.03,-,medium,W04.03,W05.01,W05.07,0.866146,True,True,True
+a00895,UK,is biology a good degree,W01.01,-,low,W05.01,W01.02,W05.03,0.9486196,False,False,False
+a00896,CA,elementary school ages,W02.01,-,high,W02.01,OUT.GEN,W04.03,0.44927946,True,True,True
+a00897,UK,uk physiotherapy,W05.02,-,low,W05.01,W01.02,W01.04,0.66087794,False,True,False
+a00898,US,sat test timing,W07.01,-,medium,W07.01,W07.04,W07.02,0.3713583,True,True,True
+a00899,IT,the fairy tale of the sounds summarized,W13.03,-,medium,W13.03,OUT.GEN,W13.01,0.7427097,True,True,True
+a00900,UK,what are gcses,W07.01,-,medium,W13.01,W05.01,W07.01,0.3443007,False,False,True
+a00901,FR,cover letter bts insurance,W06.05,-,high,OUT.WORK,OUT.GEN,W06.05,0.31657615,False,False,True
+a00902,RU,moscow university college official website,NAV,-,medium,NAV,W04.03,W04.04,0.7864788,True,True,True
+a00903,HK,xiaobing,UNK,-,high,OUT.GEN,UNK,W04.03,0.40689003,False,False,True
+a00904,UK,university of northampton reviews,W04.05,-,high,W04.05,W04.09,W05.07,0.97683614,True,True,True
+a00905,RU,new subjects for schoolchildren,W13.01,-,low,W13.01,W05.06,W02.01,0.41861013,True,True,True
+a00906,US,best masters degree,W05.03,-,low,W05.02,W05.01,W05.03,0.36940765,False,True,True
+a00907,AU,melbourne grammar school fees,W09.01,-,high,W09.01,W10.01,W13.02,0.9853763,True,True,True
+a00908,UK,subjects in physiotherapy,W05.06,-,medium,W05.06,W05.01,W13.01,0.38673598,True,True,True
+a00909,AE,my big sister's birthday,OUT.GEN,-,high,OUT.GEN,UNK,OUT.ENT,0.9917883,True,True,True
+a00910,AU,kallangur day care,W04.03,-,high,OUT.GEN,UNK,W04.03,0.37751022,False,False,True
+a00911,US,pinehaven ranch,UNK,-,high,W04.03,OUT.GEN,UNK,0.51354825,False,False,True
+a00912,IT,rocky planets solar system,W13.01,-,medium,OUT.GEN,W13.01,OUT.WORK,0.555686,False,False,True
+a00913,RU,rggmu faculty of environmental sciences,W05.07,-,low,W04.03,W05.07,W04.06,0.8475026,False,False,True
+a00914,CA,how to apply for job in canada,OUT.WORK,-,high,OUT.WORK,W10.02,W01.05,0.98827505,True,True,True
+a00915,CA,law school fees ontario,W09.01,-,high,W09.01,W08.03,W10.01,0.9489927,True,True,True
+a00916,IT,latin platto,W13.03,-,low,W04.03,OUT.GEN,UNK,0.2839063,False,False,False
+a00917,DE,medicine semester duration,W05.06,-,medium,W02.02,W05.06,OUT.GEN,0.42233172,False,False,True
+a00918,CH,sek b professions switzerland,W02.04,-,medium,W01.02,W04.03,W05.05,0.20398574,False,False,False
+a00919,RU,babichev constantin,OUT.GEN,-,high,OUT.GEN,UNK,W05.01,0.33493337,True,True,True
+a00920,AE,juma prayer time kuwait,OUT.GEN,-,high,OUT.GEN,W02.02,W12.03,0.9450448,True,True,True
+a00921,HK,name,UNK,-,high,UNK,OUT.GEN,W01.02,0.9459101,True,True,True
+a00922,UK,coventry campus,W04.11,-,medium,W04.03,W04.11,W04.01,0.45969903,False,True,True
+a00923,FR,herriot chenove college,W04.03,-,medium,W04.03,W04.11,UNK,0.92569846,True,True,True
+a00924,FR,pro qhse license,W05.01,-,medium,W08.03,OUT.ENT,UNK,0.735148,False,False,False
+a00925,RU,where to go after the ninth grade for a dentist,W02.04,W01.04,high,W02.04,W01.04,W05.05,0.96003824,True,True,True
+a00926,DE,training food,W05.05,-,low,W05.05,W05.04,UNK,0.815303,True,True,True
+a00927,DE,finding training centres,W05.05,-,medium,W04.01,W04.02,W03.03,0.9494472,False,False,False
+a00928,HK,citizenship and social affairs section,UNK,-,high,OUT.GEN,UNK,W10.02,0.72466433,False,False,True
+a00929,UK,science courses in university,W05.01,-,high,W05.01,W05.03,W05.02,0.6494563,True,True,True
+a00930,AE,list of schools in sharjah with contact details,W04.01,W04.04,medium,W04.01,W04.02,W04.04,0.89786094,True,True,True
+a00931,SG,campus green,UNK,-,high,W04.03,UNK,W04.11,0.5671932,False,False,True
+a00932,CA,post graduate degree,W05.03,-,low,W05.02,W02.01,W05.01,0.6533484,False,True,False
+a00933,CN,how much do ib schools cost,W09.01,-,high,W09.01,W09.05,W03.02,0.9442842,True,True,True
+a00934,DE,dachdecker azubi content,W01.02,-,low,W05.06,UNK,OUT.ENT,0.24136034,False,False,False
+a00935,FR,school vaclav havel,W04.03,-,medium,W04.03,UNK,W04.06,0.7304129,True,True,True
+a00936,CA,veterinarian programs,W05.01,-,high,W05.01,W05.02,W04.02,0.88233924,True,True,True
+a00937,FR,platform offering online training open to all,W13.06,-,high,W13.06,W05.04,W01.05,0.31348172,True,True,True
+a00938,SG,suss university,W04.03,-,high,W04.03,W04.06,W05.07,0.9731599,True,True,True
+a00939,FR,st2l,W05.05,-,low,UNK,W04.03,W13.01,0.8547643,False,False,False
+a00940,CA,bachelor's in nutrition,W05.01,-,high,W05.01,W05.07,W05.02,0.6762216,True,True,True
+a00941,HK,teacher qualifications,W01.04,-,medium,W01.04,W08.02,W06.01,0.925532,True,True,True
+a00942,DE,health management nürnberg,W05.01,-,medium,W05.07,W05.01,W04.03,0.5289174,False,True,True
+a00943,HK,hu han hui's junior high school recruitment,W03.03,-,medium,W04.03,W07.01,UNK,0.5453514,False,False,False
+a00944,HK,regular teacher recruitment,OUT.WORK,-,medium,OUT.WORK,W01.04,W14.01,0.9749859,True,True,True
+a00945,UK,teesside university,W04.03,-,high,W04.03,UNK,W05.01,0.91878074,True,True,True
+a00946,HK,number of people who received no,UNK,-,high,OUT.GEN,W06.02,W04.09,0.48268974,False,False,False
+a00947,UK,dental nurse personal statement,W06.05,-,high,W06.05,OUT.GEN,W01.04,0.67088777,True,True,True
+a00948,US,ultrasound technician programs,W05.01,-,high,W01.02,W05.01,W05.05,0.48800126,False,False,True
+a00949,IT,simple definition density,W13.04,-,medium,OUT.GEN,W13.01,UNK,0.6309786,False,False,False
+a00950,CN,school xxi century,W04.03,-,medium,W04.03,UNK,OUT.GEN,0.7876531,True,True,True
+a00951,CH,pecha kucha,OUT.GEN,-,high,UNK,OUT.GEN,OUT.ENT,0.74808687,False,False,True
+a00952,SG,excel course singapore,W05.04,-,high,W05.04,OUT.ENT,W05.02,0.9536817,True,True,True
+a00953,IT,europe's longest river,OUT.GEN,-,high,OUT.GEN,W13.01,W13.04,0.9961991,True,True,True
+a00954,ES,online mathematics degree,W05.01,W05.02,medium,W05.02,W13.06,W05.01,0.36863086,False,True,True
+a00955,CN,fuyang,OUT.GEN,-,high,UNK,W04.03,OUT.GEN,0.43901435,False,False,True
+a00956,FR,international pontooning lycee,W04.03,-,low,W04.03,W05.02,UNK,0.5418648,True,True,True
+a00957,FR,master of tourism strasbourg,W05.07,-,medium,W05.01,W05.02,W04.03,0.25643596,False,True,False
+a00958,DE,training textil,W05.05,-,medium,UNK,W05.05,W06.05,0.28083214,False,False,True
+a00959,ES,cut-off note biomedicine cantabria,W06.02,-,high,W06.02,W05.01,UNK,0.952497,True,True,True
+a00960,HK,university selection scores,W06.02,-,medium,W06.02,W04.07,W06.01,0.6959687,True,True,True
+a00961,US,little tigers learning centers hialeah photos,W04.04,-,high,W04.04,W04.03,W13.03,0.5490799,True,True,True
+a00962,IT,gerundivo latin translation,W13.04,-,medium,OUT.GEN,W14.02,W13.03,0.38289493,False,False,False
+a00963,ES,vva of the archbishop,UNK,-,high,OUT.GEN,W04.03,NAV,0.67525375,False,False,False
+a00964,ES,andalusian joint dependence,UNK,-,high,OUT.GEN,W05.01,W13.01,0.9876293,False,False,False
+a00965,AU,4937,UNK,-,high,UNK,OUT.GEN,W04.03,0.8166055,True,True,True
+a00966,US,sports management courses in uk,W05.01,-,high,W05.01,W05.04,W04.02,0.7896452,True,True,True
+a00967,IT,diagonal smaller rectangular trapeze,W13.02,-,medium,W13.04,OUT.GEN,W13.01,0.47158036,False,True,False
+a00968,IT,biography of giosuè carducci,W13.03,-,low,W13.03,OUT.GEN,W13.01,0.54861146,True,True,True
+a00969,UK,usask,W04.03,-,medium,UNK,W04.03,OUT.GEN,0.8311625,False,False,True
+a00970,RU,guk mai,UNK,-,high,UNK,OUT.GEN,W04.03,0.45130002,True,True,True
+a00971,IT,program history fourth superior,W13.01,-,medium,UNK,W04.03,W05.01,0.28006718,False,False,False
+a00972,SG,lesson plan example,OUT.GEN,-,low,W13.01,UNK,W13.03,0.43934333,False,False,False
+a00973,CH,cost medical studies switzerland,W09.01,-,high,W09.01,W09.05,W09.02,0.8332388,True,True,True
+a00974,US,caltech class size,W04.09,-,high,W04.09,OUT.GEN,W12.02,0.5792975,True,True,True
+a00975,US,osu grad rate,W04.09,-,high,W04.07,W01.03,UNK,0.26630297,False,True,False
+a00976,IT,public competitions,OUT.WORK,-,medium,W03.05,OUT.GEN,UNK,0.3783821,False,False,False
+a00977,CH,remo lütolf,OUT.GEN,-,high,UNK,OUT.GEN,W04.03,0.7473495,False,False,True
+a00978,IT,delta s physical,W13.01,-,low,W07.01,UNK,W13.01,0.42753017,False,False,True
+a00979,UK,best musical theatre universities uk,W04.07,-,medium,W04.07,W04.02,W05.01,0.6715785,True,True,True

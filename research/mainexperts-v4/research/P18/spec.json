@@ -1,0 +1,110 @@
+{
+ "code": "P18",
+ "title": "Организация проживания и бытовой поддержки",
+ "date": "30 ноября 2026 года",
+ "iso_date": "2026-11-30",
+ "branch": "Q18 · J07 · R13",
+ "hero_sub": "Студенческое жильё, бронирование, страхование, адаптация и поддержка, бытовые сервисы студента.",
+ "families": {
+  "K087": [
+   "Q18.01",
+   "Варианты студенческого жилья",
+   "I02"
+  ],
+  "K088": [
+   "Q18.02b",
+   "Бронирование места проживания",
+   "I15"
+  ],
+  "K089": [
+   "Q18.04a",
+   "Страхование студента",
+   "I04"
+  ],
+  "K090": [
+   "Q18.05",
+   "Адаптация и доступность обучения",
+   "I02"
+  ],
+  "P18-K91": [
+   "Q18.06/.07",
+   "Бытовые сервисы студента: банк, связь, транспорт",
+   "I02"
+  ]
+ },
+ "seed_families": [
+  "K087",
+  "K088",
+  "K089",
+  "K090"
+ ],
+ "rules": [
+  [
+   "K088",
+   "(?:book|booking|reserve|reservation|apply for|application for|забронировать|бронирование|подать заявку на|r[ée]server|buchen|bewerbung f[üu]r|reservar|prenotare|预订|申请).{0,25}(?:student (?:housing|accommodation|dorm|room)|dorm|halls|общежити\\w+|студенческ\\w+ жиль\\w+|logement [ée]tudiant|wohnheim|alojamiento|alloggio|studentato|宿舍|公寓|سكن)"
+  ],
+  [
+   "K089",
+   "(?:student (?:health )?insurance|insurance for (?:international )?students|health insurance for students|студенческ\\w+ страховк\\w+|страховк\\w+ (?:для студент\\w+|студент\\w+)|assurance (?:maladie )?[ée]tudiant|mutuelle [ée]tudiante|studentenversicherung|krankenversicherung (?:f[üu]r )?studenten|seguro (?:m[ée]dico )?(?:para )?estudiantes|assicurazione studenti|\\bohic\\b|\\bisic\\b|留学生保险|学生保险|تأمين (?:طلابي|الطلاب))"
+  ],
+  [
+   "K090",
+   "(?:disability support|accessibility (?:services|support)|student (?:counselling|counseling|wellbeing|well-being|mental health|support services)|international student support|buddy program|welcome week|поддержк\\w+ студент\\w+|адаптаци\\w+ (?:студент\\w+|иностран)|service handicap|accueil des [ée]tudiants|beratung f[üu]r studierende|servicio de atenci[óo]n|supporto agli studenti|学生支持|心理咨询|دعم الطلاب)"
+  ],
+  [
+   "P18-K91",
+   "(?:student bank account|open (?:a )?bank account (?:as|for) (?:an )?(?:international )?student|student (?:sim|phone plan|railcard|transport pass|discount card|bus pass)|студенческ\\w+ (?:проездной|карт\\w+|сим)|semesterticket|abono (?:joven|transporte estudiante)|abbonamento studenti|学生卡|学生优惠|بطاقة طالب)"
+  ],
+  [
+   "K087",
+   "(?:student (?:housing|accommodation|dorm|dormitory|residence|apartment|flat|halls)|halls of residence|university (?:housing|accommodation|dorm)|студенческ\\w+ (?:общежити\\w+|жильё|жилье|квартир\\w+)|общежити\\w+|cit[ée] universitaire|logement [ée]tudiant|r[ée]sidence universitaire|studentenwohnheim|wohnung (?:f[üu]r )?studenten|alojamiento (?:para )?estudiantes|residencia universitaria|alloggio studenti|studentato|学生公寓|学生宿舍|سكن (?:طلابي|الطلاب|جامعي))"
+  ]
+ ],
+ "exclude_study": "(?i)(?:hostel|hotel|airbnb|tourist|vacation rental|motel)",
+ "exclude": "hostel|hotel|airbnb|tourist|vacation rental|motel",
+ "exclude_note": "Туристическое или гостиничное размещение",
+ "context": "student|study|studies|studying|universit|college|school|campus|course|degree|academic|undergrad|graduate|master|bachelor|phd|semester|admission|студент|учеб|учёб|обучен|вуз|университет|колледж|школ|поступ|étudiant|études|école|ecole|studium|studieren|hochschule|universidad|estudiante|estudios|studente|università|大学|学生|留学|学校|大學|學生|جامع|طالب|دراس|dorm|halls|общежит|insurance|страхов",
+ "tool": "calculator|finder|search|compare|checker|map|калькулятор|поиск|подбор|сравнить",
+ "action": "^\\s*(?:book|reserve|apply|register|забронировать|подать)|online booking|portal",
+ "guide": "^(?:how|what|when|why|which|как|когда|что|почему)\\b|meaning|guide",
+ "paid": "(?:housing|accommodation|apartment|room) (?:agency|agent|service|finder|platform)|rent a room|агентств\\w+ по подбор|поиск жиль\\w+ (?:за деньги|с агент)",
+ "paid_clusters": [
+  "K087",
+  "K088"
+ ],
+ "scope": "P18 · Организация проживания и бытовой поддержки. Оценка гипотезы в каталоге v4: Партнёр при проверке поставщика. Самостоятельный путь пользователя: Сравнить жильё, правила заселения и условия возврата. Триггер делегирования: Высокая срочность, удалённость или сложность проверки объекта. Платный результат по гипотезе: Бронирование и подтверждение от партнёра. Конкурент из бесплатных: Службы проживания вузов и открытые каталоги.",
+ "recommendation": "Строить бесплатный вход и официальный переход (сравнить жильё, правила заселения и условия возврата), а платное предложение показывать только после полезного результата и при наличии триггера: высокая срочность, удалённость или сложность проверки объекта. Гипотеза каталога: бронирование и подтверждение от партнёра; исполнение — переход к проверенному поставщику с едиными идентификаторами и условиями.",
+ "method_note": "Разметка v4 (query_labels) при пересборке базы из первоисточников не воспроизведена: закрытые правила классификатора недоступны. Отбор выполнен лексическими правилами точки (spec.json) и пошаговой адъюдикацией; число кандидатов может отличаться от прежнего среза и оценивается как нижняя граница по языкам, для которых правила составлены. Публичные страницы прочитаны автоматически (первый экран, без входа, форм и оплаты); многошаговые сценарии и независимая ручная проверка не проводились.",
+ "levels_note": "D1 означает справку о задаче. D2 означает запрос на инструмент или переход к действию. D3 присваивается только явному запросу платной помощи или специалиста. Объявленная цена, наблюдавшееся оформление, покупка и прибыльность — самостоятельные факты.",
+ "caveats": [
+  "Риск из каталога v4: Мошенничество, невозвратные депозиты и ложная доступность.",
+  "Поисковый спрос на справку не равен готовности платить; D3 в корпусе редок и требует отдельной проверки по каждому проекту.",
+  "Часть сайтов не открылась автоматическому браузеру: статус «ограничен доступ» не означает отсутствие сервиса."
+ ],
+ "mx_routes": [
+  [
+   "C-P18-F · E05",
+   "Сравнение вариантов жилья и условий заселения и возврата",
+   "«Сравнить жильё»"
+  ],
+  [
+   "C-P18-O · E03",
+   "Переход в службу проживания учреждения или к поставщику",
+   "«Открыть службу проживания»"
+  ],
+  [
+   "C-P18-A · R13 · E22",
+   "Бронирование и подтверждение у проверенного партнёра с единым идентификатором условий",
+   "«Забронировать через партнёра»"
+  ]
+ ],
+ "free_value": "Сравнить жильё, правила заселения и условия возврата.",
+ "paid_value": "Бронирование и подтверждение от партнёра. Для эксперимента учитывать отдельно показ предложения, открытие оформления, оплаченный заказ и время исполнителя.",
+ "review_ontology": "Онтологическая проверка разделила классы задач: справка, инструмент, официальное действие и платная помощь. Исключающие правила убирают смежные предметы (см. exclude в spec.json).",
+ "review_commercial": "Коммерческая проверка: бесплатный конкурент — службы проживания вузов и открытые каталоги. Спрос на справку не приравнивается к готовности платить. Цена на витрине и факт оплаты установлены не были.",
+ "failures": [
+  "Бесплатные официальные и открытые сервисы закрывают задачу полностью (службы проживания вузов и открытые каталоги).",
+  "Ответственность и риск: мошенничество, невозвратные депозиты и ложная доступность.",
+  "Стоимость исполнения (переход к проверенному поставщику с едиными идентификаторами и условиями) при органическом трафике может превысить готовность платить."
+ ]
+}

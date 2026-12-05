@@ -1,0 +1,17 @@
+[
+{"code":"Q83","node_ok":true,"verdict":"agree","better_q":null,"comment":"Эквивалентность аттестата для цели в ОАЭ — решение об академическом признании."},
+{"code":"Q101","node_ok":true,"verdict":"agree","better_q":null,"comment":"Запросы education consultants in dubai: поиск консультации до выбора обучения."},
+{"code":"Q141","node_ok":true,"verdict":"agree","better_q":null,"comment":"Следующий этап и профессиональный исход после программы — маршрут от обучения к работе; стажировка частично Q19.04."},
+{"code":"Q102","node_ok":true,"verdict":"agree","better_q":null,"comment":"Роль органа (KHDA, SPEA) и переход на его ресурс — полномочный орган ступени."},
+{"code":"Q32","node_ok":true,"verdict":"agree","better_q":null,"comment":"Запросы nebosh/trading courses in dubai — подбор реализаций курсов по навыку и месту."},
+{"code":"Q13","node_ok":true,"verdict":"wrong_q","better_q":"Q02.05","comment":"Ядро узла — связь ступеней и переход в вуз; это схема перехода, а не только роль подготовки."},
+{"code":"Q63","node_ok":true,"verdict":"agree","better_q":null,"comment":"Окна подачи и начало обучения — календарь наборов."},
+{"code":"Q41","node_ok":true,"verdict":"agree","better_q":null,"comment":"best schools/universities — поиск по рейтингу; узел смешанный, отзывы и инспекции частично в Q07.02/Q07.04."},
+{"code":"Q33","node_ok":true,"verdict":"agree","better_q":null,"comment":"summer/winter camp for kids — летние лагеря; взрослые сезонные программы листом не покрыты."},
+{"code":"Q52","node_ok":true,"verdict":"agree","better_q":null,"comment":"Выбор и идентификация теста как цели — карточка экзамена; регистрация и подготовка — смежные листы."},
+{"code":"Q142","node_ok":true,"verdict":"agree","better_q":null,"comment":"Соотнесение интересов с направлением — подбор специальности под интересы."},
+{"code":"Q25","node_ok":true,"verdict":"agree","better_q":null,"comment":"Сведения о конкретном названном провайдере — карточка организации."},
+{"code":"Q22","node_ok":true,"verdict":"agree","better_q":null,"comment":"Каталог школ по городу и программе (schools in dubai) — поиск школ по месту и типу."},
+{"code":"Q51","node_ok":true,"verdict":"agree","better_q":null,"comment":"Возраст, оценки, язык, требования к заявителю — условия допуска."},
+{"code":"Q84","node_ok":true,"verdict":"agree","better_q":null,"comment":"Аттестация и заверение выданного документа — заверение; проверка подлинности вторична (Q13.09)."}
+]
