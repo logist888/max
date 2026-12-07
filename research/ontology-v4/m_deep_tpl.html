@@ -1,0 +1,13 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><title>MainExperts · глубокая карта онтологии V4</title>
+<style>body{margin:0;background:#f8f8f6;font-family:DejaVu Sans,Arial,sans-serif}#bar{position:sticky;top:0;z-index:5;background:#101010;color:#f8f8f6;padding:8px 16px;font-size:13px;display:flex;gap:16px;align-items:center}
+#bar b{color:#c0a870}svg{display:block}.n{cursor:pointer}.dim .n,.dim .e{opacity:.13}.dim .n.on,.dim .e.on{opacity:1}.dim .e.on{stroke-width:3}.dim .eb{opacity:.1}button{background:#c0a870;border:0;padding:4px 10px;border-radius:5px;cursor:pointer;font-weight:700}</style></head>
+<body><div id="bar"><b>Глубокая карта онтологии V4</b><span>Нажмите на элемент: подсветятся путь вверх к домену и всё, что от него растёт вправо. Повторное нажатие или кнопка сбрасывают выбор.</span><button id="rs">Сбросить</button></div><!--SVG--><script>
+const svg=document.querySelector('svg'),nodes=[...svg.querySelectorAll('.n')],edges=[...svg.querySelectorAll('.e')];
+const par={},kids={};nodes.forEach(n=>{const id=n.dataset.id,p=n.dataset.p;par[id]=p;(kids[p]=kids[p]||[]).push(id)});
+const byId={};nodes.forEach(n=>byId[n.dataset.id]=n);let cur=null;
+function clear(){svg.classList.remove('dim');nodes.forEach(n=>n.classList.remove('on'));edges.forEach(e=>e.classList.remove('on'));cur=null}
+function pick(id){if(cur===id){clear();return}clear();cur=id;svg.classList.add('dim');const on=new Set();let a=id;while(a){on.add(a);a=par[a]}
+const st=[id];while(st.length){const x=st.pop();on.add(x);(kids[x]||[]).forEach(k=>st.push(k))}
+nodes.forEach(n=>{if(on.has(n.dataset.id))n.classList.add('on')});edges.forEach(e=>{if(on.has(e.dataset.s)&&on.has(e.dataset.t))e.classList.add('on')})}
+nodes.forEach(n=>n.addEventListener('click',ev=>{ev.stopPropagation();pick(n.dataset.id)}));document.getElementById('rs').onclick=clear;svg.addEventListener('click',clear);
+</script></body></html>
