@@ -10,7 +10,17 @@ K = 6
 D = json.load(open("/home/user/max/docs/site-lk/ontology.json"))
 LK = json.load(open("/home/user/max/data/ontology-v4/leaf_value_links.json"))
 SCH = json.load(open("/home/user/max/data/ontology-v4/ontology_v4_schema.json"))
-CL = pd.read_csv("/home/user/max/data/ontology-v4/clusters_bottom_up.csv")
+# Маршрут «интент»: лист фразы берётся из разметки интента (leaf_by_intent); кластер даёт только объект/задачу/тему.
+_M = pd.read_csv("/home/user/max/data/ontology-v4/cluster_leaf_matrix.csv")
+_C = pd.read_parquet("/home/user/max/data/ontology-v4/cluster_leaf_country.parquet")
+CL = _M.rename(columns={"leaf_by_intent": "leaf"})
+_cs = _C.groupby(["leaf_by_intent", "cluster", "country"], as_index=False).obs.sum()
+_cs = _cs.sort_values(["leaf_by_intent", "cluster", "obs"], ascending=[True, True, False])
+def _fmt(g):
+    t = g.obs.sum(); return " ".join(f"{c}{round(100*o/t)}" for c, o in zip(g.country.head(8), g.obs.head(8)) if round(100*o/t) >= 1)
+_cs = _cs.groupby(["leaf_by_intent", "cluster"]).apply(_fmt).rename("country_shares").reset_index().rename(columns={"leaf_by_intent": "leaf"})
+CL = CL.merge(_cs, on=["leaf", "cluster"], how="left")
+CL["country_shares"] = CL.country_shares.fillna("")
 LEAF = {l["id"]: l for l in SCH["leaves"]}; BR = {b["id"]: b["name"] for b in SCH["branches"]}
 DOMN = {"A": "Цель и маршрут", "B": "Устройство системы", "C": "Поиск предложения", "D": "Допуск", "E": "Право и статус", "F": "Ресурсы и жизнь", "G": "Прохождение пути", "H": "Содержание и сопровождение"}
 BD = {"W01": "A", "W02": "B", "W03": "B", "W04": "C", "W05": "C", "W06": "D", "W07": "D", "W08": "E", "W10": "E", "W09": "F", "W11": "F", "W12": "G", "W13": "H", "W14": "H"}
@@ -111,7 +121,7 @@ def build_tree(domains):
             for l in [l for l in LEAF if l.startswith(b + ".")]:
                 lf = LEAF[l]; st = lf["stats"]
                 cl = CL[CL.leaf == l].sort_values("obs", ascending=False); top = cl.head(K); rest = cl.iloc[K:]
-                ln = N(f"L:{l}", bn, 2, [(l, 10.5, True, c[2], True, 0, f"{nk(st['observations'])} фраз · кластеров {len(cl)}"), (lf["name"], 12, True, "#1c2b2f", False, 0)], c[0], c[1], 1.8, False, 7,
+                ln = N(f"L:{l}", bn, 2, [(l, 10.5, True, c[2], True, 0, f"{nk(st['observations'])} фраз · тем {len(cl)}"), (lf["name"], 12, True, "#1c2b2f", False, 0)], c[0], c[1], 1.8, False, 7,
                        tip=l + " " + lf["name"] + " · " + lf.get("definition", "")); ln.kind = "leaf"
                 # спрос
                 dem = []
@@ -127,9 +137,9 @@ def build_tree(domains):
                             ot = sum(int(r["obs"]) for r in rs)
                             tn = N(f"T:{l}:{obj}:{task}", on, 4, [(task, 10.8, False, "#26363a", False, 0)], "#ffffff", c[1], 1.3, False, 5, tip=f"{task} · {ot} фраз"); tn.kind = "task"
                             for r in rs:
-                                mn = N(f"M:{l}:{obj}:{task}:{clean(r['feature'])}:{int(r['cluster'])}", tn, 5, [(clean(r["feature"]), 10.8, False, "#26363a", False, 0), (f"{nk(int(r['obs']))} фраз · {str(r['country_shares'])}", 9.2, False, "#6a7a76", False, 0)], "#fffdf6", c[1], 1.1, False, 4); mn.kind = "theme"
+                                mn = N(f"M:{l}:{obj}:{task}:{clean(r['feature'])}:{int(r['cluster'])}", tn, 5, [(clean(r["feature"]), 10.8, False, "#26363a", False, 0), (f"{nk(int(r['obs']))} фраз · {str(r['country_shares'])}" + ("" if r["cluster_leaf"] == l else f" · кластер → {r['cluster_leaf']}"), 9.2, False, "#6a7a76", False, 0)], "#fffdf6", c[1], 1.1, False, 4); mn.kind = "theme"
                     if len(rest):
-                        rn = N(f"R:{l}", ln, 3, [(f"ещё {len(rest)} кластеров · {nk(int(rest.obs.sum()))} фраз", 10, False, "#6a6a62", False, 0)], "#f4f4f2", "#b5b5ad", 1.1, True, 4, tip="кластеры сверх лимита"); rn.kind = "rest"; STAT["свёрнуто кластеров"] += len(rest)
+                        rn = N(f"R:{l}", ln, 3, [(f"ещё {len(rest)} тем · {nk(int(rest.obs.sum()))} фраз", 10, False, "#6a6a62", False, 0)], "#f4f4f2", "#b5b5ad", 1.1, True, 4, tip="темы сверх лимита"); rn.kind = "rest"; STAT["свёрнуто кластеров"] += len(rest)
                 # ценности
                 vdn = {}
                 for v in LV[l]:
@@ -197,19 +207,19 @@ def render(domains, fname_svg, fname_html=None):
     HT = int(max(n.y + n.h for n in allN) + 24)
     leg_y = HT + 20
     notes = ["Каждая полоса — один лист онтологии (уровень 3). Текст в ячейках не сокращён: длинные формулировки переносятся, высота ячейки растёт.",
-             "Уровни 4–6: объект, формулировка задачи, тема. Это кластеры из clusters_bottom_up.csv; во второй строке темы — число фраз и все страны кластера с долями в процентах.",
+             "Уровни 4–6: объект, формулировка задачи, тема. Маршрут «интент»: лист каждой фразы взят из разметки интента (как в сводках по странам и весам), кластер даёт объект, задачу и тему. Во второй строке темы — число фраз кластера внутри этого листа и страны с долями по фразам; если лист кластера по его карточке другой, указано «кластер → W0x.xx».",
              f"Пунктирная шина между уровнями 6 и 7: спрос листа целиком ведёт к ценностям листа. Привязка лист → ценность — разметка автора (вывод), независимо не проверена; ценности и функции повторяются у разных листьев.",
              "Уровни 9–12: результат, сервис, функция, транзакция — из карты сайта и ЛК от 02.12.2026; функции с оранжевой пунктирной рамкой предложенные, не работающие. Функций и транзакций показано до двух на ценность по весу связи.",
-             f"Ограничение: на лист показано до {K} кластеров по числу фраз, остальные свёрнуты в строку «ещё N кластеров». Не показаны кластеры вне области (361) и неопределённые (60). Источники: docs/38, clusters_bottom_up.csv, leaf_value_links.json, docs/site-lk/ontology.json."]
+             f"Ограничение: на лист показано до {K} тем (пара «кластер × лист») по числу фраз, остальные свёрнуты в строку «ещё N тем». Фразы, отнесённые интентом к «вне области» и «неопределённым», не показаны. Суммы кластеров под листом сходятся с плашкой листа. Источники: docs/38, docs/39, cluster_leaf_matrix.csv, leaf_value_links.json, docs/site-lk/ontology.json."]
     foot = [f'<text x="{X0}" y="{leg_y}" font-size="13" font-weight="700" fill="#16313a">Как читать</text>'] + [f'<text x="{X0}" y="{leg_y + 22 + i * 19}" font-size="12.5" fill="#44524e">{esc(s)}</text>' for i, s in enumerate(notes)]
     H = int(leg_y + 22 + len(notes) * 19 + 30)
     foot.append(f'<text x="{WTOT-40}" y="{H-14}" font-size="12" text-anchor="end" fill="#6a756f">Версия 4.0 · 07.12.2026 · глубокая карта, без сокращений текста</text>')
     sub = " + ".join(f"{d} {DOMN[d]}" for d in domains) if len(domains) < 8 else "8 доменов, 14 ветвей, 70 листьев"
     hdr = [f'<text x="{X0}" y="40" font-size="13" font-weight="700" letter-spacing="1.5" fill="#6a756f">MAINEXPERTS / ОНТОЛОГИЯ ОБРАЗОВАТЕЛЬНОГО ВЫБОРА V4 / ГЛУБОКАЯ КАРТА (12 УРОВНЕЙ)</text>',
            f'<text x="{X0}" y="88" font-size="38" font-weight="800" fill="#16313a">От домена до транзакции: {esc(sub)}</text>',
-           f'<text x="{X0}" y="116" font-size="14" fill="#44524e">Слева направо: дерево онтологии (уровни 1–3) → из чего состоит спрос на лист, кластеры из разметки 2,2 млн интентов (4–6, измерено) → какие ценности закрывает лист и как это реализуется в кабинете (7–12, разметка автора, независимо не проверена).</text>',
-           f'<text x="{X0}" y="136" font-size="14" fill="#44524e">Кластеров на лист показано до {K}, остальные свёрнуты в одну строку. Ценности привязаны к листу, а не к кластеру: к кластерам они приходят по наследству. Функции и транзакции: до 2 на ценность по весу связи.</text>']
-    for a, b, t, col in [(0, 2, "ДЕРЕВО ОНТОЛОГИИ", "#46576f"), (3, 5, "СПРОС: ЧТО ИМЕННО ИЩУТ (измерено по кластерам)", "#8a6410"), (6, 11, "ЦЕННОСТИ И РЕАЛИЗАЦИЯ В КАБИНЕТЕ (разметка автора)", "#5b3f95")]:
+           f'<text x="{X0}" y="116" font-size="14" fill="#44524e">Слева направо: дерево онтологии (уровни 1–3) → из чего состоит спрос на лист, кластеры в разрезе маршрута «интент» (4–6, измерено) → какие ценности закрывает лист и как это реализуется в кабинете (7–12, разметка автора, независимо не проверена).</text>',
+           f'<text x="{X0}" y="136" font-size="14" fill="#44524e">Тем на лист показано до {K}, остальные свёрнуты в одну строку. Ценности привязаны к листу, а не к кластеру: к кластерам они приходят по наследству. Функции и транзакции: до 2 на ценность по весу связи.</text>']
+    for a, b, t, col in [(0, 2, "ДЕРЕВО ОНТОЛОГИИ", "#46576f"), (3, 5, "СПРОС: ЧТО ИМЕННО ИЩУТ (измерено, маршрут «интент»)", "#8a6410"), (6, 11, "ЦЕННОСТИ И РЕАЛИЗАЦИЯ В КАБИНЕТЕ (разметка автора)", "#5b3f95")]:
         hdr.append(f'<rect x="{cx(a)}" y="196" width="{cr(b)-cx(a)}" height="6" rx="3" fill="{col}"/><text x="{cx(a)}" y="190" font-size="12.5" font-weight="800" letter-spacing="1" fill="{col}">{esc(t)}</text>')
     for i, (nm, w) in enumerate(COLS): hdr.append(f'<text x="{cx(i)}" y="222" font-size="12" font-weight="700" fill="#16313a"><tspan fill="#c0a870" font-size="15" font-weight="800">{i+1}</tspan>  {esc(nm)}</text>')
     svg = (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {WTOT} {H}" width="{WTOT}" height="{H}" font-family="DejaVu Sans, Arial, sans-serif">'
