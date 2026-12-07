@@ -59,7 +59,7 @@ table{border-collapse:collapse;width:100%;font-size:12.5px}td,th{border-bottom:1
 /* spec overlay */
 body.spec [data-sp]{outline:2px dashed var(--c,var(--cross));outline-offset:-2px;position:relative}
 body.spec [data-sp]::after{content:attr(data-sp);position:absolute;top:0;right:0;background:var(--c,var(--cross));color:#101010;font:700 9px/1 system-ui;padding:2px 4px;border-radius:0 0 0 6px;z-index:5;pointer-events:none}
-[data-k=shell]{--c:#101010}body.spec [data-k=shell]::after{color:#fff}[data-k=cross]{--c:#c0a870}[data-k=stage]{--c:#2f5aa8}body.spec [data-k=stage]::after{color:#fff}[data-k=role]{--c:#8a6fc0}body.spec [data-k=role]::after{color:#fff}
+body.spec header [data-sp]::after{left:0;right:auto;top:auto;bottom:0;border-radius:0 6px 0 0;font-size:8px}body.spec nav#bar [data-sp]::after{top:auto;bottom:0;border-radius:0 6px 0 0}[data-k=shell]{--c:#101010}body.spec [data-k=shell]::after{color:#fff}[data-k=cross]{--c:#c0a870}[data-k=stage]{--c:#2f5aa8}body.spec [data-k=stage]::after{color:#fff}[data-k=role]{--c:#8a6fc0}body.spec [data-k=role]::after{color:#fff}
 #side .card{font-size:12.5px}#side b.k{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:6px}
 </style></head><body>
 <div id="wrap"><div id="phone"><header id="hd"></header><main id="mn"></main><nav id="bar"></nav></div>
