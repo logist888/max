@@ -1,0 +1,49 @@
+function,name,service,status,cls,stages,weight
+F-31,"Program card: cost including accommodation, application deadline, requirements, program and university descriptions, website, ""Share""",SV02,Работает,cross,p1 p2 p3 p4 p5 p6 p7 p8 p9,21.61814
+F-29,"Search: universities, colleges, short programs. Fields: from where, to where, direction, start year; for universities also level, for short programs format",SV02,Работает,cross,p1 p2 p3 p4 p5 p6 p7 p9,13.11778
+F-32,Favorites and saved shortlists with deadline alerts,SV02,Работает,cross,p1 p2 p3 p4 p5 p6 p7 p8 p9,9.39663
+F-33,Comparison of up to 5 programs,SV02,Работает,cross,p1 p2 p3 p4 p5 p6 p7,7.65075
+F-30,"Results: filters by budget and ranking position, sorting, clearing filters",SV02,Работает,recurring,p1 p2 p3 p5 p6 p7,5.94729
+F-51,"Events: Club meetings, webinars, tours and partners' open days",SV07,Работает,cross,p1 p2 p4 p6 p7 p8 p9,3.58952
+F-16,"Notifications and settings: application deadlines (30, 7 and 1 day ahead), bookings, children's progress, Club news; push and email",R0,Работает,shell,p1 p2 p3 p4 p5 p6 p7 p8 p9,3.57085
+F-22,"""Coming soon"": Professions, Internships, Relocation, Journal",R0,Скоро,shell,p1 p2 p3 p4 p5 p6 p7 p8 p9,2.6969
+F-53,"Partner page: card actions (tour, trial day, meeting with the admissions committee, discount, extra payment)",SV07,"Работает, партнёры вымышлены",recurring,p1 p2 p6 p7 p8,2.17804
+F-47,"Catalog: 5 courses for teens, 2 for parents",SV05,Работает,cross,p1 p2 p4 p6 p7 p8 p9,1.89149
+F-34,"Applications: statuses, application progress, documents (for example, 2 of 4)",SV03,Работает,cross,p1 p2 p3 p4 p5 p6 p7 p8 p9,1.49407
+F-24,"Screening result: up to two directions with example professions, a trial and a check, plus ""More directions"" and a next step",SV01,Работает,recurring,p1 p2 p6 p7 p8,1.47964
+F-81,Application deadlines and start dates on the course and program card,SV03,Предложено (созвон 02.12.2026),recurring,p1 p2 p4 p5 p6 p8,1.3306
+F-40,"Booking B ""step by step"": for whom, what to discuss, when, who will conduct it",SV06,Работает,cross,p1 p2 p3 p4 p5 p6 p7 p8 p9,1.27518
+F-52,Booking for family members and a pass with QR or a link,SV07,Работает,stage,p2,1.23577
+F-43,"My bookings: reschedule, cancel, connection check, add to calendar, message the expert",SV06,Работает,recurring,p1 p2 p6,1.02607
+F-23,"Screening ""First look at professions"": 8 questions about the child, about 4 minutes",SV01,"Работает, вопросы демо",recurring,p1 p2 p8,1.00158
+F-49,Free sessions by plan: 2 per month,SV05,Работает,recurring,p2 p4 p8,0.95153
+F-50,"Schedule, ""My courses"", session, online class",SV05,"Работает, видео: имитация",recurring,p1 p2 p4 p6 p8,0.81666
+F-35,"Applying in three ways: university website, via the portal, with an expert",SV03,"Работает, путь через портал: гипотеза",recurring,p2 p3 p4 p5 p6,0.76522
+F-76,Student's free time: marking convenient and inconvenient time in the app,SV05,Предложено (созвон 02.12.2026); есть в прототипе v3.3,recurring,p1 p2 p6 p8,0.66633
+F-06,Search across the Club,R0,Работает,shell,p2 p4 p8,0.58554
+F-17,"Personal data, country, language, price currency",R0,Работает,shell,p1 p2 p6 p7,0.57407
+F-78,"Route budget: goal, point B, options with a term and budget (like Google Maps for programs)",SV10,Предложено (созвон 02.12.2026); есть в прототипе v3.3,cross,p1 p2 p3 p4 p5 p6 p7 p8,0.56489
+F-38,"Catalog: 8 categories. Expert card: ""Verified expert"" block with ID and education, languages, rating distribution, tags, services and prices",SV06,Работает,cross,p2 p3 p4 p5 p6 p7 p8 p9,0.5284
+F-80,"Access check and an ""Apply"" button on the university card: eligibility by profile, then application",SV03,Предложено (созвон 02.12.2026); есть в прототипе v3.3,recurring,p2 p3 p4 p5 p6,0.46343
+F-39,"Booking A ""like a taxi"": at the top ""Nearest / For Lev"", below the request and a list of experts with the nearest time, a ""Match an expert for me"" button",SV06,Работает,cross,p1 p2 p3 p5 p6 p7 p8 p9,0.37767
+F-05,"Activity: transaction feed filtered by service, with a card for each",R0,Работает,shell,p2 p6 p7,0.30397
+F-19,"Payment and receipts: cards, payment history, receipt",R0,Работает,shell,p2 p4 p6 p7 p8,0.26395
+F-74,Session operations: reschedule and cancel with the balance and refund terms,SV05,Предложено (созвон 02.12.2026); есть в прототипе v3.3,stage,p2,0.24715
+F-37,"Admission services and packages: preparation and application, individual matching, turnkey, ""plus visa"", relocation",SV08,Лист ожидания,recurring,p1 p2 p3 p5 p6 p7,0.24484
+F-08,"Family: members, plan seats (4 of 5 used), add a child or adult, each member's permissions",R0,Работает,shell,p1 p2 p3 p4 p5 p6 p7,0.2371
+F-25,"Big Five and RIASEC tests: the child takes them in their own app, the report goes to the parent",TEEN,"Работает, отчёт Big Five демо",shell,p1 p2,0.17999
+F-01,"Home: ""In progress"", quick actions, services, ""Coming soon"", invitation, recent actions",R0,Работает,shell,p1 p2,0.17599
+F-69,"Matching: 3–5 suitable experts, or a service without choosing an expert, for an abstract request",SV06,Предложено (созвон 02.12.2026); есть в прототипе v3.3,recurring,p2 p3 p5 p7 p8 p9,0.1737
+F-21,"Documents and reports: children's reports, expert conclusions, receipts, Club terms, data policy",SV09,Работает,shell,p1 p5 p6 p7 p8 p9,0.17364
+F-48,"Enroll a child, buy a paid course",SV05,"Работает, оплата: имитация",recurring,p2 p4 p8,0.15032
+F-27,"Review of results with an expert, based on the report",SV06,Работает,cross,p1 p2 p3 p4 p6 p7 p8,0.14017
+F-36,Application form via the portal in 4 steps,SV03,Гипотеза,recurring,p1 p2 p3 p5 p6 p7,0.13266
+F-67,"Club entry: invitation code, phone, SMS code, name, identity confirmation, plan, payment, family, done",GST,"Работает, личность и оплата: имитация",shell,p5 p6,0.10957
+F-26,"Career guidance packages 1, 2, 3",SV01,"Работает, состав пакета 3 «?»",recurring,p1 p2 p6 p7 p8,0.06456
+F-20,"Help: 7 questions with search, mentor, support, call",R0,Работает,shell,p6 p7,0.05681
+F-64,Guest home: what the Club offers and how to join,GST,Работает,shell,p5 p6,0.05478
+F-09,Child account: teen app inside the subscription,TEEN,Работает,shell,p3 p4 p5 p6,0.04712
+F-28,"Reports for each child: screening, Big Five, RIASEC",SV01,Работает,recurring,p1 p3 p4,0.03981
+F-45,Past sessions with the expert's conclusion,SV06,Работает,recurring,p1 p3 p4,0.03581
+F-79,Built-in browser: the university website opens inside the app,SV02,Предложено (созвон 02.12.2026); есть в прототипе v3.3,stage,p2,0.0111
+F-70,Allocator: a platform entity routes the request to suitable experts and books a slot,SV06,Предложено (созвон 02.12.2026),stage,p2 p8,0.0095

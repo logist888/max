@@ -1,0 +1,11 @@
+stage_id,stage,macro,min,max,markets_ge10,argmax,macro_noW13
+X,Cross-stage help (W14),0.00137,0.00003,0.00710,0,UK,0.00146
+p1,1. Goal and route,0.15806,0.01565,0.40933,10,CH,0.17371
+p2,2. Search and choosing an option,0.58959,0.13462,0.88916,14,CN,0.63156
+p3,3. Status and eligibility,0.03263,0.00348,0.13950,2,US,0.03482
+p4,4. Assessment and preparation,0.02634,0.00346,0.06402,0,ES,0.03659
+p5,5. Application and decision,0.01740,0.00220,0.06317,0,UK,0.01898
+p6,"6. Recognition, price, funding",0.05871,0.01200,0.15999,2,CA,0.06239
+p7,7. Relocation and living conditions,0.02288,0.00068,0.20496,1,CA,0.02338
+p8,8. Studies and practice,0.09140,0.01309,0.72356,1,IT,0.01454
+p9,"9. Transfer, change, completion",0.00162,0.00005,0.00520,0,IT,0.00257
