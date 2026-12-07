@@ -2,8 +2,8 @@
 import sys, json
 sys.path.insert(0, "/home/user/max/research/ontology-v4")
 from nav_calc import *
-EN = json.load(open("/tmp/claude-0/-home-user-max/e19f5360-055f-58d1-90c9-77c90b587161/scratchpad/nav/src_en.json"))
-SP = json.load(open("/tmp/claude-0/-home-user-max/e19f5360-055f-58d1-90c9-77c90b587161/scratchpad/nav/spec.json"))
+EN = json.load(open("/home/user/max/data/site-nav/src_en.json"))
+SP = json.load(open("/home/user/max/data/site-nav/spec.json"))
 ST = EN["stages"]; M = SP["META"]; RS = SP["RS"]
 LN = lambda l: EN["v4_leaves"][l]["name"]
 stages = []
@@ -17,7 +17,8 @@ panels = {s: EN["services"][s]["nav_items"] for s in EN["services"]}
 svname = {s: EN["services"][s]["name"] for s in EN["services"]}
 svdesc = {"SV01": "Screening, route, professions", "SV02": "Universities, schools, compare", "SV03": "Deadlines and applications", "SV05": "Trial classes and practice", "SV06": "Match with an expert", "SV07": "Open days and tours", "SV04": "Exams and preparation"}
 footer = [[r[0], r[1].replace("**", ""), r[3].replace("**", "")] for r in SP["FT_ROWS"]]
-data = dict(stages=stages, markets=markets, panels=panels, svname=svname, svdesc=svdesc, topsvc=SP["TOPSVC"], footer=footer)
+import sys as _s; _s.path.insert(0, "/home/user/max/research/ontology-v4/app"); import catalog
+data = dict(cat=catalog.build(), stages=stages, markets=markets, panels=panels, svname=svname, svdesc=svdesc, topsvc=SP["TOPSVC"], footer=footer)
 tpl = open("/home/user/max/research/ontology-v4/app/tpl.html").read()
 open(sys.argv[1], "w").write(tpl.replace("/*DATA*/", json.dumps(data, ensure_ascii=False)))
 print("ok", len(tpl))

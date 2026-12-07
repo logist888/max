@@ -2,7 +2,7 @@
 import sys, json, html
 sys.path.insert(0, "/home/user/max/research/ontology-v4")
 from nav_calc import *
-EN = json.load(open("/tmp/claude-0/-home-user-max/e19f5360-055f-58d1-90c9-77c90b587161/scratchpad/nav/src_en.json"))
+EN = json.load(open("/home/user/max/data/site-nav/src_en.json"))
 SP = json.load(open(sys.argv[1])); esc = html.escape
 ST = EN["stages"]; pc = lambda x, d=1: f"{x*100:.{d}f}%"
 LN = lambda l: EN["v4_leaves"][l]["name"]; FN = lambda f: EN["functions"][f]["name"].split(":")[0]; SVN = lambda s: EN["services"][s]["name"]

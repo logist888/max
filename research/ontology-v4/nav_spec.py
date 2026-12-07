@@ -3,7 +3,7 @@
 import sys, html, json, collections
 sys.path.insert(0, "/home/user/max/research/ontology-v4")
 from nav_calc import *
-EN = json.load(open("/tmp/claude-0/-home-user-max/e19f5360-055f-58d1-90c9-77c90b587161/scratchpad/nav/src_en.json"))
+EN = json.load(open("/home/user/max/data/site-nav/src_en.json"))
 OUTMD, OUTHTML = sys.argv[1], sys.argv[2]
 pc = lambda x, d=1: f"{x*100:.{d}f} %"
 LN = lambda l: EN["v4_leaves"][l]["name"]
@@ -204,5 +204,5 @@ st = stage_tab.copy(); st.insert(0, "stage", [ST.get(s, "Cross-stage help (W14)"
 sv = svc_tab.copy(); sv.insert(0, "name", [SVN(s) if s in EN["services"] else s for s in sv.index]); sv["placement"] = ["root" if s == "R0" else "first-level" if s in TOPSVC else "home tiles" for s in sv.index]; sv.to_csv("/home/user/max/data/site-nav/service_ranking.csv", index_label="service", float_format="%.5f")
 pd.DataFrame([dict(market=m["c"], observations=m["obs"], stage1=m["st1"], stage1_share=round(m["st1v"], 4), stage2=m["st2"], stage2_share=round(m["st2v"], 4), top_leaf=m["l1"], top_leaf_share=round(m["l1v"], 4), sections=" ".join(m["sv"])) for m in MKT]).to_csv("/home/user/max/data/site-nav/market_variants.csv", index=False)
 pd.DataFrame([dict(function=x["id"], name=x["name"], service=x["service"], status=x["status"], cls=x["cls"], stages=" ".join(x["stages"]), weight=round(x["w"], 5)) for x in FT]).to_csv("/home/user/max/data/site-nav/function_classes.csv", index=False)
-json.dump(dict(TB=TB, TOPSVC=TOPSVC, META=META, RS={k: dict(top=v["top"], funcs=v["funcs"], tx=v["tx"]) for k, v in RS.items()}, FT_ROWS=FT_ROWS, BT=BT), open("/tmp/claude-0/-home-user-max/e19f5360-055f-58d1-90c9-77c90b587161/scratchpad/nav/spec.json", "w"), ensure_ascii=False)
+json.dump(dict(TB=TB, TOPSVC=TOPSVC, META=META, RS={k: dict(top=v["top"], funcs=v["funcs"], tx=v["tx"]) for k, v in RS.items()}, FT_ROWS=FT_ROWS, BT=BT), open("/home/user/max/data/site-nav/spec.json", "w"), ensure_ascii=False)
 print("md", len(lines), "TOPSVC", TOPSVC, "classes", dict(cnt))
