@@ -12,6 +12,7 @@ U=json.load(open('docs/site-tree/unified.json'));EN=json.load(open('docs/site-tr
 LV={l['code']:l for l in U['leaves']};BRN={b['code']:b for b in U['branches']};SEC={s['slug']:s for s in U['sections']}
 T={}
 for f in glob.glob(SC+'/wr/out_*.json'):T.update(json.load(open(f)))
+if not T:T=json.load(open('data/site-demo-texts.json'))
 CAT=catalog.build();UN={u['id']:u for u in CAT['unis']};PR={p['id']:p for p in CAT['progs']}
 CUR={'UK':'GBP','US':'USD','CA':'CAD','DE':'EUR','AE':'AED','SG':'SGD','AU':'AUD','FR':'EUR'}
 esc=html.escape
@@ -40,11 +41,11 @@ def layout(url,title,desc,robots,h1,article,crumbs,jsonld,kind,typ='',related=''
 <body data-kind="{kind}" data-type="{typ}"><div class="demo">Demonstration site. All organisations, programmes, people, figures and dates are fictional (demo). Not indexed.</div>
 <header><a class="brand" href="{home}">{BRAND}</a><nav>{nav(url)}</nav><form action="{srch}" method="get"><input name="q" type="search" placeholder="Search" aria-label="Search"></form></header>
 <div class="crumbs">{bc}</div>
-<main><h1>{esc(h1)}</h1><article id="content">{article}</article>{('<aside class="rel">'+related+'</aside>') if related else ''}</main>
+<main><h1>{esc(h1)}</h1><article id="content">{article}{('<section class="rel">'+related+'</section>') if related else ''}</article></main>
 <footer><div>{BRAND} · demonstration build {DATE_H}</div><div class="fl">{''.join(a(url,"/"+s["slug"]+"/",EN["br"]["SEC:"+s["slug"]]["n"]) for s in SECTIONS)}{a(url,"/about/","About this demo")}{''.join(a(url,"/"+g+"/",n) for g,n,_ in REG_HUBS)}</div></footer>
 <script src="{js}"></script></body></html>'''
     p=OUT/url.strip('/');p.mkdir(parents=True,exist_ok=True);(p/'index.html').write_text(doc,encoding='utf-8')
-def words(t):return len(re.findall(r"[A-Za-z0-9’'£$€-]+",re.sub(r'<[^>]+>',' ',t)))
+def words(t):return len(re.findall(r"[A-Za-z0-9’'£$€-]+",re.sub(r'<[^>]+>',' ',re.sub(r'<table.*?</table>','',t,flags=re.S))))
 def reg(url,title,desc,robots,typ,kind,section,h1,article):
     PAGES.append(dict(url=url,title=title,desc=desc,robots=robots,type=typ,kind=kind,section=section,h1=h1,words=words(article)))
 def bcl(section=None,branch=None,leaf=None):
@@ -131,7 +132,8 @@ def entity_page(eid,e):
         sec=['help']
     title=short(f'{title_t} | {BRAND}',60,False) if len(f'{title_t} | {BRAND}')<=60 else short(title_t,60)
     fq=''.join(f'<h3>{esc(q)}</h3><p>{esc(an)}</p>' for q,an in faq)
-    art=body+f'<h2>Questions people ask</h2>{fq}'+SRC
+    ver='<h2>How to verify this card</h2><p>Open the official page of the provider and compare each value in the table with it. If a value differs, trust the official page and note the date you checked it. Fees, deadlines and requirements change between intakes, so a value is reliable only together with its source and date, which are shown at the end of this page.</p>'
+    art=body+ver+f'<h2>Questions people ask</h2>{fq}'+SRC
     desc=short(f'{h1.split(": ")[-1].capitalize()} of {nm}: key facts held in the registry. Each fact shows its source and date.' if k not in('programme','institution') else f'{nm}: {", ".join(r[0].lower() for r in rows[:4])} and more. Each fact shows its source and date.',155)
     sec_name=sec[0]
     crumbs=[('Home','/'),(EN['br']['SEC:'+sec_name]['n'],'/'+sec_name+'/'),(nm,None)]
@@ -141,12 +143,12 @@ def entity_page(eid,e):
 PE=ENT
 # ---------------- страницы дерева ----------------
 KIND_BY={'institution':'institution','school':'school','programme':'programme','profession':'profession','exam':'assessment'}
-def example_entity(code,name,schema):
+def example_entity(code,name,schema,section='',url=''):
     n=name.lower()
-    if code.startswith('N01') or code.startswith('N02') or code.startswith('N04'):return ENT['K0']
-    if re.search(r'exam|test|olympiad|session|assessment|deadline|offer|payment deadline',n) or 'Event' in schema:return ENT['X0']
-    if re.search(r'programme|curriculum|credit|workload|qualification|completion|outcome|continuation|duration|timetable|intensity|group size|intake|quota|threshold|eligib|selection|conditions',n):return ENT['P0']
-    if re.search(r'profession|labour|employer|graduates',n):return ENT['R0']
+    if code.startswith(('N01','N02','N04')) or 'school' in n or '/k12' in url:return ENT['K0']
+    if section=='exams':return ENT['X0']
+    if section=='careers':return ENT['R0']
+    if section in('admission','money','recognition','choose') or re.search(r'programme|curriculum|credit|workload|qualification|duration|intake|quota|eligib',n):return ENT['P0']
     return ENT['U0']
 def listing(url,code,name):
     n=name.lower()
@@ -176,7 +178,7 @@ def tool_page(l,e,t):
 def leaf_pages():
     for code,l in LV.items():
         t=P.loc[code];e=EN['leaves'][code];url=l['url'];typ=l['type'];idx=t.indexable.startswith('index')
-        ex=example_entity(code,e['n'],t.schema) if typ=='CARD' else None
+        ex=example_entity(code,e['n'],t.schema,l['section'],url) if typ=='CARD' else None
         LAB={'institution':'Institution','school':'School','programme':'Programme','profession':'Profession','assessment':'Exam'}
         sub=lambda s:(s.replace('{entity}',LAB[ex['kind']]) if ex else s).replace('{item}',ENT['R0']['name'])
         title=sub(t.title);desc=sub(t.meta_description);h1=sub(t.h1)

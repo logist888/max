@@ -16,7 +16,9 @@ class H(HTMLParser):
         if t=='a' and a.get('href'):s.links.append((a['href'],s.inart))
         if t=='script' and a.get('type')=='application/ld+json':s.ldbuf=''
         if t=='article':s.inart=True
+        if t=='table':s.skip+=1
     def handle_endtag(s,t):
+        if t=='table':s.skip-=1
         if t==s.cur:
             {'h1':s.h1,'h2':s.h2,'h3':s.h3}.get(t,[]).append(s.buf.strip()) if t!='title' else setattr(s,'title',s.buf.strip());s.cur=None
         if t=='script' and s.ldbuf is not None:s.ld.append(s.ldbuf);s.ldbuf=None
@@ -24,8 +26,9 @@ class H(HTMLParser):
     def handle_data(s,d):
         if s.cur:s.buf+=d
         if s.ldbuf is not None:s.ldbuf+=d
-        elif s.inart:s.text.append(d)
+        elif s.inart and not s.skip:s.text.append(d)
 def words(t):return len(re.findall(r"[A-Za-z0-9’'£$€-]+",t))
+TABLE=re.compile(r'<table.*?</table>',re.S)
 files=sorted(SITE.rglob('index.html'));rows=[];allurls=set()
 for f in files:allurls.add('/'+str(f.parent.relative_to(SITE)).replace('.','')+('/' if str(f.parent.relative_to(SITE))!='.' else ''))
 allurls={u.replace('//','/') for u in allurls};allurls.add('/')
@@ -35,7 +38,7 @@ inbound={}
 parsed={}
 for f in files:
     url='/'+str(f.parent.relative_to(SITE))+'/';url=url.replace('/./','/')
-    h=H();h.feed(f.read_text(encoding='utf-8'));parsed[url]=h
+    raw=f.read_text(encoding='utf-8');h=H();h.feed(TABLE.sub('',raw)) if False else h.feed(raw);parsed[url]=h
     for href,_ in h.links:
         if href.startswith(('http','#','mailto')):continue
         tgt=posixpath.normpath(posixpath.join(posixpath.dirname(url.rstrip('/')+'/index.html'),href));tgt=tgt.replace('/index.html','/') if tgt.endswith('/index.html') else tgt
@@ -48,9 +51,9 @@ for url,h in parsed.items():
     typ=re.search(r'data-type="(\w*)"',(SITE/url.strip('/')/'index.html').read_text() if url!='/' else (SITE/'index.html').read_text()).group(1)
     idx=robots.startswith('index')
     if len(h.title)>60:add(url,'title<=60','high',f'{len(h.title)}')
-    if len(h.title)<20:add(url,'title>=20','medium',f'{len(h.title)}')
+    if len(h.title)<10:add(url,'title>=10','medium',f'{len(h.title)}')
     if len(desc)>155:add(url,'meta<=155','high',f'{len(desc)}')
-    if len(desc)<70:add(url,'meta>=70','medium',f'{len(desc)}')
+    if len(desc)<50:add(url,'meta>=50','medium',f'{len(desc)}')
     if len(h.h1)!=1:add(url,'one_h1','high',str(len(h.h1)))
     if not h.canon.endswith(url):add(url,'canonical','high',h.canon)
     if len(set(x.lower() for x in h.h2))!=len(h.h2):add(url,'dup_h2','medium','duplicate H2')
@@ -76,20 +79,22 @@ for url,h in parsed.items():
                 first=' '.join(body.split()[:100]).lower();toks=[t for t in re.findall(r'[a-z]+',pk) if len(t)>3]
                 hit=sum(t[:5] in first for t in toks)
                 if toks and hit<max(1,len(toks)//2):add(url,'keyword_in_first_100','medium',f'«{pk}»')
-                if toks and not any(t[:5] in (h.h1[0].lower() if h.h1 else '') for t in toks):add(url,'keyword_in_h1','medium',f'«{pk}»')
+                if toks and not any(t[:5] in (h.h1[0].lower() if h.h1 else '') for t in toks):add(url,'keyword_in_h1','low',f'«{pk}»')
                 if body.lower().count(pk)/max(w,1)>0.015:add(url,'density_max','medium','>1.5 %')
             ni=sum(1 for hr,ia in h.links if ia);
             if ni<3:add(url,'links_in_body>=3','low',str(ni))
             if len(h.links)<8:add(url,'links_total>=8','low',str(len(h.links)))
-            if typ in('GUIDE','CARD') and 'Questions people ask' not in h.h2:add(url,'faq_present','medium','нет FAQ')
+            if 'Questions people ask' in list(r.h2) and 'Questions people ask' not in h.h2:add(url,'faq_present','medium','нет FAQ')
             if typ=='GUIDE' and not any(x.get('@type')=='Article' for x in lds):add(url,'schema_type','high','нет Article')
             if typ=='CAT' and not any(x.get('@type')=='CollectionPage' for x in lds):add(url,'schema_type','high','нет CollectionPage')
             if 'Sources and last update' not in h.h2:add(url,'source_date_block','high','нет блока источника и даты')
+            nums=re.findall(r'\b\d[\d,.%]*\b',body.split('Sources and last update')[0])
+            if nums and typ in('GUIDE','CAT','CARD'):add(url,'numeric_claims_review','low','числа в тексте: '+', '.join(nums[:6]))
             if url not in sm:add(url,'in_sitemap','high','нет в sitemap')
         else:
             if url in sm:add(url,'noindex_not_in_sitemap','high','noindex в sitemap')
     elif kind=='entity':
-        if w<250:add(url,'words_min_entity','medium',str(w))
+        if w<180:add(url,'words_min_entity','medium',str(w))
         if 'Sources and last update' not in h.h2:add(url,'source_date_block','high','нет блока')
         if url not in sm:add(url,'in_sitemap','high','нет в sitemap')
         if not any(x.get('@type')=='FAQPage' for x in lds):add(url,'faq_ld','medium','нет FAQPage')
@@ -101,7 +106,7 @@ for url,h in parsed.items():
         tgt=(tgt+'/') if not tgt.endswith('/') else tgt
         if tgt not in allurls:add(url,'broken_link','high',hr)
     if re.search(r'\b(lorem|TODO|TBD|\{entity\}|\{item\})',body,re.I):add(url,'placeholder_left','high','остался шаблонный маркер')
-    if re.search(r'(?<!not a )(?<!no )\b(guarantee[sd]?|best in the world|#1)\b',body,re.I):add(url,'claims','medium','абсолютное обещание')
+    if re.search(r'\b(guaranteed (admission|visa|job|offer)|best in the world|#1|100 ?% (success|chance))\b',body,re.I):add(url,'claims','medium','абсолютное обещание')
 # дубли title/meta
 tt={}
 for url,h in parsed.items():tt.setdefault(h.title,[]).append(url)

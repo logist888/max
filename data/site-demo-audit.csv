@@ -1,0 +1,123 @@
+url,check,severity,detail
+/admission/application/choices-and-priorities/,keyword_in_h1,low,«wish parcoursup»
+/admission/application/document-form-requirement/,keyword_in_h1,low,«transcript of records»
+/admission/application/essay-prompts/,numeric_claims_review,low,числа в тексте: 2026
+/admission/application/gpa-form-fields/,keyword_in_h1,low,«gpa scale reporting»
+/admission/application/required-documents/,words_max,medium,543>500
+/admission/application/submission-channel/,keyword_in_h1,low,«mon master 2026»
+/admission/application/submission-channel/,numeric_claims_review,low,"числа в тексте: 2026, 2026, 2026"
+/admission/application/submission-deadline/,words_max,medium,551>500
+/admission/eligibility/admission-conditions/,words_max,medium,528>500
+/admission/eligibility/alternative-admission-route/,keyword_in_h1,low,«olympics for admission to higher education»
+/admission/eligibility/historical-selection-result/,words_max,medium,537>500
+/admission/eligibility/minimum-threshold/,words_max,medium,525>500
+/admission/eligibility/selection-formula/,keyword_in_h1,low,«extracurricular»
+/admission/k12-enrolment/school-calendar/,words_max,medium,504>500
+/admission/offers-and-enrolment/decision-dates/,keyword_in_h1,low,«a level results day 2026»
+/admission/offers-and-enrolment/decision-dates/,numeric_claims_review,low,"числа в тексте: 2026, 2026, 2026, 2026, 2026, 2026"
+/admission/offers-and-enrolment/enrolment-requirements/,keyword_in_h1,low,«rgup matriculation»
+/admission/offers-and-enrolment/offer-response-deadline/,words_max,medium,502>500
+/careers/professions-and-work/admission-procedure/,keyword_in_h1,low,«dental prosthetist»
+/careers/professions-and-work/apprenticeship-by-sector/,keyword_in_h1,low,«training in germany»
+/careers/professions-and-work/career-field-map/,keyword_in_h1,low,«career paths»
+/careers/professions-and-work/find-internship/,keyword_in_h1,low,«student job»
+/careers/professions-and-work/find-internship/,numeric_claims_review,low,"числа в тексте: 10, 10"
+/careers/professions-and-work/labour-income-statistics/,words_max,medium,556>500
+/careers/professions-and-work/study-linked-vacancies/,keyword_in_h1,low,«graduate jobs»
+/careers/teaching-careers/education-jobs/,keyword_in_h1,low,«daycare jobs near me»
+/careers/teaching-careers/education-jobs/,numeric_claims_review,low,числа в тексте: 2026
+/choose/goal-and-route/interpret-diagnostics/,keyword_in_h1,low,«career test»
+/choose/systems-and-levels/entry-age-rule/,keyword_in_h1,low,«what age is pre k»
+/choose/systems-and-levels/entry-age-rule/,numeric_claims_review,low,числа в тексте: 11
+/choose/systems-and-levels/level-position/,keyword_in_h1,low,«what is secondary school»
+/choose/systems-and-levels/level-transition-scheme/,keyword_in_h1,low,«levels of education»
+/choose/systems-and-levels/level-transition-scheme/,numeric_claims_review,low,"числа в тексте: 9, 9, 9"
+/choose/systems-and-levels/preparatory-stage-role/,keyword_in_h1,low,"«chinese foundation, secondary school»"
+/choose/systems-and-levels/stage-history/,keyword_in_h1,low,«who invented the school»
+/choose/systems-and-levels/study-mode-meaning/,keyword_in_h1,low,«what is post secondary education»
+/choose/systems-and-levels/workload-unit-meaning/,keyword_in_h1,low,«ects»
+/exams/assessment-and-results/assessment-accommodations/,numeric_claims_review,low,числа в тексте: 504
+/exams/assessment-and-results/class-rank/,keyword_in_h1,low,«class rank reporting»
+/exams/assessment-and-results/exam-olympiad-profile/,words_max,medium,519>500
+/exams/assessment-and-results/exam-session-calendar/,keyword_in_h1,low,«ap exam schedule»
+/exams/assessment-and-results/exam-session-calendar/,numeric_claims_review,low,"числа в тексте: 2026, 2026, 2026, 2026, 2026, 2026"
+/exams/assessment-and-results/exam-test-day/,keyword_in_h1,low,«test day»
+/exams/assessment-and-results/grading-scale/,density_max,medium,>1.5 %
+/exams/assessment-and-results/grading-scale/,numeric_claims_review,low,"числа в тексте: 3.0, 3.0, 3.0, 4.0, 3.0"
+/exams/assessment-and-results/olympiad-list/,numeric_claims_review,low,"числа в тексте: 4, 4"
+/exams/assessment-and-results/participation-fee/,words_max,medium,520>500
+/exams/assessment-and-results/placement-tests/,keyword_in_h1,low,«accuplacer test voucher»
+/exams/assessment-and-results/result-interpretation/,keyword_in_h1,low,«average sat score»
+/exams/assessment-and-results/result-interpretation/,numeric_claims_review,low,числа в тексте: 2026
+/exams/assessment-and-results/score-release-dates/,keyword_in_h1,low,«when do ap scores come out»
+/exams/assessment-and-results/score-release-dates/,numeric_claims_review,low,"числа в тексте: 2026, 2026, 2026, 2026, 2026"
+/exams/preparation/demo-tasks/,words_max,medium,553>500
+/exams/preparation/find-study-material/,keyword_in_h1,low,«reshu ege mathematics profile»
+/exams/preparation/find-tutor/,numeric_claims_review,low,"числа в тексте: 100, 100, 100, 100"
+/exams/preparation/practice-simulators/,words_max,medium,617>600
+/exams/preparation/practice-simulators/,keyword_in_h1,low,«reshu ege»
+/help/contacts-and-events/admissions-contact/,words_max,medium,510>500
+/help/contacts-and-events/open-day-finder/,numeric_claims_review,low,числа в тексте: 2025
+/life/living-and-support/accommodation-options/,keyword_in_h1,low,«roommate»
+/life/living-and-support/insurance-requirements/,keyword_in_h1,low,«oshc»
+/life/living-and-support/insurance-requirements/,density_max,medium,>1.5 %
+/life/living-and-support/participant-counselling-services/,words_max,medium,604>600
+/life/living-and-support/participant-counselling-services/,keyword_in_h1,low,«my student services»
+/life/visa-and-stay/entry-evidence-list/,keyword_in_h1,low,«schengen visa»
+/life/visa-and-stay/permit-procedure-selector/,keyword_in_h1,low,«visa 485»
+/life/visa-and-stay/permit-procedure-selector/,numeric_claims_review,low,"числа в тексте: 485, 482, 189, 485, 20"
+/money/costs-and-budget/additional-fees-list/,words_max,medium,610>600
+/money/costs-and-budget/additional-fees-list/,keyword_in_h1,low,«colleges with no application fee»
+/money/costs-and-budget/payment-due-date/,words_max,medium,510>500
+/money/costs-and-budget/tuition-rate-lookup/,words_max,medium,508>500
+/money/funding/eligible-cost-items/,words_max,medium,619>600
+/money/funding/eligible-cost-items/,keyword_in_h1,low,«pell grant calculator»
+/money/funding/funding-competition-rules/,keyword_in_h1,low,«when does fafsa open»
+/money/funding/funding-competition-rules/,numeric_claims_review,low,числа в тексте: 2025
+/money/funding/funding-instrument-catalog/,words_max,medium,605>600
+/money/funding/funding-instrument-catalog/,keyword_in_h1,low,«scholarship»
+/money/funding/funding-instrument-catalog/,numeric_claims_review,low,"числа в тексте: 529, 529, 529, 529"
+/recognition/qualifications/choose-recognition-procedure/,density_max,medium,>1.5 %
+/recognition/qualifications/identify-qualification-type/,keyword_in_h1,low,«but (bachelor of technology)»
+/search/,meta>=50,medium,30
+/study/early-childhood-care/childcare-center-profile/,words_max,medium,512>500
+/study/early-childhood-care/find-childcare-nearby/,keyword_in_h1,low,«daycares near me»
+/study/institutions/campus-visit-prep/,keyword_in_h1,low,«questions to ask at an interview»
+/study/institutions/college-types/,keyword_in_h1,low,«hbcu»
+/study/institutions/college-types/,numeric_claims_review,low,"числа в тексте: 985, 211"
+/study/institutions/department-card/,words_max,medium,531>500
+/study/institutions/official-service-navigator/,words_max,medium,266>250
+/study/institutions/official-service-navigator/,keyword_in_h1,low,«miur»
+/study/institutions/organisation-ambiguity/,keyword_in_h1,low,«loyola»
+/study/institutions/organisation-lookup/,words_max,medium,546>500
+/study/institutions/study-site-card/,words_max,medium,549>500
+/study/intakes/delivery-duration/,words_max,medium,502>500
+/study/intakes/find-programme-delivery/,numeric_claims_review,low,"числа в тексте: 15, 50"
+/study/intakes/intake-calendar/,keyword_in_h1,low,«holiday april 2026 zone b»
+/study/intakes/intake-calendar/,numeric_claims_review,low,"числа в тексте: 2026, 15, 50, 2026, 2026, 2026"
+/study/intakes/online-study-limits/,keyword_in_h1,low,«pros and cons of online school»
+/study/k12-programmes-and-support/school-curriculum/,keyword_in_h1,low,«khan academy sat»
+/study/k12-programmes-and-support/special-needs-support/,keyword_in_h1,low,«segpa»
+/study/k12-school-choice/best-schools-ranking/,keyword_in_h1,low,«top academy»
+/study/k12-school-choice/boarding-military-schools/,density_max,medium,>1.5 %
+/study/k12-school-choice/official-school-portal/,keyword_in_h1,low,«myschools»
+/study/k12-school-choice/private-school-cost/,words_max,medium,511>500
+/study/k12-school-choice/school-reviews/,words_max,medium,525>500
+/study/k12-school-choice/school-statistics/,words_max,medium,506>500
+/study/outcomes-and-rankings/completion-rate/,words_max,medium,506>500
+/study/outcomes-and-rankings/education-statistics/,keyword_in_h1,low,«apa itu pisa»
+/study/outcomes-and-rankings/quality-indicator/,words_max,medium,537>500
+/study/programmes/classifier-entry-definition/,words_max,medium,528>500
+/study/programmes/combined-programme-structure/,keyword_in_h1,low,«dual studies»
+/study/programmes/combined-programme-structure/,numeric_claims_review,low,числа в тексте: 2026
+/study/programmes/completion-requirements/,keyword_in_h1,low,«red diploma: 4»
+/study/programmes/curriculum-structure/,words_max,medium,525>500
+/study/programmes/field-of-study-content/,keyword_in_h1,low,«zoology»
+/study/programmes/programme-card/,words_max,medium,503>500
+/study/search-and-compare/filter-intakes/,numeric_claims_review,low,"числа в тексте: 15, 50"
+/study/search-and-compare/filter-organisations/,keyword_in_h1,low,«schools near me»
+/study/search-and-compare/filter-programme-deliveries/,numeric_claims_review,low,"числа в тексте: 15, 50, 086"
+/study/status-and-accreditation/registry-entry-meaning/,keyword_in_h1,low,«acics»
+/studying/progress/advanced-study-formats/,keyword_in_h1,low,«dual enrollment»
+/studying/transfer-and-completion/study-suspension-rules/,keyword_in_h1,low,«akadem student leave what it is»
+/studying/transfer-and-completion/withdrawal-rules/,keyword_in_h1,low,«should i drop out of university»
