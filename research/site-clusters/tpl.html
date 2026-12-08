@@ -1,0 +1,173 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Карта кластеров запросов по страницам сайта</title>
+<style>
+:root{--bg:#f8f8f8;--ink:#101010;--mut:#6b6b6b;--card:#fff;--line:#e4e1d8;--gold:#c0a870;--g2:#8a7640;--red:#a4402f;--grn:#2f7a56}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.45 -apple-system,"Segoe UI",Roboto,"DejaVu Sans",sans-serif}
+header{background:var(--ink);color:#fff;padding:18px 20px 0}h1{margin:0 0 4px;font-size:20px}.sub{color:#bdb8a8;font-size:12.5px;max-width:980px}
+.scopes{display:flex;flex-wrap:wrap;gap:6px;margin:14px 0 0;padding-bottom:12px}
+.scopes button{border:1px solid #444;background:transparent;color:#ddd;border-radius:16px;padding:5px 12px;cursor:pointer;font-size:13px}
+.scopes button.on{background:var(--gold);border-color:var(--gold);color:#101010;font-weight:600}
+main{padding:16px 20px 60px;max-width:1280px;margin:0 auto}
+.tabs{display:flex;gap:4px;border-bottom:1px solid var(--line);margin:0 0 14px;flex-wrap:wrap}
+.tabs button{border:0;background:none;padding:9px 14px;cursor:pointer;font-size:14px;color:var(--mut);border-bottom:3px solid transparent}
+.tabs button.on{color:var(--ink);border-color:var(--gold);font-weight:600}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin-bottom:14px}
+.k{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:10px 12px}.k b{display:block;font-size:22px}.k span{color:var(--mut);font-size:12px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-bottom:14px}
+.bar{display:flex;height:22px;border-radius:5px;overflow:hidden;margin:8px 0}.bar i{display:block;height:100%}
+.leg{display:flex;flex-wrap:wrap;gap:12px;font-size:12.5px;color:#333}.leg u{display:inline-block;width:11px;height:11px;border-radius:2px;margin-right:5px;vertical-align:-1px;text-decoration:none}
+.tools{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:10px}
+.tools input[type=search]{padding:7px 10px;border:1px solid var(--line);border-radius:7px;min-width:260px;font-size:14px}
+.chip{border:1px solid var(--line);background:#fff;border-radius:14px;padding:4px 10px;cursor:pointer;font-size:12.5px}.chip.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+table{width:100%;border-collapse:collapse;background:var(--card)}th,td{padding:6px 8px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:12px;color:var(--mut);font-weight:600;position:sticky;top:0;background:#faf9f4;cursor:default}th.r,td.r{text-align:right;white-space:nowrap}
+tr.sec td{background:#efece2;font-weight:700;padding:8px}tr.br td{background:#f6f4ec;font-weight:600}
+tr.pg{cursor:pointer}tr.pg:hover td{background:#fbf9f1}tr.cl td{background:#fffdf7;font-size:13px}tr.cl td:first-child{padding-left:34px}
+.code{font:11.5px ui-monospace,Menlo,monospace;color:var(--g2)}.type{font-size:11px;border:1px solid var(--line);border-radius:4px;padding:0 4px;color:var(--mut);margin-left:6px}
+.t{display:inline-block;min-width:26px;text-align:center;font-size:11.5px;font-weight:700;padding:1px 6px;border-radius:4px}
+.t0{background:#101010;color:#fff}.t1{background:var(--gold);color:#101010}.t2{background:#e7e4da;color:#555}.t3,.t4{background:#f2f2f2;color:#999}
+.sp{display:inline-block;height:8px;background:var(--gold);border-radius:3px;vertical-align:middle;margin-right:6px}
+.q{font-size:12.5px;color:#333}.q span{display:inline-block;background:#f3f1e8;border-radius:4px;margin:2px 4px 2px 0;padding:1px 6px}.q span.lw{color:#999;background:#f6f6f6;font-style:italic}.q b{color:var(--g2);font-weight:600}
+.warn{color:var(--red);font-size:12px}.mut{color:var(--mut)}
+.heat td.h{text-align:center;font-size:11.5px;padding:3px}.heat th{cursor:pointer}
+.note{font-size:13px;color:#333;max-width:980px}.note h3{margin:16px 0 4px;font-size:15px}.note li{margin:3px 0}
+mark{background:#ffe9a8}
+@media(max-width:700px){main{padding:12px}.hide-s{display:none}}
+</style></head><body>
+<header><h1>Кластеры запросов по страницам сайта</h1>
+<div class="sub">Дерево сайта v3.0 (436 страниц, docs/33) × разметка 2,7 млн английских формулировок (docs/37). Мир и 14 рынков. Рабочая версия: разметка машинная, точность до страницы 49 %, ручной проверки нет.</div>
+<div class="scopes" id="scopes"></div></header>
+<main><div class="tabs" id="tabs"></div><div id="view"></div></main>
+<script>
+const D=/*DATA*/null;
+const TN=['ВЧ','СЧ','НЧ','без частоты','—'];const SN=['Страница','Страница, слабая разметка','Вне образования','Вход в сервис','Не определено','Нужна новая страница'];
+const MKN={ALL:'Мир',AE:'ОАЭ',AU:'Австралия',CA:'Канада',CH:'Швейцария',CN:'Китай',DE:'Германия',ES:'Испания',FR:'Франция',HK:'Гонконг',IT:'Италия',RU:'Россия',SG:'Сингапур',UK:'Великобритания',US:'США'};
+const F=n=>Math.round(n).toLocaleString('ru-RU');const P=(x,d=1)=>x.toFixed(d).replace('.',',')+' %';
+const S={sc:'ALL',tab:'pages',q:'',tier:new Set(),type:'',weak:false,open:new Set(),hs:'ALL',hdir:-1};
+const meta=D.meta,CI={};meta.forEach((m,i)=>CI[i]=m);
+const LEAF={};D.tree.forEach(s=>s.b.forEach(b=>b.l.forEach(l=>LEAF[l.c]=Object.assign({sec:s.n,br:b.n,bc:b.c},l))));
+const esc=s=>String(s).replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'}[c]));
+function derive(sc){
+  const R=D.rows[sc].map(r=>({i:r[0],cid:meta[r[0]][0],leaf:meta[r[0]][1],fam:meta[r[0]][2],ph:r[1],vol:r[2],sh:r[3],tier:r[4],low:r[5],hf:r[6],mf:r[7],lf:r[8],z:r[9],st:r[10],top:r[11],ry:r[12]||0}));
+  const pages={};
+  R.forEach(r=>{if(r.st>1)return;const p=pages[r.leaf]||(pages[r.leaf]={leaf:r.leaf,cl:[],ph:0,vol:0,sh:0,lw:0,hf:0,mf:0,lf:0,z:0,ry:0});p.cl.push(r);p.ph+=r.ph;p.vol+=r.vol;p.sh+=r.sh;p.lw+=r.low*r.ph;p.hf+=r.hf;p.mf+=r.mf;p.lf+=r.lf;p.z+=r.z;p.ry+=r.ry});
+  const pl=Object.values(pages).sort((a,b)=>b.sh-a.sh);const tot=pl.reduce((s,p)=>s+p.sh,0)||1;let c=0;
+  pl.forEach(p=>{p.low=p.lw/Math.max(p.ph,1);p.tier=p.sh<=0?3:(c/tot<0.5?0:(c/tot<0.8?1:2));c+=Math.max(p.sh,0)});
+  const out=R.filter(r=>r.st>1).sort((a,b)=>b.sh-a.sh);
+  return{R,pages,pl,out};
+}
+const CACHE={};const dv=()=>CACHE[S.sc]||(CACHE[S.sc]=derive(S.sc));
+function init(){
+  document.getElementById('scopes').innerHTML=D.mk.map(m=>`<button data-m="${m}">${MKN[m]}</button>`).join('');
+  document.querySelectorAll('#scopes button').forEach(b=>b.onclick=()=>{S.sc=b.dataset.m;S.open=new Set();render()});
+  const T=[['pages','Страницы и кластеры'],['unas','Не разобранное'],['mat','Рынки: матрица'],['how','Как читать и ограничения']];
+  document.getElementById('tabs').innerHTML=T.map(t=>`<button data-t="${t[0]}">${t[1]}</button>`).join('');
+  document.querySelectorAll('#tabs button').forEach(b=>b.onclick=()=>{S.tab=b.dataset.t;render()});
+  render();
+}
+function kpis(d){
+  const R=d.R;const pg=R.filter(r=>r.st<=1);const sum=(a,f)=>a.reduce((s,x)=>s+f(x),0);
+  const ph=sum(R,r=>r.ph);const tc=[0,0,0,0];pg.forEach(r=>{if(r.tier<4)tc[r.tier]++});
+  const qs=sum(R,r=>r.hf),qm=sum(R,r=>r.mf),ql=sum(R,r=>r.lf),qz=sum(R,r=>r.z);
+  const shares=[0,0,0,0,0,0];R.forEach(r=>shares[r.st]+=r.sh);const T=shares.reduce((a,b)=>a+b,0)||1;
+  const col=['#101010','#c0a870','#c9c4b3','#9a9a9a','#d8a090','#7fb69a'];
+  const unas=shares[2]+shares[3]+shares[4]+shares[5];
+  return `<div class="kpis">
+  <div class="k"><b>${F(pg.length)}</b><span>кластеров на страницах (${F(R.length-pg.length)} вне дерева)</span></div>
+  <div class="k"><b>${F(Object.keys(d.pages).length)} из 436</b><span>страниц дерева получили запросы</span></div>
+  <div class="k"><b>${F(ph)}</b><span>уникальных запросов${S.sc==='ALL'?'':''}</span></div>
+  <div class="k"><b>${tc[0]} / ${tc[1]} / ${tc[2]}</b><span>кластеров ВЧ / СЧ / НЧ</span></div>
+  <div class="k"><b>${F(qs)} / ${F(qm)} / ${F(ql)}</b><span>запросов ВЧ / СЧ / НЧ (+ ${F(qz)} без частоты)</span></div>
+  <div class="k"><b>${P(unas/T*100*1)}</b><span>объёма вне страниц дерева или не определено</span></div></div>
+  <div class="card"><b>Доля объёма по статусу</b> <span class="mut">(${S.sc==='ALL'?'среднее по 14 рынкам с равным весом':'доля объёма рынка'})</span>
+  <div class="bar">${shares.map((s,i)=>`<i title="${SN[i]} ${P(s/T*100)}" style="width:${s/T*100}%;background:${col[i]}"></i>`).join('')}</div>
+  <div class="leg">${shares.map((s,i)=>s>0?`<span><u style="background:${col[i]}"></u>${SN[i]} ${P(s/T*100)}</span>`:'').join('')}</div>
+  <div class="mut" style="margin-top:6px;font-size:12px">«Слабая разметка» — кластер, где 50 % и более запросов размечены с низкой уверенностью: страница названа, но верить ей нельзя.</div></div>`;
+}
+function volHead(){return S.sc==='ALL'?'Объём 13 рынков, мес.':(S.sc==='RU'?'Объём Яндекс, мес.':'Объём Google, мес.')}
+function pagesView(d){
+  const q=S.q.trim().toLowerCase();
+  const match=p=>{if(!q)return true;const L=LEAF[p.leaf];if((L.n+' '+p.leaf+' '+L.br).toLowerCase().includes(q))return true;return p.cl.some(c=>c.fam.toLowerCase().includes(q)||c.top.some(t=>t[0].includes(q)))};
+  const flt=p=>(!S.tier.size||S.tier.has(p.tier))&&(!S.type||LEAF[p.leaf].t===S.type)&&(!S.weak||p.low>=0.5)&&match(p);
+  const types=[...new Set(Object.values(LEAF).map(l=>l.t))].sort();
+  let h=`<div class="tools"><input type="search" id="q" placeholder="страница, кластер или запрос" value="${esc(S.q)}">
+  ${['ВЧ','СЧ','НЧ'].map((n,i)=>`<span class="chip ${S.tier.has(i)?'on':''}" data-tier="${i}">страница ${n}</span>`).join('')}
+  <span class="chip ${S.weak?'on':''}" data-weak="1">слабая разметка</span>
+  <select id="ty"><option value="">все типы страниц</option>${types.map(t=>`<option ${S.type===t?'selected':''}>${t}</option>`).join('')}</select>
+  <span class="chip" id="exp">развернуть всё</span></div>
+  <table><thead><tr><th>Страница дерева</th><th class="r">Кластеров</th><th class="r">Запросов</th><th class="r">${volHead()}</th><th class="r">Доля</th><th>Уровень</th><th class="r hide-s">Слабая разметка</th></tr></thead><tbody>`;
+  D.tree.forEach(s=>{let secRows='',secSh=0,secPh=0;
+    s.b.forEach(b=>{const ps=b.l.map(l=>d.pages[l.c]).filter(Boolean).filter(flt);if(!ps.length)return;
+      const bs=ps.reduce((a,p)=>a+p.sh,0),bp=ps.reduce((a,p)=>a+p.ph,0);secSh+=bs;secPh+=bp;
+      secRows+=`<tr class="br"><td>${esc(b.n)} <span class="code">${b.c}</span></td><td class="r">${ps.reduce((a,p)=>a+p.cl.length,0)}</td><td class="r">${F(bp)}</td><td></td><td class="r">${P(bs)}</td><td></td><td></td></tr>`;
+      ps.sort((a,b)=>b.sh-a.sh).forEach(p=>{const L=LEAF[p.leaf],op=S.open.has(p.leaf)||(q&&p.cl.some(c=>c.top.some(t=>t[0].includes(q))));
+        secRows+=`<tr class="pg" data-l="${p.leaf}"><td>${op?'▾':'▸'} ${esc(L.n)} <span class="code">${p.leaf}</span><span class="type">${L.t}</span></td><td class="r">${p.cl.length}</td><td class="r">${F(p.ph)}</td><td class="r">${F(S.sc==='ALL'?p.vol:p.vol)}</td><td class="r"><span class="sp" style="width:${Math.min(60,p.sh*8)}px"></span>${P(p.sh,2)}</td><td><span class="t t${p.tier}">${TN[p.tier]}</span></td><td class="r hide-s ${p.low>=.5?'warn':'mut'}">${Math.round(p.low*100)} %</td></tr>`;
+        if(op)p.cl.slice().sort((a,b)=>b.sh-a.sh).forEach(c=>{secRows+=`<tr class="cl"><td>${c.fam==='(все)'?'вся страница':'«'+esc(c.fam)+'»'} <span class="mut">${c.st==1?'· слабая разметка':''}</span>
+          <div class="q">${c.top.slice(0,8).map(t=>`<span class="${t[2]===0?'lw':''}" title="${t[2]===2?'уверенно':t[2]===1?'средне':'низкая уверенность'}">${esc(t[0])} <b>${F(t[1])}</b></span>`).join('')}</div></td>
+          <td class="r"></td><td class="r">${F(c.ph)}<div class="mut" style="font-size:11px">ВЧ ${c.hf} · СЧ ${c.mf} · НЧ ${c.lf}</div></td><td class="r">${F(c.vol)}</td><td class="r">${P(c.sh,2)}</td><td><span class="t t${c.tier}">${TN[c.tier]}</span></td><td class="r hide-s ${c.low>=.5?'warn':'mut'}">${Math.round(c.low*100)} %</td></tr>`})})});
+    if(secRows)h+=`<tr class="sec"><td>${esc(s.n)}</td><td></td><td class="r">${F(secPh)}</td><td></td><td class="r">${P(secSh)}</td><td></td><td></td></tr>`+secRows});
+  const empty=Object.keys(LEAF).filter(c=>!d.pages[c]).length;
+  return h+`</tbody></table><p class="mut">Без запросов в этой области: ${empty} страниц из ${Object.keys(LEAF).length}. Список — на вкладке «Не разобранное».</p>`;
+}
+function unasView(d){
+  const rows=d.out;const T=rows.reduce((a,r)=>a+r.sh,0);
+  let h=`<div class="card"><b>За пределами дерева</b><div class="mut" style="font-size:12.5px">Запросы, которым не нашлось страницы: вне образования, вход в сервис, не определено, нужна новая страница. Это ${P(T)} объёма области.</div></div><table><thead><tr><th>Группа</th><th class="r">Запросов</th><th class="r">Доля</th><th>Лучшие запросы</th></tr></thead><tbody>`;
+  rows.forEach(r=>{const nm=r.leaf.startsWith('NEW:')?'Нужна новая страница: '+r.leaf.slice(4):(D.nt[r.leaf]||r.leaf);
+    h+=`<tr><td>${esc(nm)} <span class="code">${esc(r.leaf)}</span></td><td class="r">${F(r.ph)}</td><td class="r">${P(r.sh,2)}</td><td class="q">${r.top.slice(0,10).map(t=>`<span>${esc(t[0])} <b>${F(t[1])}</b></span>`).join('')}</td></tr>`});
+  h+=`</tbody></table>`;
+  const weak=d.R.filter(r=>r.st===1).sort((a,b)=>b.sh-a.sh).slice(0,40);
+  h+=`<div class="card" style="margin-top:16px"><b>Крупнейшие кластеры со слабой разметкой</b><div class="mut" style="font-size:12.5px">Страница названа моделью с низкой уверенностью у половины запросов и более. Сюда попадают названия без образовательных слов; проверять выборочно. Показаны 40 крупнейших из ${F(d.R.filter(r=>r.st===1).length)}.</div></div>
+  <table><thead><tr><th>Кластер</th><th class="r">Запросов</th><th class="r">Доля</th><th class="r">Слабая разметка</th><th>Лучшие запросы</th></tr></thead><tbody>`;
+  weak.forEach(r=>{const L=LEAF[r.leaf];h+=`<tr><td>${esc(L.n)} <span class="code">${r.leaf}</span> · ${esc(r.fam)}</td><td class="r">${F(r.ph)}</td><td class="r">${P(r.sh,2)}</td><td class="r warn">${Math.round(r.low*100)} %</td><td class="q">${r.top.slice(0,8).map(t=>`<span class="${t[2]===0?'lw':''}">${esc(t[0])} <b>${F(t[1])}</b></span>`).join('')}</td></tr>`});
+  h+=`</tbody></table>`;
+  const emp=D.tree.map(s=>({n:s.n,b:s.b.map(b=>({n:b.n,l:b.l.filter(l=>!d.pages[l.c])})).filter(b=>b.l.length)})).filter(s=>s.b.length);
+  h+=`<div class="card" style="margin-top:16px"><b>Страницы дерева без запросов в этой области</b><div class="mut" style="font-size:12.5px">Либо спроса нет в выгрузках (источники — сайты-справочники и вузы), либо модель не отнесла к ним ни одной фразы. Отличить эти случаи по данным нельзя.</div>
+  ${emp.map(s=>`<p style="margin:8px 0 2px"><b>${esc(s.n)}</b></p>`+s.b.map(b=>`<div class="q">${esc(b.n)}: ${b.l.map(l=>`<span>${esc(l.n)} <b class="code">${l.c}</b></span>`).join('')}</div>`).join('')).join('')}</div>`;
+  return h;
+}
+function matView(){
+  const sc=D.mk.filter(m=>m!=='ALL');const cells={};
+  sc.forEach(m=>{CACHE[m]||(CACHE[m]=derive(m));for(const [l,p] of Object.entries(CACHE[m].pages)){(cells[l]=cells[l]||{})[m]=p.sh}});
+  const g=(CACHE.ALL||(CACHE.ALL=derive('ALL')));
+  const ls=Object.keys(cells);const key=S.hs;
+  const val=l=>key==='ALL'?(g.pages[l]?g.pages[l].sh:0):((cells[l]||{})[key]||0);
+  ls.sort((a,b)=>val(b)-val(a));if(S.hdir>0)ls.reverse();
+  const mx=Math.max(...ls.flatMap(l=>sc.map(m=>(cells[l]||{})[m]||0)));
+  let h=`<div class="card"><b>Доля объёма рынка по страницам, %</b><div class="mut" style="font-size:12.5px">Строка — страница дерева, столбец — рынок. Цвет — доля объёма внутри рынка (корень шкалы). Клик по заголовку — сортировка. Различия профилей спроса видны по строкам: страница сильна на одних рынках и пуста на других.</div></div>
+  <table class="heat"><thead><tr><th>Страница</th><th data-h="ALL">Мир</th>${sc.map(m=>`<th data-h="${m}">${m}</th>`).join('')}</tr></thead><tbody>`;
+  ls.slice(0,150).forEach(l=>{h+=`<tr><td>${esc(LEAF[l].n)} <span class="code">${l}</span></td><td class="h">${g.pages[l]?P(g.pages[l].sh,2):''}</td>${sc.map(m=>{const v=(cells[l]||{})[m]||0;const a=Math.sqrt(v/mx);return `<td class="h" style="background:rgba(192,168,112,${a.toFixed(2)})">${v?v.toFixed(2).replace('.',','):''}</td>`}).join('')}</tr>`});
+  return h+`</tbody></table><p class="mut">Показаны 150 страниц с наибольшей долей по выбранному столбцу из ${ls.length} с запросами.</p>`;
+}
+function howView(){return `<div class="note">
+<h3>Что это</h3><ul><li><b>Страница</b> — лист дерева сайта (docs/33, v3.0): 436 страниц, у каждой адрес и тип. Это карта «до онтологии V4»; карта V4 (docs/38) сохранена и не заменена.</li>
+<li><b>Кластер</b> — страница × семейство. Семейство — лексическая подгруппа внутри страницы (например, «tuition» в «Тариф обучения»). Страницы с менее чем 300 запросами не делятся: кластер равен странице. Состав семейств выбран по доле фраз с усреднением по рынкам (равный вес), не по смыслу.</li>
+<li><b>Всего кластеров:</b> в мире — ${F(D.rows.ALL.length)}, из них на страницах дерева ${F(D.rows.ALL.filter(r=>r[10]<=1).length)}.</li></ul>
+<h3>Частотные уровни</h3><ul><li><b>Запрос:</b> ВЧ — 1000 и больше в месяц, СЧ — 100–999, НЧ — 1–99, без частоты — 0. В мире — по лучшему рынку.</li>
+<li><b>Кластер и страница:</b> по Парето внутри области. ВЧ — кластеры, дающие первые 50 % объёма страничных кластеров, СЧ — до 80 %, НЧ — остаток. Пороги — выбор автора; в хвосте почти всегда подавляющее большинство кластеров.</li></ul>
+<h3>Объём</h3><ul><li>Рынки, кроме России: Google, Ahrefs, месяц; максимум по строкам одной пары (поисковый рынок, фраза), затем сумма по поисковым рынкам. Россия: keys.so, Яндекс. Метрики разных поставщиков не складываются.</li>
+<li>«Мир»: колонка объёма — сумма 13 рынков без России; доля — среднее долей по 14 рынкам с равным весом (Россия даёт 64 % наблюдений и иначе заглушила бы остальные).</li>
+<li>UK: 12 787 строк с неизвестным поставщиком в объём не входят.</li></ul>
+<h3>Ограничения</h3><ul>
+<li>Разметка машинная: совпадение с независимым проходом моделей до страницы 49 %, до ветви 59 %. Человек не проверял. По кластеру с низкой уверенностью (колонка «слабая разметка») верить цифрам нельзя.</li>
+<li>Около 1,46 млн из 2,7 млн фраз не содержат образовательной лексики (названия, имена); модель отнесла многие к карточке организации с низкой уверенностью. Поэтому крупнейшие кластеры «другое» в карточке организации и профессии наполовину шум.</li>
+<li>Источники — выгрузки трафика сайтов-справочников и вузов, не общая поисковая статистика. Спрос перекошен в сторону «найти организацию по названию». Запросы о страхах родителя и скрининге в данных не найдены, центральная гипотеза этими данными не проверяется.</li>
+<li>Перевод фраз машинный; российские запросы сведены с остальными по английской форме.</li>
+<li>Страницы без запросов — это отсутствие в выгрузках или в разметке, а не доказательство отсутствия спроса.</li></ul></div>`}
+function render(){
+  document.querySelectorAll('#scopes button').forEach(b=>b.classList.toggle('on',b.dataset.m===S.sc));
+  document.querySelectorAll('#tabs button').forEach(b=>b.classList.toggle('on',b.dataset.t===S.tab));
+  const d=dv();let h='';
+  if(S.tab==='pages')h=kpis(d)+pagesView(d);else if(S.tab==='unas')h=kpis(d)+unasView(d);else if(S.tab==='mat')h=matView();else h=howView();
+  document.getElementById('view').innerHTML=h;wire();
+}
+function wire(){
+  const q=document.getElementById('q');if(q){q.oninput=()=>{S.q=q.value;const p=q.selectionStart;render();const n=document.getElementById('q');n.focus();n.setSelectionRange(p,p)}}
+  document.querySelectorAll('[data-tier]').forEach(c=>c.onclick=()=>{const i=+c.dataset.tier;S.tier.has(i)?S.tier.delete(i):S.tier.add(i);render()});
+  document.querySelectorAll('[data-weak]').forEach(c=>c.onclick=()=>{S.weak=!S.weak;render()});
+  const ty=document.getElementById('ty');if(ty)ty.onchange=()=>{S.type=ty.value;render()};
+  document.querySelectorAll('tr.pg').forEach(r=>r.onclick=()=>{const l=r.dataset.l;S.open.has(l)?S.open.delete(l):S.open.add(l);render()});
+  const ex=document.getElementById('exp');if(ex)ex.onclick=()=>{const all=Object.keys(dv().pages);S.open=S.open.size?new Set():new Set(all);render()};
+  document.querySelectorAll('[data-h]').forEach(t=>t.onclick=()=>{if(S.hs===t.dataset.h)S.hdir*=-1;else{S.hs=t.dataset.h;S.hdir=-1}render()});
+}
+init();
+</script></body></html>
