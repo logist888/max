@@ -1,0 +1,4539 @@
+{
+"leaves": {
+"Q01.01": {
+"n": "Educational goal statement",
+"a": "Identify the learner's request",
+"r": "formulated educational goal with its holder",
+"b": [
+"Formulated educational goal",
+"Goal holder",
+"Learner's initial request"
+]
+},
+"Q01.02": {
+"n": "Interpreting diagnostic results",
+"a": "Interpret the diagnostic",
+"r": "result of measuring interests or abilities with its method",
+"b": [
+"Interest or ability measurement result",
+"Measurement method"
+]
+},
+"Q01.03": {
+"n": "Profile of mandatory constraints",
+"a": "Establish choice constraints",
+"r": "individual profile of mandatory requirements",
+"b": [
+"Individual mandatory requirements profile",
+"List of established constraints"
+]
+},
+"Q01.04": {
+"n": "Personal preferences profile",
+"a": "Record personal preferences",
+"r": "profile of desirable parameters and priorities",
+"b": [
+"Desirable parameters profile",
+"Preference priorities"
+]
+},
+"Q01.05": {
+"n": "Route from desired role to study",
+"a": "Link the desired role to study",
+"r": "route from current preparation to competencies and qualification",
+"b": [
+"Route from current preparation to qualification",
+"Competencies at each route stage",
+"Target qualification"
+]
+},
+"Q01.06": {
+"n": "Next step of the route",
+"a": "Determine the next step",
+"r": "next action with its entry condition and result",
+"b": [
+"Next action",
+"Step entry condition",
+"Step result"
+]
+},
+"Q01.07": {
+"n": "Fallback route",
+"a": "Build a fallback route",
+"r": "alternative sequence of actions for a known risk",
+"b": [
+"Known route risk",
+"Alternative sequence of actions"
+]
+},
+"Q01.08": {
+"n": "Conflicts between mandatory constraints",
+"a": "Identify a conflict between mandatory route constraints",
+"r": "list of incompatible requirements with the basis",
+"b": [
+"List of incompatible requirements",
+"Basis of incompatibility for each pair"
+]
+},
+"Q01.09": {
+"n": "Starting point of the route",
+"a": "Establish the starting point of the route",
+"r": "confirmed state of the person's education as of a date",
+"b": [
+"Confirmed state of the person's education",
+"Confirmation date"
+]
+},
+"Q01.10": {
+"n": "Agreeing the goal with the legal representative",
+"a": "Agree the goal between the learner and the legal representative",
+"r": "recorded shared goal or remaining disagreement",
+"b": [
+"Recorded shared goal",
+"Remaining disagreement"
+]
+},
+"Q01.11": {
+"n": "Route feasibility check by deadlines",
+"a": "Check whether the sequence of steps is achievable within deadlines",
+"r": "calculated time feasibility of the route",
+"b": [
+"Sequence of steps with deadlines",
+"Calculated time feasibility of the route"
+]
+},
+"Q01.12": {
+"n": "Route revision after changes",
+"a": "Revise the route after circumstances change",
+"r": "new version of the individual plan with the reason for change",
+"b": [
+"New version of the individual plan",
+"Reason for change",
+"Changed circumstance"
+]
+},
+"Q01.13": {
+"n": "Value of a skill for a personal goal",
+"a": "Determine the value of a specific skill for a personal goal",
+"r": "expected educational outcome linked to the goal",
+"b": [
+"Link between skill and personal goal",
+"Expected educational outcome"
+]
+},
+"Q02.01": {
+"n": "Education system framework",
+"a": "Establish the education framework",
+"r": "description of the applicable system and its boundaries",
+"b": [
+"Description of the applicable system",
+"System boundaries"
+]
+},
+"Q02.02": {
+"n": "Position of a stage in the framework",
+"a": "Determine the position of the stage",
+"r": "place of the level in a specific framework",
+"b": [
+"Place of the level in a specific framework",
+"Framework name"
+]
+},
+"Q02.03": {
+"n": "Explaining the formal study mode",
+"a": "Explain the formal study mode",
+"r": "meaning of the mode with its regulatory context",
+"b": [
+"Meaning of the study mode",
+"Regulatory context of the mode"
+]
+},
+"Q02.04a": {
+"n": "Entry age for a stage",
+"a": "Determine the normative entry age for a stage",
+"r": "age rule with the reference date and exceptions",
+"b": [
+"Normative age rule",
+"Age reference date",
+"Exceptions to the rule"
+]
+},
+"Q02.04b": {
+"n": "Typical preceding stage",
+"a": "Determine the typical preceding stage",
+"r": "position in the specified education system and the transition rule",
+"b": [
+"Position in the specified education system",
+"Transition rule"
+]
+},
+"Q02.05": {
+"n": "Transition scheme between stages",
+"a": "Find the typical transition between stages",
+"r": "transition scheme with conditions",
+"b": [
+"Typical transition scheme",
+"Transition conditions"
+]
+},
+"Q02.06": {
+"n": "Role of a preparatory stage",
+"a": "Determine the role of the preparatory stage",
+"r": "position of the preparation relative to the target stage",
+"b": [
+"Position of preparation relative to the target stage",
+"Purpose of the preparatory stage"
+]
+},
+"Q02.07": {
+"n": "Mapping levels across systems",
+"a": "Map the systems to each other",
+"r": "mapping of levels with the basis and the limit of equivalence",
+"b": [
+"Mapping of levels of one system onto another",
+"Basis of mapping",
+"Limit of equivalence"
+]
+},
+"Q02.08": {
+"n": "Compulsory education",
+"a": "Establish whether education is compulsory",
+"r": "applicable rule for age, status and jurisdiction",
+"b": [
+"Applicable rule",
+"Person's age, status and jurisdiction"
+]
+},
+"Q02.09": {
+"n": "Competent authority for an education stage",
+"a": "Determine the competent authority for an education stage",
+"r": "responsible authority in a specific system",
+"b": [
+"Responsible authority",
+"Specific system and stage"
+]
+},
+"Q02.10": {
+"n": "Family and home education",
+"a": "Establish how family or home education is organised",
+"r": "mode defined in the system and its grounds",
+"b": [
+"Mode defined in the system",
+"Grounds for the mode"
+]
+},
+"Q02.11": {
+"n": "Study workload unit in a system",
+"a": "Explain the study workload unit in the system",
+"r": "definition of the measure and its scope",
+"b": [
+"Definition of the measure",
+"Scope of the measure"
+]
+},
+"Q02.12": {
+"n": "Place of a short qualification in the framework",
+"a": "Check the place of a short qualification in the framework",
+"r": "presence or absence of the outcome's position in the specified framework",
+"b": [
+"Presence or absence of position in the framework",
+"Specified framework"
+]
+},
+"Q02.13": {
+"n": "Rule for adult education",
+"a": "Find the system-wide rule for adult education",
+"r": "norm in force for the specified category and stage",
+"b": [
+"Norm for the specified category and stage",
+"Scope of the norm"
+]
+},
+"Q03.01": {
+"n": "Institution profile",
+"a": "Find a specific institution",
+"r": "verified identity and name variants",
+"b": [
+"Verified institution identity",
+"Name variants"
+]
+},
+"Q03.02": {
+"n": "Department profile",
+"a": "Find a department",
+"r": "department profile and its place in the institution",
+"b": [
+"Department profile",
+"Department's place in the institution"
+]
+},
+"Q03.03": {
+"n": "Study site profile",
+"a": "Find a site",
+"r": "study venue profile with address and affiliation",
+"b": [
+"Study venue profile",
+"Site address",
+"Link to the institution"
+]
+},
+"Q03.04": {
+"n": "Institution staff member or representative",
+"a": "Find a staff member or representative",
+"r": "person with a confirmed role in the relevant process",
+"b": [
+"Person with a confirmed role",
+"Process in which the role acts"
+]
+},
+"Q03.05a": {
+"n": "Check of the institution's role as provider",
+"a": "Establish the institution's participation as provider",
+"r": "confirmed role in a specific programme offering",
+"b": [
+"Confirmed role of the institution",
+"Specific programme offering"
+]
+},
+"Q03.05b": {
+"n": "Institution responsible for awarding",
+"a": "Establish the institution responsible for awarding",
+"r": "confirmed participant for a specific qualification; the check of formal authority remains Q08.04",
+"b": [
+"Confirmed awarding participant",
+"Specific qualification",
+"Link to the formal authority check"
+]
+},
+"Q03.06": {
+"n": "Distinguishing institutions with the same name",
+"a": "Resolve institution name ambiguity",
+"r": "distinction between branches, brands, groups and legal participants",
+"b": [
+"Distinguishing branches, brands and groups",
+"Distinguishing legal participants"
+]
+},
+"Q03.07": {
+"n": "Legal entity behind an education brand",
+"a": "Establish the legal participant behind an education brand",
+"r": "identified legal entity for a specific role",
+"b": [
+"Identified legal entity",
+"Entity's role in a specific situation"
+]
+},
+"Q03.08": {
+"n": "Operating status of a site",
+"a": "Establish the current operating status of a site",
+"r": "confirmed state of the site as of a given date",
+"b": [
+"Confirmed state of the site",
+"State date"
+]
+},
+"Q03.11": {
+"n": "Instructor profile for a programme offering",
+"a": "Find the instructor profile for a specific programme offering",
+"r": "confirmed participant and their role",
+"b": [
+"Confirmed offering participant",
+"Participant's role"
+]
+},
+"Q03.12": {
+"n": "Institution's network membership",
+"a": "Establish the institution's network membership",
+"r": "confirmed link between the institution and the network in a given period",
+"b": [
+"Confirmed link between institution and network",
+"Period of the link"
+]
+},
+"Q04.01": {
+"n": "Programme profile",
+"a": "Identify the programme",
+"r": "programme profile and responsible institution",
+"b": [
+"Programme profile",
+"Responsible institution"
+]
+},
+"Q04.02a": {
+"n": "Search by classifier code",
+"a": "Identify a qualification, field or occupation by code",
+"r": "object, classifier and version",
+"b": [
+"Object: qualification, field or occupation",
+"Classifier",
+"Classifier version"
+]
+},
+"Q04.02b": {
+"n": "Classifier entry definition",
+"a": "Obtain the definition of a classifier entry",
+"r": "description and boundaries of the code in a specific version",
+"b": [
+"Code description",
+"Code boundaries",
+"Classifier version"
+]
+},
+"Q04.03": {
+"n": "Curriculum composition",
+"a": "Determine the curriculum",
+"r": "composition of mandatory and elective components for a programme version",
+"b": [
+"Mandatory components",
+"Elective components",
+"Programme version"
+]
+},
+"Q04.04a": {
+"n": "Programme study workload",
+"a": "Determine the study workload",
+"r": "value with unit and calculation period",
+"b": [
+"Workload value",
+"Unit of measurement",
+"Calculation period"
+]
+},
+"Q04.04b": {
+"n": "Programme credits",
+"a": "Determine the credits provided",
+"r": "number of credits with the system and award rules",
+"b": [
+"Number of credits",
+"Credit system",
+"Credit award rules"
+]
+},
+"Q04.05": {
+"n": "Programme learning outcomes",
+"a": "Determine the learning outcome",
+"r": "stated knowledge and competencies of the programme",
+"b": [
+"Stated knowledge",
+"Stated competencies"
+]
+},
+"Q04.06": {
+"n": "Qualification awarded by the programme",
+"a": "Determine the awarded outcome",
+"r": "type of qualification and the party responsible for awarding",
+"b": [
+"Type of qualification",
+"Party responsible for awarding"
+]
+},
+"Q04.07": {
+"n": "Built-in preparatory component",
+"a": "Check the built-in preparatory component",
+"r": "position of the component and its role in the programme",
+"b": [
+"Component position in the programme",
+"Component role in the programme"
+]
+},
+"Q04.08": {
+"n": "Structure of a combined programme",
+"a": "Analyse the combined programme",
+"r": "links between components, providers and awarded qualifications",
+"b": [
+"Links between components",
+"Component providers",
+"Awarded qualifications"
+]
+},
+"Q04.09": {
+"n": "Built-in practice placement",
+"a": "Check the built-in practice placement",
+"r": "part of the plan, conditions and responsible party",
+"b": [
+"Part of the plan taken by practice",
+"Practice conditions",
+"Responsible party"
+]
+},
+"Q04.10": {
+"n": "Assumed prior preparation",
+"a": "Determine the prior preparation assumed by the programme",
+"r": "stated entry knowledge needed to master the content",
+"b": [
+"Stated entry knowledge",
+"Link of knowledge to programme content"
+]
+},
+"Q04.11": {
+"n": "Mandatory components of a plan version",
+"a": "Establish the mandatory components of a plan version",
+"r": "list of components required for completion",
+"b": [
+"List of components for completion",
+"Plan version"
+]
+},
+"Q04.12": {
+"n": "Elective selection rule",
+"a": "Determine the elective selection rule",
+"r": "permitted choice of components and the limit on the volume of choice",
+"b": [
+"Permitted choice of components",
+"Limit on volume of choice"
+]
+},
+"Q04.13": {
+"n": "Method of assessing a component",
+"a": "Find out how mastery of a component is assessed",
+"r": "assessment type provided for the component",
+"b": [
+"Provided type of assessment",
+"Programme component"
+]
+},
+"Q04.14": {
+"n": "Status of a short course",
+"a": "Establish whether a short course is standalone",
+"r": "its status as a separate programme or a component of another programme",
+"b": [
+"Standalone programme or component of another",
+"Basis of the status"
+]
+},
+"Q04.15": {
+"n": "Accumulating small modules",
+"a": "Check whether small modules can be accumulated into a larger outcome",
+"r": "established combination rule and its conditions",
+"b": [
+"Established combination rule",
+"Combination conditions",
+"Resulting larger outcome"
+]
+},
+"Q04.16": {
+"n": "Conditions for obtaining the final outcome",
+"a": "Establish the conditions for obtaining the final outcome",
+"r": "applicable completion requirements of the programme version",
+"b": [
+"Applicable completion requirements",
+"Programme version"
+]
+},
+"Q05.01": {
+"n": "Offerings of a known programme",
+"a": "Find an offering of a known programme",
+"r": "confirmed delivery variant with provider and site",
+"b": [
+"Confirmed delivery variants",
+"Provider",
+"Site"
+]
+},
+"Q05.02": {
+"n": "Language of instruction",
+"a": "Check the language of instruction",
+"r": "language of the offering or component by source",
+"b": [
+"Language of offering or component",
+"Source of information"
+]
+},
+"Q05.03a": {
+"n": "Mode of delivery",
+"a": "Check the mode of delivery",
+"r": "confirmed mode of a specific offering",
+"b": [
+"Confirmed offering mode",
+"Source of information"
+]
+},
+"Q05.03b": {
+"n": "Study intensity",
+"a": "Check the study intensity",
+"r": "workload for a given period in the accepted unit",
+"b": [
+"Workload for a given period",
+"Accepted workload unit"
+]
+},
+"Q05.04": {
+"n": "Intake calendar",
+"a": "Find a calendar intake",
+"r": "cohort, intake audience and start time",
+"b": [
+"Cohort",
+"Intake audience",
+"Start time"
+]
+},
+"Q05.05": {
+"n": "Intake openness",
+"a": "Check whether an intake is open",
+"r": "entry status for the relevant round and audience",
+"b": [
+"Entry status",
+"Intake round",
+"Intake audience"
+]
+},
+"Q05.06": {
+"n": "Duration of an offering",
+"a": "Find out the duration",
+"r": "provided completion period of the offering",
+"b": [
+"Provided completion period",
+"Source of the period"
+]
+},
+"Q05.07": {
+"n": "Study timetable",
+"a": "Check the study timetable",
+"r": "schedule of classes or study periods",
+"b": [
+"Class schedule",
+"Study periods"
+]
+},
+"Q05.08": {
+"n": "On-demand enrolment",
+"a": "Check on-demand enrolment",
+"r": "access conditions for an offering with continuous or individual start",
+"b": [
+"Access conditions",
+"Continuous or individual start"
+]
+},
+"Q05.09": {
+"n": "Time zone of online classes",
+"a": "Establish the time zone of online classes",
+"r": "timetable time zone of a specific offering",
+"b": [
+"Timetable time zone",
+"Specific offering"
+]
+},
+"Q05.10": {
+"n": "In-person attendance requirement",
+"a": "Check whether in-person attendance is required",
+"r": "mandatory in-person events and their venue",
+"b": [
+"Mandatory in-person events",
+"Venue"
+]
+},
+"Q05.11": {
+"n": "Access to class recordings",
+"a": "Check the availability of class recordings",
+"r": "established period and conditions of access to the recording",
+"b": [
+"Recording access period",
+"Access conditions"
+]
+},
+"Q05.12": {
+"n": "Last date to join a group",
+"a": "Establish the last date to join the current group",
+"r": "permitted late-entry period",
+"b": [
+"Permitted late-entry period",
+"Current group"
+]
+},
+"Q05.13": {
+"n": "Seat availability in a class",
+"a": "Check the availability of seats in a class",
+"r": "recorded seat status at the time of the check",
+"b": [
+"Seat status",
+"Time of check"
+]
+},
+"Q05.14": {
+"n": "Intake cancellation check",
+"a": "Check the cancellation of an announced cohort",
+"r": "confirmed cancellation status of the selected intake",
+"b": [
+"Confirmed intake cancellation status",
+"Selected intake"
+]
+},
+"Q05.15": {
+"n": "Study group size",
+"a": "Determine the study group size",
+"r": "value for a specific offering and its source",
+"b": [
+"Group size value",
+"Source of the value",
+"Specific offering"
+]
+},
+"Q06.01": {
+"n": "Selecting institutions by criteria",
+"a": "Select institutions by criteria",
+"r": "list of institutions with established factors",
+"b": [
+"List of institutions",
+"Established factors for each institution"
+]
+},
+"Q06.02a": {
+"n": "Selecting programme offerings",
+"a": "Select programme offerings",
+"r": "list of offerings meeting the search conditions",
+"b": [
+"List of offerings",
+"Search conditions"
+]
+},
+"Q06.02b": {
+"n": "Selecting intakes",
+"a": "Select intakes",
+"r": "list of individual intakes meeting the search conditions",
+"b": [
+"List of individual intakes",
+"Search conditions"
+]
+},
+"Q06.03": {
+"n": "Selecting classes and study sessions",
+"a": "Select individual classes or study sessions",
+"r": "list of specific classes with timetable and availability",
+"b": [
+"List of specific classes",
+"Class timetable",
+"Class availability"
+]
+},
+"Q06.04": {
+"n": "Comparison of selected offers",
+"a": "Compare the selected offers",
+"r": "table on identical criteria and period",
+"b": [
+"Table on identical criteria",
+"Common comparison period"
+]
+},
+"Q06.05": {
+"n": "Option suitability check",
+"a": "Check the option's suitability for the person",
+"r": "profile of checks on mandatory criteria and unknowns",
+"b": [
+"Result for each mandatory criterion",
+"Criteria with unknown result"
+]
+},
+"Q06.06": {
+"n": "Shortlist of options",
+"a": "Form a shortlist",
+"r": "ranked options with reasons for selection and exclusion",
+"b": [
+"Ranked options",
+"Reasons for selection",
+"Reasons for exclusion"
+]
+},
+"Q06.07": {
+"n": "Reason an option is missing from results",
+"a": "Establish why a specific option is missing from the results",
+"r": "triggered selection condition or data gap",
+"b": [
+"Triggered selection condition",
+"Data gap"
+]
+},
+"Q06.08": {
+"n": "Class timetable clashes",
+"a": "Find clashes between the timetables of selected classes",
+"r": "intervals in which attendance conflicts in time",
+"b": [
+"Time conflict intervals",
+"Selected classes"
+]
+},
+"Q06.09": {
+"n": "Data coverage of an option",
+"a": "Check how fully the found option is covered by data",
+"r": "list of known and missing parameters of the option",
+"b": [
+"Known option parameters",
+"Missing option parameters"
+]
+},
+"Q06.10": {
+"n": "Saving a selected option",
+"a": "Save the selected option",
+"r": "record of a specific offer in the user's list",
+"b": [
+"Offer record in the user's list",
+"Specific offer"
+]
+},
+"Q06.11": {
+"n": "Subscription to parameter changes",
+"a": "Subscribe to changes of the selected parameter",
+"r": "recorded notification condition for a specific object",
+"b": [
+"Notification condition",
+"Subscription object"
+]
+},
+"Q06.12": {
+"n": "Comparing routes by number of transitions",
+"a": "Compare routes by the number of required transitions",
+"r": "comparable sequence of steps for each route",
+"b": [
+"Sequence of steps of each route",
+"Number of required transitions"
+]
+},
+"Q07.01": {
+"n": "Ranking position",
+"a": "Check the position in a specific ranking",
+"r": "value by publisher, edition and comparison group",
+"b": [
+"Position value",
+"Ranking publisher and edition",
+"Comparison group"
+]
+},
+"Q07.02": {
+"n": "Quality indicator of an object",
+"a": "Check the quality indicator",
+"r": "value and method for the specified object",
+"b": [
+"Indicator value",
+"Calculation method",
+"Measured object"
+]
+},
+"Q07.03a": {
+"n": "Graduates' educational outcomes",
+"a": "Check the educational outcome of graduates",
+"r": "indicator, period, group and method",
+"b": [
+"Indicator",
+"Period and graduate group",
+"Method"
+]
+},
+"Q07.03b": {
+"n": "Graduates' professional outcomes",
+"a": "Check the professional outcome of graduates",
+"r": "indicator, period, group and method",
+"b": [
+"Indicator",
+"Period and graduate group",
+"Method"
+]
+},
+"Q07.04": {
+"n": "Reviews of an object",
+"a": "Find reviews",
+"r": "evidence of experience with the object and its origin",
+"b": [
+"List of reviews",
+"Origin of each review",
+"Object the review refers to"
+]
+},
+"Q07.05": {
+"n": "Comparability of indicators",
+"a": "Assess the comparability of indicators",
+"r": "explanation of differences in methods or comparison composition",
+"b": [
+"Differences in methods",
+"Differences in comparison composition",
+"Conclusion on comparability"
+]
+},
+"Q07.06": {
+"n": "Period of a published measurement",
+"a": "Establish the period of a published measurement",
+"r": "boundaries of the observation period",
+"b": [
+"Observation period boundaries",
+"Source of the measurement"
+]
+},
+"Q07.12": {
+"n": "Scope of a measurement",
+"a": "Establish the scope of the measurement",
+"r": "composition of the measured population and the sampling method",
+"b": [
+"Composition of the measured population",
+"Sampling method"
+]
+},
+"Q07.07": {
+"n": "Source of an indicator",
+"a": "Establish the source of the indicator",
+"r": "author of the measurement and publication identifier",
+"b": [
+"Author of the measurement",
+"Publication identifier"
+]
+},
+"Q07.08": {
+"n": "Applicability of an indicator to a programme",
+"a": "Check whether an institution's indicator applies to an individual programme",
+"r": "confirmed or unknown level of measurement",
+"b": [
+"Measurement level: confirmed or unknown",
+"Institution indicator and programme",
+"Basis of the conclusion"
+]
+},
+"Q07.09": {
+"n": "Programme completion rate",
+"a": "Find the programme completion rate",
+"r": "share of completers in a defined cohort by the stated method",
+"b": [
+"Share of completers",
+"Cohort",
+"Calculation method"
+]
+},
+"Q07.10": {
+"n": "Continuation of study rate",
+"a": "Find the rate of graduates continuing their studies",
+"r": "measurement of the subsequent transition of a specific cohort",
+"b": [
+"Measurement of graduate transition",
+"Cohort",
+"Method"
+]
+},
+"Q07.11": {
+"n": "Origin of a review",
+"a": "Check the origin of a review",
+"r": "known way of confirming the author's experience",
+"b": [
+"Way of confirming the author's experience",
+"Status: confirmed, unconfirmed, unknown"
+]
+},
+"Q08.01": {
+"n": "Institution's right to provide education",
+"a": "Check the institution's right to provide education",
+"r": "regulatory record about the provider",
+"b": [
+"Regulatory record about the provider",
+"Register source and date",
+"Record status"
+]
+},
+"Q08.02a": {
+"n": "Authorisation to run a programme",
+"a": "Check the authorisation to run a programme",
+"r": "status of a specific object under the authorisation scheme",
+"b": [
+"Programme status under the authorisation scheme",
+"Source and date of the record"
+]
+},
+"Q08.02b": {
+"n": "Programme accreditation",
+"a": "Check the accreditation of a programme",
+"r": "status of a specific object under the accreditation scheme",
+"b": [
+"Programme status under the accreditation scheme",
+"Source and date of the record"
+]
+},
+"Q08.03": {
+"n": "Formal status of a site",
+"a": "Check the formal status of a site",
+"r": "scheme record applicable to the campus or department",
+"b": [
+"Scheme record for a campus or department",
+"Source and date of the record",
+"Site status"
+]
+},
+"Q08.04": {
+"n": "Right to award a qualification",
+"a": "Check the right to award",
+"r": "confirmed authority for the stated type of qualification",
+"b": [
+"Confirmed authority",
+"Stated type of qualification",
+"Basis of the check"
+]
+},
+"Q08.05": {
+"n": "Register record search",
+"a": "Find a record in the register",
+"r": "search result in the specified list and version",
+"b": [
+"Search result",
+"Specified list and its version",
+"Record found"
+]
+},
+"Q08.06": {
+"n": "What a register record confirms",
+"a": "Establish what the record confirms",
+"r": "legal or reference effect of inclusion in a specific scheme",
+"b": [
+"Legal or reference effect of the record",
+"Specific scheme",
+"Limits of confirmation"
+]
+},
+"Q08.07": {
+"n": "Validity period of a status record",
+"a": "Check the validity period of a status record",
+"r": "period of validity of a specific record",
+"b": [
+"Record validity period",
+"Source and date of the check"
+]
+},
+"Q08.08": {
+"n": "Suspension or withdrawal of status",
+"a": "Check the suspension or withdrawal of status",
+"r": "confirmed status change with date",
+"b": [
+"Confirmed status change",
+"Date of change",
+"Source of information"
+]
+},
+"Q08.09": {
+"n": "Authority of the register author",
+"a": "Establish the competence of the register author",
+"r": "authority of the operator to maintain the specified list",
+"b": [
+"Register operator",
+"Authority to maintain the specified list",
+"Basis of the authority"
+]
+},
+"Q08.10": {
+"n": "Coverage of a status by site",
+"a": "Check the coverage of the status by site",
+"r": "applicability of the record to a specific offering venue",
+"b": [
+"Applicability of the record to the offering venue",
+"Status record and site"
+]
+},
+"Q08.11": {
+"n": "Registry code matching",
+"a": "Match the registry code to the selected object",
+"r": "confirmation that the code belongs to the object in the registry version",
+"b": [
+"Code belongs to selected object",
+"Registry version",
+"Matching result"
+]
+},
+"Q09.01": {
+"n": "Eligibility conditions",
+"a": "Find the eligibility conditions",
+"r": "applicable set of procedure criteria",
+"b": [
+"Applicable criteria set",
+"Eligibility procedure",
+"Rule source and date"
+]
+},
+"Q09.02": {
+"n": "Eligibility criterion check",
+"a": "Check a specific criterion",
+"r": "check result for the person's profile",
+"b": [
+"Applicable criterion",
+"Result for person's profile",
+"Rule source and date"
+]
+},
+"Q09.03": {
+"n": "Alternative eligibility route",
+"a": "Check the alternative eligibility route",
+"r": "achievable branch of the rule with its requirements",
+"b": [
+"Achievable rule branch",
+"Branch requirements",
+"Rule source"
+]
+},
+"Q09.04a": {
+"n": "Basis for the concession",
+"a": "Establish the current basis for the concession",
+"r": "rule and its scope of application",
+"b": [
+"Current rule",
+"Scope of application",
+"Rule source and date"
+]
+},
+"Q09.04b": {
+"n": "Candidate concession check",
+"a": "Check the concession for the candidate",
+"r": "individual check result",
+"b": [
+"Basis and intake checked",
+"Individual check result",
+"Missing data"
+]
+},
+"Q09.05a": {
+"n": "Intake places plan",
+"a": "Find the intake places plan",
+"r": "number of places with category and period",
+"b": [
+"Number of places",
+"Place category",
+"Intake period"
+]
+},
+"Q09.05b": {
+"n": "Quota size",
+"a": "Find the quota size",
+"r": "share or number of places with formation rule and scope",
+"b": [
+"Share or number of places",
+"Quota formation rule",
+"Scope of application"
+]
+},
+"Q09.06": {
+"n": "Selection formula",
+"a": "Find out the selection formula",
+"r": "ranking and tie-breaking rules",
+"b": [
+"Ranking rules",
+"Tie-breaking rules",
+"Rule source and date"
+]
+},
+"Q09.07": {
+"n": "Minimum established threshold",
+"a": "Find the minimum established threshold",
+"r": "regulatory condition with measure and period",
+"b": [
+"Regulatory condition",
+"Threshold measure",
+"Period of validity"
+]
+},
+"Q09.08": {
+"n": "Historical selection result",
+"a": "Find the historical selection result",
+"r": "observed minimum, last place or cut-off by round",
+"b": [
+"Minimum, last place or cut-off",
+"Round and period",
+"Data source"
+]
+},
+"Q09.09a": {
+"n": "Published competition standing",
+"a": "Check the published competition standing",
+"r": "candidate or option position at a dated snapshot",
+"b": [
+"Candidate or option position",
+"Snapshot date",
+"Publication source"
+]
+},
+"Q09.09b": {
+"n": "Competition outcome probability estimate",
+"a": "Estimate the probability of the competition outcome",
+"r": "forecast with method, data, limitations and uncertainty, if a model is available",
+"b": [
+"Probability forecast",
+"Method and data",
+"Limitations and uncertainty"
+]
+},
+"Q09.10": {
+"n": "Minor's representation in admission",
+"a": "Check whether a minor may be represented in admission",
+"r": "rule on participation of the legal representative",
+"b": [
+"Legal representative participation rule",
+"Applicable procedure",
+"Rule source"
+]
+},
+"Q09.11": {
+"n": "Age condition reference date",
+"a": "Establish the age at which the requirement is checked",
+"r": "reference date of the specific age condition",
+"b": [
+"Reference date",
+"Age condition",
+"Rule source"
+]
+},
+"Q09.12": {
+"n": "Territorial right to school allocation",
+"a": "Check the territorial right to take part in school allocation",
+"r": "result for the applicable address and rule",
+"b": [
+"Result by address",
+"Applicable rule",
+"Rule source and date"
+]
+},
+"Q09.13": {
+"n": "Order for equal results",
+"a": "Establish the order for resolving equal competition results",
+"r": "tie-order rule",
+"b": [
+"Order rule for ties",
+"Competition the rule applies to"
+]
+},
+"Q09.14": {
+"n": "Compatibility of eligibility bases",
+"a": "Check the compatibility of two eligibility bases",
+"r": "permissibility of using them together under the competition rule",
+"b": [
+"Permissibility of simultaneous use",
+"Competition rule",
+"Result for two bases"
+]
+},
+"Q09.15": {
+"n": "Limit on participation attempts",
+"a": "Check the limit on the number of participation attempts",
+"r": "established limit for the specific procedure",
+"b": [
+"Established limit",
+"Procedure the limit applies to",
+"Rule source"
+]
+},
+"Q09.16": {
+"n": "Interview requirement",
+"a": "Establish whether an interview is mandatory for the candidate category",
+"r": "applicable condition of participation in selection",
+"b": [
+"Applicable participation condition",
+"Candidate category",
+"Rule source"
+]
+},
+"Q10.01": {
+"n": "Exam or olympiad card",
+"a": "Identify the exam or olympiad",
+"r": "event card, organiser and purpose",
+"b": [
+"Event name",
+"Organiser",
+"Purpose"
+]
+},
+"Q10.02a": {
+"n": "Assessment structure",
+"a": "Determine the structure of the assessment",
+"r": "parts and content of the established specification",
+"b": [
+"Assessment parts",
+"Content per specification",
+"Specification source"
+]
+},
+"Q10.02b": {
+"n": "Grading scale",
+"a": "Determine the grading scale",
+"r": "scale, units, method and applicable period",
+"b": [
+"Scale and units",
+"Grading method",
+"Applicable period"
+]
+},
+"Q10.03": {
+"n": "Assessment session calendar",
+"a": "Find a session",
+"r": "schedule for the group and venue",
+"b": [
+"Session list",
+"Group and venue",
+"Dates"
+]
+},
+"Q10.04": {
+"n": "Assessment registration procedure",
+"a": "Find out the assessment registration procedure",
+"r": "required process and registration window",
+"b": [
+"Required process",
+"Registration window",
+"Registration action"
+]
+},
+"Q10.05a": {
+"n": "Result of a specific attempt",
+"a": "Get the result of a specific attempt",
+"r": "score or outcome with attempt identifier and scale",
+"b": [
+"Score or outcome",
+"Attempt identifier",
+"Scale"
+]
+},
+"Q10.05b": {
+"n": "Result authenticity check",
+"a": "Check the authenticity of the result",
+"r": "record check result from a competent source",
+"b": [
+"Record check result",
+"Competent source",
+"Check date"
+]
+},
+"Q10.06a": {
+"n": "Result conversion calculator",
+"a": "Convert the result",
+"r": "calculated value with formula and applicable scale",
+"b": [
+"Calculated value",
+"Formula",
+"Applicable scale"
+]
+},
+"Q10.06b": {
+"n": "Result interpretation",
+"a": "Interpret the result",
+"r": "indicator value in the stated system without establishing eligibility",
+"b": [
+"Indicator value in stated system",
+"Caveat: eligibility not established"
+]
+},
+"Q10.07": {
+"n": "Result validity period",
+"a": "Check the validity period of the result",
+"r": "applicability of the result to the target procedure",
+"b": [
+"Result applicability to procedure",
+"Validity period",
+"Rule source"
+]
+},
+"Q10.08": {
+"n": "Retake rules",
+"a": "Check the retake",
+"r": "procedure for a new attempt after the previous result",
+"b": [
+"New attempt procedure",
+"Conditions after previous result",
+"Rule source"
+]
+},
+"Q10.09": {
+"n": "Result appeal procedure",
+"a": "Appeal the result",
+"r": "applicable review procedure for the specific attempt",
+"b": [
+"Applicable review procedure",
+"Specific attempt",
+"Submission action"
+]
+},
+"Q10.10": {
+"n": "Assessment session language",
+"a": "Establish the language of a specific assessment session",
+"r": "language of delivery of the selected session",
+"b": [
+"Language of delivery",
+"Selected session"
+]
+},
+"Q10.11": {
+"n": "Assessment participation fee",
+"a": "Check the assessment participation fee",
+"r": "published fee for the exam session",
+"b": [
+"Published fee",
+"Exam session",
+"Fee source and date"
+]
+},
+"Q10.12": {
+"n": "Assessment accommodations",
+"a": "Check eligibility for assessment accommodations",
+"r": "applicable conditions and procedure for requesting accommodations",
+"b": [
+"Applicable conditions",
+"Accommodation request procedure",
+"Rule source"
+]
+},
+"Q10.13": {
+"n": "Assessment registration cancellation",
+"a": "Cancel the assessment registration",
+"r": "confirmed cancellation event for the booking",
+"b": [
+"Cancellation procedure",
+"Cancellation action",
+"Booking cancellation confirmation"
+]
+},
+"Q10.14": {
+"n": "Sending a result to a recipient",
+"a": "Send the assessment result to a recipient",
+"r": "confirmed sending of the specific result",
+"b": [
+"Recipient selection",
+"Sending action",
+"Result sending confirmation"
+]
+},
+"Q10.15": {
+"n": "Result receipt check",
+"a": "Check receipt of the result by the institution",
+"r": "confirmation of receipt of the sent result",
+"b": [
+"Result receipt confirmation",
+"Recipient institution",
+"Confirmation date"
+]
+},
+"Q11.01": {
+"n": "Application submission method",
+"a": "Determine the submission method",
+"r": "applicable channel, operator and purpose of the request",
+"b": [
+"Applicable channel",
+"Channel operator",
+"Purpose of the request"
+]
+},
+"Q11.02": {
+"n": "Application submission deadline",
+"a": "Find the submission deadline",
+"r": "action window for the given cycle and category",
+"b": [
+"Action window",
+"Cycle and category",
+"Deadline source and date"
+]
+},
+"Q11.03a": {
+"n": "Document package contents",
+"a": "Determine the required package contents",
+"r": "list of evidence by procedure, category and cycle",
+"b": [
+"List of evidence",
+"Procedure, category and cycle",
+"List source"
+]
+},
+"Q11.03b": {
+"n": "Assembling the supporting package",
+"a": "Assemble the supporting package",
+"r": "package version with linked documents",
+"b": [
+"Package version",
+"Linked documents",
+"Missing items"
+]
+},
+"Q11.04": {
+"n": "Preparing a supporting document",
+"a": "Prepare the specific supporting document",
+"r": "suitable document, translation or format required by the procedure",
+"b": [
+"Required document, translation or format",
+"Preparation steps",
+"Suitability criteria"
+]
+},
+"Q11.05": {
+"n": "Order of listing options",
+"a": "Find out the order of listing options",
+"r": "rule on number and priorities by channel",
+"b": [
+"Rule on number of options",
+"Priority rule",
+"Submission channel"
+]
+},
+"Q11.06": {
+"n": "Application sending",
+"a": "Send the application",
+"r": "registered submission event with confirmation",
+"b": [
+"Sending steps",
+"Registered submission event",
+"Submission confirmation"
+]
+},
+"Q11.07a": {
+"n": "Application receipt confirmation",
+"a": "Confirm receipt of the application",
+"r": "recorded receipt event by the addressee",
+"b": [
+"Receipt event by addressee",
+"Recording date and time",
+"Addressee"
+]
+},
+"Q11.07b": {
+"n": "Application completeness",
+"a": "Check the completeness of the application",
+"r": "check result of the received package with list of missing items",
+"b": [
+"Package check result",
+"List of missing items"
+]
+},
+"Q11.08": {
+"n": "Application correction",
+"a": "Correct the application",
+"r": "confirmed new version of materials or options",
+"b": [
+"Correction steps",
+"New version of materials or options",
+"Change confirmation"
+]
+},
+"Q11.09": {
+"n": "Application withdrawal",
+"a": "Withdraw the application",
+"r": "confirmed termination of consideration",
+"b": [
+"Withdrawal steps",
+"Confirmation that consideration has ended"
+]
+},
+"Q11.10": {
+"n": "Application signatory authority",
+"a": "Check the signatory's authority for the application",
+"r": "right of a specific person to sign the file for the stated applicant",
+"b": [
+"Person's right to sign the file",
+"Applicant",
+"Basis of the check"
+]
+},
+"Q11.11": {
+"n": "Representative consent",
+"a": "Check whether representative consent is required",
+"r": "consent condition for this procedure and age",
+"b": [
+"Consent condition for procedure",
+"Applicant age",
+"Rule source"
+]
+},
+"Q11.12": {
+"n": "Required document form",
+"a": "Check the required document form",
+"r": "permissible original, copy or electronic format under the rule",
+"b": [
+"Permissible original, copy or electronic format",
+"Procedure rule"
+]
+},
+"Q11.13": {
+"n": "Document certification requirement",
+"a": "Check the document certification requirement",
+"r": "established type of certification and applicable procedure",
+"b": [
+"Type of certification",
+"Applicable certification procedure"
+]
+},
+"Q11.14": {
+"n": "Document translation requirement",
+"a": "Check the document translation requirement",
+"r": "language and requirements for the translator",
+"b": [
+"Translation language",
+"Translator requirements"
+]
+},
+"Q11.15": {
+"n": "Sending a missing document later",
+"a": "Check whether a missing document can be sent later",
+"r": "rule on supplementing the submitted application and the relevant deadline",
+"b": [
+"Rule on supplementing application",
+"Relevant deadline",
+"Result of feasibility check"
+]
+},
+"Q11.16": {
+"n": "Document receipt confirmation",
+"a": "Confirm receipt of a specific document",
+"r": "recipient's receipt mark for a specific file or copy",
+"b": [
+"Recipient's receipt mark",
+"File or copy of document",
+"Mark date"
+]
+},
+"Q12.01": {
+"n": "Decision on the application",
+"a": "Check the decision taken",
+"r": "confirmed outcome for the application or option",
+"b": [
+"Confirmed outcome",
+"Application or option",
+"Decision date"
+]
+},
+"Q12.02": {
+"n": "Offer conditions",
+"a": "Review the offer conditions",
+"r": "list of outstanding obligations, deadlines and evidence",
+"b": [
+"Outstanding obligations",
+"Deadlines",
+"Required evidence"
+]
+},
+"Q12.03a": {
+"n": "Waiting list position",
+"a": "Check the waiting list position",
+"r": "option status and dated snapshot",
+"b": [
+"Option status",
+"Snapshot date"
+]
+},
+"Q12.03b": {
+"n": "Deferred consideration",
+"a": "Check the deferred consideration",
+"r": "status and next expected decision under the procedure",
+"b": [
+"Consideration status",
+"Next expected decision",
+"Procedure"
+]
+},
+"Q12.04a": {
+"n": "Accepting an offered place",
+"a": "Accept the offered place",
+"r": "confirmed acceptance event for the specific offer",
+"b": [
+"Acceptance steps",
+"Confirmed acceptance event",
+"Specific offer"
+]
+},
+"Q12.04b": {
+"n": "Declining an offered place",
+"a": "Decline the offered place",
+"r": "confirmed refusal event for the specific offer",
+"b": [
+"Refusal steps",
+"Confirmed refusal event",
+"Specific offer"
+]
+},
+"Q12.05": {
+"n": "Enrolment formalities requirements",
+"a": "Check the formalities requirements",
+"r": "conditions for moving from accepted offer to enrolment",
+"b": [
+"Conditions for moving to enrolment",
+"Source of rules"
+]
+},
+"Q12.06": {
+"n": "Enrolment confirmation",
+"a": "Confirm enrolment",
+"r": "proof of completed formalities with the target programme offering",
+"b": [
+"Proof of formalities",
+"Target programme offering",
+"Confirmation date"
+]
+},
+"Q12.07a": {
+"n": "Filing an appeal against a decision",
+"a": "File an appeal against the decision",
+"r": "confirmed submission to the competent body for a separate decision",
+"b": [
+"Competent body",
+"Submission steps",
+"Submission confirmation"
+]
+},
+"Q12.07b": {
+"n": "Appeal decision",
+"a": "Obtain the appeal decision",
+"r": "independent review outcome and date (other filing routes: see Q11.01)",
+"b": [
+"Review outcome",
+"Decision date",
+"Reference to submission methods"
+]
+},
+"Q12.08": {
+"n": "Deadline to respond to a place offer",
+"a": "Establish the deadline to respond to the place offer",
+"r": "window for accepting or declining the specific offer",
+"b": [
+"Acceptance or refusal window",
+"Specific offer"
+]
+},
+"Q12.09": {
+"n": "Offer condition check",
+"a": "Check fulfilment of a specific offer condition",
+"r": "confirmed result of the condition check",
+"b": [
+"Confirmed check result",
+"Specific condition",
+"Confirmation source"
+]
+},
+"Q12.10": {
+"n": "Waiting queue position",
+"a": "Check the position in the waiting queue",
+"r": "candidate's published position on a given date",
+"b": [
+"Candidate's published position",
+"Publication date"
+]
+},
+"Q12.11": {
+"n": "Lifting an offer condition",
+"a": "Confirm the lifting of the offer condition",
+"r": "decision of the responsible party that the condition is met",
+"b": [
+"Responsible party's decision",
+"Fulfilled condition",
+"Decision date"
+]
+},
+"Q12.12": {
+"n": "Deferral of the start date",
+"a": "Defer the start after a place offer",
+"r": "separate confirmed decision on postponing the date",
+"b": [
+"Deferral request steps",
+"Confirmed deferral decision",
+"New start date"
+]
+},
+"Q13.01": {
+"n": "Qualification type identification",
+"a": "Identify the qualification type",
+"r": "place of the result in the named framework and its effect",
+"b": [
+"Qualification type",
+"Result's place in named framework",
+"Qualification effect"
+]
+},
+"Q13.02": {
+"n": "Confirming an individual award",
+"a": "Confirm the individual award",
+"r": "record of the person's achievement",
+"b": [
+"Record of person's achievement",
+"Record source",
+"Award status"
+]
+},
+"Q13.03": {
+"n": "Obtaining a certificate of achievement",
+"a": "Obtain the certificate of achievement",
+"r": "confirmed copy of the certificate with issue details",
+"b": [
+"Steps to obtain the document",
+"Confirmed copy of certificate",
+"Issue details"
+]
+},
+"Q13.04": {
+"n": "Choosing a recognition procedure",
+"a": "Choose the recognition procedure",
+"r": "competent body, purpose, jurisdiction and case type",
+"b": [
+"Competent body",
+"Purpose and jurisdiction",
+"Recognition case type"
+]
+},
+"Q13.05a": {
+"n": "Academic recognition decision",
+"a": "Obtain the academic recognition decision",
+"r": "decision of the competent party with purpose and scope",
+"b": [
+"Handover to competent party",
+"Purpose and scope of decision",
+"Decision status"
+]
+},
+"Q13.06": {
+"n": "Credit transfer check",
+"a": "Check the transfer of prior study",
+"r": "decision on counting specific credits, modules or periods",
+"b": [
+"Credits, modules and periods to transfer",
+"Decision on counting each item",
+"Basis of decision"
+]
+},
+"Q13.07": {
+"n": "Qualification comparison",
+"a": "Check the comparability of qualifications",
+"r": "conclusion with the stated framework, purpose and limitations",
+"b": [
+"Framework and purpose of comparison",
+"Comparability conclusion",
+"Limitations of conclusion"
+]
+},
+"Q13.08": {
+"n": "Recognition materials package",
+"a": "Assemble the materials for recognition",
+"r": "evidence package for the separate recognition case",
+"b": [
+"List of evidence for the case",
+"Readiness status of each item",
+"Assembled package"
+]
+},
+"Q13.09": {
+"n": "Document authenticity check",
+"a": "Check the authenticity of the document",
+"r": "check result from the competent source",
+"b": [
+"Request to competent source",
+"Check result",
+"Check source and date"
+]
+},
+"Q13.10": {
+"n": "Identifying the document's issuing body",
+"a": "Identify the issuing body of a specific document",
+"r": "confirmed issuing participant",
+"b": [
+"Issuing participant",
+"Source confirmation",
+"Confirmation date"
+]
+},
+"Q13.11": {
+"n": "Digital credential verification method",
+"a": "Check the verification method for the digital credential",
+"r": "document verification channel and method",
+"b": [
+"Verification channel",
+"Verification method",
+"Conditions of method use"
+]
+},
+"Q13.12": {
+"n": "Recovering a lost document",
+"a": "Recover the lost study document",
+"r": "issued duplicate copy or confirmation of refusal",
+"b": [
+"Recovery steps",
+"Duplicate copy or refusal",
+"Basis of result"
+]
+},
+"Q13.13": {
+"n": "Scope of the recognition decision",
+"a": "Establish the scope of the recognition decision",
+"r": "purpose stated in the decision and territory of application",
+"b": [
+"Purpose stated in decision",
+"Territory of application",
+"Decision details"
+]
+},
+"Q13.14": {
+"n": "Appealing a recognition decision",
+"a": "Appeal the recognition decision",
+"r": "registered request for review of the specific decision",
+"b": [
+"Review request procedure",
+"Details of contested decision",
+"Request registration"
+]
+},
+"Q13.16": {
+"n": "Document certification",
+"a": "Arrange the certification of the document",
+"r": "certified document or official mark of the competent party under the specific procedure",
+"b": [
+"Certification procedure",
+"Competent party",
+"Certified document or mark"
+]
+},
+"Q14.01": {
+"n": "Tuition fee",
+"a": "Find the tuition fee",
+"r": "amount, currency, unit, period and category",
+"b": [
+"Amount and currency",
+"Unit and period",
+"Fee category"
+]
+},
+"Q14.02": {
+"n": "Additional and one-off fees",
+"a": "Check additional and one-off fees",
+"r": "list of mandatory charges by stage",
+"b": [
+"List of mandatory charges",
+"Charging stage",
+"Fee amount and currency"
+]
+},
+"Q14.03": {
+"n": "Individual charge",
+"a": "Determine the individual charge",
+"r": "invoiced amount with the conditions applied",
+"b": [
+"Invoiced amount",
+"Conditions applied",
+"Basis of charge"
+]
+},
+"Q14.04": {
+"n": "Payment check",
+"a": "Check the payment",
+"r": "transaction fact for the obligation",
+"b": [
+"Transaction fact",
+"Obligation the payment is for",
+"Payment date and amount"
+]
+},
+"Q14.05": {
+"n": "Living and participation cost estimate",
+"a": "Estimate living and participation costs",
+"r": "calculated cost items with territory and assumptions",
+"b": [
+"Calculated cost items",
+"Territory of calculation",
+"Calculation assumptions"
+]
+},
+"Q14.06": {
+"n": "Route budget calculator",
+"a": "Calculate the full route budget",
+"r": "sum for a comparable period with carried-over unknowns",
+"b": [
+"Sum for comparable period",
+"Calculation items",
+"Carried-over unknowns"
+]
+},
+"Q14.07": {
+"n": "Cost comparison of alternatives",
+"a": "Compare the cost of alternatives",
+"r": "calculation on a single basis with separate cost before and after coverage",
+"b": [
+"Calculation on single basis",
+"Cost before coverage",
+"Cost after coverage"
+]
+},
+"Q14.08a": {
+"n": "Refund eligibility check",
+"a": "Check eligibility for a refund",
+"r": "result of applying the conditions to the payment and basis",
+"b": [
+"Refund conditions applied",
+"Payment and basis",
+"Check result"
+]
+},
+"Q14.08b": {
+"n": "Refund amount calculation",
+"a": "Calculate the refund amount",
+"r": "amount with currency and basis of calculation; actual payout is a separate transaction event",
+"b": [
+"Refund amount and currency",
+"Basis of calculation",
+"Caveat on payout fact"
+]
+},
+"Q14.09": {
+"n": "Payment deadline for a charge",
+"a": "Establish the payment deadline for the charge",
+"r": "due date of the specific obligation",
+"b": [
+"Obligation due date",
+"Charge the deadline applies to",
+"Deadline source"
+]
+},
+"Q14.10": {
+"n": "Charge frequency",
+"a": "Establish the charge frequency",
+"r": "fee unit and collection schedule",
+"b": [
+"Fee collection unit",
+"Collection schedule",
+"Condition source"
+]
+},
+"Q14.11": {
+"n": "Deposit on place confirmation",
+"a": "Check the mandatory deposit on place confirmation",
+"r": "deposit size, deadline and offset conditions",
+"b": [
+"Deposit size",
+"Payment deadline",
+"Deposit offset conditions"
+]
+},
+"Q14.12": {
+"n": "Consequences of late payment",
+"a": "Check the consequences of late payment",
+"r": "applicable conditions for the specific obligation",
+"b": [
+"Applicable late payment conditions",
+"Obligation they relate to",
+"Conditions source"
+]
+},
+"Q14.13": {
+"n": "Outstanding balance calculation",
+"a": "Check the outstanding balance",
+"r": "calculated balance of the specific obligation net of confirmed payments",
+"b": [
+"Calculated obligation balance",
+"Confirmed payments counted",
+"Calculation formula"
+]
+},
+"Q14.14": {
+"n": "Payment refund request",
+"a": "Request a payment refund",
+"r": "registered claim for the specific transaction",
+"b": [
+"Claim submission steps",
+"Transaction selection",
+"Registered claim"
+]
+},
+"Q14.15": {
+"n": "Refund status",
+"a": "Check the refund status",
+"r": "confirmed stage of refund review or execution",
+"b": [
+"Review or execution stage",
+"Stage date",
+"Refund claim"
+]
+},
+"Q15.01": {
+"n": "Financial instruments catalogue",
+"a": "Find a financial instrument",
+"r": "conditions, support type, source and extent of coverage",
+"b": [
+"Instrument conditions",
+"Support type",
+"Source and extent of coverage"
+]
+},
+"Q15.02": {
+"n": "Support eligibility check",
+"a": "Check eligibility for support",
+"r": "result of the applicable check for the candidate",
+"b": [
+"Applicable criteria",
+"Result for each criterion",
+"Rule source and date"
+]
+},
+"Q15.03": {
+"n": "Funding competition rules",
+"a": "Clarify the rules of funding competitions",
+"r": "calendar, documents and selection method",
+"b": [
+"Competition calendar",
+"List of documents",
+"Selection method"
+]
+},
+"Q15.04": {
+"n": "Funding application submission",
+"a": "Submit the funding application",
+"r": "confirmed action in a separate file",
+"b": [
+"Application submission steps",
+"Confirmed action",
+"Application file"
+]
+},
+"Q15.05": {
+"n": "Individual funding decision",
+"a": "Check the individual decision",
+"r": "awarded amount or support conditions",
+"b": [
+"Awarded amount",
+"Support conditions",
+"Decision details"
+]
+},
+"Q15.06a": {
+"n": "Conditions for retaining support",
+"a": "Check the retention of granted support",
+"r": "applicability of continuation conditions to the specific decision",
+"b": [
+"Continuation conditions",
+"Applicability to specific decision",
+"Check result"
+]
+},
+"Q15.06b": {
+"n": "Changing current funding",
+"a": "Change the current funding",
+"r": "confirmed change or separate decision on a new instrument",
+"b": [
+"Change procedure",
+"Confirmed change",
+"Decision on new instrument"
+]
+},
+"Q15.07": {
+"n": "Transfer to a funded place",
+"a": "Check the rules for transfer to a funded place",
+"r": "change of payment mode for current participation",
+"b": [
+"Transfer rules",
+"Payment mode change",
+"Rules source"
+]
+},
+"Q15.08": {
+"n": "Eligible support cost items",
+"a": "Determine which cost items the support covers",
+"r": "established list of eligible costs for the instrument",
+"b": [
+"Eligible costs list",
+"Support instrument",
+"List source"
+]
+},
+"Q15.09": {
+"n": "Funding source compatibility",
+"a": "Check the compatibility of several funding sources",
+"r": "applicable rule for combining them",
+"b": [
+"Selected sources",
+"Applicable combination rule",
+"Compatibility result"
+]
+},
+"Q15.10": {
+"n": "Funding repayment obligation",
+"a": "Establish the obligation to repay received funding",
+"r": "repayment condition and its basis",
+"b": [
+"Repayment condition",
+"Condition basis",
+"Check result"
+]
+},
+"Q15.11": {
+"n": "Payment recipient",
+"a": "Identify the payment recipient",
+"r": "person or institution to which the decision amount is sent",
+"b": [
+"Recipient person or institution",
+"Amount per decision",
+"Decision details"
+]
+},
+"Q15.12": {
+"n": "Funding period",
+"a": "Check the funding period",
+"r": "validity period of the individual decision",
+"b": [
+"Decision validity period",
+"Start and end dates",
+"Decision details"
+]
+},
+"Q15.13": {
+"n": "Payment receipt",
+"a": "Check payment receipt",
+"r": "confirmed execution of a specific transfer",
+"b": [
+"Transfer execution",
+"Date and amount",
+"Confirming record"
+]
+},
+"Q16.01a": {
+"n": "Choice of authorisation procedure",
+"a": "Establish the applicable authorisation procedure",
+"r": "application type by territory, timing and study purpose",
+"b": [
+"Application type",
+"Territory and timing",
+"Study purpose"
+]
+},
+"Q16.01b": {
+"n": "Exemption from authorisation requirement",
+"a": "Check whether an exemption from the authorisation requirement applies",
+"r": "result for the person's circumstances and the specific rule",
+"b": [
+"Applicable rule",
+"Person's circumstances",
+"Result under the rule"
+]
+},
+"Q16.02": {
+"n": "Immigration suitability of an offer",
+"a": "Check the immigration suitability of an offer",
+"r": "result of applying a specific requirement to the object and audience",
+"b": [
+"Applied requirement",
+"Object and audience",
+"Check result"
+]
+},
+"Q16.03": {
+"n": "Entry evidence",
+"a": "Determine the evidence for entry",
+"r": "list of personal, academic and financial evidence",
+"b": [
+"Personal evidence",
+"Academic evidence",
+"Financial evidence"
+]
+},
+"Q16.04": {
+"n": "Conditions for dependants",
+"a": "Check dependants",
+"r": "separate conditions for a parent, guardian or accompanying person",
+"b": [
+"Participant role",
+"Role-specific conditions",
+"Conditions source"
+]
+},
+"Q16.05": {
+"n": "Immigration case submission",
+"a": "Submit an immigration case",
+"r": "confirmed submission event",
+"b": [
+"Submission steps",
+"Confirmed submission event",
+"Case details"
+]
+},
+"Q16.06": {
+"n": "Permission limits",
+"a": "Check the limits of the permission",
+"r": "individual status, duration and conditions of use",
+"b": [
+"Individual status",
+"Permission duration",
+"Conditions of use"
+]
+},
+"Q16.07a": {
+"n": "Status extension procedure",
+"a": "Check the status extension procedure",
+"r": "conditions, competent authority and extension window",
+"b": [
+"Extension conditions",
+"Competent authority",
+"Extension window"
+]
+},
+"Q16.07b": {
+"n": "Status change procedure",
+"a": "Check the status change procedure",
+"r": "conditions, competent authority and target basis",
+"b": [
+"Change conditions",
+"Competent authority",
+"Target basis"
+]
+},
+"Q16.08": {
+"n": "Legal conditions for work",
+"a": "Check the legal conditions for work",
+"r": "whether work is permitted under the status during or after study",
+"b": [
+"Person's status",
+"Work permitted during study",
+"Work permitted after study"
+]
+},
+"Q16.09": {
+"n": "Immigration case status",
+"a": "Check the status of the immigration case",
+"r": "current stage or outcome of the procedure",
+"b": [
+"Current stage",
+"Procedure outcome",
+"Date of last change"
+]
+},
+"Q16.10": {
+"n": "Guardian requirement for a minor",
+"a": "Check the guardian requirement for a minor on a study trip",
+"r": "applicable condition for the specific route",
+"b": [
+"Travel route",
+"Applicable guardian condition",
+"Condition source"
+]
+},
+"Q16.11": {
+"n": "Registration after arrival",
+"a": "Establish the registration obligation after arrival",
+"r": "procedure and deadline for the relevant status",
+"b": [
+"Registration obligation",
+"Procedure",
+"Deadline for status"
+]
+},
+"Q16.12": {
+"n": "Effect of changing provider on status",
+"a": "Check the effect of changing provider on the current status",
+"r": "applicable consequence for the individual permission",
+"b": [
+"Current permission",
+"Applicable consequence",
+"Rule source"
+]
+},
+"Q16.13": {
+"n": "Study exchange under current permission",
+"a": "Check whether a study exchange is permitted under the current permission",
+"r": "check result for the specific host party",
+"b": [
+"Host party",
+"Eligibility check result",
+"Result basis"
+]
+},
+"Q16.14": {
+"n": "Entry with an issued document",
+"a": "Check the right of entry with an already issued document",
+"r": "applicable entry conditions on the travel date",
+"b": [
+"Travel date",
+"Applicable entry conditions",
+"Check result"
+]
+},
+"Q17.01": {
+"n": "Current participation status",
+"a": "Confirm current participation",
+"r": "person's status in the current programme",
+"b": [
+"Status in current programme",
+"Status source",
+"Confirmation date"
+]
+},
+"Q17.02a": {
+"n": "Course component enrolment conditions",
+"a": "Check the enrolment conditions for a course component",
+"r": "current rule for the component and participant",
+"b": [
+"Current rule",
+"Component and participant",
+"Check result"
+]
+},
+"Q17.02b": {
+"n": "Course component enrolment confirmation",
+"a": "Confirm enrolment in a course component",
+"r": "recorded registration event for the person",
+"b": [
+"Enrolment steps",
+"Recorded registration event",
+"Component data"
+]
+},
+"Q17.03": {
+"n": "Academic progress",
+"a": "Track academic progress",
+"r": "completed components and accumulated results",
+"b": [
+"Completed components",
+"Accumulated results",
+"Data date"
+]
+},
+"Q17.04a": {
+"n": "Progression rule for the next stage",
+"a": "Establish the rule for progression to the next stage",
+"r": "criteria and their scope",
+"b": [
+"Progression criteria",
+"Scope of criteria",
+"Rule source and date"
+]
+},
+"Q17.04b": {
+"n": "Progression decision",
+"a": "Obtain the progression decision",
+"r": "individual decision with date and basis",
+"b": [
+"Individual decision",
+"Decision date",
+"Decision basis"
+]
+},
+"Q17.05": {
+"n": "Academic arrears",
+"a": "Check academic arrears",
+"r": "state of the obligation and conditions for clearing it",
+"b": [
+"Obligation state",
+"Clearing conditions",
+"Clearing deadline"
+]
+},
+"Q17.06": {
+"n": "Retake rule",
+"a": "Establish the retake rule",
+"r": "basis and available window for completion",
+"b": [
+"Retake basis",
+"Available completion window",
+"Rule source"
+]
+},
+"Q17.07": {
+"n": "Participation certificate",
+"a": "Obtain a participation certificate",
+"r": "individual document confirming the status",
+"b": [
+"Certificate request steps",
+"Individual document",
+"Status confirmed"
+]
+},
+"Q17.08": {
+"n": "Attendance requirement",
+"a": "Check the established attendance requirement",
+"r": "applicable minimum for the specific participation",
+"b": [
+"Applicable minimum",
+"Participation concerned",
+"Requirement source"
+]
+},
+"Q17.09": {
+"n": "Individual attendance",
+"a": "Check individual attendance",
+"r": "confirmed attendance record for the period",
+"b": [
+"Attendance record for period",
+"Record period",
+"Record source"
+]
+},
+"Q17.10": {
+"n": "Access to the digital learning environment",
+"a": "Check access to the digital learning environment",
+"r": "access status of a specific participant to the required resource",
+"b": [
+"Required resource",
+"Participant access status",
+"Reason for no access"
+]
+},
+"Q17.11": {
+"n": "Coursework submission",
+"a": "Submit coursework",
+"r": "confirmed submission of a specific assignment",
+"b": [
+"Assignment submission steps",
+"Confirmed submission",
+"Assignment details"
+]
+},
+"Q17.12": {
+"n": "Coursework marking result",
+"a": "Obtain the coursework marking result",
+"r": "published outcome of a specific submission",
+"b": [
+"Published outcome",
+"Related submission",
+"Publication date"
+]
+},
+"Q17.13": {
+"n": "Reason a component is blocked",
+"a": "Find out why the next component is blocked",
+"r": "unmet prerequisite in the curriculum",
+"b": [
+"Blocked component",
+"Unmet prerequisite",
+"Place in curriculum"
+]
+},
+"Q17.14": {
+"n": "Delivery of entitled adjustments",
+"a": "Check that the entitled adjustment is provided",
+"r": "fact of delivery of the individual decision in a specific component",
+"b": [
+"Individual adjustment decision",
+"Assessment component",
+"Fact of delivery"
+]
+},
+"Q18.01": {
+"n": "Accommodation options",
+"a": "Find an accommodation option",
+"r": "available property or placement scheme",
+"b": [
+"Available properties",
+"Placement schemes",
+"Filters by conditions"
+]
+},
+"Q18.02a": {
+"n": "Accommodation eligibility conditions",
+"a": "Check the conditions for accommodation provision",
+"r": "applicable criteria and application window",
+"b": [
+"Applicable criteria",
+"Application window",
+"Check result"
+]
+},
+"Q18.02b": {
+"n": "Accommodation booking confirmation",
+"a": "Confirm the accommodation booking",
+"r": "recorded booking of a specific property for a given period",
+"b": [
+"Booking steps",
+"Property booking for period",
+"Booking details"
+]
+},
+"Q18.03": {
+"n": "Local participation infrastructure",
+"a": "Check participation infrastructure",
+"r": "availability of transport, meals, connectivity or another local service",
+"b": [
+"Transport",
+"Meals and connectivity",
+"Other local services"
+]
+},
+"Q18.04a": {
+"n": "Insurance coverage requirements",
+"a": "Check insurance coverage requirements",
+"r": "mandatory coverage and applicable rule",
+"b": [
+"Mandatory coverage",
+"Applicable rule",
+"Rule source and date"
+]
+},
+"Q18.04b": {
+"n": "Guardianship requirements",
+"a": "Check guardianship requirements",
+"r": "responsible person's powers and applicable rule",
+"b": [
+"Responsible person's powers",
+"Applicable rule",
+"Rule source and date"
+]
+},
+"Q18.05": {
+"n": "Special learning arrangements",
+"a": "Find special learning arrangements",
+"r": "available adjustment, service or specialist",
+"b": [
+"Available adjustments",
+"Services and specialists",
+"Conditions of access"
+]
+},
+"Q18.06": {
+"n": "Arranging support",
+"a": "Arrange support",
+"r": "individual decision with scope and period",
+"b": [
+"Arrangement steps",
+"Individual decision",
+"Support scope and period"
+]
+},
+"Q18.07": {
+"n": "Advice for current participants",
+"a": "Find advice for a current participant",
+"r": "suitable service within the educational participation",
+"b": [
+"Suitable services",
+"Access conditions",
+"Service contacts"
+]
+},
+"Q18.08": {
+"n": "Campus accessibility for limited mobility",
+"a": "Check campus accessibility for a person with limited mobility",
+"r": "confirmed characteristics of a specific route or room",
+"b": [
+"Route or room",
+"Confirmed characteristics",
+"Confirmation source and date"
+]
+},
+"Q18.09": {
+"n": "Platform accessibility for assistive technologies",
+"a": "Check learning platform accessibility for assistive technologies",
+"r": "confirmed support for the required access method",
+"b": [
+"Required access method",
+"Confirmed support",
+"Confirmation source"
+]
+},
+"Q18.10": {
+"n": "Meals for a minor",
+"a": "Establish meal arrangements for a minor",
+"r": "current meal arrangement in the specific programme offering",
+"b": [
+"Current meal arrangement",
+"Specific programme offering",
+"Arrangement source"
+]
+},
+"Q18.11": {
+"n": "Organised transfer to the study location",
+"a": "Check the organised transfer to the study location",
+"r": "terms and schedule of the specific service",
+"b": [
+"Service terms",
+"Schedule",
+"Terms source"
+]
+},
+"Q18.12": {
+"n": "Supervision before and after classes",
+"a": "Establish the supervision arrangement before or after classes",
+"r": "available service with age, period and responsible participant",
+"b": [
+"Available service",
+"Age and period",
+"Responsible participant"
+]
+},
+"Q18.13": {
+"n": "Request for learning adjustments",
+"a": "Submit a request for learning adjustments",
+"r": "registered request for a specific need",
+"b": [
+"Request submission steps",
+"Need addressed",
+"Registered request"
+]
+},
+"Q18.14": {
+"n": "Child escort on trips",
+"a": "Check the availability of child escort on a trip",
+"r": "provided service and category of participants",
+"b": [
+"Provided service",
+"Participant category",
+"Service terms"
+]
+},
+"Q19.01": {
+"n": "Profession content",
+"a": "Determine the content of the profession",
+"r": "type of work and required competencies",
+"b": [
+"Type of work in the profession",
+"Required competencies",
+"Description source and date"
+]
+},
+"Q19.02a": {
+"n": "Professional eligibility procedure",
+"a": "Establish the professional eligibility procedure",
+"r": "authority, procedure and requirements for a specific role",
+"b": [
+"Eligibility authority",
+"Eligibility procedure for the role",
+"Candidate requirements"
+]
+},
+"Q19.02b": {
+"n": "Eligibility status check",
+"a": "Check the individual eligibility decision",
+"r": "confirmed status of the person in a specific jurisdiction",
+"b": [
+"Person's confirmed status",
+"Check jurisdiction",
+"Record source and date"
+]
+},
+"Q19.03": {
+"n": "Labour and income statistics",
+"a": "Check a labour or income indicator",
+"r": "statistics by role, territory, period and sample",
+"b": [
+"Indicator by role",
+"Territory and period",
+"Sample and statistics source"
+]
+},
+"Q19.04": {
+"n": "Internship or work-study placement search",
+"a": "Find an internship or work-study placement",
+"r": "specific placement offer with selection and conditions",
+"b": [
+"List of placement offers",
+"Selection procedure",
+"Placement conditions"
+]
+},
+"Q19.05": {
+"n": "Vacancies linked to study",
+"a": "Find a specific work opportunity linked to study",
+"r": "vacancy with employer and conditions",
+"b": [
+"Vacancy with employer",
+"Work conditions",
+"Link between vacancy and study"
+]
+},
+"Q19.06": {
+"n": "Route from study to work",
+"a": "Determine the route from study to work",
+"r": "sequence of completion, confirmations and transition into a professional role",
+"b": [
+"Sequence of route steps",
+"Completion and confirmations",
+"Transition into professional role"
+]
+},
+"Q19.07": {
+"n": "Placement requirement",
+"a": "Check whether placement is required to complete the programme",
+"r": "curriculum condition of the applicable version",
+"b": [
+"Curriculum condition",
+"Applicable curriculum version",
+"Requirement check result"
+]
+},
+"Q19.08": {
+"n": "Responsibility for finding a placement",
+"a": "Establish who is responsible for finding a placement",
+"r": "provided role of the institution or the student",
+"b": [
+"Institution's role",
+"Student's role",
+"Rule source"
+]
+},
+"Q19.09": {
+"n": "Placement remuneration",
+"a": "Check mandatory remuneration for a specific placement",
+"r": "applicable contract or rule conditions",
+"b": [
+"Applicable contract or rule conditions",
+"Result for the specific placement",
+"Rule source and date"
+]
+},
+"Q19.10": {
+"n": "Credit for practical experience towards the programme",
+"a": "Check credit for practical experience towards the programme",
+"r": "institution's decision on a defined period of experience",
+"b": [
+"Institution's decision on experience period",
+"Experience period",
+"Decision basis"
+]
+},
+"Q19.11": {
+"n": "Employer placement requirements",
+"a": "Find out the employer's requirements for a study placement",
+"r": "published eligibility conditions for a specific placement",
+"b": [
+"Published eligibility conditions",
+"Specific placement",
+"Publication source and date"
+]
+},
+"Q20.01": {
+"n": "Study material search",
+"a": "Find study material",
+"r": "current version of a resource with its learning purpose and origin",
+"b": [
+"Current resource version",
+"Resource learning purpose",
+"Resource origin"
+]
+},
+"Q20.02a": {
+"n": "Test specification",
+"a": "Find the test specification",
+"r": "current version of the document with subject and period",
+"b": [
+"Current document version",
+"Subject and validity period",
+"Document link"
+]
+},
+"Q20.02b": {
+"n": "Sample tasks",
+"a": "Find sample tasks",
+"r": "established task set with source and version",
+"b": [
+"Established task set",
+"Task set source",
+"Task set version"
+]
+},
+"Q20.03": {
+"n": "Practice trainers",
+"a": "Find a practice trainer",
+"r": "self-practice resource for a measured skill",
+"b": [
+"Self-practice resource",
+"Skill measured",
+"Resource access conditions"
+]
+},
+"Q20.04": {
+"n": "Choice of preparatory offer",
+"a": "Choose a study offer for preparation",
+"r": "preparatory programme offering linked to the target entry",
+"b": [
+"Preparatory programme offering",
+"Link to target entry",
+"Comparison of offer conditions"
+]
+},
+"Q20.05": {
+"n": "Preparation plan",
+"a": "Draw up a preparation plan",
+"r": "set of steps, deadlines and checkpoints for the goal",
+"b": [
+"Preparation steps",
+"Step deadlines",
+"Checkpoint results for the goal"
+]
+},
+"Q20.06": {
+"n": "Gap identification before a step",
+"a": "Identify the gap before the next step",
+"r": "specific skill and evidence of the current level",
+"b": [
+"Specific skill",
+"Evidence of current level",
+"Result for next step"
+]
+},
+"Q20.07": {
+"n": "Material match to exam version",
+"a": "Check the applicability of material to the exam version",
+"r": "match of the resource to the specification for the given period",
+"b": [
+"Specification for given period",
+"Resource match to specification",
+"Applicability check result"
+]
+},
+"Q20.08": {
+"n": "Material terms of use",
+"a": "Establish the terms of use of study material",
+"r": "rights and restrictions for a specific resource",
+"b": [
+"Resource rights",
+"Usage restrictions",
+"Terms source"
+]
+},
+"Q20.09": {
+"n": "Material language version check",
+"a": "Check the availability of material in the required language",
+"r": "confirmed language version of the resource",
+"b": [
+"Confirmed language version",
+"Required language",
+"Availability check result"
+]
+},
+"Q20.10": {
+"n": "Material format check",
+"a": "Check the availability of material in the required format",
+"r": "availability of a specific accessible version of the resource",
+"b": [
+"Required format",
+"Accessible resource version available",
+"Availability check result"
+]
+},
+"Q20.11": {
+"n": "Access period for purchased material",
+"a": "Check the validity period of access to purchased material",
+"r": "established access period for the user",
+"b": [
+"Established access period",
+"Purchased material",
+"Access terms source"
+]
+},
+"Q21.01": {
+"n": "Admissions contact",
+"a": "Find the admissions contact",
+"r": "current communication channel with the responsible unit",
+"b": [
+"Current communication channel",
+"Responsible unit",
+"Contact check date"
+]
+},
+"Q21.02": {
+"n": "Open days",
+"a": "Find an open day",
+"r": "dated introductory event at the institution",
+"b": [
+"Dated introductory events",
+"Host institution",
+"Participation details"
+]
+},
+"Q21.03": {
+"n": "Trial classes",
+"a": "Find a trial class",
+"r": "separate trial place with programme and period",
+"b": [
+"Separate trial place",
+"Trial programme",
+"Trial period"
+]
+},
+"Q21.04": {
+"n": "Pre-choice consultation",
+"a": "Find a pre-choice consultation",
+"r": "available consultation format and subject of enquiry",
+"b": [
+"Available consultation format",
+"Subject of enquiry",
+"Booking method"
+]
+},
+"Q21.05a": {
+"n": "Introductory event booking",
+"a": "Book an introductory event",
+"r": "confirmed registration and its details",
+"b": [
+"Registration steps",
+"Confirmed registration",
+"Registration details"
+]
+},
+"Q21.05b": {
+"n": "Event attendance confirmation",
+"a": "Confirm attendance at an event",
+"r": "recorded fact of participation",
+"b": [
+"Confirmation steps",
+"Recorded fact of participation"
+]
+},
+"Q21.06": {
+"n": "Clarification from the authorised party",
+"a": "Obtain clarification from the authorised party",
+"r": "answer to a specific question with source and time",
+"b": [
+"Answer to specific question",
+"Answer source",
+"Answer time"
+]
+},
+"Q21.07": {
+"n": "Event rescheduling check",
+"a": "Check a change of time of an introductory event",
+"r": "confirmed new schedule of a specific event",
+"b": [
+"Specific event",
+"Confirmed new schedule",
+"Change source"
+]
+},
+"Q21.08": {
+"n": "Consultation booking cancellation",
+"a": "Cancel a consultation booking",
+"r": "recorded cancellation event for a specific booking",
+"b": [
+"Selection of specific booking",
+"Cancellation steps",
+"Recorded cancellation event"
+]
+},
+"Q21.09": {
+"n": "Trial class place availability",
+"a": "Check place availability at a trial class",
+"r": "state of free places at the time of request",
+"b": [
+"Free places state",
+"Request time",
+"Specific trial class"
+]
+},
+"Q21.10": {
+"n": "Accompanying person attendance rule",
+"a": "Establish whether an accompanying person may attend",
+"r": "representative participation rule for a specific event",
+"b": [
+"Representative participation rule",
+"Specific event",
+"Rule source"
+]
+},
+"Q21.11": {
+"n": "Question to admissions",
+"a": "Send a clarifying question to the admissions party",
+"r": "confirmed submission of a specific enquiry",
+"b": [
+"Clarifying question form",
+"Confirmed enquiry submission",
+"Enquiry addressee"
+]
+},
+"Q22.01a": {
+"n": "Transfer procedure",
+"a": "Establish the transfer procedure",
+"r": "procedure requirements for the source and target participation",
+"b": [
+"Source participation requirements",
+"Target participation requirements",
+"Rule source and date"
+]
+},
+"Q22.02": {
+"n": "Change of study mode",
+"a": "Check the change of study mode",
+"r": "rule for changing current participation",
+"b": [
+"Participation change rule",
+"Current participation",
+"Rule source"
+]
+},
+"Q22.03": {
+"n": "Suspension rules",
+"a": "Check suspension",
+"r": "rule for a temporary pause of current participation",
+"b": [
+"Temporary pause rule",
+"Current participation",
+"Rule source"
+]
+},
+"Q22.09": {
+"n": "Programme withdrawal rules",
+"a": "Check withdrawal",
+"r": "rule for ending participation and its consequences",
+"b": [
+"Participation ending rule",
+"Withdrawal consequences",
+"Rule source"
+]
+},
+"Q22.10": {
+"n": "Reinstatement check",
+"a": "Check reinstatement",
+"r": "eligibility for resuming participation and conditions",
+"b": [
+"Resumption eligibility",
+"Resumption conditions",
+"Rule source"
+]
+},
+"Q22.04": {
+"n": "Transfer confirmation",
+"a": "Confirm the transfer",
+"r": "decision result with the new programme offering or stage",
+"b": [
+"Transfer decision result",
+"New programme offering or stage",
+"Decision date and basis"
+]
+},
+"Q22.05a": {
+"n": "Completion requirements check",
+"a": "Check fulfilment of the completion requirements",
+"r": "state of each criterion with bases; the completion result is issued under Q22.06",
+"b": [
+"State of each criterion",
+"Basis for each criterion",
+"Link to completion issuance"
+]
+},
+"Q22.06": {
+"n": "Study completion confirmation",
+"a": "Confirm completion of study",
+"r": "state of the completed programme by date and basis",
+"b": [
+"Completed programme state",
+"Completion date",
+"Completion basis"
+]
+},
+"Q22.07a": {
+"n": "Rule for moving to the next offer",
+"a": "Establish the rule for moving to the next offer",
+"r": "confirmed link and conditions between stages",
+"b": [
+"Link between stages",
+"Transition conditions",
+"Link source"
+]
+},
+"Q22.07b": {
+"n": "Individual transition check",
+"a": "Check how the transition applies to a person",
+"r": "result of the individual check against the stated link",
+"b": [
+"Stated link between stages",
+"Individual check result",
+"Result basis"
+]
+},
+"Q22.08": {
+"n": "Issuing results on exit",
+"a": "Arrange results on exit",
+"r": "procedure for obtaining confirmations of the completed part or completion",
+"b": [
+"Confirmation procedure",
+"Completed part or completion",
+"Final confirmations"
+]
+},
+"Q22.11": {
+"n": "Deadlines for transfer to another institution",
+"a": "Check the deadlines for transfer to another institution",
+"r": "applicable application window for the transfer",
+"b": [
+"Applicable application window",
+"Receiving institution",
+"Deadline source"
+]
+},
+"Q22.12": {
+"n": "Limits on transferring results",
+"a": "Establish the limits on transferring results on transfer",
+"r": "receiving party's rule for specific components",
+"b": [
+"Receiving party's rule",
+"Specific components",
+"Rule source"
+]
+},
+"Q22.13": {
+"n": "Financial consequences of withdrawal",
+"a": "Check the consequences of withdrawal for the financial obligation",
+"r": "applicable calculations under the current contract",
+"b": [
+"Applicable contract calculations",
+"Contract input data",
+"Obligation calculation result"
+]
+},
+"Q22.14": {
+"n": "Resource access during suspension",
+"a": "Check the consequences of suspension for learning access",
+"r": "rule for access to resources during the pause",
+"b": [
+"Access rule for the pause period",
+"Affected resources",
+"Rule source"
+]
+},
+"Q22.15": {
+"n": "Eligibility for final assessment",
+"a": "Establish the conditions of eligibility for final assessment",
+"r": "applicable requirements before the final procedure",
+"b": [
+"Applicable requirements",
+"Final procedure",
+"Requirements source"
+]
+},
+"Q22.16": {
+"n": "Application to end participation",
+"a": "Submit an application to end participation",
+"r": "confirmed submission of the withdrawal request",
+"b": [
+"Application submission steps",
+"Confirmed request submission"
+]
+},
+"Q22.17": {
+"n": "Incomplete study certificate",
+"a": "Obtain a certificate of incomplete study",
+"r": "issued document on the confirmed part of the programme",
+"b": [
+"Certificate issuing procedure",
+"Confirmed part of programme",
+"Issued document"
+]
+},
+"Q19.x01": {
+"n": "Map of professional fields",
+"a": "Browse professional fields",
+"r": "Groups of professions",
+"b": [
+"Profession groups",
+"Grouping logic"
+]
+},
+"Q03.x01": {
+"n": "Types of educational institutions",
+"a": "Explore institution types",
+"r": "Institution type profile",
+"b": [
+"Institution type profile",
+"Typical education routes"
+]
+},
+"Q06.x01": {
+"n": "Balance by admission difficulty",
+"a": "Check list balance by admission difficulty",
+"r": "Balanced shortlist",
+"b": [
+"Reach, match and safety groups",
+"Explanation of criteria",
+"Uncertainty estimate"
+]
+},
+"Q04.x01": {
+"n": "Matching specialisms to interests",
+"a": "Match specialisms to interests",
+"r": "Shortlist of specialisms",
+"b": [
+"Specialism shortlist",
+"Rationale for the choice"
+]
+},
+"Q05.x01": {
+"n": "Limits of distance learning",
+"a": "Understand limits of distance learning",
+"r": "Risks and study-organisation impact",
+"b": [
+"Online class risks",
+"Impact on study organisation"
+]
+},
+"Q11.x01": {
+"n": "Entering GPA and rank in the form",
+"a": "Enter GPA and rank in the form",
+"r": "Correct form field values",
+"b": [
+"Value from school record",
+"Choice of form field"
+]
+},
+"Q10.x01": {
+"n": "Student's place in school cohort",
+"a": "Find the student's class rank",
+"r": "Rank value with its explanation",
+"b": [
+"Rank explanation",
+"Comparison group",
+"How to obtain the value"
+]
+},
+"Q11.x02": {
+"n": "School subject requirements",
+"a": "Check school subject requirements",
+"r": "List of required subjects",
+"b": [
+"Required subjects or units",
+"Scope of requirements"
+]
+},
+"Q10.x02": {
+"n": "Choosing between exams",
+"a": "Compare exams",
+"r": "Comparison of exam alternatives",
+"b": [
+"Comparison of alternatives",
+"Candidate criteria"
+]
+},
+"Q10.x03": {
+"n": "Exam day requirements",
+"a": "Review exam day requirements",
+"r": "Eligibility conditions and checklist",
+"b": [
+"Eligibility conditions",
+"List of items needed"
+]
+},
+"Q10.x04": {
+"n": "Rescheduling an exam booking",
+"a": "Reschedule an exam booking",
+"r": "New permitted date",
+"b": [
+"Rescheduling procedure",
+"New permitted date"
+]
+},
+"Q10.x05": {
+"n": "Exam fee waiver",
+"a": "Check exam fee waiver eligibility",
+"r": "Fee waiver conditions and procedure",
+"b": [
+"Waiver conditions",
+"Application procedure"
+]
+},
+"Q20.x01": {
+"n": "Finding a tutor",
+"a": "Select a tutor",
+"r": "List of specialists",
+"b": [
+"List of specialists",
+"Specialisation",
+"Lesson terms"
+]
+},
+"Q10.x06": {
+"n": "Exam results release dates",
+"a": "Look up exam results release dates",
+"r": "Release date for the chosen session",
+"b": [
+"Release calendar by session",
+"Date or period for chosen session"
+]
+},
+"Q17.x01": {
+"n": "Accelerated learning formats",
+"a": "Explore accelerated learning formats",
+"r": "Route description and outcome type",
+"b": [
+"Route description",
+"Requirements",
+"Type of outcome"
+]
+},
+"Q17.x02": {
+"n": "Choosing accelerated courses",
+"a": "Plan accelerated courses",
+"r": "Course selection for grade and goal",
+"b": [
+"Subject options",
+"Number of courses for grade and goal"
+]
+},
+"Q13.x01": {
+"n": "AP and dual enrolment comparison",
+"a": "Compare AP and dual enrolment",
+"r": "Comparison of credit routes",
+"b": [
+"Way of earning credits",
+"Recognition rules",
+"Comparison of options"
+]
+},
+"Q10.x07": {
+"n": "Course level placement",
+"a": "Understand course level placement",
+"r": "Placement scheme and result interpretation",
+"b": [
+"Placement scheme",
+"Result interpretation rules"
+]
+},
+"Q11.x03": {
+"n": "Essay topics and requirements",
+"a": "Browse essay prompts",
+"r": "Essay prompt and application limits",
+"b": [
+"Prompt wording",
+"Application limits"
+]
+},
+"Q11.x04": {
+"n": "Preparing the admission essay",
+"a": "Prepare the admission essay",
+"r": "Essay revised for the prompt",
+"b": [
+"Essay outline",
+"Writing recommendations",
+"Revision for the prompt"
+]
+},
+"Q11.x05": {
+"n": "Statement of study goals",
+"a": "Write the statement of study goals",
+"r": "Statement linking goals to the programme",
+"b": [
+"Academic and research goals",
+"Link of goals to programme"
+]
+},
+"Q11.x06": {
+"n": "Number and type of recommendations",
+"a": "Check the recommendations required",
+"r": "Required number and permitted authors",
+"b": [
+"Requested number of letters",
+"Permitted authors"
+]
+},
+"Q11.x07": {
+"n": "Requesting a recommendation letter",
+"a": "Request a recommendation letter",
+"r": "Letter requested and sending agreed",
+"b": [
+"Request procedure",
+"Agreeing the submission"
+]
+},
+"Q11.x08": {
+"n": "Admission portfolio",
+"a": "Assemble the admission portfolio",
+"r": "Portfolio meeting submission rules",
+"b": [
+"Composition of works",
+"Submission rules"
+]
+},
+"Q11.x09": {
+"n": "Writing a recommendation letter",
+"a": "Write a recommendation letter",
+"r": "Letter in the required format",
+"b": [
+"Content requirements",
+"Letter format for the author"
+]
+},
+"Q11.x10": {
+"n": "Preparing for the admission interview",
+"a": "Prepare for the admission interview",
+"r": "Interview preparation plan",
+"b": [
+"Interview topics",
+"Typical questions",
+"Format recommendations"
+]
+},
+"Q11.x11": {
+"n": "Application modes",
+"a": "Compare application modes",
+"r": "Comparison of application modes and obligations",
+"b": [
+"Early Action, Early Decision, Regular Decision, rolling",
+"Mode rules",
+"Candidate obligations"
+]
+},
+"Q14.x01": {
+"n": "Application fee waiver",
+"a": "Check application fee waiver eligibility",
+"r": "Waiver eligibility and method",
+"b": [
+"Waiver eligibility",
+"How to apply"
+]
+},
+"Q12.x01": {
+"n": "Admission decision release dates",
+"a": "Look up decision release dates",
+"r": "Decision release date",
+"b": [
+"Decision calendar by intake and round",
+"Decision release date"
+]
+},
+"Q12.x02": {
+"n": "New student orientation",
+"a": "Understand new student orientation",
+"r": "Orientation purpose and expectations",
+"b": [
+"Purpose of orientation",
+"Expectations of participant"
+]
+},
+"Q14.x02": {
+"n": "Average cost of study",
+"a": "Compare average cost of study",
+"r": "Benchmark for a comparable group",
+"b": [
+"Benchmark for comparable group",
+"Unit of measurement"
+]
+},
+"Q15.x01": {
+"n": "How financial aid works",
+"a": "Understand how financial aid works",
+"r": "Aid package and path to institution offer",
+"b": [
+"Aid package components",
+"Path from form to institution offer"
+]
+},
+"Q15.x02": {
+"n": "Student Aid Index and aid estimate",
+"a": "Calculate the Student Aid Index and aid estimate",
+"r": "Index, estimate and awarded amount",
+"b": [
+"Index",
+"Preliminary aid estimate",
+"Awarded amount"
+]
+},
+"Q15.x03": {
+"n": "Check after FAFSA submission",
+"a": "Track verification after FAFSA submission",
+"r": "Verification actions and deadlines",
+"b": [
+"Information requested",
+"Deadlines",
+"Verification actions"
+]
+},
+"Q15.x04": {
+"n": "CSS Profile fee waiver",
+"a": "Check CSS Profile fee waiver eligibility",
+"r": "Waiver conditions and eligibility",
+"b": [
+"Waiver conditions",
+"Waiver eligibility"
+]
+},
+"Q15.x05": {
+"n": "Checking loan forgiveness eligibility",
+"a": "Check loan forgiveness eligibility",
+"r": "Eligibility against forgiveness programme",
+"b": [
+"Forgiveness programme criteria",
+"Debt parameters",
+"Borrower parameters"
+]
+},
+"Q16.x01": {
+"n": "Admission route for international applicants",
+"a": "Plan the admission route for an international applicant",
+"r": "Admission route with branching points",
+"b": [
+"US admission route",
+"Branches by level and programme",
+"Branches by applicant status"
+]
+},
+"Q03.x02": {
+"n": "Arranging a campus visit",
+"a": "Arrange a campus visit",
+"r": "Booked campus visit",
+"b": [
+"Visit options",
+"Remote visit",
+"Booking procedure"
+]
+},
+"Q03.x03": {
+"n": "Preparing for a campus visit",
+"a": "Prepare for a campus visit",
+"r": "Questions and inspection criteria",
+"b": [
+"Questions for the meeting",
+"Inspection criteria"
+]
+},
+"Q18.x01": {
+"n": "Preparing for move-in",
+"a": "Plan preparation for move-in",
+"r": "Packing and pre-move action lists",
+"b": [
+"Packing list",
+"Pre-move action list"
+]
+},
+"Q18.x02": {
+"n": "Campus dining",
+"a": "Compare campus dining options",
+"r": "Comparison of dining options",
+"b": [
+"Dining options",
+"Dining hall comparison criteria"
+]
+},
+"Q19.x02": {
+"n": "Practical experience formats",
+"a": "Compare practical experience formats",
+"r": "Comparison of experience types and outcomes",
+"b": [
+"Differences between practice types",
+"Academic role of practice",
+"Expected outcome"
+]
+},
+"Q07.x01": {
+"n": "Alumni community",
+"a": "View alumni community",
+"r": "Alumni community profile",
+"b": [
+"Community characteristics",
+"Ways to access it"
+]
+},
+"Q07.x02": {
+"n": "Study payback calculator",
+"a": "Calculate payback on study",
+"r": "Payback calculation with assumptions",
+"b": [
+"Study costs",
+"Expected outcomes",
+"Period and assumptions"
+]
+},
+"Q06.x02": {
+"n": "Gap period plan",
+"a": "Plan a gap period",
+"r": "Plan for a specific transition",
+"b": [
+"Action options",
+"Plan for a specific transition"
+]
+},
+"N01.01": {
+"n": "School profile",
+"a": "View school profile",
+"r": "School profile",
+"b": [
+"Unambiguous school identification",
+"Level and type",
+"Location"
+]
+},
+"N01.02": {
+"n": "School reviews",
+"a": "Read school reviews",
+"r": "Reviews of the school",
+"b": [
+"Parent and student reviews",
+"Date and author category",
+"Review source"
+]
+},
+"N01.03": {
+"n": "School rating",
+"a": "View school rating",
+"r": "School rating with source",
+"b": [
+"Score",
+"Rating criterion",
+"Source and year"
+]
+},
+"N01.10": {
+"n": "School statistics",
+"a": "View school statistics",
+"r": "School indicators",
+"b": [
+"Enrolment size and composition",
+"Class size and teacher ratio",
+"Graduation by cohort and year"
+]
+},
+"N01.11": {
+"n": "School address and contacts",
+"a": "Find school address and contacts",
+"r": "School contact details",
+"b": [
+"Address",
+"Phone and website",
+"Administration"
+]
+},
+"N01.04": {
+"n": "Search schools by location and type",
+"a": "Search schools by location and type",
+"r": "List of matching schools",
+"b": [
+"List by city, state or radius",
+"Type and level parameters"
+]
+},
+"N01.05": {
+"n": "Top schools list",
+"a": "Browse top schools",
+"r": "Ranked list of schools",
+"b": [
+"Ranked list",
+"Ranking criterion",
+"Source and year"
+]
+},
+"N01.06": {
+"n": "School district and attendance zone",
+"a": "Find school district and attendance zone",
+"r": "District boundaries and assignment rule",
+"b": [
+"Boundaries by address",
+"School assignment rule"
+]
+},
+"N01.07": {
+"n": "School types",
+"a": "Explore school types",
+"r": "Profile of each school type",
+"b": [
+"Profile of each school type",
+"Public, charter, magnet",
+"Private, religious, independent"
+]
+},
+"N01.08": {
+"n": "Boarding and military schools",
+"a": "Browse boarding and military schools",
+"r": "Catalogue of schools",
+"b": [
+"School catalogue",
+"Age and residence terms",
+"Cost"
+]
+},
+"N01.09": {
+"n": "Private school cost",
+"a": "Check private school cost",
+"r": "Tuition, fees and possible aid",
+"b": [
+"Tuition",
+"Fees and billing period",
+"Possible aid"
+]
+},
+"N01.12": {
+"n": "School comparison",
+"a": "Compare schools",
+"r": "Comparison table of schools",
+"b": [
+"Comparison table on same parameters",
+"Choice of schools to compare"
+]
+},
+"N02.01": {
+"n": "Enrolling a child in school",
+"a": "Enrol a child in school",
+"r": "Completed enrolment",
+"b": [
+"Registration steps",
+"Documents",
+"District deadlines"
+]
+},
+"N02.02": {
+"n": "Child's age and grade",
+"a": "Check child's age and grade",
+"r": "Grade matched to age",
+"b": [
+"Age limit",
+"Grade-to-age match",
+"Cut-off date"
+]
+},
+"N02.03": {
+"n": "Admission to a private school",
+"a": "Apply to a private school",
+"r": "Submitted application",
+"b": [
+"Application",
+"Entrance test and interview",
+"Deadlines and aid"
+]
+},
+"N02.04": {
+"n": "Changing school and out-of-zone choice",
+"a": "Review school transfer rules",
+"r": "Transfer and out-of-zone options",
+"b": [
+"Transfer rules",
+"Open enrolment and lottery",
+"Voucher"
+]
+},
+"N02.05": {
+"n": "School calendar and daily schedule",
+"a": "View school calendar and daily schedule",
+"r": "School calendar and hours",
+"b": [
+"Start and end dates of year",
+"Holidays",
+"Class hours"
+]
+},
+"N03.01": {
+"n": "School curriculum",
+"a": "Review the school curriculum",
+"r": "Curriculum overview",
+"b": [
+"Subjects and standards",
+"Textbooks",
+"Tracks by grade"
+]
+},
+"N03.02": {
+"n": "High school diploma requirements",
+"a": "Check diploma requirements",
+"r": "Required subjects and credits",
+"b": [
+"Required subjects",
+"Credits for state or district"
+]
+},
+"N03.06": {
+"n": "State school tests",
+"a": "Review state school tests",
+"r": "Overview of state tests",
+"b": [
+"List of tests",
+"Grades and scale",
+"Use of results"
+]
+},
+"N03.03": {
+"n": "Homeschooling and online schooling",
+"a": "Compare homeschooling and online options",
+"r": "Comparison of schooling options",
+"b": [
+"Schooling options",
+"State rules and cost",
+"Recognition of diploma"
+]
+},
+"N03.04": {
+"n": "School and special needs support",
+"a": "Find school support for special needs",
+"r": "Support types and suitable schools",
+"b": [
+"Types of support",
+"Plan arrangement procedure",
+"Suitable schools"
+]
+},
+"N03.05": {
+"n": "Diploma by alternative route",
+"a": "Obtain a diploma by alternative route",
+"r": "Alternative-route diploma",
+"b": [
+"Equivalency exam",
+"Alternative programme",
+"Eligibility and cost"
+]
+},
+"N04.01": {
+"n": "Preschool or childcare centre profile",
+"a": "View centre profile",
+"r": "Centre profile",
+"b": [
+"Address",
+"Children's age and programme",
+"Licence"
+]
+},
+"N04.02": {
+"n": "Search centres by location and terms",
+"a": "Search childcare centres",
+"r": "List of matching centres",
+"b": [
+"List by area",
+"Age and opening hours",
+"Availability of places"
+]
+},
+"N04.06": {
+"n": "Centre licence and safety check",
+"a": "Check centre licence and safety",
+"r": "Licence status and inspection results",
+"b": [
+"Licence register",
+"Inspection results",
+"Standards"
+]
+},
+"N04.03": {
+"n": "Choosing care type and approach",
+"a": "Compare care types and approaches",
+"r": "Comparison of care options",
+"b": [
+"Centre, home care, nanny",
+"Pedagogical approaches"
+]
+},
+"N04.07": {
+"n": "Age and readiness for kindergarten or school",
+"a": "Check age and readiness",
+"r": "Age limit and readiness indicators",
+"b": [
+"Age limit",
+"Readiness signs",
+"Start date"
+]
+},
+"N04.08": {
+"n": "Before- and after-school programmes and summer camps",
+"a": "Browse out-of-school programmes",
+"r": "List of programmes",
+"b": [
+"List by age",
+"Opening hours",
+"Cost"
+]
+},
+"N04.04": {
+"n": "Childcare cost",
+"a": "Check childcare cost",
+"r": "Fee by period, age and region",
+"b": [
+"Fee",
+"Billing period",
+"Child's age and region"
+]
+},
+"N04.05": {
+"n": "Childcare subsidies and payment assistance",
+"a": "Check childcare subsidies",
+"r": "Assistance programme and eligibility",
+"b": [
+"Assistance programme",
+"Eligibility criterion",
+"Amount and submission method"
+]
+},
+"N05.01": {
+"n": "Teacher or educator qualification",
+"a": "Plan qualification as a teacher or educator",
+"r": "Qualification route",
+"b": [
+"Degree and certificate",
+"Exam",
+"Time to obtain"
+]
+},
+"N05.02": {
+"n": "Opening a childcare centre or private practice",
+"a": "Open a childcare centre or private practice",
+"r": "Licensed centre or practice",
+"b": [
+"Licence",
+"Standards and insurance",
+"Costs"
+]
+},
+"N05.03": {
+"n": "Working in a school or childcare centre",
+"a": "Browse jobs in schools and centres",
+"r": "List of vacancies",
+"b": [
+"Vacancies by role and region",
+"Requirements and terms"
+]
+},
+"N01.k01": {
+"n": "Official school directory or portal",
+"a": "Go to the official school portal",
+"r": "Handover to the operator's site",
+"b": [
+"Official directory or portal name",
+"What can be done on the portal",
+"Go to operator's site"
+]
+},
+"Q11.k01": {
+"n": "Personal student or applicant identifier",
+"a": "Obtain or recover the identifier",
+"r": "Identifier number",
+"b": [
+"What the identifier is for",
+"How to get a new number",
+"How to recover a lost number"
+]
+},
+"Q04.k01": {
+"n": "Content of a field of study and discipline",
+"a": "Explore a field of study",
+"r": "Description of the discipline",
+"b": [
+"What the discipline teaches",
+"Sections of the field",
+"Difference from a specific programme"
+]
+},
+"Q17.k01": {
+"n": "Account login and access recovery",
+"a": "Sign in or recover account access",
+"r": "Restored access",
+"b": [
+"Official login page",
+"Password and access recovery",
+"Where to find personal code"
+]
+},
+"Q18.k01": {
+"n": "Student life and support",
+"a": "Explore student life and support",
+"r": "Overview of student life and support",
+"b": [
+"Student life",
+"Student support",
+"Graduation gown and cap"
+]
+},
+"Q19.k01": {
+"n": "CV, job application and interview",
+"a": "Prepare CV, application and interview",
+"r": "Application and interview preparation",
+"b": [
+"CV or resume for employer",
+"Application to a vacancy",
+"Interview preparation"
+]
+},
+"Q02.k01": {
+"n": "Continuing education (Weiterbildung)",
+"a": "Explore continuing education",
+"r": "Segment overview",
+"b": [
+"What Weiterbildung is",
+"CAS, DAS, MAS formats",
+"Segment names in three languages"
+]
+},
+"Q01.k01": {
+"n": "Suitability of study in China",
+"a": "Check suitability of study in China",
+"r": "Suitability assessment",
+"b": [
+"Suitability criteria for study in China",
+"Assessment result",
+"Next step"
+]
+},
+"Q06.k01": {
+"n": "Comparing China with another destination",
+"a": "Compare China with another destination",
+"r": "Comparison table and conclusion",
+"b": [
+"Destination comparison parameters",
+"China versus other destination table",
+"Conclusion on differences"
+]
+},
+"N04.k01": {
+"n": "Kindergarten application and enrolment",
+"a": "Apply for a kindergarten place",
+"r": "Completed enrolment",
+"b": [
+"How to request a place",
+"Application steps and deadlines",
+"Enrolment formalities"
+]
+},
+"N04.k02": {
+"n": "Entitlement to a kindergarten place",
+"a": "Check entitlement to a kindergarten place",
+"r": "Entitlement status and next steps",
+"b": [
+"Entitlement check",
+"What to do after refusal",
+"Where to apply"
+]
+},
+"Q06.k02": {
+"n": "School exchanges and short programmes",
+"a": "Browse school exchanges and short programmes",
+"r": "Catalogue of exchanges and camps",
+"b": [
+"School exchange catalogue",
+"Summer camps with study",
+"Filters by age and duration"
+]
+},
+"Q19.k02": {
+"n": "Contract and rules of an ongoing Ausbildung",
+"a": "Review Ausbildung contract and rules",
+"r": "Contract terms and programme stages",
+"b": [
+"Contract terms",
+"Training rules",
+"Programme stages"
+]
+},
+"Q17.k02": {
+"n": "Study skills and academic writing",
+"a": "Develop study skills and academic writing",
+"r": "Study and writing guidance",
+"b": [
+"Study strategies and productivity",
+"Completing academic tasks",
+"Academic writing"
+]
+},
+"Q22.k01": {
+"n": "Study exchange and academic mobility",
+"a": "Arrange a study exchange",
+"r": "Completed exchange arrangement",
+"b": [
+"Exchange programmes, including Erasmus",
+"Exchange arrangement steps",
+"Incoming and outgoing mobility terms"
+]
+},
+"Q03.k01": {
+"n": "Official service, portal or directory",
+"a": "Find the right official service",
+"r": "Handover to the operator's site",
+"b": [
+"Identifying the needed official service",
+"Official service versus intermediary",
+"Go to operator's site"
+]
+},
+"Q17.k03": {
+"n": "Thesis support",
+"a": "Get thesis support",
+"r": "Thesis and supervision guidance",
+"b": [
+"Thesis preparation",
+"Academic support",
+"Supervisor contacts"
+]
+},
+"Q07.k01": {
+"n": "Comparable education statistics",
+"a": "View comparable education statistics",
+"r": "Education system indicators",
+"b": [
+"Education system indicators",
+"Data source and period",
+"Link to official system"
+]
+},
+"Q02.k02": {
+"n": "History of an education stage",
+"a": "Read the history of an education stage",
+"r": "Historical overview",
+"b": [
+"Historical stages",
+"What changed in the stage",
+"Source of the reference"
+]
+},
+"Q10.k01": {
+"n": "List of olympiads",
+"a": "Browse olympiads",
+"r": "List of olympiads",
+"b": [
+"Olympiad list",
+"Olympiad level and profile",
+"Link to organiser"
+]
+},
+"Q11.k02": {
+"n": "Sequence of admission steps",
+"a": "Follow the admission steps",
+"r": "Ordered admission steps",
+"b": [
+"Admission steps in order",
+"Deadline for each step",
+"What is needed at each step"
+]
+},
+"Q13.k01": {
+"n": "Document recognition terms",
+"a": "Look up document recognition terms",
+"r": "Glossary of recognition terms",
+"b": [
+"List of recognition terms",
+"Meaning of each term",
+"How the terms differ"
+]
+},
+"Q18.k02": {
+"n": "Route and transport to the place of study",
+"a": "Plan the route to the place of study",
+"r": "Route and travel plan",
+"b": [
+"Route to confirmed site",
+"Transport and travel",
+"Timing and order of journey"
+]
+},
+"Q19.k03": {
+"n": "Job search channels and skills",
+"a": "Learn job search channels and skills",
+"r": "Job search guidance",
+"b": [
+"Job search channels",
+"Search skills",
+"Order of actions"
+]
+},
+"Q08.k01": {
+"n": "Training provider registration and funding",
+"a": "Register a training provider",
+"r": "Registered provider with funding terms",
+"b": [
+"What the provider needs",
+"Registration on operator's platform",
+"Funding terms"
+]
+},
+"Q19.k04": {
+"n": "Apprenticeships by occupation and industry",
+"a": "Browse apprenticeships",
+"r": "Catalogue of apprenticeships",
+"b": [
+"Apprenticeship by occupation",
+"Apprenticeship by industry",
+"Filters by occupation and industry"
+]
+},
+"Q09.k01": {
+"n": "Predicted grades for eligibility",
+"a": "Check predicted grades eligibility",
+"r": "Eligibility check using predicted grades",
+"b": [
+"What predicted grades are",
+"How they enter the eligibility check",
+"What the school must provide"
+]
+},
+"Q12.k01": {
+"n": "Re-placement through Clearing",
+"a": "Find a place through Clearing",
+"r": "Place found through Clearing",
+"b": [
+"Participation conditions",
+"Steps to find a place",
+"Procedure deadlines"
+]
+},
+"Q12.k02": {
+"n": "Additional choice: Extra and Adjustment",
+"a": "Use Extra or Adjustment",
+"r": "Additional choice made",
+"b": [
+"Conditions for Extra",
+"Adjustment request",
+"Steps and deadlines"
+]
+},
+"Q14.k01": {
+"n": "Student banking and payment services",
+"a": "Review student banking and payment services",
+"r": "Overview of banking and payments",
+"b": [
+"Banking tools",
+"Payment services",
+"What to ask the bank"
+]
+}
+},
+"br": {
+"Q01": {
+"n": "Goal and Personal Pathway",
+"g": [
+"Understand the starting situation",
+"Design the pathway",
+"Additional standalone tasks",
+"Additions from national ontologies"
+]
+},
+"Q02": {
+"n": "Systems, Levels and Study Modes",
+"g": [
+"Read the system",
+"Understand the transition",
+"Additional standalone tasks",
+"Additions from national ontologies"
+]
+},
+"Q19": {
+"n": "Profession, Internship and Work",
+"g": [
+"Understand the professional goal",
+"Find the route into work",
+"Additional standalone tasks",
+"Additions from national ontologies"
+]
+},
+"N05": {
+"n": "Teaching Profession and Children's Centres",
+"g": [
+"Qualification and practice"
+]
+},
+"Q03": {
+"n": "Institution, Department, Campus and People",
+"g": [
+"Identify the entity",
+"Establish competence",
+"Additional standalone tasks",
+"Additions from national ontologies"
+]
+},
+"Q04": {
+"n": "Programme, Specialisation and Curriculum",
+"g": [
+"Define the content",
+"Analyse the programme structure",
+"Additional standalone tasks",
+"Additions from national ontologies"
+]
+},
+"Q05": {
+"n": "Delivery, Intake and Timetable",
+"g": [
+"Establish the delivery format",
+"Establish availability in time",
+"Additional standalone tasks",
+"Additions from national ontologies"
+]
+},
+"Q06": {
+"n": "Search and Comparison of Options",
+"g": [
+"Shortlist",
+"Evaluate the options",
+"Additional standalone tasks",
+"Additions from national ontologies"
+]
+},
+"Q07": {
+"n": "Indicators, Outcomes and Rankings",
+"g": [
+"Obtain the measurement",
+"Verify the evidence",
+"Additional standalone tasks",
+"Additions from national ontologies"
+]
+},
+"Q08": {
+"n": "Status, Licence, Accreditation and Register",
+"g": [
+"Establish the status",
+"Find and interpret the record",
+"Additional standalone tasks",
+"Additions from national ontologies"
+]
+},
+"N01": {
+"n": "K-12 Schools: Choice and School Profile",
+"g": [
+"The school as an entity",
+"Choosing among several schools",
+"Additions from national ontologies"
+]
+},
+"N03": {
+"n": "School Education: Programme, Format and Support",
+"g": [
+"Programme and requirements",
+"Format and support"
+]
+},
+"N04": {
+"n": "Early Years Education and Childcare: Choice",
+"g": [
+"The centre as an entity",
+"Type, age and conditions",
+"Costs",
+"Additions from national ontologies"
+]
+},
+"Q10": {
+"n": "Assessment, Exams and Results",
+"g": [
+"Understand the assessment",
+"Work with the result",
+"Additional standalone tasks",
+"Additions from national ontologies"
+]
+},
+"Q20": {
+"n": "Study Materials and Preparation",
+"g": [
+"Find a resource",
+"Build a preparation plan",
+"Additional standalone tasks",
+"Additions from national ontologies"
+]
+},
+"Q09": {
+"n": "Eligibility Rules, Quotas and Competition",
+"g": [
+"Check the right to apply",
+"Analyse the selection",
+"Additional standalone tasks",
+"Additions from national ontologies"
+]
+},
+"Q11": {
+"n": "Application, Documents and Submission Channel",
+"g": [
+"Prepare for submission",
+"Complete the transaction",
+"Additional standalone tasks",
+"Additions from national ontologies"
+]
+},
+"Q12": {
+"n": "Decision, Offer and Enrolment",
+"g": [
+"Analyse the decision",
+"Formalise participation",
+"Additional standalone tasks",
+"Additions from national ontologies"
+]
+},
+"N02": {
+"n": "K-12 School Enrolment",
+"g": [
+"Admission and age",
+"School year calendar"
+]
+},
+"Q13": {
+"n": "Qualification and Recognition",
+"g": [
+"Define the learning outcome",
+"Establish where the outcome applies",
+"Additional standalone tasks",
+"Additions from national ontologies"
+]
+},
+"Q14": {
+"n": "Price and Budget",
+"g": [
+"Establish the costs",
+"Calculate the budget",
+"Additional standalone tasks",
+"Additions from national ontologies"
+]
+},
+"Q15": {
+"n": "Funding",
+"g": [
+"Find a source of funding",
+"Obtain and retain it",
+"Additional standalone tasks",
+"Additions from national ontologies"
+]
+},
+"Q16": {
+"n": "International Mobility, Entry and Residence",
+"g": [
+"Choose the legal route",
+"Obtain and maintain status",
+"Additional standalone tasks",
+"Additions from national ontologies"
+]
+},
+"Q18": {
+"n": "Living Conditions and Support",
+"g": [
+"Enable participation",
+"Obtain support",
+"Additional standalone tasks",
+"Additions from national ontologies"
+]
+},
+"Q17": {
+"n": "Participation and Study Progress",
+"g": [
+"Establish progress in studies",
+"Change current participation terms",
+"Additional standalone tasks",
+"Additions from national ontologies"
+]
+},
+"Q22": {
+"n": "Transfer, Change and Completion",
+"g": [
+"Change or suspend participation",
+"Complete the pathway",
+"Additional standalone tasks",
+"Additions from national ontologies"
+]
+},
+"Q21": {
+"n": "Admissions Contacts, Events, Trials and Consultations",
+"g": [
+"Find a contact point",
+"Arrange the interaction",
+"Additional standalone tasks"
+]
+},
+"SEC:choose": {
+"n": "Choose a Path",
+"g": [
+"Goal, constraints, system and level structure"
+]
+},
+"SEC:careers": {
+"n": "Careers and Work",
+"g": [
+"Profession, entry requirements, internship, work, teaching profession"
+]
+},
+"SEC:study": {
+"n": "Find and Compare",
+"g": [
+"Institutions, programmes, intakes, search, indicators, status; schools and early years care"
+]
+},
+"SEC:exams": {
+"n": "Exams and Preparation",
+"g": [
+"Assessments, results, materials and preparation plan"
+]
+},
+"SEC:admission": {
+"n": "Apply and Enrol",
+"g": [
+"Eligibility, application, decision and enrolment"
+]
+},
+"SEC:recognition": {
+"n": "Qualifications and Recognition",
+"g": [
+"What a document certifies and where it is recognised"
+]
+},
+"SEC:money": {
+"n": "Money",
+"g": [
+"Price, budget, funding"
+]
+},
+"SEC:life": {
+"n": "Visa and Living",
+"g": [
+"Entry and residence, housing, support"
+]
+},
+"SEC:studying": {
+"n": "Studies and Transitions",
+"g": [
+"Study progress, transfer, pause, completion"
+]
+},
+"SEC:help": {
+"n": "Help and Contacts",
+"g": [
+"Admissions offices, events, trial lessons, consultations"
+]
+}
+}
+}
