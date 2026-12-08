@@ -107,6 +107,12 @@
     "mentions_at_mid":0
    },
    {
+    "term":"test free",
+    "coverage":0.276,
+    "density_pct":0,
+    "mentions_at_mid":0
+   },
+   {
     "term":"free online",
     "coverage":0.276,
     "density_pct":0,
@@ -114,12 +120,6 @@
    },
    {
     "term":"job orientation",
-    "coverage":0.276,
-    "density_pct":0,
-    "mentions_at_mid":0
-   },
-   {
-    "term":"test free",
     "coverage":0.276,
     "density_pct":0,
     "mentions_at_mid":0
@@ -131,6 +131,9 @@
    "\/choose\/goal-and-route\/mandatory-constraints-profile\/",
    "\/choose\/goal-and-route\/preferences-profile\/",
    "\/choose\/goal-and-route\/role-to-study-route\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
 
@@ -306,6 +309,9 @@
    "\/choose\/goal-and-route\/preferences-profile\/",
    "\/choose\/goal-and-route\/role-to-study-route\/"
   ],
+  "entity_examples":[
+
+  ],
   "flags":[
 
   ],
@@ -354,6 +360,9 @@
    "\/choose\/goal-and-route\/interpret-diagnostics\/",
    "\/choose\/goal-and-route\/preferences-profile\/",
    "\/choose\/goal-and-route\/role-to-study-route\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
    "no_queries"
@@ -526,6 +535,9 @@
    "\/choose\/goal-and-route\/interpret-diagnostics\/",
    "\/choose\/goal-and-route\/mandatory-constraints-profile\/",
    "\/choose\/goal-and-route\/role-to-study-route\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
 
@@ -700,6 +712,9 @@
    "\/choose\/goal-and-route\/mandatory-constraints-profile\/",
    "\/choose\/goal-and-route\/preferences-profile\/"
   ],
+  "entity_examples":[
+
+  ],
   "flags":[
 
   ],
@@ -800,13 +815,13 @@
     "mentions_at_mid":0
    },
    {
-    "term":"option",
+    "term":"options",
     "coverage":0.186,
     "density_pct":0,
     "mentions_at_mid":0
    },
    {
-    "term":"career option",
+    "term":"career options",
     "coverage":0.179,
     "density_pct":0,
     "mentions_at_mid":0
@@ -873,6 +888,9 @@
    "\/choose\/goal-and-route\/mandatory-constraints-profile\/",
    "\/choose\/goal-and-route\/preferences-profile\/"
   ],
+  "entity_examples":[
+
+  ],
   "flags":[
 
   ],
@@ -921,6 +939,9 @@
    "\/choose\/goal-and-route\/interpret-diagnostics\/",
    "\/choose\/goal-and-route\/mandatory-constraints-profile\/",
    "\/choose\/goal-and-route\/preferences-profile\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
    "no_queries"
@@ -971,6 +992,9 @@
    "\/choose\/goal-and-route\/mandatory-constraints-profile\/",
    "\/choose\/goal-and-route\/preferences-profile\/"
   ],
+  "entity_examples":[
+
+  ],
   "flags":[
    "no_queries"
   ],
@@ -1020,6 +1044,9 @@
    "\/choose\/goal-and-route\/mandatory-constraints-profile\/",
    "\/choose\/goal-and-route\/preferences-profile\/"
   ],
+  "entity_examples":[
+
+  ],
   "flags":[
    "only_low_confidence"
   ],
@@ -1036,8 +1063,8 @@
   "url":"\/choose\/goal-and-route\/align-learner-guardian-goal\/",
   "name_en":"Agreeing the goal with the legal representative",
   "h1":"Agreeing the goal with the legal representative",
-  "title":"Agreeing the goal with the legal representative | MainExperts",
-  "title_len":61,
+  "title":"Agreeing the goal with the legal representative",
+  "title_len":47,
   "meta_description":"Agree the goal between the learner and the legal representative: recorded shared goal or remaining disagreement.",
   "meta_len":112,
   "schema":"WebApplication",
@@ -1069,8 +1096,12 @@
    "\/choose\/goal-and-route\/mandatory-constraints-profile\/",
    "\/choose\/goal-and-route\/preferences-profile\/"
   ],
+  "entity_examples":[
+
+  ],
   "flags":[
-   "no_queries"
+   "no_queries",
+   "title_shortened"
   ],
   "phrases_total":0,
   "phrases_usable":0
@@ -1117,6 +1148,9 @@
    "\/choose\/goal-and-route\/interpret-diagnostics\/",
    "\/choose\/goal-and-route\/mandatory-constraints-profile\/",
    "\/choose\/goal-and-route\/preferences-profile\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
    "no_queries"
@@ -1168,6 +1202,9 @@
    "\/choose\/goal-and-route\/mandatory-constraints-profile\/",
    "\/choose\/goal-and-route\/preferences-profile\/"
   ],
+  "entity_examples":[
+
+  ],
   "flags":[
    "no_queries"
   ],
@@ -1216,25 +1253,25 @@
     "mentions_at_mid":18
    },
    {
-    "term":"skill",
-    "coverage":1.0,
-    "density_pct":1.5,
-    "mentions_at_mid":18
-   },
-   {
     "term":"some",
     "coverage":1.0,
     "density_pct":1.5,
     "mentions_at_mid":18
    },
    {
-    "term":"some hard",
+    "term":"skills",
     "coverage":1.0,
     "density_pct":1.5,
     "mentions_at_mid":18
    },
    {
-    "term":"hard skill",
+    "term":"hard skills",
+    "coverage":1.0,
+    "density_pct":1.5,
+    "mentions_at_mid":18
+   },
+   {
+    "term":"some hard",
     "coverage":1.0,
     "density_pct":1.5,
     "mentions_at_mid":18
@@ -1246,6 +1283,9 @@
    "\/choose\/goal-and-route\/interpret-diagnostics\/",
    "\/choose\/goal-and-route\/mandatory-constraints-profile\/",
    "\/choose\/goal-and-route\/preferences-profile\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
 
@@ -1415,6 +1455,9 @@
    "\/choose\/systems-and-levels\/study-mode-meaning\/",
    "\/choose\/systems-and-levels\/entry-age-rule\/",
    "\/choose\/systems-and-levels\/previous-level-rule\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
 
@@ -1590,6 +1633,9 @@
    "\/choose\/systems-and-levels\/entry-age-rule\/",
    "\/choose\/systems-and-levels\/previous-level-rule\/"
   ],
+  "entity_examples":[
+
+  ],
   "flags":[
 
   ],
@@ -1743,13 +1789,13 @@
     "mentions_at_mid":5
    },
    {
-    "term":"form",
+    "term":"learning",
     "coverage":0.102,
     "density_pct":0.42,
     "mentions_at_mid":5
    },
    {
-    "term":"learning",
+    "term":"form",
     "coverage":0.102,
     "density_pct":0.42,
     "mentions_at_mid":5
@@ -1761,6 +1807,9 @@
    "\/choose\/systems-and-levels\/level-position\/",
    "\/choose\/systems-and-levels\/entry-age-rule\/",
    "\/choose\/systems-and-levels\/previous-level-rule\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
 
@@ -1839,6 +1888,12 @@
     "mentions_at_mid":9
    },
    {
+    "term":"start",
+    "coverage":0.264,
+    "density_pct":0.62,
+    "mentions_at_mid":7
+   },
+   {
     "term":"school",
     "coverage":0.264,
     "density_pct":0.62,
@@ -1846,12 +1901,6 @@
    },
    {
     "term":"australian",
-    "coverage":0.264,
-    "density_pct":0.62,
-    "mentions_at_mid":7
-   },
-   {
-    "term":"start",
     "coverage":0.264,
     "density_pct":0.62,
     "mentions_at_mid":7
@@ -1875,13 +1924,13 @@
     "mentions_at_mid":7
    },
    {
-    "term":"old",
+    "term":"college",
     "coverage":0.252,
     "density_pct":0.6,
     "mentions_at_mid":7
    },
    {
-    "term":"college",
+    "term":"old",
     "coverage":0.252,
     "density_pct":0.6,
     "mentions_at_mid":7
@@ -1900,6 +1949,9 @@
    "\/choose\/systems-and-levels\/study-mode-meaning\/",
    "\/choose\/systems-and-levels\/previous-level-rule\/"
   ],
+  "entity_examples":[
+
+  ],
   "flags":[
 
   ],
@@ -1916,8 +1968,8 @@
   "url":"\/choose\/systems-and-levels\/previous-level-rule\/",
   "name_en":"Typical preceding stage",
   "h1":"Typical preceding stage",
-  "title":"Typical preceding stage | MainExperts",
-  "title_len":37,
+  "title":"Typical preceding stage: rules and what to check",
+  "title_len":48,
   "meta_description":"Determine the typical preceding stage. You get position in the specified education system and the transition rule. Each rule shows its source and date.",
   "meta_len":151,
   "schema":"Article+BreadcrumbList (+FAQPage if 3+ questions)",
@@ -1950,8 +2002,12 @@
    "\/choose\/systems-and-levels\/study-mode-meaning\/",
    "\/choose\/systems-and-levels\/entry-age-rule\/"
   ],
+  "entity_examples":[
+
+  ],
   "flags":[
-   "no_queries"
+   "no_queries",
+   "title_shortened"
   ],
   "phrases_total":0,
   "phrases_usable":0
@@ -2081,7 +2137,7 @@
     "mentions_at_mid":6
    },
    {
-    "term":"type",
+    "term":"types",
     "coverage":0.15,
     "density_pct":0.48,
     "mentions_at_mid":6
@@ -2099,7 +2155,7 @@
     "mentions_at_mid":5
    },
    {
-    "term":"type degree",
+    "term":"types degree",
     "coverage":0.081,
     "density_pct":0.4,
     "mentions_at_mid":5
@@ -2123,6 +2179,9 @@
    "\/choose\/systems-and-levels\/level-position\/",
    "\/choose\/systems-and-levels\/study-mode-meaning\/",
    "\/choose\/systems-and-levels\/entry-age-rule\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
 
@@ -2166,13 +2225,13 @@
   ],
   "term_profile":[
    {
-    "term":"foundation",
+    "term":"chinese",
     "coverage":1.0,
     "density_pct":1.5,
     "mentions_at_mid":18
    },
    {
-    "term":"school",
+    "term":"foundation",
     "coverage":1.0,
     "density_pct":1.5,
     "mentions_at_mid":18
@@ -2184,7 +2243,7 @@
     "mentions_at_mid":18
    },
    {
-    "term":"chinese",
+    "term":"school",
     "coverage":1.0,
     "density_pct":1.5,
     "mentions_at_mid":18
@@ -2214,6 +2273,9 @@
    "\/choose\/systems-and-levels\/level-position\/",
    "\/choose\/systems-and-levels\/study-mode-meaning\/",
    "\/choose\/systems-and-levels\/entry-age-rule\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
 
@@ -2270,7 +2332,7 @@
   ],
   "term_profile":[
    {
-    "term":"spetsialiteta",
+    "term":"baccalaureate",
     "coverage":0.561,
     "density_pct":0,
     "mentions_at_mid":0
@@ -2282,13 +2344,13 @@
     "mentions_at_mid":0
    },
    {
-    "term":"baccalaureate",
+    "term":"than",
     "coverage":0.561,
     "density_pct":0,
     "mentions_at_mid":0
    },
    {
-    "term":"than",
+    "term":"spetsialiteta",
     "coverage":0.561,
     "density_pct":0,
     "mentions_at_mid":0
@@ -2349,6 +2411,9 @@
    "\/choose\/systems-and-levels\/study-mode-meaning\/",
    "\/choose\/systems-and-levels\/entry-age-rule\/"
   ],
+  "entity_examples":[
+
+  ],
   "flags":[
 
   ],
@@ -2398,6 +2463,9 @@
    "\/choose\/systems-and-levels\/study-mode-meaning\/",
    "\/choose\/systems-and-levels\/entry-age-rule\/"
   ],
+  "entity_examples":[
+
+  ],
   "flags":[
    "only_low_confidence"
   ],
@@ -2446,6 +2514,9 @@
    "\/choose\/systems-and-levels\/level-position\/",
    "\/choose\/systems-and-levels\/study-mode-meaning\/",
    "\/choose\/systems-and-levels\/entry-age-rule\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
    "no_queries"
@@ -2528,6 +2599,9 @@
    "\/choose\/systems-and-levels\/level-position\/",
    "\/choose\/systems-and-levels\/study-mode-meaning\/",
    "\/choose\/systems-and-levels\/entry-age-rule\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
 
@@ -2654,7 +2728,7 @@
     "mentions_at_mid":8
    },
    {
-    "term":"ect",
+    "term":"ects",
     "coverage":0.212,
     "density_pct":0.55,
     "mentions_at_mid":7
@@ -2678,7 +2752,7 @@
     "mentions_at_mid":6
    },
    {
-    "term":"hour",
+    "term":"hours",
     "coverage":0.126,
     "density_pct":0.45,
     "mentions_at_mid":5
@@ -2703,6 +2777,9 @@
    "\/choose\/systems-and-levels\/study-mode-meaning\/",
    "\/choose\/systems-and-levels\/entry-age-rule\/"
   ],
+  "entity_examples":[
+
+  ],
   "flags":[
 
   ],
@@ -2719,8 +2796,8 @@
   "url":"\/choose\/systems-and-levels\/short-qualification-place\/",
   "name_en":"Place of a short qualification in the framework",
   "h1":"Place of a short qualification in the framework",
-  "title":"Place of a short qualification in the framework | MainExperts",
-  "title_len":61,
+  "title":"Place of a short qualification in the framework",
+  "title_len":47,
   "meta_description":"Check the place of a short qualification in the framework: presence or absence of the outcome's position in the specified framework.",
   "meta_len":132,
   "schema":"WebApplication",
@@ -2752,8 +2829,12 @@
    "\/choose\/systems-and-levels\/study-mode-meaning\/",
    "\/choose\/systems-and-levels\/entry-age-rule\/"
   ],
+  "entity_examples":[
+
+  ],
   "flags":[
-   "no_queries"
+   "no_queries",
+   "title_shortened"
   ],
   "phrases_total":0,
   "phrases_usable":0
@@ -2768,8 +2849,8 @@
   "url":"\/choose\/systems-and-levels\/adult-learning-rule\/",
   "name_en":"Rule for adult education",
   "h1":"Rule for adult education",
-  "title":"Rule for adult education | MainExperts",
-  "title_len":38,
+  "title":"Rule for adult education: rules and what to check",
+  "title_len":49,
   "meta_description":"Find the system-wide rule for adult education. You get norm in force for the specified category and stage. Each rule shows its source and date.",
   "meta_len":143,
   "schema":"Article+BreadcrumbList (+FAQPage if 3+ questions)",
@@ -2802,8 +2883,12 @@
    "\/choose\/systems-and-levels\/study-mode-meaning\/",
    "\/choose\/systems-and-levels\/entry-age-rule\/"
   ],
+  "entity_examples":[
+
+  ],
   "flags":[
-   "only_low_confidence"
+   "only_low_confidence",
+   "title_shortened"
   ],
   "phrases_total":4,
   "phrases_usable":0
@@ -2864,6 +2949,9 @@
    "\/study\/institutions\/study-site-card\/",
    "\/study\/institutions\/staff-representative-lookup\/",
    "\/study\/institutions\/provider-role-check\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
 
@@ -2932,6 +3020,9 @@
    "\/study\/institutions\/study-site-card\/",
    "\/study\/institutions\/staff-representative-lookup\/",
    "\/study\/institutions\/provider-role-check\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
 
@@ -3007,6 +3098,9 @@
    "\/study\/institutions\/staff-representative-lookup\/",
    "\/study\/institutions\/provider-role-check\/"
   ],
+  "entity_examples":[
+
+  ],
   "flags":[
 
   ],
@@ -3023,8 +3117,8 @@
   "url":"\/study\/institutions\/staff-representative-lookup\/",
   "name_en":"Institution staff member or representative",
   "h1":"{entity}: institution staff member or representative",
-  "title":"{entity} — Institution staff member or representative | MainExperts",
-  "title_len":65,
+  "title":"{entity} — Institution staff member or representative",
+  "title_len":51,
   "meta_description":"Institution staff member or representative for {entity}: person with a confirmed role, process in which the role acts. Each fact shows its source and date.",
   "meta_len":153,
   "schema":"EducationalOrganization+BreadcrumbList",
@@ -3057,8 +3151,11 @@
    "\/study\/institutions\/study-site-card\/",
    "\/study\/institutions\/provider-role-check\/"
   ],
-  "flags":[
+  "entity_examples":[
 
+  ],
+  "flags":[
+   "title_shortened"
   ],
   "phrases_total":215,
   "phrases_usable":6
@@ -3105,6 +3202,9 @@
    "\/study\/institutions\/department-card\/",
    "\/study\/institutions\/study-site-card\/",
    "\/study\/institutions\/staff-representative-lookup\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
    "no_queries"
@@ -3155,6 +3255,9 @@
    "\/study\/institutions\/department-card\/",
    "\/study\/institutions\/study-site-card\/",
    "\/study\/institutions\/staff-representative-lookup\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
    "no_queries"
@@ -3273,13 +3376,7 @@
     "mentions_at_mid":5
    },
    {
-    "term":"academy",
-    "coverage":0.121,
-    "density_pct":0.45,
-    "mentions_at_mid":5
-   },
-   {
-    "term":"horizon",
+    "term":"horizons",
     "coverage":0.121,
     "density_pct":0.45,
     "mentions_at_mid":5
@@ -3291,13 +3388,19 @@
     "mentions_at_mid":5
    },
    {
-    "term":"horizon academy",
+    "term":"academy",
     "coverage":0.121,
     "density_pct":0.45,
     "mentions_at_mid":5
    },
    {
-    "term":"new horizon",
+    "term":"horizons academy",
+    "coverage":0.121,
+    "density_pct":0.45,
+    "mentions_at_mid":5
+   },
+   {
+    "term":"new horizons",
     "coverage":0.121,
     "density_pct":0.45,
     "mentions_at_mid":5
@@ -3309,6 +3412,9 @@
    "\/study\/institutions\/department-card\/",
    "\/study\/institutions\/study-site-card\/",
    "\/study\/institutions\/staff-representative-lookup\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
 
@@ -3361,25 +3467,25 @@
     "mentions_at_mid":0
    },
    {
-    "term":"college",
-    "coverage":0.537,
-    "density_pct":0,
-    "mentions_at_mid":0
-   },
-   {
     "term":"board",
     "coverage":0.537,
     "density_pct":0,
     "mentions_at_mid":0
    },
    {
-    "term":"own college",
+    "term":"college",
     "coverage":0.537,
     "density_pct":0,
     "mentions_at_mid":0
    },
    {
     "term":"college board",
+    "coverage":0.537,
+    "density_pct":0,
+    "mentions_at_mid":0
+   },
+   {
+    "term":"own college",
     "coverage":0.537,
     "density_pct":0,
     "mentions_at_mid":0
@@ -3403,6 +3509,9 @@
    "\/study\/institutions\/department-card\/",
    "\/study\/institutions\/study-site-card\/",
    "\/study\/institutions\/staff-representative-lookup\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
 
@@ -3453,6 +3562,9 @@
    "\/study\/institutions\/study-site-card\/",
    "\/study\/institutions\/staff-representative-lookup\/"
   ],
+  "entity_examples":[
+
+  ],
   "flags":[
    "only_low_confidence"
   ],
@@ -3469,8 +3581,8 @@
   "url":"\/study\/institutions\/instructor-profile\/",
   "name_en":"Instructor profile for a programme offering",
   "h1":"{entity}: instructor profile for a programme offering",
-  "title":"{entity} — Instructor profile for a programme offering | MainExperts",
-  "title_len":66,
+  "title":"{entity} — Instructor profile for a programme offering",
+  "title_len":52,
   "meta_description":"Instructor profile for a programme offering for {entity}: confirmed offering participant, participant's role. Each fact shows its source and date.",
   "meta_len":144,
   "schema":"EducationalOccupationalProgram+BreadcrumbList",
@@ -3503,8 +3615,12 @@
    "\/study\/institutions\/study-site-card\/",
    "\/study\/institutions\/staff-representative-lookup\/"
   ],
+  "entity_examples":[
+
+  ],
   "flags":[
-   "no_queries"
+   "no_queries",
+   "title_shortened"
   ],
   "phrases_total":0,
   "phrases_usable":0
@@ -3572,19 +3688,13 @@
     "mentions_at_mid":0
    },
    {
-    "term":"royal",
-    "coverage":0.51,
-    "density_pct":0,
-    "mentions_at_mid":0
-   },
-   {
     "term":"holloway",
     "coverage":0.51,
     "density_pct":0,
     "mentions_at_mid":0
    },
    {
-    "term":"group university",
+    "term":"royal",
     "coverage":0.51,
     "density_pct":0,
     "mentions_at_mid":0
@@ -3602,7 +3712,13 @@
     "mentions_at_mid":0
    },
    {
-    "term":"leed",
+    "term":"group university",
+    "coverage":0.51,
+    "density_pct":0,
+    "mentions_at_mid":0
+   },
+   {
+    "term":"leeds",
     "coverage":0.49,
     "density_pct":0,
     "mentions_at_mid":0
@@ -3614,7 +3730,7 @@
     "mentions_at_mid":0
    },
    {
-    "term":"uni leed",
+    "term":"uni leeds",
     "coverage":0.49,
     "density_pct":0,
     "mentions_at_mid":0
@@ -3626,6 +3742,9 @@
    "\/study\/institutions\/department-card\/",
    "\/study\/institutions\/study-site-card\/",
    "\/study\/institutions\/staff-representative-lookup\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
 
@@ -3714,6 +3833,9 @@
    "\/study\/programmes\/classifier-entry-definition\/",
    "\/study\/programmes\/curriculum-structure\/",
    "\/study\/programmes\/study-load\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
 
@@ -3809,7 +3931,7 @@
   ],
   "term_profile":[
    {
-    "term":"major",
+    "term":"majors",
     "coverage":0.978,
     "density_pct":0,
     "mentions_at_mid":0
@@ -3821,7 +3943,7 @@
     "mentions_at_mid":0
    },
    {
-    "term":"university major",
+    "term":"university majors",
     "coverage":0.116,
     "density_pct":0,
     "mentions_at_mid":0
@@ -3833,7 +3955,7 @@
     "mentions_at_mid":0
    },
    {
-    "term":"college major",
+    "term":"college majors",
     "coverage":0.077,
     "density_pct":0,
     "mentions_at_mid":0
@@ -3857,7 +3979,7 @@
     "mentions_at_mid":0
    },
    {
-    "term":"best major",
+    "term":"best majors",
     "coverage":0.027,
     "density_pct":0,
     "mentions_at_mid":0
@@ -3869,7 +3991,7 @@
     "mentions_at_mid":0
    },
    {
-    "term":"state major",
+    "term":"state majors",
     "coverage":0.022,
     "density_pct":0,
     "mentions_at_mid":0
@@ -3887,6 +4009,9 @@
    "\/study\/programmes\/classifier-entry-definition\/",
    "\/study\/programmes\/curriculum-structure\/",
    "\/study\/programmes\/study-load\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
 
@@ -3956,6 +4081,9 @@
    "\/study\/programmes\/classifier-code-lookup\/",
    "\/study\/programmes\/curriculum-structure\/",
    "\/study\/programmes\/study-load\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
 
@@ -4046,6 +4174,9 @@
    "\/study\/programmes\/classifier-entry-definition\/",
    "\/study\/programmes\/study-load\/"
   ],
+  "entity_examples":[
+
+  ],
   "flags":[
 
   ],
@@ -4096,6 +4227,9 @@
    "\/study\/programmes\/classifier-code-lookup\/",
    "\/study\/programmes\/classifier-entry-definition\/",
    "\/study\/programmes\/curriculum-structure\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
 
@@ -4148,6 +4282,9 @@
    "\/study\/programmes\/classifier-entry-definition\/",
    "\/study\/programmes\/curriculum-structure\/"
   ],
+  "entity_examples":[
+
+  ],
   "flags":[
 
   ],
@@ -4198,6 +4335,9 @@
    "\/study\/programmes\/classifier-entry-definition\/",
    "\/study\/programmes\/curriculum-structure\/"
   ],
+  "entity_examples":[
+
+  ],
   "flags":[
 
   ],
@@ -4214,8 +4354,8 @@
   "url":"\/study\/programmes\/awarded-qualification\/",
   "name_en":"Qualification awarded by the programme",
   "h1":"{entity}: qualification awarded by the programme",
-  "title":"{entity} — Qualification awarded by the programme | MainExperts",
-  "title_len":61,
+  "title":"{entity} — Qualification awarded by the programme",
+  "title_len":47,
   "meta_description":"Qualification awarded by the programme for {entity}: type of qualification, party responsible for awarding. Each fact shows its source and date.",
   "meta_len":142,
   "schema":"EducationalOccupationalProgram+BreadcrumbList",
@@ -4253,8 +4393,11 @@
    "\/study\/programmes\/classifier-entry-definition\/",
    "\/study\/programmes\/curriculum-structure\/"
   ],
-  "flags":[
+  "entity_examples":[
 
+  ],
+  "flags":[
+   "title_shortened"
   ],
   "phrases_total":212,
   "phrases_usable":150
@@ -4300,6 +4443,12 @@
     "mentions_at_mid":0
    },
    {
+    "term":"computer",
+    "coverage":1.0,
+    "density_pct":0,
+    "mentions_at_mid":0
+   },
+   {
     "term":"year",
     "coverage":1.0,
     "density_pct":0,
@@ -4312,25 +4461,19 @@
     "mentions_at_mid":0
    },
    {
-    "term":"computer",
-    "coverage":1.0,
-    "density_pct":0,
-    "mentions_at_mid":0
-   },
-   {
     "term":"computer science",
     "coverage":1.0,
     "density_pct":0,
     "mentions_at_mid":0
    },
    {
-    "term":"foundation year",
+    "term":"science foundation",
     "coverage":1.0,
     "density_pct":0,
     "mentions_at_mid":0
    },
    {
-    "term":"science foundation",
+    "term":"foundation year",
     "coverage":1.0,
     "density_pct":0,
     "mentions_at_mid":0
@@ -4342,6 +4485,9 @@
    "\/study\/programmes\/classifier-code-lookup\/",
    "\/study\/programmes\/classifier-entry-definition\/",
    "\/study\/programmes\/curriculum-structure\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
 
@@ -4499,6 +4645,9 @@
    "\/study\/programmes\/classifier-entry-definition\/",
    "\/study\/programmes\/curriculum-structure\/"
   ],
+  "entity_examples":[
+
+  ],
   "flags":[
 
   ],
@@ -4549,6 +4698,9 @@
    "\/study\/programmes\/classifier-entry-definition\/",
    "\/study\/programmes\/curriculum-structure\/"
   ],
+  "entity_examples":[
+
+  ],
   "flags":[
    "no_queries"
   ],
@@ -4565,8 +4717,8 @@
   "url":"\/study\/programmes\/expected-prior-knowledge\/",
   "name_en":"Assumed prior preparation",
   "h1":"Assumed prior preparation",
-  "title":"Assumed prior preparation | MainExperts",
-  "title_len":39,
+  "title":"Assumed prior preparation: rules and what to check",
+  "title_len":50,
   "meta_description":"Determine the prior preparation assumed by the programme. You get stated entry knowledge needed to master the content. Each rule shows its source and date.",
   "meta_len":155,
   "schema":"Article+BreadcrumbList (+FAQPage if 3+ questions)",
@@ -4599,8 +4751,12 @@
    "\/study\/programmes\/classifier-entry-definition\/",
    "\/study\/programmes\/curriculum-structure\/"
   ],
+  "entity_examples":[
+
+  ],
   "flags":[
-   "no_queries"
+   "no_queries",
+   "title_shortened"
   ],
   "phrases_total":0,
   "phrases_usable":0
@@ -4615,8 +4771,8 @@
   "url":"\/study\/programmes\/mandatory-plan-components\/",
   "name_en":"Mandatory components of a plan version",
   "h1":"{entity}: mandatory components of a plan version",
-  "title":"{entity} — Mandatory components of a plan version | MainExperts",
-  "title_len":61,
+  "title":"{entity} — Mandatory components of a plan version",
+  "title_len":47,
   "meta_description":"Mandatory components of a plan version for {entity}: list of components for completion, plan version. Each fact shows its source and date.",
   "meta_len":136,
   "schema":"by entity: EducationalOrganization | EducationalOccupationalProgram | Course | Occupation | Event; + BreadcrumbList",
@@ -4657,8 +4813,11 @@
    "\/study\/programmes\/classifier-entry-definition\/",
    "\/study\/programmes\/curriculum-structure\/"
   ],
-  "flags":[
+  "entity_examples":[
 
+  ],
+  "flags":[
+   "title_shortened"
   ],
   "phrases_total":368,
   "phrases_usable":278
@@ -4673,8 +4832,8 @@
   "url":"\/study\/programmes\/elective-selection-rule\/",
   "name_en":"Elective selection rule",
   "h1":"Elective selection rule",
-  "title":"Elective selection rule | MainExperts",
-  "title_len":37,
+  "title":"Elective selection rule: rules and what to check",
+  "title_len":48,
   "meta_description":"Determine the elective selection rule. You get permitted choice of components and the limit on the volume of choice. Each rule shows its source and date.",
   "meta_len":153,
   "schema":"Article+BreadcrumbList (+FAQPage if 3+ questions)",
@@ -4707,8 +4866,12 @@
    "\/study\/programmes\/classifier-entry-definition\/",
    "\/study\/programmes\/curriculum-structure\/"
   ],
+  "entity_examples":[
+
+  ],
   "flags":[
-   "no_queries"
+   "no_queries",
+   "title_shortened"
   ],
   "phrases_total":0,
   "phrases_usable":0
@@ -4723,8 +4886,8 @@
   "url":"\/study\/programmes\/component-assessment-method\/",
   "name_en":"Method of assessing a component",
   "h1":"Method of assessing a component",
-  "title":"Method of assessing a component | MainExperts",
-  "title_len":45,
+  "title":"Method of assessing a component: rules and what to check",
+  "title_len":56,
   "meta_description":"Find out how mastery of a component is assessed. You get assessment type provided for the component. Each rule shows its source and date.",
   "meta_len":137,
   "schema":"Article+BreadcrumbList (+FAQPage if 3+ questions)",
@@ -4757,8 +4920,12 @@
    "\/study\/programmes\/classifier-entry-definition\/",
    "\/study\/programmes\/curriculum-structure\/"
   ],
+  "entity_examples":[
+
+  ],
   "flags":[
-   "no_queries"
+   "no_queries",
+   "title_shortened"
   ],
   "phrases_total":0,
   "phrases_usable":0
@@ -4811,6 +4978,9 @@
    "\/study\/programmes\/classifier-entry-definition\/",
    "\/study\/programmes\/curriculum-structure\/"
   ],
+  "entity_examples":[
+
+  ],
   "flags":[
 
   ],
@@ -4860,6 +5030,9 @@
    "\/study\/programmes\/classifier-code-lookup\/",
    "\/study\/programmes\/classifier-entry-definition\/",
    "\/study\/programmes\/curriculum-structure\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
    "no_queries"
@@ -4928,6 +5101,9 @@
    "\/study\/programmes\/classifier-entry-definition\/",
    "\/study\/programmes\/curriculum-structure\/"
   ],
+  "entity_examples":[
+
+  ],
   "flags":[
 
   ],
@@ -4944,8 +5120,8 @@
   "url":"\/study\/intakes\/find-programme-delivery\/",
   "name_en":"Offerings of a known programme",
   "h1":"Offerings of a known programme",
-  "title":"Offerings of a known programme | MainExperts",
-  "title_len":44,
+  "title":"Offerings of a known programme — compare and filter",
+  "title_len":51,
   "meta_description":"Browse and filter offerings of a known programme. Confirmed delivery variant with provider and site. Every item shows its source and date.",
   "meta_len":138,
   "schema":"CollectionPage+ItemList+BreadcrumbList",
@@ -4979,8 +5155,12 @@
    "\/study\/intakes\/study-intensity\/",
    "\/study\/intakes\/intake-calendar\/"
   ],
+  "entity_examples":[
+
+  ],
   "flags":[
-   "no_queries"
+   "no_queries",
+   "title_shortened"
   ],
   "phrases_total":0,
   "phrases_usable":0
@@ -5027,6 +5207,9 @@
    "\/study\/intakes\/delivery-mode\/",
    "\/study\/intakes\/study-intensity\/",
    "\/study\/intakes\/intake-calendar\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
    "no_queries"
@@ -5200,6 +5383,9 @@
    "\/study\/intakes\/study-intensity\/",
    "\/study\/intakes\/intake-calendar\/"
   ],
+  "entity_examples":[
+
+  ],
   "flags":[
 
   ],
@@ -5249,6 +5435,9 @@
    "\/study\/intakes\/teaching-language\/",
    "\/study\/intakes\/delivery-mode\/",
    "\/study\/intakes\/intake-calendar\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
    "no_queries"
@@ -5321,7 +5510,7 @@
   ],
   "term_profile":[
    {
-    "term":"holiday",
+    "term":"holidays",
     "coverage":0.332,
     "density_pct":0.7,
     "mentions_at_mid":3
@@ -5333,13 +5522,19 @@
     "mentions_at_mid":3
    },
    {
+    "term":"zone",
+    "coverage":0.167,
+    "density_pct":0.5,
+    "mentions_at_mid":2
+   },
+   {
     "term":"april",
     "coverage":0.167,
     "density_pct":0.5,
     "mentions_at_mid":2
    },
    {
-    "term":"zone",
+    "term":"holidays april",
     "coverage":0.167,
     "density_pct":0.5,
     "mentions_at_mid":2
@@ -5351,31 +5546,25 @@
     "mentions_at_mid":2
    },
    {
-    "term":"holiday april",
-    "coverage":0.167,
-    "density_pct":0.5,
-    "mentions_at_mid":2
-   },
-   {
     "term":"area",
     "coverage":0.166,
     "density_pct":0.5,
     "mentions_at_mid":2
    },
    {
-    "term":"area holiday",
-    "coverage":0.166,
-    "density_pct":0.5,
-    "mentions_at_mid":2
-   },
-   {
-    "term":"break",
+    "term":"area holidays",
     "coverage":0.166,
     "density_pct":0.5,
     "mentions_at_mid":2
    },
    {
     "term":"february",
+    "coverage":0.166,
+    "density_pct":0.5,
+    "mentions_at_mid":2
+   },
+   {
+    "term":"break",
     "coverage":0.166,
     "density_pct":0.5,
     "mentions_at_mid":2
@@ -5399,6 +5588,9 @@
    "\/study\/intakes\/teaching-language\/",
    "\/study\/intakes\/delivery-mode\/",
    "\/study\/intakes\/study-intensity\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
 
@@ -5449,6 +5641,9 @@
    "\/study\/intakes\/teaching-language\/",
    "\/study\/intakes\/delivery-mode\/",
    "\/study\/intakes\/study-intensity\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
    "no_queries"
@@ -5518,6 +5713,9 @@
    "\/study\/intakes\/delivery-mode\/",
    "\/study\/intakes\/study-intensity\/"
   ],
+  "entity_examples":[
+
+  ],
   "flags":[
 
   ],
@@ -5586,6 +5784,9 @@
    "\/study\/intakes\/delivery-mode\/",
    "\/study\/intakes\/study-intensity\/"
   ],
+  "entity_examples":[
+
+  ],
   "flags":[
 
   ],
@@ -5627,13 +5828,13 @@
   ],
   "term_profile":[
    {
-    "term":"demand",
+    "term":"study",
     "coverage":1.0,
     "density_pct":0,
     "mentions_at_mid":0
    },
    {
-    "term":"study",
+    "term":"demand",
     "coverage":1.0,
     "density_pct":0,
     "mentions_at_mid":0
@@ -5651,6 +5852,9 @@
    "\/study\/intakes\/teaching-language\/",
    "\/study\/intakes\/delivery-mode\/",
    "\/study\/intakes\/study-intensity\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
 
@@ -5702,6 +5906,9 @@
    "\/study\/intakes\/delivery-mode\/",
    "\/study\/intakes\/study-intensity\/"
   ],
+  "entity_examples":[
+
+  ],
   "flags":[
    "no_queries"
   ],
@@ -5750,6 +5957,9 @@
    "\/study\/intakes\/teaching-language\/",
    "\/study\/intakes\/delivery-mode\/",
    "\/study\/intakes\/study-intensity\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
    "no_queries"
@@ -5800,6 +6010,9 @@
    "\/study\/intakes\/delivery-mode\/",
    "\/study\/intakes\/study-intensity\/"
   ],
+  "entity_examples":[
+
+  ],
   "flags":[
    "no_queries"
   ],
@@ -5848,6 +6061,9 @@
    "\/study\/intakes\/teaching-language\/",
    "\/study\/intakes\/delivery-mode\/",
    "\/study\/intakes\/study-intensity\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
    "no_queries"
@@ -5898,6 +6114,9 @@
    "\/study\/intakes\/delivery-mode\/",
    "\/study\/intakes\/study-intensity\/"
   ],
+  "entity_examples":[
+
+  ],
   "flags":[
    "no_queries"
   ],
@@ -5946,6 +6165,9 @@
    "\/study\/intakes\/teaching-language\/",
    "\/study\/intakes\/delivery-mode\/",
    "\/study\/intakes\/study-intensity\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
    "no_queries"
@@ -5997,6 +6219,9 @@
    "\/study\/intakes\/teaching-language\/",
    "\/study\/intakes\/delivery-mode\/",
    "\/study\/intakes\/study-intensity\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
    "no_queries"
@@ -6172,6 +6397,9 @@
    "\/study\/search-and-compare\/filter-sessions\/",
    "\/study\/search-and-compare\/compare-offers\/"
   ],
+  "entity_examples":[
+
+  ],
   "flags":[
 
   ],
@@ -6273,7 +6501,7 @@
     "mentions_at_mid":3
    },
    {
-    "term":"course",
+    "term":"courses",
     "coverage":0.193,
     "density_pct":0.53,
     "mentions_at_mid":3
@@ -6285,7 +6513,7 @@
     "mentions_at_mid":2
    },
    {
-    "term":"program",
+    "term":"programs",
     "coverage":0.092,
     "density_pct":0.41,
     "mentions_at_mid":2
@@ -6346,6 +6574,9 @@
    "\/study\/search-and-compare\/filter-sessions\/",
    "\/study\/search-and-compare\/compare-offers\/"
   ],
+  "entity_examples":[
+
+  ],
   "flags":[
 
   ],
@@ -6395,6 +6626,9 @@
    "\/study\/search-and-compare\/filter-programme-deliveries\/",
    "\/study\/search-and-compare\/filter-sessions\/",
    "\/study\/search-and-compare\/compare-offers\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
    "no_queries"
@@ -6448,25 +6682,25 @@
     "mentions_at_mid":7
    },
    {
-    "term":"pottery",
-    "coverage":0.597,
-    "density_pct":1.02,
-    "mentions_at_mid":5
-   },
-   {
     "term":"singapore",
     "coverage":0.597,
     "density_pct":1.02,
     "mentions_at_mid":5
    },
    {
-    "term":"class singapore",
+    "term":"pottery",
     "coverage":0.597,
     "density_pct":1.02,
     "mentions_at_mid":5
    },
    {
     "term":"pottery class",
+    "coverage":0.597,
+    "density_pct":1.02,
+    "mentions_at_mid":5
+   },
+   {
+    "term":"class singapore",
     "coverage":0.597,
     "density_pct":1.02,
     "mentions_at_mid":5
@@ -6496,13 +6730,13 @@
     "mentions_at_mid":4
    },
    {
-    "term":"peranakan cooking",
+    "term":"class skillsfuture",
     "coverage":0.403,
     "density_pct":0.78,
     "mentions_at_mid":4
    },
    {
-    "term":"class skillsfuture",
+    "term":"peranakan cooking",
     "coverage":0.403,
     "density_pct":0.78,
     "mentions_at_mid":4
@@ -6514,6 +6748,9 @@
    "\/study\/search-and-compare\/filter-programme-deliveries\/",
    "\/study\/search-and-compare\/filter-intakes\/",
    "\/study\/search-and-compare\/compare-offers\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
 
@@ -6674,7 +6911,7 @@
     "mentions_at_mid":0
    },
    {
-    "term":"rutger",
+    "term":"rutgers",
     "coverage":0.033,
     "density_pct":0,
     "mentions_at_mid":0
@@ -6686,6 +6923,9 @@
    "\/study\/search-and-compare\/filter-programme-deliveries\/",
    "\/study\/search-and-compare\/filter-intakes\/",
    "\/study\/search-and-compare\/filter-sessions\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
 
@@ -6735,6 +6975,9 @@
    "\/study\/search-and-compare\/filter-programme-deliveries\/",
    "\/study\/search-and-compare\/filter-intakes\/",
    "\/study\/search-and-compare\/filter-sessions\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
    "no_queries"
@@ -6909,6 +7152,9 @@
    "\/study\/search-and-compare\/filter-intakes\/",
    "\/study\/search-and-compare\/filter-sessions\/"
   ],
+  "entity_examples":[
+
+  ],
   "flags":[
 
   ],
@@ -6957,6 +7203,9 @@
    "\/study\/search-and-compare\/filter-programme-deliveries\/",
    "\/study\/search-and-compare\/filter-intakes\/",
    "\/study\/search-and-compare\/filter-sessions\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
    "no_queries"
@@ -7007,6 +7256,9 @@
    "\/study\/search-and-compare\/filter-intakes\/",
    "\/study\/search-and-compare\/filter-sessions\/"
   ],
+  "entity_examples":[
+
+  ],
   "flags":[
    "no_queries"
   ],
@@ -7055,6 +7307,9 @@
    "\/study\/search-and-compare\/filter-programme-deliveries\/",
    "\/study\/search-and-compare\/filter-intakes\/",
    "\/study\/search-and-compare\/filter-sessions\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
    "no_queries"
@@ -7105,6 +7360,9 @@
    "\/study\/search-and-compare\/filter-intakes\/",
    "\/study\/search-and-compare\/filter-sessions\/"
   ],
+  "entity_examples":[
+
+  ],
   "flags":[
    "no_queries"
   ],
@@ -7154,6 +7412,9 @@
    "\/study\/search-and-compare\/filter-intakes\/",
    "\/study\/search-and-compare\/filter-sessions\/"
   ],
+  "entity_examples":[
+
+  ],
   "flags":[
    "no_queries"
   ],
@@ -7202,6 +7463,9 @@
    "\/study\/search-and-compare\/filter-programme-deliveries\/",
    "\/study\/search-and-compare\/filter-intakes\/",
    "\/study\/search-and-compare\/filter-sessions\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
    "no_queries"
@@ -7376,6 +7640,9 @@
    "\/study\/outcomes-and-rankings\/graduate-career-outcome\/",
    "\/study\/outcomes-and-rankings\/experience-reviews\/"
   ],
+  "entity_examples":[
+
+  ],
   "flags":[
 
   ],
@@ -7455,6 +7722,9 @@
    "\/study\/outcomes-and-rankings\/graduate-career-outcome\/",
    "\/study\/outcomes-and-rankings\/experience-reviews\/"
   ],
+  "entity_examples":[
+
+  ],
   "flags":[
 
   ],
@@ -7505,6 +7775,9 @@
    "\/study\/outcomes-and-rankings\/quality-indicator\/",
    "\/study\/outcomes-and-rankings\/graduate-career-outcome\/",
    "\/study\/outcomes-and-rankings\/experience-reviews\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
    "only_low_confidence"
@@ -7579,6 +7852,9 @@
    "\/study\/outcomes-and-rankings\/quality-indicator\/",
    "\/study\/outcomes-and-rankings\/graduate-education-outcome\/",
    "\/study\/outcomes-and-rankings\/experience-reviews\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
 
@@ -7675,7 +7951,7 @@
   ],
   "term_profile":[
    {
-    "term":"review",
+    "term":"reviews",
     "coverage":0.735,
     "density_pct":1.18,
     "mentions_at_mid":6
@@ -7699,13 +7975,13 @@
     "mentions_at_mid":2
    },
    {
-    "term":"bauman",
+    "term":"mstu",
     "coverage":0.035,
     "density_pct":0.34,
     "mentions_at_mid":2
    },
    {
-    "term":"mstu",
+    "term":"bauman",
     "coverage":0.035,
     "density_pct":0.34,
     "mentions_at_mid":2
@@ -7723,7 +7999,7 @@
     "mentions_at_mid":2
    },
    {
-    "term":"msu review",
+    "term":"msu reviews",
     "coverage":0.032,
     "density_pct":0.34,
     "mentions_at_mid":2
@@ -7754,6 +8030,9 @@
    "\/study\/outcomes-and-rankings\/graduate-education-outcome\/",
    "\/study\/outcomes-and-rankings\/graduate-career-outcome\/"
   ],
+  "entity_examples":[
+
+  ],
   "flags":[
 
   ],
@@ -7770,8 +8049,8 @@
   "url":"\/study\/outcomes-and-rankings\/metrics-comparability\/",
   "name_en":"Comparability of indicators",
   "h1":"Comparability of indicators",
-  "title":"Comparability of indicators | MainExperts",
-  "title_len":41,
+  "title":"Comparability of indicators: rules and what to check",
+  "title_len":52,
   "meta_description":"Assess the comparability of indicators. You get explanation of differences in methods or comparison composition. Each rule shows its source and date.",
   "meta_len":149,
   "schema":"Article+BreadcrumbList (+FAQPage if 3+ questions)",
@@ -7805,8 +8084,12 @@
    "\/study\/outcomes-and-rankings\/graduate-education-outcome\/",
    "\/study\/outcomes-and-rankings\/graduate-career-outcome\/"
   ],
+  "entity_examples":[
+
+  ],
   "flags":[
-   "no_queries"
+   "no_queries",
+   "title_shortened"
   ],
   "phrases_total":0,
   "phrases_usable":0
@@ -7821,8 +8104,8 @@
   "url":"\/study\/outcomes-and-rankings\/measurement-period\/",
   "name_en":"Period of a published measurement",
   "h1":"Period of a published measurement",
-  "title":"Period of a published measurement | MainExperts",
-  "title_len":47,
+  "title":"Period of a published measurement: rules and what to check",
+  "title_len":58,
   "meta_description":"Establish the period of a published measurement. You get boundaries of the observation period. Each rule shows its source and date.",
   "meta_len":131,
   "schema":"Article+BreadcrumbList (+FAQPage if 3+ questions)",
@@ -7855,8 +8138,12 @@
    "\/study\/outcomes-and-rankings\/graduate-education-outcome\/",
    "\/study\/outcomes-and-rankings\/graduate-career-outcome\/"
   ],
+  "entity_examples":[
+
+  ],
   "flags":[
-   "no_queries"
+   "no_queries",
+   "title_shortened"
   ],
   "phrases_total":0,
   "phrases_usable":0
@@ -7871,8 +8158,8 @@
   "url":"\/study\/outcomes-and-rankings\/measurement-coverage\/",
   "name_en":"Scope of a measurement",
   "h1":"Scope of a measurement",
-  "title":"Scope of a measurement | MainExperts",
-  "title_len":36,
+  "title":"Scope of a measurement: rules and what to check",
+  "title_len":47,
   "meta_description":"Establish the scope of the measurement. You get composition of the measured population and the sampling method. Each rule shows its source and date.",
   "meta_len":148,
   "schema":"Article+BreadcrumbList (+FAQPage if 3+ questions)",
@@ -7905,8 +8192,12 @@
    "\/study\/outcomes-and-rankings\/graduate-education-outcome\/",
    "\/study\/outcomes-and-rankings\/graduate-career-outcome\/"
   ],
+  "entity_examples":[
+
+  ],
   "flags":[
-   "no_queries"
+   "no_queries",
+   "title_shortened"
   ],
   "phrases_total":0,
   "phrases_usable":0
@@ -7954,6 +8245,9 @@
    "\/study\/outcomes-and-rankings\/quality-indicator\/",
    "\/study\/outcomes-and-rankings\/graduate-education-outcome\/",
    "\/study\/outcomes-and-rankings\/graduate-career-outcome\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
    "no_queries"
@@ -8004,6 +8298,9 @@
    "\/study\/outcomes-and-rankings\/quality-indicator\/",
    "\/study\/outcomes-and-rankings\/graduate-education-outcome\/",
    "\/study\/outcomes-and-rankings\/graduate-career-outcome\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
    "no_queries"
@@ -8079,6 +8376,9 @@
    "\/study\/outcomes-and-rankings\/graduate-education-outcome\/",
    "\/study\/outcomes-and-rankings\/graduate-career-outcome\/"
   ],
+  "entity_examples":[
+
+  ],
   "flags":[
 
   ],
@@ -8153,6 +8453,9 @@
    "\/study\/outcomes-and-rankings\/graduate-education-outcome\/",
    "\/study\/outcomes-and-rankings\/graduate-career-outcome\/"
   ],
+  "entity_examples":[
+
+  ],
   "flags":[
 
   ],
@@ -8201,6 +8504,9 @@
    "\/study\/outcomes-and-rankings\/quality-indicator\/",
    "\/study\/outcomes-and-rankings\/graduate-education-outcome\/",
    "\/study\/outcomes-and-rankings\/graduate-career-outcome\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
    "no_queries"
@@ -8375,6 +8681,9 @@
    "\/study\/status-and-accreditation\/site-status\/",
    "\/study\/status-and-accreditation\/awarding-authority\/"
   ],
+  "entity_examples":[
+
+  ],
   "flags":[
 
   ],
@@ -8423,6 +8732,9 @@
    "\/study\/status-and-accreditation\/programme-accreditation\/",
    "\/study\/status-and-accreditation\/site-status\/",
    "\/study\/status-and-accreditation\/awarding-authority\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
    "no_queries"
@@ -8478,6 +8790,9 @@
    "\/study\/status-and-accreditation\/site-status\/",
    "\/study\/status-and-accreditation\/awarding-authority\/"
   ],
+  "entity_examples":[
+
+  ],
   "flags":[
 
   ],
@@ -8527,6 +8842,9 @@
    "\/study\/status-and-accreditation\/programme-authorisation\/",
    "\/study\/status-and-accreditation\/programme-accreditation\/",
    "\/study\/status-and-accreditation\/awarding-authority\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
    "no_queries"
@@ -8578,6 +8896,9 @@
    "\/study\/status-and-accreditation\/programme-accreditation\/",
    "\/study\/status-and-accreditation\/site-status\/"
   ],
+  "entity_examples":[
+
+  ],
   "flags":[
    "no_queries"
   ],
@@ -8623,19 +8944,19 @@
   ],
   "term_profile":[
    {
-    "term":"crico",
+    "term":"cricos",
     "coverage":0.508,
     "density_pct":0,
     "mentions_at_mid":0
    },
    {
-    "term":"database",
+    "term":"anabin",
     "coverage":0.492,
     "density_pct":0,
     "mentions_at_mid":0
    },
    {
-    "term":"anabin",
+    "term":"database",
     "coverage":0.492,
     "density_pct":0,
     "mentions_at_mid":0
@@ -8653,6 +8974,9 @@
    "\/study\/status-and-accreditation\/programme-authorisation\/",
    "\/study\/status-and-accreditation\/programme-accreditation\/",
    "\/study\/status-and-accreditation\/site-status\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
 
@@ -8786,7 +9110,7 @@
     "mentions_at_mid":5
    },
    {
-    "term":"program",
+    "term":"programs",
     "coverage":0.08,
     "density_pct":0.4,
     "mentions_at_mid":5
@@ -8828,6 +9152,9 @@
    "\/study\/status-and-accreditation\/programme-authorisation\/",
    "\/study\/status-and-accreditation\/programme-accreditation\/",
    "\/study\/status-and-accreditation\/site-status\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
 
@@ -8877,6 +9204,9 @@
    "\/study\/status-and-accreditation\/programme-authorisation\/",
    "\/study\/status-and-accreditation\/programme-accreditation\/",
    "\/study\/status-and-accreditation\/site-status\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
    "no_queries"
@@ -8928,6 +9258,9 @@
    "\/study\/status-and-accreditation\/programme-accreditation\/",
    "\/study\/status-and-accreditation\/site-status\/"
   ],
+  "entity_examples":[
+
+  ],
   "flags":[
    "no_queries"
   ],
@@ -8944,8 +9277,8 @@
   "url":"\/study\/status-and-accreditation\/registry-operator-authority\/",
   "name_en":"Authority of the register author",
   "h1":"Authority of the register author",
-  "title":"Authority of the register author | MainExperts",
-  "title_len":46,
+  "title":"Authority of the register author: rules and what to check",
+  "title_len":57,
   "meta_description":"Establish the competence of the register author. You get authority of the operator to maintain the specified list. Each rule shows its source and date.",
   "meta_len":151,
   "schema":"Article+BreadcrumbList (+FAQPage if 3+ questions)",
@@ -8979,8 +9312,12 @@
    "\/study\/status-and-accreditation\/programme-accreditation\/",
    "\/study\/status-and-accreditation\/site-status\/"
   ],
+  "entity_examples":[
+
+  ],
   "flags":[
-   "only_low_confidence"
+   "only_low_confidence",
+   "title_shortened"
   ],
   "phrases_total":4,
   "phrases_usable":0
@@ -9027,6 +9364,9 @@
    "\/study\/status-and-accreditation\/programme-authorisation\/",
    "\/study\/status-and-accreditation\/programme-accreditation\/",
    "\/study\/status-and-accreditation\/site-status\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
    "no_queries"
@@ -9077,6 +9417,9 @@
    "\/study\/status-and-accreditation\/programme-authorisation\/",
    "\/study\/status-and-accreditation\/programme-accreditation\/",
    "\/study\/status-and-accreditation\/site-status\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
    "no_queries"
@@ -9141,6 +9484,9 @@
    "\/admission\/eligibility\/alternative-admission-route\/",
    "\/admission\/eligibility\/benefit-legal-basis\/",
    "\/admission\/eligibility\/benefit-eligibility-check\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
 
@@ -9242,13 +9588,13 @@
     "mentions_at_mid":0
    },
    {
-    "term":"requirement",
+    "term":"requirements",
     "coverage":0.46,
     "density_pct":0,
     "mentions_at_mid":0
    },
    {
-    "term":"gpa requirement",
+    "term":"gpa requirements",
     "coverage":0.46,
     "density_pct":0,
     "mentions_at_mid":0
@@ -9315,6 +9661,9 @@
    "\/admission\/eligibility\/benefit-legal-basis\/",
    "\/admission\/eligibility\/benefit-eligibility-check\/"
   ],
+  "entity_examples":[
+
+  ],
   "flags":[
 
   ],
@@ -9358,13 +9707,7 @@
   ],
   "term_profile":[
    {
-    "term":"admission",
-    "coverage":1.0,
-    "density_pct":1.5,
-    "mentions_at_mid":18
-   },
-   {
-    "term":"olympic",
+    "term":"olympics",
     "coverage":1.0,
     "density_pct":1.5,
     "mentions_at_mid":18
@@ -9382,6 +9725,12 @@
     "mentions_at_mid":18
    },
    {
+    "term":"admission",
+    "coverage":1.0,
+    "density_pct":1.5,
+    "mentions_at_mid":18
+   },
+   {
     "term":"higher education",
     "coverage":1.0,
     "density_pct":1.5,
@@ -9394,7 +9743,7 @@
     "mentions_at_mid":18
    },
    {
-    "term":"olympic admission",
+    "term":"olympics admission",
     "coverage":1.0,
     "density_pct":1.5,
     "mentions_at_mid":18
@@ -9406,6 +9755,9 @@
    "\/admission\/eligibility\/admission-criterion-check\/",
    "\/admission\/eligibility\/benefit-legal-basis\/",
    "\/admission\/eligibility\/benefit-eligibility-check\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
 
@@ -9423,8 +9775,8 @@
   "url":"\/admission\/eligibility\/benefit-legal-basis\/",
   "name_en":"Basis for the concession",
   "h1":"Basis for the concession",
-  "title":"Basis for the concession | MainExperts",
-  "title_len":38,
+  "title":"Basis for the concession: rules and what to check",
+  "title_len":49,
   "meta_description":"Establish the current basis for the concession. You get rule and its scope of application. Each rule shows its source and date.",
   "meta_len":127,
   "schema":"Article+BreadcrumbList (+FAQPage if 3+ questions)",
@@ -9458,8 +9810,11 @@
    "\/admission\/eligibility\/alternative-admission-route\/",
    "\/admission\/eligibility\/benefit-eligibility-check\/"
   ],
-  "flags":[
+  "entity_examples":[
 
+  ],
+  "flags":[
+   "title_shortened"
   ],
   "phrases_total":79,
   "phrases_usable":0
@@ -9507,6 +9862,9 @@
    "\/admission\/eligibility\/admission-criterion-check\/",
    "\/admission\/eligibility\/alternative-admission-route\/",
    "\/admission\/eligibility\/benefit-legal-basis\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
    "no_queries"
@@ -9559,6 +9917,9 @@
    "\/admission\/eligibility\/alternative-admission-route\/",
    "\/admission\/eligibility\/benefit-legal-basis\/"
   ],
+  "entity_examples":[
+
+  ],
   "flags":[
 
   ],
@@ -9609,6 +9970,9 @@
    "\/admission\/eligibility\/admission-criterion-check\/",
    "\/admission\/eligibility\/alternative-admission-route\/",
    "\/admission\/eligibility\/benefit-legal-basis\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
 
@@ -9718,13 +10082,13 @@
     "mentions_at_mid":9
    },
    {
-    "term":"activity",
+    "term":"activities",
     "coverage":0.297,
     "density_pct":0.66,
     "mentions_at_mid":8
    },
    {
-    "term":"extracurricular activity",
+    "term":"extracurricular activities",
     "coverage":0.217,
     "density_pct":0.56,
     "mentions_at_mid":7
@@ -9772,7 +10136,7 @@
     "mentions_at_mid":5
    },
    {
-    "term":"curricular activity",
+    "term":"curricular activities",
     "coverage":0.07,
     "density_pct":0.38,
     "mentions_at_mid":5
@@ -9784,6 +10148,9 @@
    "\/admission\/eligibility\/admission-criterion-check\/",
    "\/admission\/eligibility\/alternative-admission-route\/",
    "\/admission\/eligibility\/benefit-legal-basis\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
 
@@ -9848,6 +10215,9 @@
    "\/admission\/eligibility\/admission-criterion-check\/",
    "\/admission\/eligibility\/alternative-admission-route\/",
    "\/admission\/eligibility\/benefit-legal-basis\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
 
@@ -9927,6 +10297,9 @@
    "\/admission\/eligibility\/admission-criterion-check\/",
    "\/admission\/eligibility\/alternative-admission-route\/",
    "\/admission\/eligibility\/benefit-legal-basis\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
 
@@ -10101,6 +10474,9 @@
    "\/admission\/eligibility\/alternative-admission-route\/",
    "\/admission\/eligibility\/benefit-legal-basis\/"
   ],
+  "entity_examples":[
+
+  ],
   "flags":[
 
   ],
@@ -10151,6 +10527,9 @@
    "\/admission\/eligibility\/alternative-admission-route\/",
    "\/admission\/eligibility\/benefit-legal-basis\/"
   ],
+  "entity_examples":[
+
+  ],
   "flags":[
    "no_queries"
   ],
@@ -10167,8 +10546,8 @@
   "url":"\/admission\/eligibility\/minor-representation-rule\/",
   "name_en":"Minor's representation in admission",
   "h1":"Minor's representation in admission",
-  "title":"Minor's representation in admission | MainExperts",
-  "title_len":49,
+  "title":"Minor's representation in admission: rules and what to check",
+  "title_len":60,
   "meta_description":"Check whether a minor may be represented in admission. You get rule on participation of the legal representative. Each rule shows its source and date.",
   "meta_len":150,
   "schema":"Article+BreadcrumbList (+FAQPage if 3+ questions)",
@@ -10202,8 +10581,12 @@
    "\/admission\/eligibility\/alternative-admission-route\/",
    "\/admission\/eligibility\/benefit-legal-basis\/"
   ],
+  "entity_examples":[
+
+  ],
   "flags":[
-   "no_queries"
+   "no_queries",
+   "title_shortened"
   ],
   "phrases_total":0,
   "phrases_usable":0
@@ -10218,8 +10601,8 @@
   "url":"\/admission\/eligibility\/age-check-date\/",
   "name_en":"Age condition reference date",
   "h1":"Age condition reference date",
-  "title":"Age condition reference date | MainExperts",
-  "title_len":42,
+  "title":"Age condition reference date: rules and what to check",
+  "title_len":53,
   "meta_description":"Establish the age at which the requirement is checked. You get reference date of the specific age condition. Each rule shows its source and date.",
   "meta_len":145,
   "schema":"Article+BreadcrumbList (+FAQPage if 3+ questions)",
@@ -10253,8 +10636,12 @@
    "\/admission\/eligibility\/alternative-admission-route\/",
    "\/admission\/eligibility\/benefit-legal-basis\/"
   ],
+  "entity_examples":[
+
+  ],
   "flags":[
-   "no_queries"
+   "no_queries",
+   "title_shortened"
   ],
   "phrases_total":0,
   "phrases_usable":0
@@ -10303,6 +10690,9 @@
    "\/admission\/eligibility\/alternative-admission-route\/",
    "\/admission\/eligibility\/benefit-legal-basis\/"
   ],
+  "entity_examples":[
+
+  ],
   "flags":[
    "only_low_confidence"
   ],
@@ -10319,8 +10709,8 @@
   "url":"\/admission\/eligibility\/tie-break-order\/",
   "name_en":"Order for equal results",
   "h1":"Order for equal results",
-  "title":"Order for equal results | MainExperts",
-  "title_len":37,
+  "title":"Order for equal results: rules and what to check",
+  "title_len":48,
   "meta_description":"Establish the order for resolving equal competition results. You get tie-order rule. Each rule shows its source and date.",
   "meta_len":121,
   "schema":"Article+BreadcrumbList (+FAQPage if 3+ questions)",
@@ -10353,8 +10743,12 @@
    "\/admission\/eligibility\/alternative-admission-route\/",
    "\/admission\/eligibility\/benefit-legal-basis\/"
   ],
+  "entity_examples":[
+
+  ],
   "flags":[
-   "no_queries"
+   "no_queries",
+   "title_shortened"
   ],
   "phrases_total":0,
   "phrases_usable":0
@@ -10403,6 +10797,9 @@
    "\/admission\/eligibility\/alternative-admission-route\/",
    "\/admission\/eligibility\/benefit-legal-basis\/"
   ],
+  "entity_examples":[
+
+  ],
   "flags":[
    "no_queries"
   ],
@@ -10419,8 +10816,8 @@
   "url":"\/admission\/eligibility\/attempts-limit\/",
   "name_en":"Limit on participation attempts",
   "h1":"Limit on participation attempts",
-  "title":"Limit on participation attempts | MainExperts",
-  "title_len":45,
+  "title":"Limit on participation attempts: rules and what to check",
+  "title_len":56,
   "meta_description":"Check the limit on the number of participation attempts. You get established limit for the specific procedure. Each rule shows its source and date.",
   "meta_len":147,
   "schema":"Article+BreadcrumbList (+FAQPage if 3+ questions)",
@@ -10454,8 +10851,12 @@
    "\/admission\/eligibility\/alternative-admission-route\/",
    "\/admission\/eligibility\/benefit-legal-basis\/"
   ],
+  "entity_examples":[
+
+  ],
   "flags":[
-   "no_queries"
+   "no_queries",
+   "title_shortened"
   ],
   "phrases_total":0,
   "phrases_usable":0
@@ -10503,6 +10904,9 @@
    "\/admission\/eligibility\/admission-criterion-check\/",
    "\/admission\/eligibility\/alternative-admission-route\/",
    "\/admission\/eligibility\/benefit-legal-basis\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
    "no_queries"
@@ -10572,6 +10976,9 @@
    "\/exams\/assessment-and-results\/grading-scale\/",
    "\/exams\/assessment-and-results\/exam-session-calendar\/",
    "\/exams\/assessment-and-results\/assessment-registration-procedure\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
 
@@ -10661,6 +11068,9 @@
    "\/exams\/assessment-and-results\/grading-scale\/",
    "\/exams\/assessment-and-results\/exam-session-calendar\/",
    "\/exams\/assessment-and-results\/assessment-registration-procedure\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
 
@@ -10837,6 +11247,9 @@
    "\/exams\/assessment-and-results\/exam-session-calendar\/",
    "\/exams\/assessment-and-results\/assessment-registration-procedure\/"
   ],
+  "entity_examples":[
+
+  ],
   "flags":[
 
   ],
@@ -11012,6 +11425,9 @@
    "\/exams\/assessment-and-results\/grading-scale\/",
    "\/exams\/assessment-and-results\/assessment-registration-procedure\/"
   ],
+  "entity_examples":[
+
+  ],
   "flags":[
 
   ],
@@ -11124,7 +11540,7 @@
     "mentions_at_mid":0
    },
    {
-    "term":"ielt",
+    "term":"ielts",
     "coverage":0.209,
     "density_pct":0,
     "mentions_at_mid":0
@@ -11184,6 +11600,9 @@
    "\/exams\/assessment-and-results\/assessment-structure\/",
    "\/exams\/assessment-and-results\/grading-scale\/",
    "\/exams\/assessment-and-results\/exam-session-calendar\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
 
@@ -11279,7 +11698,7 @@
   ],
   "term_profile":[
    {
-    "term":"result",
+    "term":"results",
     "coverage":0.681,
     "density_pct":0,
     "mentions_at_mid":0
@@ -11297,7 +11716,7 @@
     "mentions_at_mid":0
    },
    {
-    "term":"result bac",
+    "term":"results bac",
     "coverage":0.165,
     "density_pct":0,
     "mentions_at_mid":0
@@ -11321,7 +11740,7 @@
     "mentions_at_mid":0
    },
    {
-    "term":"result brevet",
+    "term":"results brevet",
     "coverage":0.144,
     "density_pct":0,
     "mentions_at_mid":0
@@ -11357,6 +11776,9 @@
    "\/exams\/assessment-and-results\/assessment-structure\/",
    "\/exams\/assessment-and-results\/grading-scale\/",
    "\/exams\/assessment-and-results\/exam-session-calendar\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
 
@@ -11407,6 +11829,9 @@
    "\/exams\/assessment-and-results\/assessment-structure\/",
    "\/exams\/assessment-and-results\/grading-scale\/",
    "\/exams\/assessment-and-results\/exam-session-calendar\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
    "only_low_confidence"
@@ -11568,7 +11993,7 @@
     "mentions_at_mid":0
    },
    {
-    "term":"point",
+    "term":"points",
     "coverage":0.088,
     "density_pct":0,
     "mentions_at_mid":0
@@ -11580,6 +12005,9 @@
    "\/exams\/assessment-and-results\/assessment-structure\/",
    "\/exams\/assessment-and-results\/grading-scale\/",
    "\/exams\/assessment-and-results\/exam-session-calendar\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
 
@@ -11755,6 +12183,9 @@
    "\/exams\/assessment-and-results\/grading-scale\/",
    "\/exams\/assessment-and-results\/exam-session-calendar\/"
   ],
+  "entity_examples":[
+
+  ],
   "flags":[
 
   ],
@@ -11927,6 +12358,9 @@
    "\/exams\/assessment-and-results\/assessment-structure\/",
    "\/exams\/assessment-and-results\/grading-scale\/",
    "\/exams\/assessment-and-results\/exam-session-calendar\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
 
@@ -12103,6 +12537,9 @@
    "\/exams\/assessment-and-results\/grading-scale\/",
    "\/exams\/assessment-and-results\/exam-session-calendar\/"
   ],
+  "entity_examples":[
+
+  ],
   "flags":[
 
   ],
@@ -12153,6 +12590,9 @@
    "\/exams\/assessment-and-results\/grading-scale\/",
    "\/exams\/assessment-and-results\/exam-session-calendar\/"
   ],
+  "entity_examples":[
+
+  ],
   "flags":[
    "no_queries"
   ],
@@ -12202,6 +12642,9 @@
    "\/exams\/assessment-and-results\/assessment-structure\/",
    "\/exams\/assessment-and-results\/grading-scale\/",
    "\/exams\/assessment-and-results\/exam-session-calendar\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
    "no_queries"
@@ -12276,6 +12719,9 @@
    "\/exams\/assessment-and-results\/assessment-structure\/",
    "\/exams\/assessment-and-results\/grading-scale\/",
    "\/exams\/assessment-and-results\/exam-session-calendar\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
 
@@ -12421,7 +12867,7 @@
     "mentions_at_mid":4
    },
    {
-    "term":"crou",
+    "term":"crous",
     "coverage":0.06,
     "density_pct":0.37,
     "mentions_at_mid":4
@@ -12433,7 +12879,7 @@
     "mentions_at_mid":4
    },
    {
-    "term":"accommodation crou",
+    "term":"accommodation crous",
     "coverage":0.05,
     "density_pct":0.36,
     "mentions_at_mid":4
@@ -12451,6 +12897,9 @@
    "\/exams\/assessment-and-results\/assessment-structure\/",
    "\/exams\/assessment-and-results\/grading-scale\/",
    "\/exams\/assessment-and-results\/exam-session-calendar\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
 
@@ -12625,6 +13074,9 @@
    "\/exams\/assessment-and-results\/grading-scale\/",
    "\/exams\/assessment-and-results\/exam-session-calendar\/"
   ],
+  "entity_examples":[
+
+  ],
   "flags":[
 
   ],
@@ -12798,6 +13250,9 @@
    "\/exams\/assessment-and-results\/grading-scale\/",
    "\/exams\/assessment-and-results\/exam-session-calendar\/"
   ],
+  "entity_examples":[
+
+  ],
   "flags":[
 
   ],
@@ -12847,6 +13302,9 @@
    "\/exams\/assessment-and-results\/assessment-structure\/",
    "\/exams\/assessment-and-results\/grading-scale\/",
    "\/exams\/assessment-and-results\/exam-session-calendar\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
    "no_queries"
@@ -12969,13 +13427,13 @@
     "mentions_at_mid":6
    },
    {
-    "term":"mon",
+    "term":"master",
     "coverage":0.118,
     "density_pct":0.44,
     "mentions_at_mid":5
    },
    {
-    "term":"master",
+    "term":"mon",
     "coverage":0.118,
     "density_pct":0.44,
     "mentions_at_mid":5
@@ -13017,6 +13475,9 @@
    "\/admission\/application\/required-documents\/",
    "\/admission\/application\/document-package-builder\/",
    "\/admission\/application\/document-preparation\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
 
@@ -13097,6 +13558,9 @@
    "\/admission\/application\/document-package-builder\/",
    "\/admission\/application\/document-preparation\/"
   ],
+  "entity_examples":[
+
+  ],
   "flags":[
 
   ],
@@ -13176,6 +13640,9 @@
    "\/admission\/application\/document-package-builder\/",
    "\/admission\/application\/document-preparation\/"
   ],
+  "entity_examples":[
+
+  ],
   "flags":[
 
   ],
@@ -13226,6 +13693,9 @@
    "\/admission\/application\/required-documents\/",
    "\/admission\/application\/document-preparation\/"
   ],
+  "entity_examples":[
+
+  ],
   "flags":[
    "no_queries"
   ],
@@ -13275,6 +13745,9 @@
    "\/admission\/application\/submission-deadline\/",
    "\/admission\/application\/required-documents\/",
    "\/admission\/application\/document-package-builder\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
    "no_queries"
@@ -13340,18 +13813,6 @@
     "mentions_at_mid":15
    },
    {
-    "term":"priority",
-    "coverage":0.18,
-    "density_pct":0.52,
-    "mentions_at_mid":6
-   },
-   {
-    "term":"ege",
-    "coverage":0.18,
-    "density_pct":0.52,
-    "mentions_at_mid":6
-   },
-   {
     "term":"mean",
     "coverage":0.18,
     "density_pct":0.52,
@@ -13364,7 +13825,19 @@
     "mentions_at_mid":6
    },
    {
-    "term":"priority which",
+    "term":"priority",
+    "coverage":0.18,
+    "density_pct":0.52,
+    "mentions_at_mid":6
+   },
+   {
+    "term":"ege",
+    "coverage":0.18,
+    "density_pct":0.52,
+    "mentions_at_mid":6
+   },
+   {
+    "term":"which mean",
     "coverage":0.18,
     "density_pct":0.52,
     "mentions_at_mid":6
@@ -13376,7 +13849,7 @@
     "mentions_at_mid":6
    },
    {
-    "term":"which mean",
+    "term":"priority which",
     "coverage":0.18,
     "density_pct":0.52,
     "mentions_at_mid":6
@@ -13388,6 +13861,9 @@
    "\/admission\/application\/submission-deadline\/",
    "\/admission\/application\/required-documents\/",
    "\/admission\/application\/document-package-builder\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
 
@@ -13483,7 +13959,7 @@
   ],
   "term_profile":[
    {
-    "term":"uca",
+    "term":"ucas",
     "coverage":0.477,
     "density_pct":0,
     "mentions_at_mid":0
@@ -13495,13 +13971,13 @@
     "mentions_at_mid":0
    },
    {
-    "term":"point",
+    "term":"points",
     "coverage":0.265,
     "density_pct":0,
     "mentions_at_mid":0
    },
    {
-    "term":"uca point",
+    "term":"ucas points",
     "coverage":0.245,
     "density_pct":0,
     "mentions_at_mid":0
@@ -13562,6 +14038,9 @@
    "\/admission\/application\/required-documents\/",
    "\/admission\/application\/document-package-builder\/"
   ],
+  "entity_examples":[
+
+  ],
   "flags":[
 
   ],
@@ -13612,6 +14091,9 @@
    "\/admission\/application\/required-documents\/",
    "\/admission\/application\/document-package-builder\/"
   ],
+  "entity_examples":[
+
+  ],
   "flags":[
    "no_queries"
   ],
@@ -13660,6 +14142,9 @@
    "\/admission\/application\/submission-deadline\/",
    "\/admission\/application\/required-documents\/",
    "\/admission\/application\/document-package-builder\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
    "no_queries"
@@ -13711,6 +14196,9 @@
    "\/admission\/application\/required-documents\/",
    "\/admission\/application\/document-package-builder\/"
   ],
+  "entity_examples":[
+
+  ],
   "flags":[
    "no_queries"
   ],
@@ -13759,6 +14247,9 @@
    "\/admission\/application\/submission-deadline\/",
    "\/admission\/application\/required-documents\/",
    "\/admission\/application\/document-package-builder\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
    "no_queries"
@@ -13810,6 +14301,9 @@
    "\/admission\/application\/required-documents\/",
    "\/admission\/application\/document-package-builder\/"
   ],
+  "entity_examples":[
+
+  ],
   "flags":[
    "no_queries"
   ],
@@ -13859,6 +14353,9 @@
    "\/admission\/application\/submission-deadline\/",
    "\/admission\/application\/required-documents\/",
    "\/admission\/application\/document-package-builder\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
    "no_queries"
@@ -14034,6 +14531,9 @@
    "\/admission\/application\/required-documents\/",
    "\/admission\/application\/document-package-builder\/"
   ],
+  "entity_examples":[
+
+  ],
   "flags":[
 
   ],
@@ -14050,8 +14550,8 @@
   "url":"\/admission\/application\/document-certification\/",
   "name_en":"Document certification requirement",
   "h1":"Document certification requirement",
-  "title":"Document certification requirement | MainExperts",
-  "title_len":48,
+  "title":"Document certification requirement: rules and what to check",
+  "title_len":59,
   "meta_description":"Check the document certification requirement. You get established type of certification and applicable procedure. Each rule shows its source and date.",
   "meta_len":150,
   "schema":"Article+BreadcrumbList (+FAQPage if 3+ questions)",
@@ -14084,8 +14584,12 @@
    "\/admission\/application\/required-documents\/",
    "\/admission\/application\/document-package-builder\/"
   ],
+  "entity_examples":[
+
+  ],
   "flags":[
-   "no_queries"
+   "no_queries",
+   "title_shortened"
   ],
   "phrases_total":0,
   "phrases_usable":0
@@ -14100,8 +14604,8 @@
   "url":"\/admission\/application\/translation-requirement\/",
   "name_en":"Document translation requirement",
   "h1":"Document translation requirement",
-  "title":"Document translation requirement | MainExperts",
-  "title_len":46,
+  "title":"Document translation requirement: rules and what to check",
+  "title_len":57,
   "meta_description":"Check the document translation requirement. You get language and requirements for the translator. Each rule shows its source and date.",
   "meta_len":134,
   "schema":"Article+BreadcrumbList (+FAQPage if 3+ questions)",
@@ -14134,8 +14638,12 @@
    "\/admission\/application\/required-documents\/",
    "\/admission\/application\/document-package-builder\/"
   ],
+  "entity_examples":[
+
+  ],
   "flags":[
-   "no_queries"
+   "no_queries",
+   "title_shortened"
   ],
   "phrases_total":0,
   "phrases_usable":0
@@ -14183,6 +14691,9 @@
    "\/admission\/application\/submission-deadline\/",
    "\/admission\/application\/required-documents\/",
    "\/admission\/application\/document-package-builder\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
    "no_queries"
@@ -14233,6 +14744,9 @@
    "\/admission\/application\/submission-deadline\/",
    "\/admission\/application\/required-documents\/",
    "\/admission\/application\/document-package-builder\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
    "no_queries"
@@ -14352,13 +14866,13 @@
     "mentions_at_mid":0
    },
    {
-    "term":"statu",
+    "term":"status",
     "coverage":0.18,
     "density_pct":0,
     "mentions_at_mid":0
    },
    {
-    "term":"application statu",
+    "term":"application status",
     "coverage":0.162,
     "density_pct":0,
     "mentions_at_mid":0
@@ -14382,7 +14896,7 @@
     "mentions_at_mid":0
    },
    {
-    "term":"result",
+    "term":"results",
     "coverage":0.106,
     "density_pct":0,
     "mentions_at_mid":0
@@ -14406,6 +14920,9 @@
    "\/admission\/offers-and-enrolment\/waitlist-status\/",
    "\/admission\/offers-and-enrolment\/deferred-review-status\/",
    "\/admission\/offers-and-enrolment\/accept-offer\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
 
@@ -14457,6 +14974,9 @@
    "\/admission\/offers-and-enrolment\/waitlist-status\/",
    "\/admission\/offers-and-enrolment\/deferred-review-status\/",
    "\/admission\/offers-and-enrolment\/accept-offer\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
    "no_queries"
@@ -14629,6 +15149,9 @@
    "\/admission\/offers-and-enrolment\/offer-conditions\/",
    "\/admission\/offers-and-enrolment\/deferred-review-status\/",
    "\/admission\/offers-and-enrolment\/accept-offer\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
 
@@ -14803,6 +15326,9 @@
    "\/admission\/offers-and-enrolment\/waitlist-status\/",
    "\/admission\/offers-and-enrolment\/accept-offer\/"
   ],
+  "entity_examples":[
+
+  ],
   "flags":[
 
   ],
@@ -14853,6 +15379,9 @@
    "\/admission\/offers-and-enrolment\/waitlist-status\/",
    "\/admission\/offers-and-enrolment\/deferred-review-status\/"
   ],
+  "entity_examples":[
+
+  ],
   "flags":[
    "no_queries"
   ],
@@ -14902,6 +15431,9 @@
    "\/admission\/offers-and-enrolment\/offer-conditions\/",
    "\/admission\/offers-and-enrolment\/waitlist-status\/",
    "\/admission\/offers-and-enrolment\/deferred-review-status\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
    "no_queries"
@@ -15077,6 +15609,9 @@
    "\/admission\/offers-and-enrolment\/waitlist-status\/",
    "\/admission\/offers-and-enrolment\/deferred-review-status\/"
   ],
+  "entity_examples":[
+
+  ],
   "flags":[
 
   ],
@@ -15126,6 +15661,9 @@
    "\/admission\/offers-and-enrolment\/offer-conditions\/",
    "\/admission\/offers-and-enrolment\/waitlist-status\/",
    "\/admission\/offers-and-enrolment\/deferred-review-status\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
    "only_low_confidence"
@@ -15177,6 +15715,9 @@
    "\/admission\/offers-and-enrolment\/waitlist-status\/",
    "\/admission\/offers-and-enrolment\/deferred-review-status\/"
   ],
+  "entity_examples":[
+
+  ],
   "flags":[
    "only_low_confidence"
   ],
@@ -15226,6 +15767,9 @@
    "\/admission\/offers-and-enrolment\/offer-conditions\/",
    "\/admission\/offers-and-enrolment\/waitlist-status\/",
    "\/admission\/offers-and-enrolment\/deferred-review-status\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
    "no_queries"
@@ -15282,6 +15826,9 @@
    "\/admission\/offers-and-enrolment\/waitlist-status\/",
    "\/admission\/offers-and-enrolment\/deferred-review-status\/"
   ],
+  "entity_examples":[
+
+  ],
   "flags":[
 
   ],
@@ -15332,6 +15879,9 @@
    "\/admission\/offers-and-enrolment\/waitlist-status\/",
    "\/admission\/offers-and-enrolment\/deferred-review-status\/"
   ],
+  "entity_examples":[
+
+  ],
   "flags":[
    "no_queries"
   ],
@@ -15380,6 +15930,9 @@
    "\/admission\/offers-and-enrolment\/offer-conditions\/",
    "\/admission\/offers-and-enrolment\/waitlist-status\/",
    "\/admission\/offers-and-enrolment\/deferred-review-status\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
    "no_queries"
@@ -15430,6 +15983,9 @@
    "\/admission\/offers-and-enrolment\/offer-conditions\/",
    "\/admission\/offers-and-enrolment\/waitlist-status\/",
    "\/admission\/offers-and-enrolment\/deferred-review-status\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
    "no_queries"
@@ -15536,6 +16092,9 @@
    "\/admission\/offers-and-enrolment\/offer-conditions\/",
    "\/admission\/offers-and-enrolment\/waitlist-status\/",
    "\/admission\/offers-and-enrolment\/deferred-review-status\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
 
@@ -15675,7 +16234,7 @@
     "mentions_at_mid":4
    },
    {
-    "term":"qualification",
+    "term":"qualifications",
     "coverage":0.047,
     "density_pct":0.36,
     "mentions_at_mid":4
@@ -15699,7 +16258,7 @@
     "mentions_at_mid":4
    },
    {
-    "term":"bachelor'",
+    "term":"bachelor's",
     "coverage":0.03,
     "density_pct":0.34,
     "mentions_at_mid":4
@@ -15711,6 +16270,9 @@
    "\/recognition\/qualifications\/obtain-achievement-certificate\/",
    "\/recognition\/qualifications\/choose-recognition-procedure\/",
    "\/recognition\/qualifications\/academic-recognition-decision\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
 
@@ -15812,7 +16374,7 @@
     "mentions_at_mid":0
    },
    {
-    "term":"scholar",
+    "term":"scholars",
     "coverage":0.332,
     "density_pct":0,
     "mentions_at_mid":0
@@ -15830,7 +16392,7 @@
     "mentions_at_mid":0
    },
    {
-    "term":"scholar award",
+    "term":"scholars award",
     "coverage":0.096,
     "density_pct":0,
     "mentions_at_mid":0
@@ -15848,7 +16410,7 @@
     "mentions_at_mid":0
    },
    {
-    "term":"scholar distinction",
+    "term":"scholars distinction",
     "coverage":0.08,
     "density_pct":0,
     "mentions_at_mid":0
@@ -15872,7 +16434,7 @@
     "mentions_at_mid":0
    },
    {
-    "term":"honor",
+    "term":"honors",
     "coverage":0.042,
     "density_pct":0,
     "mentions_at_mid":0
@@ -15884,6 +16446,9 @@
    "\/recognition\/qualifications\/obtain-achievement-certificate\/",
    "\/recognition\/qualifications\/choose-recognition-procedure\/",
    "\/recognition\/qualifications\/academic-recognition-decision\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
 
@@ -15927,13 +16492,13 @@
   ],
   "term_profile":[
    {
-    "term":"curricular",
+    "term":"record",
     "coverage":1.0,
     "density_pct":0,
     "mentions_at_mid":0
    },
    {
-    "term":"record",
+    "term":"curricular",
     "coverage":1.0,
     "density_pct":0,
     "mentions_at_mid":0
@@ -15951,6 +16516,9 @@
    "\/recognition\/qualifications\/confirm-individual-award\/",
    "\/recognition\/qualifications\/choose-recognition-procedure\/",
    "\/recognition\/qualifications\/academic-recognition-decision\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
 
@@ -16084,7 +16652,7 @@
     "mentions_at_mid":4
    },
    {
-    "term":"program",
+    "term":"programs",
     "coverage":0.059,
     "density_pct":0.37,
     "mentions_at_mid":4
@@ -16114,7 +16682,7 @@
     "mentions_at_mid":4
    },
    {
-    "term":"ece program",
+    "term":"ece programs",
     "coverage":0.045,
     "density_pct":0.35,
     "mentions_at_mid":4
@@ -16126,6 +16694,9 @@
    "\/recognition\/qualifications\/confirm-individual-award\/",
    "\/recognition\/qualifications\/obtain-achievement-certificate\/",
    "\/recognition\/qualifications\/academic-recognition-decision\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
 
@@ -16177,6 +16748,9 @@
    "\/recognition\/qualifications\/confirm-individual-award\/",
    "\/recognition\/qualifications\/obtain-achievement-certificate\/",
    "\/recognition\/qualifications\/choose-recognition-procedure\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
    "no_queries"
@@ -16290,7 +16864,7 @@
     "mentions_at_mid":0
    },
    {
-    "term":"classe",
+    "term":"classes",
     "coverage":0.06,
     "density_pct":0,
     "mentions_at_mid":0
@@ -16350,6 +16924,9 @@
    "\/recognition\/qualifications\/confirm-individual-award\/",
    "\/recognition\/qualifications\/obtain-achievement-certificate\/",
    "\/recognition\/qualifications\/choose-recognition-procedure\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
 
@@ -16511,7 +17088,7 @@
     "mentions_at_mid":0
    },
    {
-    "term":"honour",
+    "term":"honours",
     "coverage":0.075,
     "density_pct":0,
     "mentions_at_mid":0
@@ -16523,6 +17100,9 @@
    "\/recognition\/qualifications\/confirm-individual-award\/",
    "\/recognition\/qualifications\/obtain-achievement-certificate\/",
    "\/recognition\/qualifications\/choose-recognition-procedure\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
 
@@ -16573,6 +17153,9 @@
    "\/recognition\/qualifications\/confirm-individual-award\/",
    "\/recognition\/qualifications\/obtain-achievement-certificate\/",
    "\/recognition\/qualifications\/choose-recognition-procedure\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
    "only_low_confidence"
@@ -16668,13 +17251,13 @@
   ],
   "term_profile":[
    {
-    "term":"sery",
+    "term":"diploma",
     "coverage":1.0,
     "density_pct":0,
     "mentions_at_mid":0
    },
    {
-    "term":"diploma",
+    "term":"series",
     "coverage":1.0,
     "density_pct":0,
     "mentions_at_mid":0
@@ -16686,7 +17269,7 @@
     "mentions_at_mid":0
    },
    {
-    "term":"sery diploma",
+    "term":"series diploma",
     "coverage":0.485,
     "density_pct":0,
     "mentions_at_mid":0
@@ -16698,13 +17281,13 @@
     "mentions_at_mid":0
    },
    {
-    "term":"diploma sery",
+    "term":"diploma series",
     "coverage":0.348,
     "density_pct":0,
     "mentions_at_mid":0
    },
    {
-    "term":"sery number",
+    "term":"series number",
     "coverage":0.315,
     "density_pct":0,
     "mentions_at_mid":0
@@ -16716,7 +17299,7 @@
     "mentions_at_mid":0
    },
    {
-    "term":"number sery",
+    "term":"number series",
     "coverage":0.167,
     "density_pct":0,
     "mentions_at_mid":0
@@ -16746,6 +17329,9 @@
    "\/recognition\/qualifications\/confirm-individual-award\/",
    "\/recognition\/qualifications\/obtain-achievement-certificate\/",
    "\/recognition\/qualifications\/choose-recognition-procedure\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
 
@@ -16797,6 +17383,9 @@
    "\/recognition\/qualifications\/obtain-achievement-certificate\/",
    "\/recognition\/qualifications\/choose-recognition-procedure\/"
   ],
+  "entity_examples":[
+
+  ],
   "flags":[
    "no_queries"
   ],
@@ -16813,8 +17402,8 @@
   "url":"\/recognition\/qualifications\/digital-credential-verification\/",
   "name_en":"Digital credential verification method",
   "h1":"Digital credential verification method",
-  "title":"Digital credential verification method | MainExperts",
-  "title_len":52,
+  "title":"Digital credential verification method: rules and what…",
+  "title_len":55,
   "meta_description":"Check the verification method for the digital credential. You get document verification channel and method. Each rule shows its source and date.",
   "meta_len":144,
   "schema":"Article+BreadcrumbList (+FAQPage if 3+ questions)",
@@ -16848,8 +17437,12 @@
    "\/recognition\/qualifications\/obtain-achievement-certificate\/",
    "\/recognition\/qualifications\/choose-recognition-procedure\/"
   ],
+  "entity_examples":[
+
+  ],
   "flags":[
-   "no_queries"
+   "no_queries",
+   "title_shortened"
   ],
   "phrases_total":0,
   "phrases_usable":0
@@ -16897,6 +17490,9 @@
    "\/recognition\/qualifications\/confirm-individual-award\/",
    "\/recognition\/qualifications\/obtain-achievement-certificate\/",
    "\/recognition\/qualifications\/choose-recognition-procedure\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
    "no_queries"
@@ -16949,6 +17545,9 @@
    "\/recognition\/qualifications\/obtain-achievement-certificate\/",
    "\/recognition\/qualifications\/choose-recognition-procedure\/"
   ],
+  "entity_examples":[
+
+  ],
   "flags":[
    "no_queries"
   ],
@@ -16999,6 +17598,9 @@
    "\/recognition\/qualifications\/obtain-achievement-certificate\/",
    "\/recognition\/qualifications\/choose-recognition-procedure\/"
   ],
+  "entity_examples":[
+
+  ],
   "flags":[
    "no_queries"
   ],
@@ -17048,6 +17650,9 @@
    "\/recognition\/qualifications\/confirm-individual-award\/",
    "\/recognition\/qualifications\/obtain-achievement-certificate\/",
    "\/recognition\/qualifications\/choose-recognition-procedure\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
    "no_queries"
@@ -17117,6 +17722,9 @@
    "\/money\/costs-and-budget\/individual-charge-details\/",
    "\/money\/costs-and-budget\/payment-status-check\/",
    "\/money\/costs-and-budget\/living-cost-estimate\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
 
@@ -17214,7 +17822,7 @@
   ],
   "term_profile":[
    {
-    "term":"fee",
+    "term":"fees",
     "coverage":0.987,
     "density_pct":1.48,
     "mentions_at_mid":7
@@ -17226,7 +17834,7 @@
     "mentions_at_mid":7
    },
    {
-    "term":"application fee",
+    "term":"application fees",
     "coverage":0.942,
     "density_pct":1.43,
     "mentions_at_mid":7
@@ -17293,6 +17901,9 @@
    "\/money\/costs-and-budget\/payment-status-check\/",
    "\/money\/costs-and-budget\/living-cost-estimate\/"
   ],
+  "entity_examples":[
+
+  ],
   "flags":[
 
   ],
@@ -17342,6 +17953,9 @@
    "\/money\/costs-and-budget\/additional-fees-list\/",
    "\/money\/costs-and-budget\/payment-status-check\/",
    "\/money\/costs-and-budget\/living-cost-estimate\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
    "no_queries"
@@ -17394,25 +18008,25 @@
     "mentions_at_mid":0
    },
    {
-    "term":"edusave",
-    "coverage":1.0,
-    "density_pct":0,
-    "mentions_at_mid":0
-   },
-   {
     "term":"balance",
     "coverage":1.0,
     "density_pct":0,
     "mentions_at_mid":0
    },
    {
-    "term":"check edusave",
+    "term":"edusave",
     "coverage":1.0,
     "density_pct":0,
     "mentions_at_mid":0
    },
    {
     "term":"edusave balance",
+    "coverage":1.0,
+    "density_pct":0,
+    "mentions_at_mid":0
+   },
+   {
+    "term":"check edusave",
     "coverage":1.0,
     "density_pct":0,
     "mentions_at_mid":0
@@ -17424,6 +18038,9 @@
    "\/money\/costs-and-budget\/additional-fees-list\/",
    "\/money\/costs-and-budget\/individual-charge-details\/",
    "\/money\/costs-and-budget\/living-cost-estimate\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
 
@@ -17519,13 +18136,13 @@
   ],
   "term_profile":[
    {
-    "term":"room",
+    "term":"board",
     "coverage":0.936,
     "density_pct":0,
     "mentions_at_mid":0
    },
    {
-    "term":"board",
+    "term":"room",
     "coverage":0.936,
     "density_pct":0,
     "mentions_at_mid":0
@@ -17597,6 +18214,9 @@
    "\/money\/costs-and-budget\/additional-fees-list\/",
    "\/money\/costs-and-budget\/individual-charge-details\/",
    "\/money\/costs-and-budget\/payment-status-check\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
 
@@ -17771,6 +18391,9 @@
    "\/money\/costs-and-budget\/individual-charge-details\/",
    "\/money\/costs-and-budget\/payment-status-check\/"
   ],
+  "entity_examples":[
+
+  ],
   "flags":[
 
   ],
@@ -17944,6 +18567,9 @@
    "\/money\/costs-and-budget\/individual-charge-details\/",
    "\/money\/costs-and-budget\/payment-status-check\/"
   ],
+  "entity_examples":[
+
+  ],
   "flags":[
 
   ],
@@ -17994,6 +18620,9 @@
    "\/money\/costs-and-budget\/individual-charge-details\/",
    "\/money\/costs-and-budget\/payment-status-check\/"
   ],
+  "entity_examples":[
+
+  ],
   "flags":[
    "no_queries"
   ],
@@ -18043,6 +18672,9 @@
    "\/money\/costs-and-budget\/additional-fees-list\/",
    "\/money\/costs-and-budget\/individual-charge-details\/",
    "\/money\/costs-and-budget\/payment-status-check\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
    "no_queries"
@@ -18100,6 +18732,9 @@
    "\/money\/costs-and-budget\/individual-charge-details\/",
    "\/money\/costs-and-budget\/payment-status-check\/"
   ],
+  "entity_examples":[
+
+  ],
   "flags":[
 
   ],
@@ -18151,6 +18786,9 @@
    "\/money\/costs-and-budget\/individual-charge-details\/",
    "\/money\/costs-and-budget\/payment-status-check\/"
   ],
+  "entity_examples":[
+
+  ],
   "flags":[
    "no_queries"
   ],
@@ -18201,6 +18839,9 @@
    "\/money\/costs-and-budget\/individual-charge-details\/",
    "\/money\/costs-and-budget\/payment-status-check\/"
   ],
+  "entity_examples":[
+
+  ],
   "flags":[
    "no_queries"
   ],
@@ -18217,8 +18858,8 @@
   "url":"\/money\/costs-and-budget\/late-payment-consequences\/",
   "name_en":"Consequences of late payment",
   "h1":"Consequences of late payment",
-  "title":"Consequences of late payment | MainExperts",
-  "title_len":42,
+  "title":"Consequences of late payment: rules and what to check",
+  "title_len":53,
   "meta_description":"Check the consequences of late payment. You get applicable conditions for the specific obligation. Each rule shows its source and date.",
   "meta_len":135,
   "schema":"Article+BreadcrumbList (+FAQPage if 3+ questions)",
@@ -18252,8 +18893,12 @@
    "\/money\/costs-and-budget\/individual-charge-details\/",
    "\/money\/costs-and-budget\/payment-status-check\/"
   ],
+  "entity_examples":[
+
+  ],
   "flags":[
-   "no_queries"
+   "no_queries",
+   "title_shortened"
   ],
   "phrases_total":0,
   "phrases_usable":0
@@ -18301,6 +18946,9 @@
    "\/money\/costs-and-budget\/additional-fees-list\/",
    "\/money\/costs-and-budget\/individual-charge-details\/",
    "\/money\/costs-and-budget\/payment-status-check\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
    "no_queries"
@@ -18352,6 +19000,9 @@
    "\/money\/costs-and-budget\/individual-charge-details\/",
    "\/money\/costs-and-budget\/payment-status-check\/"
   ],
+  "entity_examples":[
+
+  ],
   "flags":[
    "no_queries"
   ],
@@ -18401,6 +19052,9 @@
    "\/money\/costs-and-budget\/additional-fees-list\/",
    "\/money\/costs-and-budget\/individual-charge-details\/",
    "\/money\/costs-and-budget\/payment-status-check\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
    "no_queries"
@@ -18577,6 +19231,9 @@
    "\/money\/funding\/submit-funding-application\/",
    "\/money\/funding\/funding-decision-check\/"
   ],
+  "entity_examples":[
+
+  ],
   "flags":[
 
   ],
@@ -18671,7 +19328,7 @@
   ],
   "term_profile":[
    {
-    "term":"requirement",
+    "term":"requirements",
     "coverage":0.644,
     "density_pct":0,
     "mentions_at_mid":0
@@ -18683,7 +19340,7 @@
     "mentions_at_mid":0
    },
    {
-    "term":"scholarship requirement",
+    "term":"scholarship requirements",
     "coverage":0.453,
     "density_pct":0,
     "mentions_at_mid":0
@@ -18749,6 +19406,9 @@
    "\/money\/funding\/funding-competition-rules\/",
    "\/money\/funding\/submit-funding-application\/",
    "\/money\/funding\/funding-decision-check\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
 
@@ -18925,6 +19585,9 @@
    "\/money\/funding\/submit-funding-application\/",
    "\/money\/funding\/funding-decision-check\/"
   ],
+  "entity_examples":[
+
+  ],
   "flags":[
 
   ],
@@ -19098,6 +19761,9 @@
    "\/money\/funding\/funding-competition-rules\/",
    "\/money\/funding\/funding-decision-check\/"
   ],
+  "entity_examples":[
+
+  ],
   "flags":[
 
   ],
@@ -19228,13 +19894,13 @@
     "mentions_at_mid":0
    },
    {
-    "term":"credit",
+    "term":"check",
     "coverage":0.367,
     "density_pct":0,
     "mentions_at_mid":0
    },
    {
-    "term":"check",
+    "term":"credit",
     "coverage":0.367,
     "density_pct":0,
     "mentions_at_mid":0
@@ -19270,6 +19936,9 @@
    "\/money\/funding\/funding-eligibility-check\/",
    "\/money\/funding\/funding-competition-rules\/",
    "\/money\/funding\/submit-funding-application\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
 
@@ -19321,6 +19990,9 @@
    "\/money\/funding\/funding-competition-rules\/",
    "\/money\/funding\/submit-funding-application\/"
   ],
+  "entity_examples":[
+
+  ],
   "flags":[
    "no_queries"
   ],
@@ -19371,6 +20043,9 @@
    "\/money\/funding\/funding-competition-rules\/",
    "\/money\/funding\/submit-funding-application\/"
   ],
+  "entity_examples":[
+
+  ],
   "flags":[
    "no_queries"
   ],
@@ -19387,8 +20062,8 @@
   "url":"\/money\/funding\/switch-to-funded-place\/",
   "name_en":"Transfer to a funded place",
   "h1":"Transfer to a funded place",
-  "title":"Transfer to a funded place | MainExperts",
-  "title_len":40,
+  "title":"Transfer to a funded place: rules and what to check",
+  "title_len":51,
   "meta_description":"Check the rules for transfer to a funded place. You get change of payment mode for current participation. Each rule shows its source and date.",
   "meta_len":142,
   "schema":"Article+BreadcrumbList (+FAQPage if 3+ questions)",
@@ -19422,8 +20097,12 @@
    "\/money\/funding\/funding-competition-rules\/",
    "\/money\/funding\/submit-funding-application\/"
   ],
+  "entity_examples":[
+
+  ],
   "flags":[
-   "no_queries"
+   "no_queries",
+   "title_shortened"
   ],
   "phrases_total":0,
   "phrases_usable":0
@@ -19524,13 +20203,13 @@
     "mentions_at_mid":6
    },
    {
-    "term":"full",
+    "term":"ride",
     "coverage":0.674,
     "density_pct":1.11,
     "mentions_at_mid":5
    },
    {
-    "term":"ride",
+    "term":"full",
     "coverage":0.674,
     "density_pct":1.11,
     "mentions_at_mid":5
@@ -19578,13 +20257,13 @@
     "mentions_at_mid":2
    },
    {
-    "term":"pell",
+    "term":"grant",
     "coverage":0.128,
     "density_pct":0.45,
     "mentions_at_mid":2
    },
    {
-    "term":"grant",
+    "term":"pell",
     "coverage":0.128,
     "density_pct":0.45,
     "mentions_at_mid":2
@@ -19596,6 +20275,9 @@
    "\/money\/funding\/funding-eligibility-check\/",
    "\/money\/funding\/funding-competition-rules\/",
    "\/money\/funding\/submit-funding-application\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
 
@@ -19647,6 +20329,9 @@
    "\/money\/funding\/funding-competition-rules\/",
    "\/money\/funding\/submit-funding-application\/"
   ],
+  "entity_examples":[
+
+  ],
   "flags":[
    "no_queries"
   ],
@@ -19695,18 +20380,6 @@
     "mentions_at_mid":0
    },
    {
-    "term":"pay",
-    "coverage":1.0,
-    "density_pct":0,
-    "mentions_at_mid":0
-   },
-   {
-    "term":"baf",
-    "coverage":1.0,
-    "density_pct":0,
-    "mentions_at_mid":0
-   },
-   {
     "term":"back",
     "coverage":1.0,
     "density_pct":0,
@@ -19719,7 +20392,13 @@
     "mentions_at_mid":0
    },
    {
-    "term":"baf back",
+    "term":"baf",
+    "coverage":1.0,
+    "density_pct":0,
+    "mentions_at_mid":0
+   },
+   {
+    "term":"pay",
     "coverage":1.0,
     "density_pct":0,
     "mentions_at_mid":0
@@ -19737,6 +20416,12 @@
     "mentions_at_mid":0
    },
    {
+    "term":"baf back",
+    "coverage":1.0,
+    "density_pct":0,
+    "mentions_at_mid":0
+   },
+   {
     "term":"pay baf",
     "coverage":1.0,
     "density_pct":0,
@@ -19749,6 +20434,9 @@
    "\/money\/funding\/funding-eligibility-check\/",
    "\/money\/funding\/funding-competition-rules\/",
    "\/money\/funding\/submit-funding-application\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
 
@@ -19801,6 +20489,9 @@
    "\/money\/funding\/funding-competition-rules\/",
    "\/money\/funding\/submit-funding-application\/"
   ],
+  "entity_examples":[
+
+  ],
   "flags":[
    "no_queries"
   ],
@@ -19852,6 +20543,9 @@
    "\/money\/funding\/funding-competition-rules\/",
    "\/money\/funding\/submit-funding-application\/"
   ],
+  "entity_examples":[
+
+  ],
   "flags":[
    "no_queries"
   ],
@@ -19901,6 +20595,9 @@
    "\/money\/funding\/funding-eligibility-check\/",
    "\/money\/funding\/funding-competition-rules\/",
    "\/money\/funding\/submit-funding-application\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
    "no_queries"
@@ -20028,7 +20725,7 @@
     "mentions_at_mid":5
    },
    {
-    "term":"fee",
+    "term":"fees",
     "coverage":0.112,
     "density_pct":0.43,
     "mentions_at_mid":5
@@ -20040,13 +20737,13 @@
     "mentions_at_mid":5
    },
    {
-    "term":"visa fee",
+    "term":"visa fees",
     "coverage":0.095,
     "density_pct":0.41,
     "mentions_at_mid":5
    },
    {
-    "term":"requirement",
+    "term":"requirements",
     "coverage":0.094,
     "density_pct":0.41,
     "mentions_at_mid":5
@@ -20058,7 +20755,7 @@
     "mentions_at_mid":5
    },
    {
-    "term":"visa requirement",
+    "term":"visa requirements",
     "coverage":0.077,
     "density_pct":0.39,
     "mentions_at_mid":5
@@ -20076,6 +20773,9 @@
    "\/life\/visa-and-stay\/offer-immigration-suitability\/",
    "\/life\/visa-and-stay\/entry-evidence-list\/",
    "\/life\/visa-and-stay\/dependent-participants-check\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
 
@@ -20127,6 +20827,9 @@
    "\/life\/visa-and-stay\/entry-evidence-list\/",
    "\/life\/visa-and-stay\/dependent-participants-check\/"
   ],
+  "entity_examples":[
+
+  ],
   "flags":[
    "no_queries"
   ],
@@ -20172,31 +20875,31 @@
   ],
   "term_profile":[
    {
-    "term":"list",
-    "coverage":1.0,
-    "density_pct":0,
-    "mentions_at_mid":0
-   },
-   {
     "term":"skilled",
     "coverage":1.0,
     "density_pct":0,
     "mentions_at_mid":0
    },
    {
-    "term":"occupation",
+    "term":"occupations",
     "coverage":1.0,
     "density_pct":0,
     "mentions_at_mid":0
    },
    {
-    "term":"skilled occupation",
+    "term":"list",
     "coverage":1.0,
     "density_pct":0,
     "mentions_at_mid":0
    },
    {
-    "term":"occupation list",
+    "term":"occupations list",
+    "coverage":1.0,
+    "density_pct":0,
+    "mentions_at_mid":0
+   },
+   {
+    "term":"skilled occupations",
     "coverage":1.0,
     "density_pct":0,
     "mentions_at_mid":0
@@ -20220,6 +20923,9 @@
    "\/life\/visa-and-stay\/permit-exemption-check\/",
    "\/life\/visa-and-stay\/entry-evidence-list\/",
    "\/life\/visa-and-stay\/dependent-participants-check\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
 
@@ -20277,13 +20983,13 @@
   ],
   "term_profile":[
    {
-    "term":"visa",
+    "term":"schengen",
     "coverage":0.31,
     "density_pct":0.67,
     "mentions_at_mid":8
    },
    {
-    "term":"schengen",
+    "term":"visa",
     "coverage":0.31,
     "density_pct":0.67,
     "mentions_at_mid":8
@@ -20319,13 +21025,13 @@
     "mentions_at_mid":7
    },
    {
-    "term":"almanya bloke",
+    "term":"bloke hesap",
     "coverage":0.213,
     "density_pct":0.56,
     "mentions_at_mid":7
    },
    {
-    "term":"bloke hesap",
+    "term":"almanya bloke",
     "coverage":0.213,
     "density_pct":0.56,
     "mentions_at_mid":7
@@ -20355,6 +21061,9 @@
    "\/life\/visa-and-stay\/permit-exemption-check\/",
    "\/life\/visa-and-stay\/offer-immigration-suitability\/",
    "\/life\/visa-and-stay\/dependent-participants-check\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
 
@@ -20406,6 +21115,9 @@
    "\/life\/visa-and-stay\/offer-immigration-suitability\/",
    "\/life\/visa-and-stay\/entry-evidence-list\/"
   ],
+  "entity_examples":[
+
+  ],
   "flags":[
    "no_queries"
   ],
@@ -20455,6 +21167,9 @@
    "\/life\/visa-and-stay\/permit-exemption-check\/",
    "\/life\/visa-and-stay\/offer-immigration-suitability\/",
    "\/life\/visa-and-stay\/entry-evidence-list\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
    "no_queries"
@@ -20507,6 +21222,9 @@
    "\/life\/visa-and-stay\/offer-immigration-suitability\/",
    "\/life\/visa-and-stay\/entry-evidence-list\/"
   ],
+  "entity_examples":[
+
+  ],
   "flags":[
    "no_queries"
   ],
@@ -20523,8 +21241,8 @@
   "url":"\/life\/visa-and-stay\/status-extension-rules\/",
   "name_en":"Status extension procedure",
   "h1":"Status extension procedure",
-  "title":"Status extension procedure | MainExperts",
-  "title_len":40,
+  "title":"Status extension procedure: rules and what to check",
+  "title_len":51,
   "meta_description":"Check the status extension procedure. You get conditions, competent authority and extension window. Each rule shows its source and date.",
   "meta_len":136,
   "schema":"Article+BreadcrumbList (+FAQPage if 3+ questions)",
@@ -20558,8 +21276,12 @@
    "\/life\/visa-and-stay\/offer-immigration-suitability\/",
    "\/life\/visa-and-stay\/entry-evidence-list\/"
   ],
+  "entity_examples":[
+
+  ],
   "flags":[
-   "no_queries"
+   "no_queries",
+   "title_shortened"
   ],
   "phrases_total":0,
   "phrases_usable":0
@@ -20574,8 +21296,8 @@
   "url":"\/life\/visa-and-stay\/status-change-rules\/",
   "name_en":"Status change procedure",
   "h1":"Status change procedure",
-  "title":"Status change procedure | MainExperts",
-  "title_len":37,
+  "title":"Status change procedure: rules and what to check",
+  "title_len":48,
   "meta_description":"Check the status change procedure. You get conditions, competent authority and target basis. Each rule shows its source and date.",
   "meta_len":129,
   "schema":"Article+BreadcrumbList (+FAQPage if 3+ questions)",
@@ -20609,8 +21331,12 @@
    "\/life\/visa-and-stay\/offer-immigration-suitability\/",
    "\/life\/visa-and-stay\/entry-evidence-list\/"
   ],
+  "entity_examples":[
+
+  ],
   "flags":[
-   "no_queries"
+   "no_queries",
+   "title_shortened"
   ],
   "phrases_total":0,
   "phrases_usable":0
@@ -20757,7 +21483,7 @@
     "mentions_at_mid":0
    },
    {
-    "term":"hour",
+    "term":"hours",
     "coverage":0.101,
     "density_pct":0,
     "mentions_at_mid":0
@@ -20781,6 +21507,9 @@
    "\/life\/visa-and-stay\/permit-exemption-check\/",
    "\/life\/visa-and-stay\/offer-immigration-suitability\/",
    "\/life\/visa-and-stay\/entry-evidence-list\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
 
@@ -20848,13 +21577,13 @@
     "mentions_at_mid":0
    },
    {
-    "term":"time",
+    "term":"pgwp",
     "coverage":1.0,
     "density_pct":0,
     "mentions_at_mid":0
    },
    {
-    "term":"pgwp",
+    "term":"time",
     "coverage":1.0,
     "density_pct":0,
     "mentions_at_mid":0
@@ -20878,13 +21607,13 @@
     "mentions_at_mid":0
    },
    {
-    "term":"pgwp time",
+    "term":"time processing",
     "coverage":0.169,
     "density_pct":0,
     "mentions_at_mid":0
    },
    {
-    "term":"time processing",
+    "term":"pgwp time",
     "coverage":0.169,
     "density_pct":0,
     "mentions_at_mid":0
@@ -20908,6 +21637,9 @@
    "\/life\/visa-and-stay\/permit-exemption-check\/",
    "\/life\/visa-and-stay\/offer-immigration-suitability\/",
    "\/life\/visa-and-stay\/entry-evidence-list\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
 
@@ -20959,6 +21691,9 @@
    "\/life\/visa-and-stay\/offer-immigration-suitability\/",
    "\/life\/visa-and-stay\/entry-evidence-list\/"
   ],
+  "entity_examples":[
+
+  ],
   "flags":[
    "no_queries"
   ],
@@ -20975,8 +21710,8 @@
   "url":"\/life\/visa-and-stay\/arrival-registration-duty\/",
   "name_en":"Registration after arrival",
   "h1":"Registration after arrival",
-  "title":"Registration after arrival | MainExperts",
-  "title_len":40,
+  "title":"Registration after arrival: rules and what to check",
+  "title_len":51,
   "meta_description":"Establish the registration obligation after arrival. You get procedure and deadline for the relevant status. Each rule shows its source and date.",
   "meta_len":145,
   "schema":"Article+BreadcrumbList (+FAQPage if 3+ questions)",
@@ -21010,8 +21745,12 @@
    "\/life\/visa-and-stay\/offer-immigration-suitability\/",
    "\/life\/visa-and-stay\/entry-evidence-list\/"
   ],
+  "entity_examples":[
+
+  ],
   "flags":[
-   "no_queries"
+   "no_queries",
+   "title_shortened"
   ],
   "phrases_total":0,
   "phrases_usable":0
@@ -21059,6 +21798,9 @@
    "\/life\/visa-and-stay\/permit-exemption-check\/",
    "\/life\/visa-and-stay\/offer-immigration-suitability\/",
    "\/life\/visa-and-stay\/entry-evidence-list\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
    "no_queries"
@@ -21110,6 +21852,9 @@
    "\/life\/visa-and-stay\/offer-immigration-suitability\/",
    "\/life\/visa-and-stay\/entry-evidence-list\/"
   ],
+  "entity_examples":[
+
+  ],
   "flags":[
    "no_queries"
   ],
@@ -21159,6 +21904,9 @@
    "\/life\/visa-and-stay\/permit-exemption-check\/",
    "\/life\/visa-and-stay\/offer-immigration-suitability\/",
    "\/life\/visa-and-stay\/entry-evidence-list\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
    "no_queries"
@@ -21210,6 +21958,9 @@
    "\/studying\/progress\/learning-progress-tracker\/",
    "\/studying\/progress\/progression-rule\/"
   ],
+  "entity_examples":[
+
+  ],
   "flags":[
    "only_low_confidence"
   ],
@@ -21259,6 +22010,9 @@
    "\/studying\/progress\/confirm-component-enrolment\/",
    "\/studying\/progress\/learning-progress-tracker\/",
    "\/studying\/progress\/progression-rule\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
    "only_low_confidence"
@@ -21317,13 +22071,13 @@
   ],
   "term_profile":[
    {
-    "term":"crn",
+    "term":"number",
     "coverage":1.0,
     "density_pct":0,
     "mentions_at_mid":0
    },
    {
-    "term":"number",
+    "term":"crn",
     "coverage":1.0,
     "density_pct":0,
     "mentions_at_mid":0
@@ -21341,6 +22095,9 @@
    "\/studying\/progress\/component-enrolment-rules\/",
    "\/studying\/progress\/learning-progress-tracker\/",
    "\/studying\/progress\/progression-rule\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
 
@@ -21392,6 +22149,9 @@
    "\/studying\/progress\/confirm-component-enrolment\/",
    "\/studying\/progress\/progression-rule\/"
   ],
+  "entity_examples":[
+
+  ],
   "flags":[
    "only_low_confidence"
   ],
@@ -21408,8 +22168,8 @@
   "url":"\/studying\/progress\/progression-rule\/",
   "name_en":"Progression rule for the next stage",
   "h1":"Progression rule for the next stage",
-  "title":"Progression rule for the next stage | MainExperts",
-  "title_len":49,
+  "title":"Progression rule for the next stage: rules and what to check",
+  "title_len":60,
   "meta_description":"Establish the rule for progression to the next stage. You get criteria and their scope. Each rule shows its source and date.",
   "meta_len":124,
   "schema":"Article+BreadcrumbList (+FAQPage if 3+ questions)",
@@ -21443,8 +22203,12 @@
    "\/studying\/progress\/confirm-component-enrolment\/",
    "\/studying\/progress\/learning-progress-tracker\/"
   ],
+  "entity_examples":[
+
+  ],
   "flags":[
-   "only_low_confidence"
+   "only_low_confidence",
+   "title_shortened"
   ],
   "phrases_total":1,
   "phrases_usable":0
@@ -21492,6 +22256,9 @@
    "\/studying\/progress\/component-enrolment-rules\/",
    "\/studying\/progress\/confirm-component-enrolment\/",
    "\/studying\/progress\/learning-progress-tracker\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
    "no_queries"
@@ -21542,6 +22309,9 @@
    "\/studying\/progress\/component-enrolment-rules\/",
    "\/studying\/progress\/confirm-component-enrolment\/",
    "\/studying\/progress\/learning-progress-tracker\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
    "no_queries"
@@ -21594,6 +22364,9 @@
    "\/studying\/progress\/confirm-component-enrolment\/",
    "\/studying\/progress\/learning-progress-tracker\/"
   ],
+  "entity_examples":[
+
+  ],
   "flags":[
    "no_queries"
   ],
@@ -21643,6 +22416,9 @@
    "\/studying\/progress\/component-enrolment-rules\/",
    "\/studying\/progress\/confirm-component-enrolment\/",
    "\/studying\/progress\/learning-progress-tracker\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
    "no_queries"
@@ -21695,6 +22471,9 @@
    "\/studying\/progress\/confirm-component-enrolment\/",
    "\/studying\/progress\/learning-progress-tracker\/"
   ],
+  "entity_examples":[
+
+  ],
   "flags":[
 
   ],
@@ -21744,6 +22523,9 @@
    "\/studying\/progress\/component-enrolment-rules\/",
    "\/studying\/progress\/confirm-component-enrolment\/",
    "\/studying\/progress\/learning-progress-tracker\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
    "no_queries"
@@ -21795,6 +22577,9 @@
    "\/studying\/progress\/confirm-component-enrolment\/",
    "\/studying\/progress\/learning-progress-tracker\/"
   ],
+  "entity_examples":[
+
+  ],
   "flags":[
    "only_low_confidence"
   ],
@@ -21844,6 +22629,9 @@
    "\/studying\/progress\/component-enrolment-rules\/",
    "\/studying\/progress\/confirm-component-enrolment\/",
    "\/studying\/progress\/learning-progress-tracker\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
    "only_low_confidence"
@@ -21895,6 +22683,9 @@
    "\/studying\/progress\/confirm-component-enrolment\/",
    "\/studying\/progress\/learning-progress-tracker\/"
   ],
+  "entity_examples":[
+
+  ],
   "flags":[
    "no_queries"
   ],
@@ -21945,6 +22736,9 @@
    "\/studying\/progress\/confirm-component-enrolment\/",
    "\/studying\/progress\/learning-progress-tracker\/"
   ],
+  "entity_examples":[
+
+  ],
   "flags":[
    "no_queries"
   ],
@@ -21994,6 +22788,9 @@
    "\/studying\/progress\/component-enrolment-rules\/",
    "\/studying\/progress\/confirm-component-enrolment\/",
    "\/studying\/progress\/learning-progress-tracker\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
    "no_queries"
@@ -22151,7 +22948,7 @@
     "mentions_at_mid":2
    },
    {
-    "term":"campu",
+    "term":"campus",
     "coverage":0.029,
     "density_pct":0.33,
     "mentions_at_mid":2
@@ -22169,6 +22966,9 @@
    "\/life\/living-and-support\/confirm-housing-booking\/",
    "\/life\/living-and-support\/participation-infrastructure\/",
    "\/life\/living-and-support\/insurance-requirements\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
 
@@ -22220,6 +23020,9 @@
    "\/life\/living-and-support\/participation-infrastructure\/",
    "\/life\/living-and-support\/insurance-requirements\/"
   ],
+  "entity_examples":[
+
+  ],
   "flags":[
    "no_queries"
   ],
@@ -22269,6 +23072,9 @@
    "\/life\/living-and-support\/housing-eligibility-rules\/",
    "\/life\/living-and-support\/participation-infrastructure\/",
    "\/life\/living-and-support\/insurance-requirements\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
    "no_queries"
@@ -22443,6 +23249,9 @@
    "\/life\/living-and-support\/confirm-housing-booking\/",
    "\/life\/living-and-support\/insurance-requirements\/"
   ],
+  "entity_examples":[
+
+  ],
   "flags":[
 
   ],
@@ -22499,6 +23308,9 @@
    "\/life\/living-and-support\/confirm-housing-booking\/",
    "\/life\/living-and-support\/participation-infrastructure\/"
   ],
+  "entity_examples":[
+
+  ],
   "flags":[
 
   ],
@@ -22515,8 +23327,8 @@
   "url":"\/life\/living-and-support\/guardianship-requirements\/",
   "name_en":"Guardianship requirements",
   "h1":"Guardianship requirements",
-  "title":"Guardianship requirements | MainExperts",
-  "title_len":39,
+  "title":"Guardianship requirements: rules and what to check",
+  "title_len":50,
   "meta_description":"Check guardianship requirements. You get responsible person's powers and applicable rule. Each rule shows its source and date.",
   "meta_len":126,
   "schema":"Article+BreadcrumbList (+FAQPage if 3+ questions)",
@@ -22550,8 +23362,12 @@
    "\/life\/living-and-support\/confirm-housing-booking\/",
    "\/life\/living-and-support\/participation-infrastructure\/"
   ],
+  "entity_examples":[
+
+  ],
   "flags":[
-   "no_queries"
+   "no_queries",
+   "title_shortened"
   ],
   "phrases_total":0,
   "phrases_usable":0
@@ -22627,6 +23443,9 @@
    "\/life\/living-and-support\/confirm-housing-booking\/",
    "\/life\/living-and-support\/participation-infrastructure\/"
   ],
+  "entity_examples":[
+
+  ],
   "flags":[
 
   ],
@@ -22676,6 +23495,9 @@
    "\/life\/living-and-support\/housing-eligibility-rules\/",
    "\/life\/living-and-support\/confirm-housing-booking\/",
    "\/life\/living-and-support\/participation-infrastructure\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
    "no_queries"
@@ -22852,6 +23674,9 @@
    "\/life\/living-and-support\/confirm-housing-booking\/",
    "\/life\/living-and-support\/participation-infrastructure\/"
   ],
+  "entity_examples":[
+
+  ],
   "flags":[
 
   ],
@@ -22903,13 +23728,13 @@
     "mentions_at_mid":0
    },
    {
-    "term":"access",
+    "term":"barriers",
     "coverage":1.0,
     "density_pct":0,
     "mentions_at_mid":0
    },
    {
-    "term":"barrier",
+    "term":"access",
     "coverage":1.0,
     "density_pct":0,
     "mentions_at_mid":0
@@ -22921,7 +23746,7 @@
     "mentions_at_mid":0
    },
    {
-    "term":"barrier free",
+    "term":"barriers free",
     "coverage":1.0,
     "density_pct":0,
     "mentions_at_mid":0
@@ -22933,6 +23758,9 @@
    "\/life\/living-and-support\/housing-eligibility-rules\/",
    "\/life\/living-and-support\/confirm-housing-booking\/",
    "\/life\/living-and-support\/participation-infrastructure\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
 
@@ -22950,8 +23778,8 @@
   "url":"\/life\/living-and-support\/platform-assistive-access\/",
   "name_en":"Platform accessibility for assistive technologies",
   "h1":"Platform accessibility for assistive technologies",
-  "title":"Platform accessibility for assistive technologies | MainExperts",
-  "title_len":63,
+  "title":"Platform accessibility for assistive technologies",
+  "title_len":49,
   "meta_description":"Check learning platform accessibility for assistive technologies: confirmed support for the required access method.",
   "meta_len":115,
   "schema":"WebApplication",
@@ -22984,8 +23812,12 @@
    "\/life\/living-and-support\/confirm-housing-booking\/",
    "\/life\/living-and-support\/participation-infrastructure\/"
   ],
+  "entity_examples":[
+
+  ],
   "flags":[
-   "no_queries"
+   "no_queries",
+   "title_shortened"
   ],
   "phrases_total":0,
   "phrases_usable":0
@@ -23035,6 +23867,9 @@
    "\/life\/living-and-support\/confirm-housing-booking\/",
    "\/life\/living-and-support\/participation-infrastructure\/"
   ],
+  "entity_examples":[
+
+  ],
   "flags":[
 
   ],
@@ -23051,8 +23886,8 @@
   "url":"\/life\/living-and-support\/study-transfer-service\/",
   "name_en":"Organised transfer to the study location",
   "h1":"{entity}: organised transfer to the study location",
-  "title":"{entity} — Organised transfer to the study location | MainExperts",
-  "title_len":63,
+  "title":"{entity} — Organised transfer to the study location",
+  "title_len":49,
   "meta_description":"Organised transfer to the study location for {entity}: service terms, schedule, terms source. Each fact shows its source and date.",
   "meta_len":128,
   "schema":"by entity: EducationalOrganization | EducationalOccupationalProgram | Course | Occupation | Event; + BreadcrumbList",
@@ -23086,8 +23921,12 @@
    "\/life\/living-and-support\/confirm-housing-booking\/",
    "\/life\/living-and-support\/participation-infrastructure\/"
   ],
+  "entity_examples":[
+
+  ],
   "flags":[
-   "no_queries"
+   "no_queries",
+   "title_shortened"
   ],
   "phrases_total":0,
   "phrases_usable":0
@@ -23137,6 +23976,9 @@
    "\/life\/living-and-support\/confirm-housing-booking\/",
    "\/life\/living-and-support\/participation-infrastructure\/"
   ],
+  "entity_examples":[
+
+  ],
   "flags":[
    "no_queries"
   ],
@@ -23179,13 +24021,13 @@
   ],
   "term_profile":[
    {
-    "term":"adjustment",
+    "term":"reasonable",
     "coverage":1.0,
     "density_pct":0,
     "mentions_at_mid":0
    },
    {
-    "term":"reasonable",
+    "term":"adjustment",
     "coverage":1.0,
     "density_pct":0,
     "mentions_at_mid":0
@@ -23203,6 +24045,9 @@
    "\/life\/living-and-support\/housing-eligibility-rules\/",
    "\/life\/living-and-support\/confirm-housing-booking\/",
    "\/life\/living-and-support\/participation-infrastructure\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
 
@@ -23255,6 +24100,9 @@
    "\/life\/living-and-support\/confirm-housing-booking\/",
    "\/life\/living-and-support\/participation-infrastructure\/"
   ],
+  "entity_examples":[
+
+  ],
   "flags":[
    "no_queries"
   ],
@@ -23270,11 +24118,11 @@
   "branch_en":"Profession, Internship and Work",
   "url":"\/careers\/professions-and-work\/profession-content\/",
   "name_en":"Profession content",
-  "h1":"Profession content",
-  "title":"Hairdresser: rules and what to check | MainExperts",
-  "title_len":50,
-  "meta_description":"Determine the content of the profession. You get type of work and required competencies. Each rule shows its source and date.",
-  "meta_len":125,
+  "h1":"{item}: profession content",
+  "title":"{item} — profession content | MainExperts",
+  "title_len":39,
+  "meta_description":"{item}: determine the content of the profession. You get type of work and required competencies. Each fact shows its source and date.",
+  "meta_len":131,
   "schema":"Article+BreadcrumbList (+FAQPage if 3+ questions)",
   "text_words_min":900,
   "text_words_max":1500,
@@ -23285,62 +24133,14 @@
    "Questions people ask",
    "Sources and last update"
   ],
-  "primary_keyword":"hairdresser",
-  "primary_vol_13":109100,
-  "primary_vol_ru":161,
+  "primary_keyword":"{item}",
+  "primary_vol_13":0,
+  "primary_vol_ru":0,
   "secondary_keywords":[
-   "surgeon",
-   "plumber",
-   "data analyst",
-   "lawyer",
-   "psychologist",
-   "kinesiologist",
-   "nurse",
-   "electrician",
-   "occupational therapist",
-   "graphic designer"
+
   ],
   "secondary_vols":[
-   [
-    15570,
-    92902
-   ],
-   [
-    31020,
-    76679
-   ],
-   [
-    103860,
-    2024
-   ],
-   [
-    53280,
-    45696
-   ],
-   [
-    83480,
-    15471
-   ],
-   [
-    74000,
-    0
-   ],
-   [
-    64040,
-    9151
-   ],
-   [
-    38800,
-    24005
-   ],
-   [
-    62700,
-    0
-   ],
-   [
-    49900,
-    11996
-   ]
+
   ],
   "faq":[
    "what is a data scientist",
@@ -23430,8 +24230,20 @@
    "\/careers\/professions-and-work\/labour-income-statistics\/",
    "\/careers\/professions-and-work\/find-internship\/"
   ],
+  "entity_examples":[
+   "hairdresser",
+   "surgeon",
+   "plumber",
+   "data analyst",
+   "lawyer",
+   "psychologist",
+   "kinesiologist",
+   "nurse",
+   "electrician",
+   "occupational therapist"
+  ],
   "flags":[
-
+   "named_items"
   ],
   "phrases_total":108983,
   "phrases_usable":32852
@@ -23521,7 +24333,7 @@
   ],
   "term_profile":[
    {
-    "term":"qualification",
+    "term":"qualifications",
     "coverage":0.339,
     "density_pct":0.71,
     "mentions_at_mid":8
@@ -23545,13 +24357,13 @@
     "mentions_at_mid":6
    },
    {
-    "term":"estate",
+    "term":"real",
     "coverage":0.111,
     "density_pct":0.43,
     "mentions_at_mid":5
    },
    {
-    "term":"real",
+    "term":"estate",
     "coverage":0.111,
     "density_pct":0.43,
     "mentions_at_mid":5
@@ -23569,7 +24381,7 @@
     "mentions_at_mid":5
    },
    {
-    "term":"surveyor qualification",
+    "term":"surveyor qualifications",
     "coverage":0.103,
     "density_pct":0.42,
     "mentions_at_mid":5
@@ -23599,6 +24411,9 @@
    "\/careers\/professions-and-work\/admission-status-check\/",
    "\/careers\/professions-and-work\/labour-income-statistics\/",
    "\/careers\/professions-and-work\/find-internship\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
 
@@ -23649,6 +24464,9 @@
    "\/careers\/professions-and-work\/admission-procedure\/",
    "\/careers\/professions-and-work\/labour-income-statistics\/",
    "\/careers\/professions-and-work\/find-internship\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
    "no_queries"
@@ -23723,6 +24541,9 @@
    "\/careers\/professions-and-work\/admission-procedure\/",
    "\/careers\/professions-and-work\/admission-status-check\/",
    "\/careers\/professions-and-work\/find-internship\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
 
@@ -23899,6 +24720,9 @@
    "\/careers\/professions-and-work\/admission-status-check\/",
    "\/careers\/professions-and-work\/labour-income-statistics\/"
   ],
+  "entity_examples":[
+
+  ],
   "flags":[
 
   ],
@@ -24068,6 +24892,9 @@
    "\/careers\/professions-and-work\/admission-procedure\/",
    "\/careers\/professions-and-work\/admission-status-check\/",
    "\/careers\/professions-and-work\/labour-income-statistics\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
 
@@ -24242,6 +25069,9 @@
    "\/careers\/professions-and-work\/admission-status-check\/",
    "\/careers\/professions-and-work\/labour-income-statistics\/"
   ],
+  "entity_examples":[
+
+  ],
   "flags":[
 
   ],
@@ -24292,6 +25122,9 @@
    "\/careers\/professions-and-work\/admission-status-check\/",
    "\/careers\/professions-and-work\/labour-income-statistics\/"
   ],
+  "entity_examples":[
+
+  ],
   "flags":[
    "only_low_confidence"
   ],
@@ -24308,8 +25141,8 @@
   "url":"\/careers\/professions-and-work\/practice-placement-owner\/",
   "name_en":"Responsibility for finding a placement",
   "h1":"Responsibility for finding a placement",
-  "title":"Responsibility for finding a placement | MainExperts",
-  "title_len":52,
+  "title":"Responsibility for finding a placement: rules and what…",
+  "title_len":55,
   "meta_description":"Establish who is responsible for finding a placement. You get provided role of the institution or the student. Each rule shows its source and date.",
   "meta_len":147,
   "schema":"Article+BreadcrumbList (+FAQPage if 3+ questions)",
@@ -24343,8 +25176,12 @@
    "\/careers\/professions-and-work\/admission-status-check\/",
    "\/careers\/professions-and-work\/labour-income-statistics\/"
   ],
+  "entity_examples":[
+
+  ],
   "flags":[
-   "no_queries"
+   "no_queries",
+   "title_shortened"
   ],
   "phrases_total":0,
   "phrases_usable":0
@@ -24388,13 +25225,13 @@
   ],
   "term_profile":[
    {
-    "term":"stage",
+    "term":"gratification",
     "coverage":0.501,
     "density_pct":0,
     "mentions_at_mid":0
    },
    {
-    "term":"gratification",
+    "term":"stage",
     "coverage":0.501,
     "density_pct":0,
     "mentions_at_mid":0
@@ -24406,6 +25243,12 @@
     "mentions_at_mid":0
    },
    {
+    "term":"alternance",
+    "coverage":0.499,
+    "density_pct":0,
+    "mentions_at_mid":0
+   },
+   {
     "term":"work",
     "coverage":0.499,
     "density_pct":0,
@@ -24413,12 +25256,6 @@
    },
    {
     "term":"premium",
-    "coverage":0.499,
-    "density_pct":0,
-    "mentions_at_mid":0
-   },
-   {
-    "term":"alternance",
     "coverage":0.499,
     "density_pct":0,
     "mentions_at_mid":0
@@ -24443,6 +25280,9 @@
    "\/careers\/professions-and-work\/admission-status-check\/",
    "\/careers\/professions-and-work\/labour-income-statistics\/"
   ],
+  "entity_examples":[
+
+  ],
   "flags":[
 
   ],
@@ -24459,8 +25299,8 @@
   "url":"\/careers\/professions-and-work\/experience-credit\/",
   "name_en":"Credit for practical experience towards the programme",
   "h1":"Credit for practical experience towards the programme",
-  "title":"Credit for practical experience towards the programme | MainExperts",
-  "title_len":67,
+  "title":"Credit for practical experience towards the programme",
+  "title_len":53,
   "meta_description":"Check credit for practical experience towards the programme: institution's decision on a defined period of experience.",
   "meta_len":118,
   "schema":"WebApplication",
@@ -24493,8 +25333,12 @@
    "\/careers\/professions-and-work\/admission-status-check\/",
    "\/careers\/professions-and-work\/labour-income-statistics\/"
   ],
+  "entity_examples":[
+
+  ],
   "flags":[
-   "no_queries"
+   "no_queries",
+   "title_shortened"
   ],
   "phrases_total":0,
   "phrases_usable":0
@@ -24543,6 +25387,9 @@
    "\/careers\/professions-and-work\/admission-procedure\/",
    "\/careers\/professions-and-work\/admission-status-check\/",
    "\/careers\/professions-and-work\/labour-income-statistics\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
    "only_low_confidence"
@@ -24664,13 +25511,13 @@
     "mentions_at_mid":2
    },
    {
-    "term":"review",
+    "term":"reviews",
     "coverage":0.164,
     "density_pct":0.5,
     "mentions_at_mid":2
    },
    {
-    "term":"physic",
+    "term":"physics",
     "coverage":0.155,
     "density_pct":0.49,
     "mentions_at_mid":2
@@ -24682,7 +25529,7 @@
     "mentions_at_mid":2
    },
    {
-    "term":"book",
+    "term":"books",
     "coverage":0.119,
     "density_pct":0.44,
     "mentions_at_mid":2
@@ -24718,6 +25565,9 @@
    "\/exams\/preparation\/demo-tasks\/",
    "\/exams\/preparation\/practice-simulators\/",
    "\/exams\/preparation\/choose-prep-offer\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
 
@@ -24769,6 +25619,9 @@
    "\/exams\/preparation\/demo-tasks\/",
    "\/exams\/preparation\/practice-simulators\/",
    "\/exams\/preparation\/choose-prep-offer\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
 
@@ -24853,6 +25706,9 @@
    "\/exams\/preparation\/exam-specification\/",
    "\/exams\/preparation\/practice-simulators\/",
    "\/exams\/preparation\/choose-prep-offer\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
 
@@ -24962,13 +25818,13 @@
     "mentions_at_mid":3
    },
    {
-    "term":"question",
+    "term":"questions",
     "coverage":0.311,
     "density_pct":0.67,
     "mentions_at_mid":3
    },
    {
-    "term":"practice question",
+    "term":"practice questions",
     "coverage":0.191,
     "density_pct":0.53,
     "mentions_at_mid":3
@@ -24986,13 +25842,13 @@
     "mentions_at_mid":2
    },
    {
-    "term":"physic",
+    "term":"physics",
     "coverage":0.056,
     "density_pct":0.37,
     "mentions_at_mid":2
    },
    {
-    "term":"problem",
+    "term":"problems",
     "coverage":0.053,
     "density_pct":0.36,
     "mentions_at_mid":2
@@ -25016,7 +25872,7 @@
     "mentions_at_mid":2
    },
    {
-    "term":"practice problem",
+    "term":"practice problems",
     "coverage":0.046,
     "density_pct":0.36,
     "mentions_at_mid":2
@@ -25028,6 +25884,9 @@
    "\/exams\/preparation\/exam-specification\/",
    "\/exams\/preparation\/demo-tasks\/",
    "\/exams\/preparation\/choose-prep-offer\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
 
@@ -25135,7 +25994,7 @@
     "mentions_at_mid":0
    },
    {
-    "term":"course",
+    "term":"courses",
     "coverage":0.299,
     "density_pct":0,
     "mentions_at_mid":0
@@ -25147,7 +26006,7 @@
     "mentions_at_mid":0
    },
    {
-    "term":"prep course",
+    "term":"prep courses",
     "coverage":0.248,
     "density_pct":0,
     "mentions_at_mid":0
@@ -25201,6 +26060,9 @@
    "\/exams\/preparation\/exam-specification\/",
    "\/exams\/preparation\/demo-tasks\/",
    "\/exams\/preparation\/practice-simulators\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
 
@@ -25350,7 +26212,7 @@
     "mentions_at_mid":0
    },
    {
-    "term":"tip",
+    "term":"tips",
     "coverage":0.085,
     "density_pct":0,
     "mentions_at_mid":0
@@ -25374,6 +26236,9 @@
    "\/exams\/preparation\/exam-specification\/",
    "\/exams\/preparation\/demo-tasks\/",
    "\/exams\/preparation\/practice-simulators\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
 
@@ -25544,6 +26409,9 @@
    "\/exams\/preparation\/demo-tasks\/",
    "\/exams\/preparation\/practice-simulators\/"
   ],
+  "entity_examples":[
+
+  ],
   "flags":[
 
   ],
@@ -25593,6 +26461,9 @@
    "\/exams\/preparation\/exam-specification\/",
    "\/exams\/preparation\/demo-tasks\/",
    "\/exams\/preparation\/practice-simulators\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
    "no_queries"
@@ -25645,6 +26516,9 @@
    "\/exams\/preparation\/demo-tasks\/",
    "\/exams\/preparation\/practice-simulators\/"
   ],
+  "entity_examples":[
+
+  ],
   "flags":[
    "no_queries"
   ],
@@ -25694,6 +26568,9 @@
    "\/exams\/preparation\/exam-specification\/",
    "\/exams\/preparation\/demo-tasks\/",
    "\/exams\/preparation\/practice-simulators\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
    "no_queries"
@@ -25745,6 +26622,9 @@
    "\/exams\/preparation\/demo-tasks\/",
    "\/exams\/preparation\/practice-simulators\/"
   ],
+  "entity_examples":[
+
+  ],
   "flags":[
    "no_queries"
   ],
@@ -25795,6 +26675,9 @@
    "\/exams\/preparation\/exam-specification\/",
    "\/exams\/preparation\/demo-tasks\/",
    "\/exams\/preparation\/practice-simulators\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
    "no_queries"
@@ -25863,6 +26746,9 @@
    "\/help\/contacts-and-events\/trial-lesson-finder\/",
    "\/help\/contacts-and-events\/pre-choice-consultation\/",
    "\/help\/contacts-and-events\/event-registration\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
 
@@ -25993,25 +26879,25 @@
     "mentions_at_mid":2
    },
    {
-    "term":"liverpool",
-    "coverage":0.127,
-    "density_pct":0.45,
-    "mentions_at_mid":2
-   },
-   {
     "term":"uni",
     "coverage":0.127,
     "density_pct":0.45,
     "mentions_at_mid":2
    },
    {
-    "term":"liverpool uni",
+    "term":"liverpool",
     "coverage":0.127,
     "density_pct":0.45,
     "mentions_at_mid":2
    },
    {
     "term":"uni open",
+    "coverage":0.127,
+    "density_pct":0.45,
+    "mentions_at_mid":2
+   },
+   {
+    "term":"liverpool uni",
     "coverage":0.127,
     "density_pct":0.45,
     "mentions_at_mid":2
@@ -26023,6 +26909,9 @@
    "\/help\/contacts-and-events\/trial-lesson-finder\/",
    "\/help\/contacts-and-events\/pre-choice-consultation\/",
    "\/help\/contacts-and-events\/event-registration\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
 
@@ -26074,6 +26963,9 @@
    "\/help\/contacts-and-events\/open-day-finder\/",
    "\/help\/contacts-and-events\/pre-choice-consultation\/",
    "\/help\/contacts-and-events\/event-registration\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
    "no_queries"
@@ -26194,25 +27086,25 @@
     "mentions_at_mid":2
    },
    {
-    "term":"india",
-    "coverage":0.136,
-    "density_pct":0.46,
-    "mentions_at_mid":2
-   },
-   {
     "term":"consultant",
     "coverage":0.136,
     "density_pct":0.46,
     "mentions_at_mid":2
    },
    {
-    "term":"education consultant",
+    "term":"india",
     "coverage":0.136,
     "density_pct":0.46,
     "mentions_at_mid":2
    },
    {
     "term":"consultant india",
+    "coverage":0.136,
+    "density_pct":0.46,
+    "mentions_at_mid":2
+   },
+   {
+    "term":"education consultant",
     "coverage":0.136,
     "density_pct":0.46,
     "mentions_at_mid":2
@@ -26224,6 +27116,9 @@
    "\/help\/contacts-and-events\/open-day-finder\/",
    "\/help\/contacts-and-events\/trial-lesson-finder\/",
    "\/help\/contacts-and-events\/event-registration\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
 
@@ -26275,6 +27170,9 @@
    "\/help\/contacts-and-events\/trial-lesson-finder\/",
    "\/help\/contacts-and-events\/pre-choice-consultation\/"
   ],
+  "entity_examples":[
+
+  ],
   "flags":[
    "no_queries"
   ],
@@ -26324,6 +27222,9 @@
    "\/help\/contacts-and-events\/trial-lesson-finder\/",
    "\/help\/contacts-and-events\/pre-choice-consultation\/"
   ],
+  "entity_examples":[
+
+  ],
   "flags":[
    "no_queries"
   ],
@@ -26340,8 +27241,8 @@
   "url":"\/help\/contacts-and-events\/official-clarification\/",
   "name_en":"Clarification from the authorised party",
   "h1":"Clarification from the authorised party",
-  "title":"Clarification from the authorised party: official route | MainExperts",
-  "title_len":69,
+  "title":"Clarification from the authorised party: official route",
+  "title_len":55,
   "meta_description":"Obtain clarification from the authorised party through the official route: what to prepare and where to go. Source and date shown.",
   "meta_len":130,
   "schema":"WebPage+potentialAction+BreadcrumbList",
@@ -26375,8 +27276,12 @@
    "\/help\/contacts-and-events\/trial-lesson-finder\/",
    "\/help\/contacts-and-events\/pre-choice-consultation\/"
   ],
+  "entity_examples":[
+
+  ],
   "flags":[
-   "no_queries"
+   "no_queries",
+   "title_shortened"
   ],
   "phrases_total":0,
   "phrases_usable":0
@@ -26424,6 +27329,9 @@
    "\/help\/contacts-and-events\/open-day-finder\/",
    "\/help\/contacts-and-events\/trial-lesson-finder\/",
    "\/help\/contacts-and-events\/pre-choice-consultation\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
    "no_queries"
@@ -26475,6 +27383,9 @@
    "\/help\/contacts-and-events\/trial-lesson-finder\/",
    "\/help\/contacts-and-events\/pre-choice-consultation\/"
   ],
+  "entity_examples":[
+
+  ],
   "flags":[
    "no_queries"
   ],
@@ -26525,6 +27436,9 @@
    "\/help\/contacts-and-events\/trial-lesson-finder\/",
    "\/help\/contacts-and-events\/pre-choice-consultation\/"
   ],
+  "entity_examples":[
+
+  ],
   "flags":[
    "no_queries"
   ],
@@ -26541,8 +27455,8 @@
   "url":"\/help\/contacts-and-events\/companion-attendance-rule\/",
   "name_en":"Accompanying person attendance rule",
   "h1":"Accompanying person attendance rule",
-  "title":"Accompanying person attendance rule | MainExperts",
-  "title_len":49,
+  "title":"Accompanying person attendance rule: rules and what to check",
+  "title_len":60,
   "meta_description":"Establish whether an accompanying person may attend. You get representative participation rule for a specific event. Each rule shows its source and date.",
   "meta_len":153,
   "schema":"Article+BreadcrumbList (+FAQPage if 3+ questions)",
@@ -26576,8 +27490,12 @@
    "\/help\/contacts-and-events\/trial-lesson-finder\/",
    "\/help\/contacts-and-events\/pre-choice-consultation\/"
   ],
+  "entity_examples":[
+
+  ],
   "flags":[
-   "no_queries"
+   "no_queries",
+   "title_shortened"
   ],
   "phrases_total":0,
   "phrases_usable":0
@@ -26633,13 +27551,13 @@
     "mentions_at_mid":0
    },
    {
-    "term":"law",
+    "term":"questions",
     "coverage":1.0,
     "density_pct":0,
     "mentions_at_mid":0
    },
    {
-    "term":"question",
+    "term":"law",
     "coverage":1.0,
     "density_pct":0,
     "mentions_at_mid":0
@@ -26663,7 +27581,7 @@
     "mentions_at_mid":0
    },
    {
-    "term":"question ask",
+    "term":"questions ask",
     "coverage":0.75,
     "density_pct":0,
     "mentions_at_mid":0
@@ -26675,7 +27593,7 @@
     "mentions_at_mid":0
    },
    {
-    "term":"question law",
+    "term":"questions law",
     "coverage":0.25,
     "density_pct":0,
     "mentions_at_mid":0
@@ -26687,6 +27605,9 @@
    "\/help\/contacts-and-events\/open-day-finder\/",
    "\/help\/contacts-and-events\/trial-lesson-finder\/",
    "\/help\/contacts-and-events\/pre-choice-consultation\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
 
@@ -26863,6 +27784,9 @@
    "\/studying\/transfer-and-completion\/withdrawal-rules\/",
    "\/studying\/transfer-and-completion\/reinstatement-check\/"
   ],
+  "entity_examples":[
+
+  ],
   "flags":[
 
   ],
@@ -26913,6 +27837,9 @@
    "\/studying\/transfer-and-completion\/study-suspension-rules\/",
    "\/studying\/transfer-and-completion\/withdrawal-rules\/",
    "\/studying\/transfer-and-completion\/reinstatement-check\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
    "no_queries"
@@ -26965,7 +27892,7 @@
   ],
   "term_profile":[
    {
-    "term":"akadem",
+    "term":"leave",
     "coverage":1.0,
     "density_pct":1.5,
     "mentions_at_mid":18
@@ -26977,7 +27904,7 @@
     "mentions_at_mid":18
    },
    {
-    "term":"leave",
+    "term":"akadem",
     "coverage":1.0,
     "density_pct":1.5,
     "mentions_at_mid":18
@@ -27001,6 +27928,9 @@
    "\/studying\/transfer-and-completion\/study-mode-change\/",
    "\/studying\/transfer-and-completion\/withdrawal-rules\/",
    "\/studying\/transfer-and-completion\/reinstatement-check\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
 
@@ -27045,13 +27975,13 @@
   ],
   "term_profile":[
    {
-    "term":"drop",
+    "term":"university",
     "coverage":1.0,
     "density_pct":1.5,
     "mentions_at_mid":18
    },
    {
-    "term":"university",
+    "term":"drop",
     "coverage":1.0,
     "density_pct":1.5,
     "mentions_at_mid":18
@@ -27069,7 +27999,7 @@
     "mentions_at_mid":18
    },
    {
-    "term":"out university",
+    "term":"drop out",
     "coverage":1.0,
     "density_pct":1.5,
     "mentions_at_mid":18
@@ -27081,7 +28011,7 @@
     "mentions_at_mid":18
    },
    {
-    "term":"drop out",
+    "term":"out university",
     "coverage":1.0,
     "density_pct":1.5,
     "mentions_at_mid":18
@@ -27093,6 +28023,9 @@
    "\/studying\/transfer-and-completion\/study-mode-change\/",
    "\/studying\/transfer-and-completion\/study-suspension-rules\/",
    "\/studying\/transfer-and-completion\/reinstatement-check\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
 
@@ -27146,7 +28079,7 @@
     "mentions_at_mid":0
    },
    {
-    "term":"enter",
+    "term":"after",
     "coverage":1.0,
     "density_pct":0,
     "mentions_at_mid":0
@@ -27158,7 +28091,7 @@
     "mentions_at_mid":0
    },
    {
-    "term":"after",
+    "term":"enter",
     "coverage":1.0,
     "density_pct":0,
     "mentions_at_mid":0
@@ -27200,6 +28133,9 @@
    "\/studying\/transfer-and-completion\/study-mode-change\/",
    "\/studying\/transfer-and-completion\/study-suspension-rules\/",
    "\/studying\/transfer-and-completion\/withdrawal-rules\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
 
@@ -27251,6 +28187,9 @@
    "\/studying\/transfer-and-completion\/study-suspension-rules\/",
    "\/studying\/transfer-and-completion\/withdrawal-rules\/"
   ],
+  "entity_examples":[
+
+  ],
   "flags":[
    "no_queries"
   ],
@@ -27300,6 +28239,9 @@
    "\/studying\/transfer-and-completion\/study-mode-change\/",
    "\/studying\/transfer-and-completion\/study-suspension-rules\/",
    "\/studying\/transfer-and-completion\/withdrawal-rules\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
    "no_queries"
@@ -27351,6 +28293,9 @@
    "\/studying\/transfer-and-completion\/study-suspension-rules\/",
    "\/studying\/transfer-and-completion\/withdrawal-rules\/"
   ],
+  "entity_examples":[
+
+  ],
   "flags":[
    "no_queries"
   ],
@@ -27367,8 +28312,8 @@
   "url":"\/studying\/transfer-and-completion\/next-step-rule\/",
   "name_en":"Rule for moving to the next offer",
   "h1":"Rule for moving to the next offer",
-  "title":"Rule for moving to the next offer | MainExperts",
-  "title_len":47,
+  "title":"Rule for moving to the next offer: rules and what to check",
+  "title_len":58,
   "meta_description":"Establish the rule for moving to the next offer. You get confirmed link and conditions between stages. Each rule shows its source and date.",
   "meta_len":139,
   "schema":"Article+BreadcrumbList (+FAQPage if 3+ questions)",
@@ -27402,8 +28347,12 @@
    "\/studying\/transfer-and-completion\/study-suspension-rules\/",
    "\/studying\/transfer-and-completion\/withdrawal-rules\/"
   ],
+  "entity_examples":[
+
+  ],
   "flags":[
-   "no_queries"
+   "no_queries",
+   "title_shortened"
   ],
   "phrases_total":0,
   "phrases_usable":0
@@ -27451,6 +28400,9 @@
    "\/studying\/transfer-and-completion\/study-mode-change\/",
    "\/studying\/transfer-and-completion\/study-suspension-rules\/",
    "\/studying\/transfer-and-completion\/withdrawal-rules\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
    "no_queries"
@@ -27502,6 +28454,9 @@
    "\/studying\/transfer-and-completion\/study-suspension-rules\/",
    "\/studying\/transfer-and-completion\/withdrawal-rules\/"
   ],
+  "entity_examples":[
+
+  ],
   "flags":[
    "no_queries"
   ],
@@ -27518,8 +28473,8 @@
   "url":"\/studying\/transfer-and-completion\/transfer-deadlines\/",
   "name_en":"Deadlines for transfer to another institution",
   "h1":"{entity}: deadlines for transfer to another institution",
-  "title":"{entity} — Deadlines for transfer to another institution | MainExperts",
-  "title_len":68,
+  "title":"{entity} — Deadlines for transfer to another institution",
+  "title_len":54,
   "meta_description":"Deadlines for transfer to another institution for {entity}: applicable application window, receiving institution, deadline source. Each fact shows its…",
   "meta_len":149,
   "schema":"EducationalOrganization+BreadcrumbList",
@@ -27553,8 +28508,12 @@
    "\/studying\/transfer-and-completion\/study-suspension-rules\/",
    "\/studying\/transfer-and-completion\/withdrawal-rules\/"
   ],
+  "entity_examples":[
+
+  ],
   "flags":[
-   "no_queries"
+   "no_queries",
+   "title_shortened"
   ],
   "phrases_total":0,
   "phrases_usable":0
@@ -27691,13 +28650,13 @@
     "mentions_at_mid":5
    },
    {
-    "term":"affect gpa",
+    "term":"credit affect",
     "coverage":0.085,
     "density_pct":0.4,
     "mentions_at_mid":5
    },
    {
-    "term":"credit affect",
+    "term":"affect gpa",
     "coverage":0.085,
     "density_pct":0.4,
     "mentions_at_mid":5
@@ -27727,6 +28686,9 @@
    "\/studying\/transfer-and-completion\/study-mode-change\/",
    "\/studying\/transfer-and-completion\/study-suspension-rules\/",
    "\/studying\/transfer-and-completion\/withdrawal-rules\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
 
@@ -27778,6 +28740,9 @@
    "\/studying\/transfer-and-completion\/study-suspension-rules\/",
    "\/studying\/transfer-and-completion\/withdrawal-rules\/"
   ],
+  "entity_examples":[
+
+  ],
   "flags":[
    "no_queries"
   ],
@@ -27794,8 +28759,8 @@
   "url":"\/studying\/transfer-and-completion\/suspension-access-impact\/",
   "name_en":"Resource access during suspension",
   "h1":"Resource access during suspension",
-  "title":"Resource access during suspension | MainExperts",
-  "title_len":47,
+  "title":"Resource access during suspension: rules and what to check",
+  "title_len":58,
   "meta_description":"Check the consequences of suspension for learning access. You get rule for access to resources during the pause. Each rule shows its source and date.",
   "meta_len":149,
   "schema":"Article+BreadcrumbList (+FAQPage if 3+ questions)",
@@ -27829,8 +28794,12 @@
    "\/studying\/transfer-and-completion\/study-suspension-rules\/",
    "\/studying\/transfer-and-completion\/withdrawal-rules\/"
   ],
+  "entity_examples":[
+
+  ],
   "flags":[
-   "no_queries"
+   "no_queries",
+   "title_shortened"
   ],
   "phrases_total":0,
   "phrases_usable":0
@@ -27845,8 +28814,8 @@
   "url":"\/studying\/transfer-and-completion\/final-assessment-admission\/",
   "name_en":"Eligibility for final assessment",
   "h1":"Eligibility for final assessment",
-  "title":"Eligibility for final assessment | MainExperts",
-  "title_len":46,
+  "title":"Eligibility for final assessment: rules and what to check",
+  "title_len":57,
   "meta_description":"Establish the conditions of eligibility for final assessment. You get applicable requirements before the final procedure. Each rule shows its source…",
   "meta_len":149,
   "schema":"Article+BreadcrumbList (+FAQPage if 3+ questions)",
@@ -27880,8 +28849,12 @@
    "\/studying\/transfer-and-completion\/study-suspension-rules\/",
    "\/studying\/transfer-and-completion\/withdrawal-rules\/"
   ],
+  "entity_examples":[
+
+  ],
   "flags":[
-   "no_queries"
+   "no_queries",
+   "title_shortened"
   ],
   "phrases_total":0,
   "phrases_usable":0
@@ -27928,6 +28901,9 @@
    "\/studying\/transfer-and-completion\/study-mode-change\/",
    "\/studying\/transfer-and-completion\/study-suspension-rules\/",
    "\/studying\/transfer-and-completion\/withdrawal-rules\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
    "no_queries"
@@ -27990,13 +28966,13 @@
   ],
   "term_profile":[
    {
-    "term":"higher",
+    "term":"unfinished",
     "coverage":1.0,
     "density_pct":0,
     "mentions_at_mid":0
    },
    {
-    "term":"unfinished",
+    "term":"higher",
     "coverage":1.0,
     "density_pct":0,
     "mentions_at_mid":0
@@ -28014,6 +28990,9 @@
    "\/studying\/transfer-and-completion\/study-mode-change\/",
    "\/studying\/transfer-and-completion\/study-suspension-rules\/",
    "\/studying\/transfer-and-completion\/withdrawal-rules\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
 
@@ -28164,13 +29143,13 @@
     "mentions_at_mid":5
    },
    {
-    "term":"occupation",
+    "term":"occupations",
     "coverage":0.083,
     "density_pct":0.4,
     "mentions_at_mid":5
    },
    {
-    "term":"type",
+    "term":"types",
     "coverage":0.062,
     "density_pct":0.37,
     "mentions_at_mid":4
@@ -28188,6 +29167,9 @@
    "\/careers\/professions-and-work\/admission-procedure\/",
    "\/careers\/professions-and-work\/admission-status-check\/",
    "\/careers\/professions-and-work\/labour-income-statistics\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
 
@@ -28363,6 +29345,9 @@
    "\/study\/institutions\/study-site-card\/",
    "\/study\/institutions\/staff-representative-lookup\/"
   ],
+  "entity_examples":[
+
+  ],
   "flags":[
 
   ],
@@ -28536,6 +29521,9 @@
    "\/study\/search-and-compare\/filter-intakes\/",
    "\/study\/search-and-compare\/filter-sessions\/"
   ],
+  "entity_examples":[
+
+  ],
   "flags":[
 
   ],
@@ -28629,7 +29617,7 @@
   ],
   "term_profile":[
    {
-    "term":"major",
+    "term":"majors",
     "coverage":0.79,
     "density_pct":0,
     "mentions_at_mid":0
@@ -28641,7 +29629,7 @@
     "mentions_at_mid":0
    },
    {
-    "term":"major quiz",
+    "term":"majors quiz",
     "coverage":0.237,
     "density_pct":0,
     "mentions_at_mid":0
@@ -28659,7 +29647,7 @@
     "mentions_at_mid":0
    },
    {
-    "term":"should major",
+    "term":"should majors",
     "coverage":0.106,
     "density_pct":0,
     "mentions_at_mid":0
@@ -28671,19 +29659,19 @@
     "mentions_at_mid":0
    },
    {
-    "term":"major college",
+    "term":"majors college",
     "coverage":0.088,
     "density_pct":0,
     "mentions_at_mid":0
    },
    {
-    "term":"major should",
+    "term":"majors should",
     "coverage":0.087,
     "density_pct":0,
     "mentions_at_mid":0
    },
    {
-    "term":"college major",
+    "term":"college majors",
     "coverage":0.069,
     "density_pct":0,
     "mentions_at_mid":0
@@ -28695,7 +29683,7 @@
     "mentions_at_mid":0
    },
    {
-    "term":"major test",
+    "term":"majors test",
     "coverage":0.064,
     "density_pct":0,
     "mentions_at_mid":0
@@ -28707,6 +29695,9 @@
    "\/study\/programmes\/classifier-code-lookup\/",
    "\/study\/programmes\/classifier-entry-definition\/",
    "\/study\/programmes\/curriculum-structure\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
 
@@ -28808,13 +29799,13 @@
     "mentions_at_mid":16
    },
    {
-    "term":"disadvantage",
+    "term":"disadvantages",
     "coverage":0.765,
     "density_pct":1.22,
     "mentions_at_mid":15
    },
    {
-    "term":"disadvantage online",
+    "term":"disadvantages online",
     "coverage":0.441,
     "density_pct":0.83,
     "mentions_at_mid":10
@@ -28844,19 +29835,19 @@
     "mentions_at_mid":7
    },
    {
-    "term":"con",
+    "term":"cons",
     "coverage":0.16,
     "density_pct":0.49,
     "mentions_at_mid":6
    },
    {
-    "term":"advantage",
+    "term":"advantages",
     "coverage":0.157,
     "density_pct":0.49,
     "mentions_at_mid":6
    },
    {
-    "term":"advantage disadvantage",
+    "term":"advantages disadvantages",
     "coverage":0.157,
     "density_pct":0.49,
     "mentions_at_mid":6
@@ -28868,7 +29859,7 @@
     "mentions_at_mid":5
    },
    {
-    "term":"pro con",
+    "term":"pro cons",
     "coverage":0.13,
     "density_pct":0.46,
     "mentions_at_mid":5
@@ -28880,6 +29871,9 @@
    "\/study\/intakes\/teaching-language\/",
    "\/study\/intakes\/delivery-mode\/",
    "\/study\/intakes\/study-intensity\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
 
@@ -28976,13 +29970,13 @@
   ],
   "term_profile":[
    {
-    "term":"gpa",
+    "term":"scale",
     "coverage":0.898,
     "density_pct":1.38,
     "mentions_at_mid":17
    },
    {
-    "term":"scale",
+    "term":"gpa",
     "coverage":0.898,
     "density_pct":1.38,
     "mentions_at_mid":17
@@ -28994,13 +29988,13 @@
     "mentions_at_mid":17
    },
    {
-    "term":"scale reporting",
+    "term":"gpa scale",
     "coverage":0.847,
     "density_pct":1.32,
     "mentions_at_mid":16
    },
    {
-    "term":"gpa scale",
+    "term":"scale reporting",
     "coverage":0.847,
     "density_pct":1.32,
     "mentions_at_mid":16
@@ -29018,12 +30012,6 @@
     "mentions_at_mid":5
    },
    {
-    "term":"ipk",
-    "coverage":0.102,
-    "density_pct":0.42,
-    "mentions_at_mid":5
-   },
-   {
     "term":"apa",
     "coverage":0.102,
     "density_pct":0.42,
@@ -29036,13 +30024,19 @@
     "mentions_at_mid":5
    },
    {
-    "term":"itu ipk",
+    "term":"ipk",
     "coverage":0.102,
     "density_pct":0.42,
     "mentions_at_mid":5
    },
    {
     "term":"apa itu",
+    "coverage":0.102,
+    "density_pct":0.42,
+    "mentions_at_mid":5
+   },
+   {
+    "term":"itu ipk",
     "coverage":0.102,
     "density_pct":0.42,
     "mentions_at_mid":5
@@ -29054,6 +30048,9 @@
    "\/admission\/application\/submission-deadline\/",
    "\/admission\/application\/required-documents\/",
    "\/admission\/application\/document-package-builder\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
 
@@ -29187,13 +30184,13 @@
     "mentions_at_mid":5
    },
    {
-    "term":"school",
+    "term":"high",
     "coverage":0.11,
     "density_pct":0.43,
     "mentions_at_mid":5
    },
    {
-    "term":"high",
+    "term":"school",
     "coverage":0.11,
     "density_pct":0.43,
     "mentions_at_mid":5
@@ -29229,6 +30226,9 @@
    "\/exams\/assessment-and-results\/assessment-structure\/",
    "\/exams\/assessment-and-results\/grading-scale\/",
    "\/exams\/assessment-and-results\/exam-session-calendar\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
 
@@ -29323,7 +30323,7 @@
   ],
   "term_profile":[
    {
-    "term":"requirement",
+    "term":"requirements",
     "coverage":0.571,
     "density_pct":0,
     "mentions_at_mid":0
@@ -29335,19 +30335,19 @@
     "mentions_at_mid":0
    },
    {
-    "term":"subject requirement",
+    "term":"subject requirements",
     "coverage":0.454,
     "density_pct":0,
     "mentions_at_mid":0
    },
    {
-    "term":"school",
+    "term":"high",
     "coverage":0.296,
     "density_pct":0,
     "mentions_at_mid":0
    },
    {
-    "term":"high",
+    "term":"school",
     "coverage":0.296,
     "density_pct":0,
     "mentions_at_mid":0
@@ -29365,7 +30365,7 @@
     "mentions_at_mid":0
    },
    {
-    "term":"course",
+    "term":"courses",
     "coverage":0.184,
     "density_pct":0,
     "mentions_at_mid":0
@@ -29383,7 +30383,7 @@
     "mentions_at_mid":0
    },
    {
-    "term":"classe",
+    "term":"classes",
     "coverage":0.106,
     "density_pct":0,
     "mentions_at_mid":0
@@ -29401,6 +30401,9 @@
    "\/admission\/application\/submission-deadline\/",
    "\/admission\/application\/required-documents\/",
    "\/admission\/application\/document-package-builder\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
 
@@ -29573,6 +30576,9 @@
    "\/exams\/assessment-and-results\/assessment-structure\/",
    "\/exams\/assessment-and-results\/grading-scale\/",
    "\/exams\/assessment-and-results\/exam-session-calendar\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
 
@@ -29748,6 +30754,9 @@
    "\/exams\/assessment-and-results\/grading-scale\/",
    "\/exams\/assessment-and-results\/exam-session-calendar\/"
   ],
+  "entity_examples":[
+
+  ],
   "flags":[
 
   ],
@@ -29920,6 +30929,9 @@
    "\/exams\/assessment-and-results\/grading-scale\/",
    "\/exams\/assessment-and-results\/exam-session-calendar\/"
   ],
+  "entity_examples":[
+
+  ],
   "flags":[
 
   ],
@@ -30009,7 +31021,7 @@
   ],
   "term_profile":[
    {
-    "term":"fee",
+    "term":"fees",
     "coverage":1.0,
     "density_pct":0,
     "mentions_at_mid":0
@@ -30021,7 +31033,7 @@
     "mentions_at_mid":0
    },
    {
-    "term":"fee waiver",
+    "term":"fees waiver",
     "coverage":1.0,
     "density_pct":0,
     "mentions_at_mid":0
@@ -30033,7 +31045,7 @@
     "mentions_at_mid":0
    },
    {
-    "term":"sat fee",
+    "term":"sat fees",
     "coverage":0.618,
     "density_pct":0,
     "mentions_at_mid":0
@@ -30057,7 +31069,7 @@
     "mentions_at_mid":0
    },
    {
-    "term":"act fee",
+    "term":"act fees",
     "coverage":0.104,
     "density_pct":0,
     "mentions_at_mid":0
@@ -30087,6 +31099,9 @@
    "\/exams\/assessment-and-results\/assessment-structure\/",
    "\/exams\/assessment-and-results\/grading-scale\/",
    "\/exams\/assessment-and-results\/exam-session-calendar\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
 
@@ -30238,7 +31253,7 @@
     "mentions_at_mid":2
    },
    {
-    "term":"calculu",
+    "term":"calculus",
     "coverage":0.049,
     "density_pct":0.36,
     "mentions_at_mid":2
@@ -30250,7 +31265,7 @@
     "mentions_at_mid":2
    },
    {
-    "term":"physic",
+    "term":"physics",
     "coverage":0.042,
     "density_pct":0.35,
     "mentions_at_mid":2
@@ -30262,6 +31277,9 @@
    "\/exams\/preparation\/exam-specification\/",
    "\/exams\/preparation\/demo-tasks\/",
    "\/exams\/preparation\/practice-simulators\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
 
@@ -30437,6 +31455,9 @@
    "\/exams\/assessment-and-results\/grading-scale\/",
    "\/exams\/assessment-and-results\/exam-session-calendar\/"
   ],
+  "entity_examples":[
+
+  ],
   "flags":[
 
   ],
@@ -30563,7 +31584,7 @@
     "mentions_at_mid":5
    },
    {
-    "term":"classe",
+    "term":"classes",
     "coverage":0.116,
     "density_pct":0.44,
     "mentions_at_mid":5
@@ -30581,19 +31602,19 @@
     "mentions_at_mid":5
    },
    {
-    "term":"course",
+    "term":"courses",
     "coverage":0.071,
     "density_pct":0.39,
     "mentions_at_mid":5
    },
    {
-    "term":"enrollment",
+    "term":"dual",
     "coverage":0.069,
     "density_pct":0.38,
     "mentions_at_mid":5
    },
    {
-    "term":"dual",
+    "term":"enrollment",
     "coverage":0.069,
     "density_pct":0.38,
     "mentions_at_mid":5
@@ -30611,6 +31632,9 @@
    "\/studying\/progress\/component-enrolment-rules\/",
    "\/studying\/progress\/confirm-component-enrolment\/",
    "\/studying\/progress\/learning-progress-tracker\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
 
@@ -30705,7 +31729,7 @@
   ],
   "term_profile":[
    {
-    "term":"classe",
+    "term":"classes",
     "coverage":0.683,
     "density_pct":0,
     "mentions_at_mid":0
@@ -30717,7 +31741,7 @@
     "mentions_at_mid":0
    },
    {
-    "term":"course",
+    "term":"courses",
     "coverage":0.275,
     "density_pct":0,
     "mentions_at_mid":0
@@ -30759,7 +31783,7 @@
     "mentions_at_mid":0
    },
    {
-    "term":"classe high",
+    "term":"classes high",
     "coverage":0.162,
     "density_pct":0,
     "mentions_at_mid":0
@@ -30771,7 +31795,7 @@
     "mentions_at_mid":0
    },
    {
-    "term":"college course",
+    "term":"college courses",
     "coverage":0.11,
     "density_pct":0,
     "mentions_at_mid":0
@@ -30783,6 +31807,9 @@
    "\/studying\/progress\/component-enrolment-rules\/",
    "\/studying\/progress\/confirm-component-enrolment\/",
    "\/studying\/progress\/learning-progress-tracker\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
 
@@ -30878,19 +31905,19 @@
   ],
   "term_profile":[
    {
-    "term":"honor",
+    "term":"honors",
     "coverage":0.621,
     "density_pct":0,
     "mentions_at_mid":0
    },
    {
-    "term":"between",
+    "term":"difference",
     "coverage":0.273,
     "density_pct":0,
     "mentions_at_mid":0
    },
    {
-    "term":"difference",
+    "term":"between",
     "coverage":0.273,
     "density_pct":0,
     "mentions_at_mid":0
@@ -30902,7 +31929,7 @@
     "mentions_at_mid":0
    },
    {
-    "term":"between honor",
+    "term":"between honors",
     "coverage":0.223,
     "density_pct":0,
     "mentions_at_mid":0
@@ -30926,13 +31953,13 @@
     "mentions_at_mid":0
    },
    {
-    "term":"classe",
+    "term":"classes",
     "coverage":0.107,
     "density_pct":0,
     "mentions_at_mid":0
    },
    {
-    "term":"honor classe",
+    "term":"honors classes",
     "coverage":0.107,
     "density_pct":0,
     "mentions_at_mid":0
@@ -30956,6 +31983,9 @@
    "\/recognition\/qualifications\/confirm-individual-award\/",
    "\/recognition\/qualifications\/obtain-achievement-certificate\/",
    "\/recognition\/qualifications\/choose-recognition-procedure\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
 
@@ -31131,6 +32161,9 @@
    "\/exams\/assessment-and-results\/grading-scale\/",
    "\/exams\/assessment-and-results\/exam-session-calendar\/"
   ],
+  "entity_examples":[
+
+  ],
   "flags":[
 
   ],
@@ -31232,13 +32265,13 @@
     "mentions_at_mid":7
    },
    {
-    "term":"prompt",
+    "term":"prompts",
     "coverage":0.669,
     "density_pct":1.1,
     "mentions_at_mid":5
    },
    {
-    "term":"essay prompt",
+    "term":"essay prompts",
     "coverage":0.669,
     "density_pct":1.1,
     "mentions_at_mid":5
@@ -31262,31 +32295,31 @@
     "mentions_at_mid":2
    },
    {
-    "term":"topic",
+    "term":"topics",
     "coverage":0.1,
     "density_pct":0.42,
     "mentions_at_mid":2
    },
    {
-    "term":"requirement",
+    "term":"requirements",
     "coverage":0.089,
     "density_pct":0.41,
     "mentions_at_mid":2
    },
    {
-    "term":"essay requirement",
+    "term":"essay requirements",
     "coverage":0.089,
     "density_pct":0.41,
     "mentions_at_mid":2
    },
    {
-    "term":"essay topic",
+    "term":"essay topics",
     "coverage":0.082,
     "density_pct":0.4,
     "mentions_at_mid":2
    },
    {
-    "term":"topic college",
+    "term":"topics college",
     "coverage":0.082,
     "density_pct":0.4,
     "mentions_at_mid":2
@@ -31304,6 +32337,9 @@
    "\/admission\/application\/submission-deadline\/",
    "\/admission\/application\/required-documents\/",
    "\/admission\/application\/document-package-builder\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
 
@@ -31478,6 +32514,9 @@
    "\/admission\/application\/required-documents\/",
    "\/admission\/application\/document-package-builder\/"
   ],
+  "entity_examples":[
+
+  ],
   "flags":[
 
   ],
@@ -31650,6 +32689,9 @@
    "\/admission\/application\/required-documents\/",
    "\/admission\/application\/document-package-builder\/"
   ],
+  "entity_examples":[
+
+  ],
   "flags":[
 
   ],
@@ -31791,7 +32833,7 @@
     "mentions_at_mid":0
    },
    {
-    "term":"word",
+    "term":"words",
     "coverage":0.147,
     "density_pct":0,
     "mentions_at_mid":0
@@ -31821,6 +32863,9 @@
    "\/admission\/application\/submission-deadline\/",
    "\/admission\/application\/required-documents\/",
    "\/admission\/application\/document-package-builder\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
 
@@ -31969,12 +33014,6 @@
     "mentions_at_mid":0
    },
    {
-    "term":"form",
-    "coverage":0.077,
-    "density_pct":0,
-    "mentions_at_mid":0
-   },
-   {
     "term":"lor",
     "coverage":0.077,
     "density_pct":0,
@@ -31982,6 +33021,12 @@
    },
    {
     "term":"full",
+    "coverage":0.077,
+    "density_pct":0,
+    "mentions_at_mid":0
+   },
+   {
+    "term":"form",
     "coverage":0.077,
     "density_pct":0,
     "mentions_at_mid":0
@@ -31993,6 +33038,9 @@
    "\/admission\/application\/submission-deadline\/",
    "\/admission\/application\/required-documents\/",
    "\/admission\/application\/document-package-builder\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
 
@@ -32101,7 +33149,7 @@
     "mentions_at_mid":5
    },
    {
-    "term":"art",
+    "term":"arts",
     "coverage":0.108,
     "density_pct":0.43,
     "mentions_at_mid":5
@@ -32113,7 +33161,7 @@
     "mentions_at_mid":5
    },
    {
-    "term":"art portfolio",
+    "term":"arts portfolio",
     "coverage":0.091,
     "density_pct":0.41,
     "mentions_at_mid":5
@@ -32167,6 +33215,9 @@
    "\/admission\/application\/submission-deadline\/",
    "\/admission\/application\/required-documents\/",
    "\/admission\/application\/document-package-builder\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
 
@@ -32342,6 +33393,9 @@
    "\/admission\/application\/required-documents\/",
    "\/admission\/application\/document-package-builder\/"
   ],
+  "entity_examples":[
+
+  ],
   "flags":[
 
   ],
@@ -32454,7 +33508,7 @@
     "mentions_at_mid":0
    },
    {
-    "term":"question",
+    "term":"questions",
     "coverage":0.353,
     "density_pct":0,
     "mentions_at_mid":0
@@ -32466,7 +33520,7 @@
     "mentions_at_mid":0
    },
    {
-    "term":"interview question",
+    "term":"interview questions",
     "coverage":0.285,
     "density_pct":0,
     "mentions_at_mid":0
@@ -32514,6 +33568,9 @@
    "\/admission\/application\/submission-deadline\/",
    "\/admission\/application\/required-documents\/",
    "\/admission\/application\/document-package-builder\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
 
@@ -32688,6 +33745,9 @@
    "\/admission\/application\/required-documents\/",
    "\/admission\/application\/document-package-builder\/"
   ],
+  "entity_examples":[
+
+  ],
   "flags":[
 
   ],
@@ -32809,7 +33869,7 @@
     "mentions_at_mid":0
    },
    {
-    "term":"fee",
+    "term":"fees",
     "coverage":0.19,
     "density_pct":0,
     "mentions_at_mid":0
@@ -32821,7 +33881,7 @@
     "mentions_at_mid":0
    },
    {
-    "term":"fee waiver",
+    "term":"fees waiver",
     "coverage":0.19,
     "density_pct":0,
     "mentions_at_mid":0
@@ -32857,6 +33917,9 @@
    "\/money\/costs-and-budget\/additional-fees-list\/",
    "\/money\/costs-and-budget\/individual-charge-details\/",
    "\/money\/costs-and-budget\/payment-status-check\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
 
@@ -32953,7 +34016,7 @@
   ],
   "term_profile":[
    {
-    "term":"result",
+    "term":"results",
     "coverage":0.609,
     "density_pct":1.03,
     "mentions_at_mid":5
@@ -32965,7 +34028,7 @@
     "mentions_at_mid":4
    },
    {
-    "term":"result day",
+    "term":"results day",
     "coverage":0.389,
     "density_pct":0.77,
     "mentions_at_mid":4
@@ -32989,7 +34052,7 @@
     "mentions_at_mid":3
    },
    {
-    "term":"level result",
+    "term":"level results",
     "coverage":0.261,
     "density_pct":0.61,
     "mentions_at_mid":3
@@ -33013,7 +34076,7 @@
     "mentions_at_mid":2
    },
    {
-    "term":"result release",
+    "term":"results release",
     "coverage":0.118,
     "density_pct":0.44,
     "mentions_at_mid":2
@@ -33031,6 +34094,9 @@
    "\/admission\/offers-and-enrolment\/offer-conditions\/",
    "\/admission\/offers-and-enrolment\/waitlist-status\/",
    "\/admission\/offers-and-enrolment\/deferred-review-status\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
 
@@ -33206,6 +34272,9 @@
    "\/admission\/offers-and-enrolment\/waitlist-status\/",
    "\/admission\/offers-and-enrolment\/deferred-review-status\/"
   ],
+  "entity_examples":[
+
+  ],
   "flags":[
 
   ],
@@ -33377,6 +34446,9 @@
    "\/money\/costs-and-budget\/additional-fees-list\/",
    "\/money\/costs-and-budget\/individual-charge-details\/",
    "\/money\/costs-and-budget\/payment-status-check\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
 
@@ -33552,6 +34624,9 @@
    "\/money\/funding\/funding-competition-rules\/",
    "\/money\/funding\/submit-funding-application\/"
   ],
+  "entity_examples":[
+
+  ],
   "flags":[
 
   ],
@@ -33670,13 +34745,13 @@
     "mentions_at_mid":0
    },
    {
-    "term":"aid index",
+    "term":"student aid",
     "coverage":0.398,
     "density_pct":0,
     "mentions_at_mid":0
    },
    {
-    "term":"student aid",
+    "term":"aid index",
     "coverage":0.398,
     "density_pct":0,
     "mentions_at_mid":0
@@ -33694,13 +34769,13 @@
     "mentions_at_mid":0
    },
    {
-    "term":"contribution",
+    "term":"family",
     "coverage":0.202,
     "density_pct":0,
     "mentions_at_mid":0
    },
    {
-    "term":"family",
+    "term":"contribution",
     "coverage":0.202,
     "density_pct":0,
     "mentions_at_mid":0
@@ -33724,6 +34799,9 @@
    "\/money\/funding\/funding-eligibility-check\/",
    "\/money\/funding\/funding-competition-rules\/",
    "\/money\/funding\/submit-funding-application\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
 
@@ -33817,13 +34895,13 @@
   ],
   "term_profile":[
    {
-    "term":"fafsa",
+    "term":"verification",
     "coverage":1.0,
     "density_pct":0,
     "mentions_at_mid":0
    },
    {
-    "term":"verification",
+    "term":"fafsa",
     "coverage":1.0,
     "density_pct":0,
     "mentions_at_mid":0
@@ -33877,13 +34955,13 @@
     "mentions_at_mid":0
    },
    {
-    "term":"document",
+    "term":"documents",
     "coverage":0.104,
     "density_pct":0,
     "mentions_at_mid":0
    },
    {
-    "term":"verification document",
+    "term":"verification documents",
     "coverage":0.104,
     "density_pct":0,
     "mentions_at_mid":0
@@ -33895,6 +34973,9 @@
    "\/money\/funding\/funding-eligibility-check\/",
    "\/money\/funding\/funding-competition-rules\/",
    "\/money\/funding\/submit-funding-application\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
 
@@ -33937,19 +35018,19 @@
   ],
   "term_profile":[
    {
-    "term":"fee",
-    "coverage":1.0,
-    "density_pct":0,
-    "mentions_at_mid":0
-   },
-   {
-    "term":"profile",
+    "term":"fees",
     "coverage":1.0,
     "density_pct":0,
     "mentions_at_mid":0
    },
    {
     "term":"css",
+    "coverage":1.0,
+    "density_pct":0,
+    "mentions_at_mid":0
+   },
+   {
+    "term":"profile",
     "coverage":1.0,
     "density_pct":0,
     "mentions_at_mid":0
@@ -33967,13 +35048,13 @@
     "mentions_at_mid":0
    },
    {
-    "term":"profile fee",
+    "term":"profile fees",
     "coverage":1.0,
     "density_pct":0,
     "mentions_at_mid":0
    },
    {
-    "term":"fee waiver",
+    "term":"fees waiver",
     "coverage":1.0,
     "density_pct":0,
     "mentions_at_mid":0
@@ -33985,6 +35066,9 @@
    "\/money\/funding\/funding-eligibility-check\/",
    "\/money\/funding\/funding-competition-rules\/",
    "\/money\/funding\/submit-funding-application\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
 
@@ -34159,6 +35243,9 @@
    "\/money\/funding\/funding-competition-rules\/",
    "\/money\/funding\/submit-funding-application\/"
   ],
+  "entity_examples":[
+
+  ],
   "flags":[
 
   ],
@@ -34332,6 +35419,9 @@
    "\/life\/visa-and-stay\/offer-immigration-suitability\/",
    "\/life\/visa-and-stay\/entry-evidence-list\/"
   ],
+  "entity_examples":[
+
+  ],
   "flags":[
 
   ],
@@ -34480,7 +35570,7 @@
     "mentions_at_mid":0
    },
    {
-    "term":"campu",
+    "term":"campus",
     "coverage":0.096,
     "density_pct":0,
     "mentions_at_mid":0
@@ -34504,6 +35594,9 @@
    "\/study\/institutions\/department-card\/",
    "\/study\/institutions\/study-site-card\/",
    "\/study\/institutions\/staff-representative-lookup\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
 
@@ -34600,7 +35693,7 @@
   ],
   "term_profile":[
    {
-    "term":"question",
+    "term":"questions",
     "coverage":0.914,
     "density_pct":1.4,
     "mentions_at_mid":17
@@ -34612,7 +35705,7 @@
     "mentions_at_mid":16
    },
    {
-    "term":"question ask",
+    "term":"questions ask",
     "coverage":0.822,
     "density_pct":1.29,
     "mentions_at_mid":15
@@ -34678,6 +35771,9 @@
    "\/study\/institutions\/department-card\/",
    "\/study\/institutions\/study-site-card\/",
    "\/study\/institutions\/staff-representative-lookup\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
 
@@ -34814,7 +35910,7 @@
     "mentions_at_mid":0
    },
    {
-    "term":"thing",
+    "term":"things",
     "coverage":0.174,
     "density_pct":0,
     "mentions_at_mid":0
@@ -34826,7 +35922,7 @@
     "mentions_at_mid":0
    },
    {
-    "term":"essential",
+    "term":"essentials",
     "coverage":0.105,
     "density_pct":0,
     "mentions_at_mid":0
@@ -34850,6 +35946,9 @@
    "\/life\/living-and-support\/housing-eligibility-rules\/",
    "\/life\/living-and-support\/confirm-housing-booking\/",
    "\/life\/living-and-support\/participation-infrastructure\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
 
@@ -35023,6 +36122,9 @@
    "\/life\/living-and-support\/confirm-housing-booking\/",
    "\/life\/living-and-support\/participation-infrastructure\/"
   ],
+  "entity_examples":[
+
+  ],
   "flags":[
 
   ],
@@ -35165,19 +36267,19 @@
     "mentions_at_mid":0
    },
    {
-    "term":"type",
+    "term":"types",
     "coverage":0.103,
     "density_pct":0,
     "mentions_at_mid":0
    },
    {
-    "term":"work",
+    "term":"experience",
     "coverage":0.095,
     "density_pct":0,
     "mentions_at_mid":0
    },
    {
-    "term":"experience",
+    "term":"work",
     "coverage":0.095,
     "density_pct":0,
     "mentions_at_mid":0
@@ -35195,6 +36297,9 @@
    "\/careers\/professions-and-work\/admission-procedure\/",
    "\/careers\/professions-and-work\/admission-status-check\/",
    "\/careers\/professions-and-work\/labour-income-statistics\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
 
@@ -35268,6 +36373,9 @@
    "\/study\/outcomes-and-rankings\/quality-indicator\/",
    "\/study\/outcomes-and-rankings\/graduate-education-outcome\/",
    "\/study\/outcomes-and-rankings\/graduate-career-outcome\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
 
@@ -35442,6 +36550,9 @@
    "\/study\/outcomes-and-rankings\/graduate-education-outcome\/",
    "\/study\/outcomes-and-rankings\/graduate-career-outcome\/"
   ],
+  "entity_examples":[
+
+  ],
   "flags":[
 
   ],
@@ -35614,6 +36725,9 @@
    "\/study\/search-and-compare\/filter-intakes\/",
    "\/study\/search-and-compare\/filter-sessions\/"
   ],
+  "entity_examples":[
+
+  ],
   "flags":[
 
   ],
@@ -35683,6 +36797,9 @@
    "\/study\/k12-school-choice\/school-statistics\/",
    "\/study\/k12-school-choice\/school-contacts\/"
   ],
+  "entity_examples":[
+
+  ],
   "flags":[
 
   ],
@@ -35746,6 +36863,9 @@
    "\/study\/k12-school-choice\/school-rating\/",
    "\/study\/k12-school-choice\/school-statistics\/",
    "\/study\/k12-school-choice\/school-contacts\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
 
@@ -35816,6 +36936,9 @@
    "\/study\/k12-school-choice\/school-statistics\/",
    "\/study\/k12-school-choice\/school-contacts\/"
   ],
+  "entity_examples":[
+
+  ],
   "flags":[
 
   ],
@@ -35874,6 +36997,9 @@
    "\/study\/k12-school-choice\/school-reviews\/",
    "\/study\/k12-school-choice\/school-rating\/",
    "\/study\/k12-school-choice\/school-contacts\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
 
@@ -35943,6 +37069,9 @@
    "\/study\/k12-school-choice\/school-reviews\/",
    "\/study\/k12-school-choice\/school-rating\/",
    "\/study\/k12-school-choice\/school-statistics\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
 
@@ -36117,6 +37246,9 @@
    "\/study\/k12-school-choice\/school-reviews\/",
    "\/study\/k12-school-choice\/school-rating\/",
    "\/study\/k12-school-choice\/school-statistics\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
 
@@ -36293,6 +37425,9 @@
    "\/study\/k12-school-choice\/school-rating\/",
    "\/study\/k12-school-choice\/school-statistics\/"
   ],
+  "entity_examples":[
+
+  ],
   "flags":[
 
   ],
@@ -36464,6 +37599,9 @@
    "\/study\/k12-school-choice\/school-reviews\/",
    "\/study\/k12-school-choice\/school-rating\/",
    "\/study\/k12-school-choice\/school-statistics\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
 
@@ -36640,6 +37778,9 @@
    "\/study\/k12-school-choice\/school-rating\/",
    "\/study\/k12-school-choice\/school-statistics\/"
   ],
+  "entity_examples":[
+
+  ],
   "flags":[
 
   ],
@@ -36778,7 +37919,7 @@
     "mentions_at_mid":2
    },
    {
-    "term":"boy",
+    "term":"boys",
     "coverage":0.065,
     "density_pct":0.38,
     "mentions_at_mid":2
@@ -36790,7 +37931,7 @@
     "mentions_at_mid":2
    },
    {
-    "term":"girl",
+    "term":"girls",
     "coverage":0.044,
     "density_pct":0.35,
     "mentions_at_mid":2
@@ -36802,7 +37943,7 @@
     "mentions_at_mid":2
    },
    {
-    "term":"school boy",
+    "term":"school boys",
     "coverage":0.025,
     "density_pct":0.33,
     "mentions_at_mid":2
@@ -36814,6 +37955,9 @@
    "\/study\/k12-school-choice\/school-reviews\/",
    "\/study\/k12-school-choice\/school-rating\/",
    "\/study\/k12-school-choice\/school-statistics\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
 
@@ -36878,6 +38022,9 @@
    "\/study\/k12-school-choice\/school-reviews\/",
    "\/study\/k12-school-choice\/school-rating\/",
    "\/study\/k12-school-choice\/school-statistics\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
 
@@ -37051,6 +38198,9 @@
    "\/study\/k12-school-choice\/school-rating\/",
    "\/study\/k12-school-choice\/school-statistics\/"
   ],
+  "entity_examples":[
+
+  ],
   "flags":[
 
   ],
@@ -37193,19 +38343,19 @@
     "mentions_at_mid":0
    },
    {
-    "term":"olympic",
+    "term":"olympics",
     "coverage":0.107,
     "density_pct":0,
     "mentions_at_mid":0
    },
    {
-    "term":"requirement",
+    "term":"requirements",
     "coverage":0.068,
     "density_pct":0,
     "mentions_at_mid":0
    },
    {
-    "term":"kindergarten requirement",
+    "term":"kindergarten requirements",
     "coverage":0.068,
     "density_pct":0,
     "mentions_at_mid":0
@@ -37223,6 +38373,9 @@
    "\/admission\/k12-enrolment\/private-school-admission\/",
    "\/admission\/k12-enrolment\/school-choice-transfer\/",
    "\/admission\/k12-enrolment\/school-calendar\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
 
@@ -37397,6 +38550,9 @@
    "\/admission\/k12-enrolment\/school-choice-transfer\/",
    "\/admission\/k12-enrolment\/school-calendar\/"
   ],
+  "entity_examples":[
+
+  ],
   "flags":[
 
   ],
@@ -37566,6 +38722,9 @@
    "\/admission\/k12-enrolment\/school-choice-transfer\/",
    "\/admission\/k12-enrolment\/school-calendar\/"
   ],
+  "entity_examples":[
+
+  ],
   "flags":[
 
   ],
@@ -37674,7 +38833,7 @@
     "mentions_at_mid":9
    },
    {
-    "term":"voucher",
+    "term":"vouchers",
     "coverage":0.252,
     "density_pct":0.6,
     "mentions_at_mid":7
@@ -37710,7 +38869,7 @@
     "mentions_at_mid":6
    },
    {
-    "term":"school voucher",
+    "term":"school vouchers",
     "coverage":0.166,
     "density_pct":0.5,
     "mentions_at_mid":6
@@ -37728,7 +38887,7 @@
     "mentions_at_mid":6
    },
    {
-    "term":"program",
+    "term":"programs",
     "coverage":0.128,
     "density_pct":0.45,
     "mentions_at_mid":5
@@ -37740,6 +38899,9 @@
    "\/admission\/k12-enrolment\/school-age-grade\/",
    "\/admission\/k12-enrolment\/private-school-admission\/",
    "\/admission\/k12-enrolment\/school-calendar\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
 
@@ -37799,6 +38961,9 @@
    "\/admission\/k12-enrolment\/school-age-grade\/",
    "\/admission\/k12-enrolment\/private-school-admission\/",
    "\/admission\/k12-enrolment\/school-choice-transfer\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
 
@@ -37975,6 +39140,9 @@
    "\/study\/k12-programmes-and-support\/homeschool-online-school\/",
    "\/study\/k12-programmes-and-support\/special-needs-support\/"
   ],
+  "entity_examples":[
+
+  ],
   "flags":[
 
   ],
@@ -38147,6 +39315,9 @@
    "\/study\/k12-programmes-and-support\/homeschool-online-school\/",
    "\/study\/k12-programmes-and-support\/special-needs-support\/"
   ],
+  "entity_examples":[
+
+  ],
   "flags":[
 
   ],
@@ -38317,6 +39488,9 @@
    "\/study\/k12-programmes-and-support\/homeschool-online-school\/",
    "\/study\/k12-programmes-and-support\/special-needs-support\/"
   ],
+  "entity_examples":[
+
+  ],
   "flags":[
 
   ],
@@ -38471,7 +39645,7 @@
     "mentions_at_mid":0
    },
    {
-    "term":"review",
+    "term":"reviews",
     "coverage":0.076,
     "density_pct":0,
     "mentions_at_mid":0
@@ -38489,6 +39663,9 @@
    "\/study\/k12-programmes-and-support\/graduation-requirements\/",
    "\/study\/k12-programmes-and-support\/state-school-tests\/",
    "\/study\/k12-programmes-and-support\/special-needs-support\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
 
@@ -38661,6 +39838,9 @@
    "\/study\/k12-programmes-and-support\/state-school-tests\/",
    "\/study\/k12-programmes-and-support\/homeschool-online-school\/"
   ],
+  "entity_examples":[
+
+  ],
   "flags":[
 
   ],
@@ -38812,13 +39992,13 @@
     "mentions_at_mid":4
    },
    {
-    "term":"review",
+    "term":"reviews",
     "coverage":0.04,
     "density_pct":0.35,
     "mentions_at_mid":4
    },
    {
-    "term":"school review",
+    "term":"school reviews",
     "coverage":0.04,
     "density_pct":0.35,
     "mentions_at_mid":4
@@ -38830,6 +40010,9 @@
    "\/study\/k12-programmes-and-support\/graduation-requirements\/",
    "\/study\/k12-programmes-and-support\/state-school-tests\/",
    "\/study\/k12-programmes-and-support\/homeschool-online-school\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
 
@@ -38919,6 +40102,9 @@
    "\/study\/early-childhood-care\/childcare-license-check\/",
    "\/study\/early-childhood-care\/childcare-type-approach\/",
    "\/study\/early-childhood-care\/preschool-readiness\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
 
@@ -39095,6 +40281,9 @@
    "\/study\/early-childhood-care\/childcare-type-approach\/",
    "\/study\/early-childhood-care\/preschool-readiness\/"
   ],
+  "entity_examples":[
+
+  ],
   "flags":[
 
   ],
@@ -39249,7 +40438,7 @@
     "mentions_at_mid":0
    },
    {
-    "term":"texa",
+    "term":"texas",
     "coverage":0.1,
     "density_pct":0,
     "mentions_at_mid":0
@@ -39267,6 +40456,9 @@
    "\/study\/early-childhood-care\/find-childcare-nearby\/",
    "\/study\/early-childhood-care\/childcare-type-approach\/",
    "\/study\/early-childhood-care\/preschool-readiness\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
 
@@ -39440,6 +40632,9 @@
    "\/study\/early-childhood-care\/childcare-license-check\/",
    "\/study\/early-childhood-care\/preschool-readiness\/"
   ],
+  "entity_examples":[
+
+  ],
   "flags":[
 
   ],
@@ -39582,7 +40777,7 @@
     "mentions_at_mid":0
    },
    {
-    "term":"kid",
+    "term":"kids",
     "coverage":0.049,
     "density_pct":0,
     "mentions_at_mid":0
@@ -39612,6 +40807,9 @@
    "\/study\/early-childhood-care\/find-childcare-nearby\/",
    "\/study\/early-childhood-care\/childcare-license-check\/",
    "\/study\/early-childhood-care\/childcare-type-approach\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
 
@@ -39739,7 +40937,7 @@
     "mentions_at_mid":2
    },
    {
-    "term":"program",
+    "term":"programs",
     "coverage":0.138,
     "density_pct":0.47,
     "mentions_at_mid":2
@@ -39757,7 +40955,7 @@
     "mentions_at_mid":2
    },
    {
-    "term":"school program",
+    "term":"school programs",
     "coverage":0.102,
     "density_pct":0.42,
     "mentions_at_mid":2
@@ -39787,6 +40985,9 @@
    "\/study\/early-childhood-care\/find-childcare-nearby\/",
    "\/study\/early-childhood-care\/childcare-license-check\/",
    "\/study\/early-childhood-care\/childcare-type-approach\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
 
@@ -39861,6 +41062,9 @@
    "\/study\/early-childhood-care\/find-childcare-nearby\/",
    "\/study\/early-childhood-care\/childcare-license-check\/",
    "\/study\/early-childhood-care\/childcare-type-approach\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
 
@@ -40037,6 +41241,9 @@
    "\/study\/early-childhood-care\/childcare-license-check\/",
    "\/study\/early-childhood-care\/childcare-type-approach\/"
   ],
+  "entity_examples":[
+
+  ],
   "flags":[
 
   ],
@@ -40208,6 +41415,9 @@
    "\/careers\/teaching-careers\/open-childcare-center\/",
    "\/careers\/teaching-careers\/education-jobs\/"
   ],
+  "entity_examples":[
+
+  ],
   "flags":[
 
   ],
@@ -40378,6 +41588,9 @@
   "links_to":[
    "\/careers\/teaching-careers\/teacher-qualification\/",
    "\/careers\/teaching-careers\/education-jobs\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
 
@@ -40551,6 +41764,9 @@
    "\/careers\/teaching-careers\/teacher-qualification\/",
    "\/careers\/teaching-careers\/open-childcare-center\/"
   ],
+  "entity_examples":[
+
+  ],
   "flags":[
 
   ],
@@ -40567,8 +41783,8 @@
   "url":"\/study\/k12-school-choice\/official-school-portal\/",
   "name_en":"Official school directory or portal",
   "h1":"Official school directory or portal",
-  "title":"Official school directory or portal: official route | MainExperts",
-  "title_len":65,
+  "title":"Official school directory or portal: official route",
+  "title_len":51,
   "meta_description":"Go to the official school portal through the official route: what to prepare and where to go. Source and date shown.",
   "meta_len":116,
   "schema":"WebPage+potentialAction+BreadcrumbList",
@@ -40607,8 +41823,11 @@
    "\/study\/k12-school-choice\/school-rating\/",
    "\/study\/k12-school-choice\/school-statistics\/"
   ],
-  "flags":[
+  "entity_examples":[
 
+  ],
+  "flags":[
+   "title_shortened"
   ],
   "phrases_total":1,
   "phrases_usable":1
@@ -40755,6 +41974,9 @@
    "\/admission\/application\/submission-deadline\/",
    "\/admission\/application\/required-documents\/",
    "\/admission\/application\/document-package-builder\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
 
@@ -40931,6 +42153,9 @@
    "\/study\/programmes\/classifier-entry-definition\/",
    "\/study\/programmes\/curriculum-structure\/"
   ],
+  "entity_examples":[
+
+  ],
   "flags":[
 
   ],
@@ -40947,8 +42172,8 @@
   "url":"\/studying\/progress\/account-login-recovery\/",
   "name_en":"Account login and access recovery",
   "h1":"Account login and access recovery",
-  "title":"Account login and access recovery: official route | MainExperts",
-  "title_len":63,
+  "title":"Account login and access recovery: official route",
+  "title_len":49,
   "meta_description":"Sign in or recover account access through the official route: what to prepare and where to go. Source and date shown.",
   "meta_len":117,
   "schema":"WebPage+potentialAction+BreadcrumbList",
@@ -40982,8 +42207,12 @@
    "\/studying\/progress\/confirm-component-enrolment\/",
    "\/studying\/progress\/learning-progress-tracker\/"
   ],
+  "entity_examples":[
+
+  ],
   "flags":[
-   "no_queries"
+   "no_queries",
+   "title_shortened"
   ],
   "phrases_total":0,
   "phrases_usable":0
@@ -40998,8 +42227,8 @@
   "url":"\/life\/living-and-support\/student-life-support\/",
   "name_en":"Student life and support",
   "h1":"Student life and support",
-  "title":"Student life and support | MainExperts",
-  "title_len":38,
+  "title":"Student life and support: rules and what to check",
+  "title_len":49,
   "meta_description":"Explore student life and support. You get Overview of student life and support. Each rule shows its source and date.",
   "meta_len":116,
   "schema":"Article+BreadcrumbList (+FAQPage if 3+ questions)",
@@ -41033,8 +42262,12 @@
    "\/life\/living-and-support\/confirm-housing-booking\/",
    "\/life\/living-and-support\/participation-infrastructure\/"
   ],
+  "entity_examples":[
+
+  ],
   "flags":[
-   "only_low_confidence"
+   "only_low_confidence",
+   "title_shortened"
   ],
   "phrases_total":21,
   "phrases_usable":0
@@ -41157,7 +42390,7 @@
     "mentions_at_mid":0
    },
    {
-    "term":"skill",
+    "term":"skills",
     "coverage":0.092,
     "density_pct":0,
     "mentions_at_mid":0
@@ -41187,7 +42420,7 @@
     "mentions_at_mid":0
    },
    {
-    "term":"question",
+    "term":"questions",
     "coverage":0.053,
     "density_pct":0,
     "mentions_at_mid":0
@@ -41205,6 +42438,9 @@
    "\/careers\/professions-and-work\/admission-procedure\/",
    "\/careers\/professions-and-work\/admission-status-check\/",
    "\/careers\/professions-and-work\/labour-income-statistics\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
 
@@ -41274,6 +42510,9 @@
    "\/choose\/systems-and-levels\/study-mode-meaning\/",
    "\/choose\/systems-and-levels\/entry-age-rule\/"
   ],
+  "entity_examples":[
+
+  ],
   "flags":[
 
   ],
@@ -41323,6 +42562,9 @@
    "\/choose\/goal-and-route\/interpret-diagnostics\/",
    "\/choose\/goal-and-route\/mandatory-constraints-profile\/",
    "\/choose\/goal-and-route\/preferences-profile\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
    "no_queries"
@@ -41374,6 +42616,9 @@
    "\/study\/search-and-compare\/filter-intakes\/",
    "\/study\/search-and-compare\/filter-sessions\/"
   ],
+  "entity_examples":[
+
+  ],
   "flags":[
    "no_queries"
   ],
@@ -41423,6 +42668,9 @@
    "\/study\/early-childhood-care\/find-childcare-nearby\/",
    "\/study\/early-childhood-care\/childcare-license-check\/",
    "\/study\/early-childhood-care\/childcare-type-approach\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
    "no_queries"
@@ -41474,6 +42722,9 @@
    "\/study\/early-childhood-care\/childcare-license-check\/",
    "\/study\/early-childhood-care\/childcare-type-approach\/"
   ],
+  "entity_examples":[
+
+  ],
   "flags":[
    "no_queries"
   ],
@@ -41490,8 +42741,8 @@
   "url":"\/study\/search-and-compare\/school-exchange-camps\/",
   "name_en":"School exchanges and short programmes",
   "h1":"School exchanges and short programmes",
-  "title":"School exchanges and short programmes | MainExperts",
-  "title_len":51,
+  "title":"School exchanges and short programmes — compare and filter",
+  "title_len":58,
   "meta_description":"Browse and filter school exchanges and short programmes. Catalogue of exchanges and camps. Every item shows its source and date.",
   "meta_len":128,
   "schema":"CollectionPage+ItemList+BreadcrumbList",
@@ -41525,8 +42776,12 @@
    "\/study\/search-and-compare\/filter-intakes\/",
    "\/study\/search-and-compare\/filter-sessions\/"
   ],
+  "entity_examples":[
+
+  ],
   "flags":[
-   "only_low_confidence"
+   "only_low_confidence",
+   "title_shortened"
   ],
   "phrases_total":10,
   "phrases_usable":0
@@ -41541,8 +42796,8 @@
   "url":"\/careers\/professions-and-work\/ausbildung-contract-rules\/",
   "name_en":"Contract and rules of an ongoing Ausbildung",
   "h1":"Contract and rules of an ongoing Ausbildung",
-  "title":"Contract and rules of an ongoing Ausbildung | MainExperts",
-  "title_len":57,
+  "title":"Contract and rules of an ongoing Ausbildung: rules and…",
+  "title_len":55,
   "meta_description":"Review Ausbildung contract and rules. You get Contract terms and programme stages. Each rule shows its source and date.",
   "meta_len":119,
   "schema":"Article+BreadcrumbList (+FAQPage if 3+ questions)",
@@ -41576,8 +42831,12 @@
    "\/careers\/professions-and-work\/admission-status-check\/",
    "\/careers\/professions-and-work\/labour-income-statistics\/"
   ],
+  "entity_examples":[
+
+  ],
   "flags":[
-   "no_queries"
+   "no_queries",
+   "title_shortened"
   ],
   "phrases_total":0,
   "phrases_usable":0
@@ -41690,7 +42949,7 @@
     "mentions_at_mid":7
    },
    {
-    "term":"technique",
+    "term":"techniques",
     "coverage":0.225,
     "density_pct":0.57,
     "mentions_at_mid":7
@@ -41702,7 +42961,7 @@
     "mentions_at_mid":5
    },
    {
-    "term":"study technique",
+    "term":"study techniques",
     "coverage":0.1,
     "density_pct":0.42,
     "mentions_at_mid":5
@@ -41726,7 +42985,7 @@
     "mentions_at_mid":4
    },
    {
-    "term":"method technique",
+    "term":"method techniques",
     "coverage":0.057,
     "density_pct":0.37,
     "mentions_at_mid":4
@@ -41750,6 +43009,9 @@
    "\/studying\/progress\/component-enrolment-rules\/",
    "\/studying\/progress\/confirm-component-enrolment\/",
    "\/studying\/progress\/learning-progress-tracker\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
 
@@ -41843,7 +43105,7 @@
   ],
   "term_profile":[
    {
-    "term":"erasmu",
+    "term":"erasmus",
     "coverage":1.0,
     "density_pct":0,
     "mentions_at_mid":0
@@ -41855,7 +43117,7 @@
     "mentions_at_mid":0
    },
    {
-    "term":"erasmu work",
+    "term":"erasmus work",
     "coverage":0.198,
     "density_pct":0,
     "mentions_at_mid":0
@@ -41873,7 +43135,7 @@
     "mentions_at_mid":0
    },
    {
-    "term":"erasmu spain",
+    "term":"erasmus spain",
     "coverage":0.069,
     "density_pct":0,
     "mentions_at_mid":0
@@ -41885,7 +43147,7 @@
     "mentions_at_mid":0
    },
    {
-    "term":"erasmu superior",
+    "term":"erasmus superior",
     "coverage":0.065,
     "density_pct":0,
     "mentions_at_mid":0
@@ -41903,13 +43165,13 @@
     "mentions_at_mid":0
    },
    {
-    "term":"european erasmu",
+    "term":"european erasmus",
     "coverage":0.053,
     "density_pct":0,
     "mentions_at_mid":0
    },
    {
-    "term":"erasmu erasmu",
+    "term":"erasmus erasmus",
     "coverage":0.053,
     "density_pct":0,
     "mentions_at_mid":0
@@ -41921,6 +43183,9 @@
    "\/studying\/transfer-and-completion\/study-mode-change\/",
    "\/studying\/transfer-and-completion\/study-suspension-rules\/",
    "\/studying\/transfer-and-completion\/withdrawal-rules\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
 
@@ -41938,8 +43203,8 @@
   "url":"\/study\/institutions\/official-service-navigator\/",
   "name_en":"Official service, portal or directory",
   "h1":"Official service, portal or directory",
-  "title":"Official service, portal or directory: official route | MainExperts",
-  "title_len":67,
+  "title":"Official service, portal or directory: official route",
+  "title_len":53,
   "meta_description":"Find the right official service through the official route: what to prepare and where to go. Source and date shown.",
   "meta_len":115,
   "schema":"WebPage+potentialAction+BreadcrumbList",
@@ -42067,13 +43332,13 @@
     "mentions_at_mid":1
    },
    {
-    "term":"junta andaluc",
+    "term":"andaluc education",
     "coverage":0.068,
     "density_pct":0.38,
     "mentions_at_mid":1
    },
    {
-    "term":"andaluc education",
+    "term":"junta andaluc",
     "coverage":0.068,
     "density_pct":0.38,
     "mentions_at_mid":1
@@ -42092,8 +43357,11 @@
    "\/study\/institutions\/study-site-card\/",
    "\/study\/institutions\/staff-representative-lookup\/"
   ],
-  "flags":[
+  "entity_examples":[
 
+  ],
+  "flags":[
+   "title_shortened"
   ],
   "phrases_total":151,
   "phrases_usable":23
@@ -42138,7 +43406,7 @@
   ],
   "term_profile":[
    {
-    "term":"thesi",
+    "term":"thesis",
     "coverage":0.531,
     "density_pct":0.94,
     "mentions_at_mid":11
@@ -42168,6 +43436,9 @@
    "\/studying\/progress\/component-enrolment-rules\/",
    "\/studying\/progress\/confirm-component-enrolment\/",
    "\/studying\/progress\/learning-progress-tracker\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
 
@@ -42278,13 +43549,13 @@
     "mentions_at_mid":6
    },
    {
-    "term":"itu pisa",
+    "term":"apa itu",
     "coverage":0.167,
     "density_pct":0.5,
     "mentions_at_mid":6
    },
    {
-    "term":"apa itu",
+    "term":"itu pisa",
     "coverage":0.167,
     "density_pct":0.5,
     "mentions_at_mid":6
@@ -42296,13 +43567,13 @@
     "mentions_at_mid":6
    },
    {
-    "term":"american",
+    "term":"college",
     "coverage":0.167,
     "density_pct":0.5,
     "mentions_at_mid":6
    },
    {
-    "term":"college",
+    "term":"american",
     "coverage":0.167,
     "density_pct":0.5,
     "mentions_at_mid":6
@@ -42326,6 +43597,9 @@
    "\/study\/outcomes-and-rankings\/quality-indicator\/",
    "\/study\/outcomes-and-rankings\/graduate-education-outcome\/",
    "\/study\/outcomes-and-rankings\/graduate-career-outcome\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
 
@@ -42370,13 +43644,13 @@
   ],
   "term_profile":[
    {
-    "term":"school",
+    "term":"invented",
     "coverage":1.0,
     "density_pct":1.5,
     "mentions_at_mid":18
    },
    {
-    "term":"invented",
+    "term":"school",
     "coverage":1.0,
     "density_pct":1.5,
     "mentions_at_mid":18
@@ -42394,6 +43668,9 @@
    "\/choose\/systems-and-levels\/level-position\/",
    "\/choose\/systems-and-levels\/study-mode-meaning\/",
    "\/choose\/systems-and-levels\/entry-age-rule\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
 
@@ -42456,7 +43733,7 @@
   ],
   "term_profile":[
    {
-    "term":"olympic",
+    "term":"olympics",
     "coverage":1.0,
     "density_pct":1.5,
     "mentions_at_mid":7
@@ -42468,8 +43745,14 @@
     "mentions_at_mid":3
    },
    {
-    "term":"olympic literature",
+    "term":"olympics literature",
     "coverage":0.279,
+    "density_pct":0.63,
+    "mentions_at_mid":3
+   },
+   {
+    "term":"all",
+    "coverage":0.275,
     "density_pct":0.63,
     "mentions_at_mid":3
    },
@@ -42486,19 +43769,13 @@
     "mentions_at_mid":3
    },
    {
-    "term":"all",
-    "coverage":0.275,
-    "density_pct":0.63,
-    "mentions_at_mid":3
-   },
-   {
-    "term":"school olympic",
-    "coverage":0.275,
-    "density_pct":0.63,
-    "mentions_at_mid":3
-   },
-   {
     "term":"all russian",
+    "coverage":0.275,
+    "density_pct":0.63,
+    "mentions_at_mid":3
+   },
+   {
+    "term":"school olympics",
     "coverage":0.275,
     "density_pct":0.63,
     "mentions_at_mid":3
@@ -42516,7 +43793,7 @@
     "mentions_at_mid":3
    },
    {
-    "term":"listed olympic",
+    "term":"listed olympics",
     "coverage":0.267,
     "density_pct":0.62,
     "mentions_at_mid":3
@@ -42534,6 +43811,9 @@
    "\/exams\/assessment-and-results\/assessment-structure\/",
    "\/exams\/assessment-and-results\/grading-scale\/",
    "\/exams\/assessment-and-results\/exam-session-calendar\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
 
@@ -42585,6 +43865,9 @@
    "\/admission\/application\/required-documents\/",
    "\/admission\/application\/document-package-builder\/"
   ],
+  "entity_examples":[
+
+  ],
   "flags":[
    "no_queries"
   ],
@@ -42601,8 +43884,8 @@
   "url":"\/recognition\/qualifications\/recognition-glossary\/",
   "name_en":"Document recognition terms",
   "h1":"Document recognition terms",
-  "title":"Document recognition terms | MainExperts",
-  "title_len":40,
+  "title":"Document recognition terms: rules and what to check",
+  "title_len":51,
   "meta_description":"Look up document recognition terms. You get Glossary of recognition terms. Each rule shows its source and date.",
   "meta_len":111,
   "schema":"Article+BreadcrumbList (+FAQPage if 3+ questions)",
@@ -42636,8 +43919,12 @@
    "\/recognition\/qualifications\/obtain-achievement-certificate\/",
    "\/recognition\/qualifications\/choose-recognition-procedure\/"
   ],
+  "entity_examples":[
+
+  ],
   "flags":[
-   "no_queries"
+   "no_queries",
+   "title_shortened"
   ],
   "phrases_total":0,
   "phrases_usable":0
@@ -42678,13 +43965,13 @@
   ],
   "term_profile":[
    {
-    "term":"subway",
+    "term":"mpei",
     "coverage":1.0,
     "density_pct":0,
     "mentions_at_mid":0
    },
    {
-    "term":"mpei",
+    "term":"subway",
     "coverage":1.0,
     "density_pct":0,
     "mentions_at_mid":0
@@ -42702,6 +43989,9 @@
    "\/life\/living-and-support\/housing-eligibility-rules\/",
    "\/life\/living-and-support\/confirm-housing-booking\/",
    "\/life\/living-and-support\/participation-infrastructure\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
 
@@ -42859,6 +44149,9 @@
    "\/careers\/professions-and-work\/admission-status-check\/",
    "\/careers\/professions-and-work\/labour-income-statistics\/"
   ],
+  "entity_examples":[
+
+  ],
   "flags":[
 
   ],
@@ -42875,8 +44168,8 @@
   "url":"\/study\/status-and-accreditation\/provider-registration\/",
   "name_en":"Training provider registration and funding",
   "h1":"Training provider registration and funding",
-  "title":"Training provider registration and funding: official route | MainExperts",
-  "title_len":72,
+  "title":"Training provider registration and funding: official route",
+  "title_len":58,
   "meta_description":"Register a training provider through the official route: what to prepare and where to go. Source and date shown.",
   "meta_len":112,
   "schema":"WebPage+potentialAction+BreadcrumbList",
@@ -42910,8 +44203,12 @@
    "\/study\/status-and-accreditation\/programme-accreditation\/",
    "\/study\/status-and-accreditation\/site-status\/"
   ],
+  "entity_examples":[
+
+  ],
   "flags":[
-   "only_low_confidence"
+   "only_low_confidence",
+   "title_shortened"
   ],
   "phrases_total":8,
   "phrases_usable":0
@@ -42984,20 +44281,14 @@
     "mentions_at_mid":3
    },
    {
-    "term":"occupation",
+    "term":"occupations",
     "coverage":0.251,
     "density_pct":0.6,
     "mentions_at_mid":3
    },
    {
-    "term":"training occupation",
+    "term":"training occupations",
     "coverage":0.251,
-    "density_pct":0.6,
-    "mentions_at_mid":3
-   },
-   {
-    "term":"media",
-    "coverage":0.25,
     "density_pct":0.6,
     "mentions_at_mid":3
    },
@@ -43008,7 +44299,7 @@
     "mentions_at_mid":3
    },
    {
-    "term":"media designer",
+    "term":"media",
     "coverage":0.25,
     "density_pct":0.6,
     "mentions_at_mid":3
@@ -43020,8 +44311,8 @@
     "mentions_at_mid":3
    },
    {
-    "term":"mechatronic",
-    "coverage":0.246,
+    "term":"media designer",
+    "coverage":0.25,
     "density_pct":0.6,
     "mentions_at_mid":3
    },
@@ -43032,7 +44323,13 @@
     "mentions_at_mid":3
    },
    {
-    "term":"kfz mechatronic",
+    "term":"mechatronics",
+    "coverage":0.246,
+    "density_pct":0.6,
+    "mentions_at_mid":3
+   },
+   {
+    "term":"kfz mechatronics",
     "coverage":0.246,
     "density_pct":0.6,
     "mentions_at_mid":3
@@ -43044,6 +44341,9 @@
    "\/careers\/professions-and-work\/admission-procedure\/",
    "\/careers\/professions-and-work\/admission-status-check\/",
    "\/careers\/professions-and-work\/labour-income-statistics\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
 
@@ -43094,6 +44394,9 @@
    "\/admission\/eligibility\/admission-criterion-check\/",
    "\/admission\/eligibility\/alternative-admission-route\/",
    "\/admission\/eligibility\/benefit-legal-basis\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
    "no_queries"
@@ -43268,6 +44571,9 @@
    "\/admission\/offers-and-enrolment\/waitlist-status\/",
    "\/admission\/offers-and-enrolment\/deferred-review-status\/"
   ],
+  "entity_examples":[
+
+  ],
   "flags":[
 
   ],
@@ -43317,6 +44623,9 @@
    "\/admission\/offers-and-enrolment\/offer-conditions\/",
    "\/admission\/offers-and-enrolment\/waitlist-status\/",
    "\/admission\/offers-and-enrolment\/deferred-review-status\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
    "no_queries"
@@ -43492,6 +44801,9 @@
    "\/money\/costs-and-budget\/additional-fees-list\/",
    "\/money\/costs-and-budget\/individual-charge-details\/",
    "\/money\/costs-and-budget\/payment-status-check\/"
+  ],
+  "entity_examples":[
+
   ],
   "flags":[
 
