@@ -1,0 +1,1186 @@
+{
+ "cc": "CH",
+ "source_file": "MainExperts_ontology_CH (1).pdf (Google Drive 1iBpo9xVz_O1Ki7OR8RIgpx29dg3Xo9z5)",
+ "source_version": "24 ноября 2026",
+ "granularity": "items",
+ "synthetic_codes": true,
+ "branches": [
+  {
+   "code": "CH01",
+   "name": "Устройство образования",
+   "q_branches": [
+    "Q02"
+   ]
+  },
+  {
+   "code": "CH02",
+   "name": "Профориентация и консультации",
+   "q_branches": [
+    "Q01",
+    "Q21"
+   ]
+  },
+  {
+   "code": "CH03",
+   "name": "Профессии",
+   "q_branches": [
+    "Q19"
+   ]
+  },
+  {
+   "code": "CH04",
+   "name": "Школа и переходная подготовка",
+   "q_branches": [
+    "Q02",
+    "Q13",
+    "Q22"
+   ]
+  },
+  {
+   "code": "CH05",
+   "name": "Berufslehre и учебные места",
+   "q_branches": [
+    "Q09",
+    "Q11",
+    "Q19",
+    "Q21"
+   ]
+  },
+  {
+   "code": "CH06",
+   "name": "Высшее профобразование",
+   "q_branches": [
+    "Q02",
+    "Q10",
+    "Q13",
+    "Q20"
+   ]
+  },
+  {
+   "code": "CH07",
+   "name": "Вузы и кампусы",
+   "q_branches": [
+    "Q03",
+    "Q08"
+   ]
+  },
+  {
+   "code": "CH08",
+   "name": "Направления, степени и программы",
+   "q_branches": [
+    "Q04",
+    "Q05",
+    "Q06",
+    "Q13"
+   ]
+  },
+  {
+   "code": "CH09",
+   "name": "Повышение квалификации и переподготовка",
+   "q_branches": [
+    "Q04",
+    "Q06",
+    "Q22"
+   ]
+  },
+  {
+   "code": "CH10",
+   "name": "Поступление и отбор",
+   "q_branches": [
+    "Q05",
+    "Q09",
+    "Q11"
+   ]
+  },
+  {
+   "code": "CH11",
+   "name": "Признание образования",
+   "q_branches": [
+    "Q08",
+    "Q13"
+   ]
+  },
+  {
+   "code": "CH12",
+   "name": "Стоимость и финансирование",
+   "q_branches": [
+    "Q14",
+    "Q15"
+   ]
+  },
+  {
+   "code": "CH13",
+   "name": "Переезд и жизнь во время учёбы",
+   "q_branches": [
+    "Q14",
+    "Q16",
+    "Q18"
+   ]
+  },
+  {
+   "code": "CH14",
+   "name": "Знакомство с программой",
+   "q_branches": [
+    "Q21"
+   ]
+  },
+  {
+   "code": "CH15",
+   "name": "Первый профессиональный опыт",
+   "q_branches": [
+    "Q17",
+    "Q19"
+   ]
+  }
+ ],
+ "nodes": [
+  {
+   "code": "CH-001",
+   "branch_code": "CH01",
+   "group": null,
+   "text": "Карта системы образования",
+   "quote": "Карта системы → ступень → возможные переходы",
+   "rows": null,
+   "q": "Q02.01",
+   "conf": "medium",
+   "branch": "Q02",
+   "note": "Карта системы близка к рамке системы образования"
+  },
+  {
+   "code": "CH-002",
+   "branch_code": "CH01",
+   "group": null,
+   "text": "Ступень",
+   "quote": "Карта системы → ступень → возможные переходы",
+   "rows": null,
+   "q": "Q02.02",
+   "conf": "medium",
+   "branch": "Q02",
+   "note": "Ступень в карте — положение ступени в рамке"
+  },
+  {
+   "code": "CH-003",
+   "branch_code": "CH01",
+   "group": null,
+   "text": "Возможные переходы между ступенями",
+   "quote": "Карта системы → ступень → возможные переходы",
+   "rows": null,
+   "q": "Q02.05",
+   "conf": "high",
+   "branch": "Q02",
+   "note": "Переходы между ступенями совпадают по результату"
+  },
+  {
+   "code": "CH-004",
+   "branch_code": "CH01",
+   "group": null,
+   "text": "Результат (итог ступени или маршрута)",
+   "quote": "возможные переходы → результат.",
+   "rows": null,
+   "q": "Q04.06",
+   "conf": "low",
+   "branch": "Q04",
+   "note": "Результат ступени — квалификация; соответствие неполное"
+  },
+  {
+   "code": "CH-005",
+   "branch_code": "CH02",
+   "group": null,
+   "text": "Тест интересов",
+   "quote": "Тест интересов → подбор профессии или направления учёбы",
+   "rows": null,
+   "q": "Q01.02",
+   "conf": "medium",
+   "branch": "Q01",
+   "note": "Тест интересов даёт результаты диагностики для интерпретации"
+  },
+  {
+   "code": "CH-006",
+   "branch_code": "CH02",
+   "group": null,
+   "text": "Подбор профессии или направления учёбы",
+   "quote": "подбор профессии или направления учёбы → консультация",
+   "rows": null,
+   "q": "Q04.x01",
+   "conf": "medium",
+   "branch": "Q04",
+   "note": "Подбор направления под интересы; профессия — Q01.05"
+  },
+  {
+   "code": "CH-007",
+   "branch_code": "CH02",
+   "group": null,
+   "text": "Консультация",
+   "quote": "направления учёбы → консультация. BIZ — тип центра",
+   "rows": null,
+   "q": "Q21.04",
+   "conf": "high",
+   "branch": "Q21",
+   "note": "Консультация до выбора"
+  },
+  {
+   "code": "CH-008",
+   "branch_code": "CH02",
+   "group": null,
+   "text": "BIZ — тип центра консультаций",
+   "quote": "BIZ — тип центра консультаций.",
+   "rows": null,
+   "q": "Q03.01",
+   "conf": "low",
+   "branch": "Q03",
+   "note": "Центр консультаций как карточка организации"
+  },
+  {
+   "code": "CH-009",
+   "branch_code": "CH02",
+   "group": null,
+   "text": "Конкретные центры и филиалы как объекты",
+   "quote": "Конкретные центры и филиалы хранятся как объекты.",
+   "rows": null,
+   "q": "Q03.02",
+   "conf": "low",
+   "branch": "Q03",
+   "note": "Филиал центра — карточка подразделения"
+  },
+  {
+   "code": "CH-010",
+   "branch_code": "CH03",
+   "group": null,
+   "text": "Отрасль",
+   "quote": "Отрасль → профессия → задачи → компетенции",
+   "rows": null,
+   "q": "Q19.x01",
+   "conf": "medium",
+   "branch": "Q19",
+   "note": "Отрасль соответствует карте профессиональных областей"
+  },
+  {
+   "code": "CH-011",
+   "branch_code": "CH03",
+   "group": null,
+   "text": "Профессия",
+   "quote": "Отрасль → профессия → задачи → компетенции",
+   "rows": null,
+   "q": "Q19.01",
+   "conf": "high",
+   "branch": "Q19",
+   "note": "Карточка профессии"
+  },
+  {
+   "code": "CH-012",
+   "branch_code": "CH03",
+   "group": null,
+   "text": "Задачи профессии",
+   "quote": "профессия → задачи → компетенции → входные маршруты",
+   "rows": null,
+   "q": "Q19.01",
+   "conf": "medium",
+   "branch": "Q19",
+   "note": "Задачи входят в содержание профессии"
+  },
+  {
+   "code": "CH-013",
+   "branch_code": "CH03",
+   "group": null,
+   "text": "Компетенции",
+   "quote": "задачи → компетенции → входные маршруты → условия работы",
+   "rows": null,
+   "q": "Q01.13",
+   "conf": "low",
+   "branch": "Q01",
+   "note": "Компетенции — ближайший лист про ценность навыка"
+  },
+  {
+   "code": "CH-014",
+   "branch_code": "CH03",
+   "group": null,
+   "text": "Входные маршруты в профессию",
+   "quote": "компетенции → входные маршруты → условия работы",
+   "rows": null,
+   "q": "Q19.06",
+   "conf": "medium",
+   "branch": "Q19",
+   "note": "Маршрут от обучения к работе"
+  },
+  {
+   "code": "CH-015",
+   "branch_code": "CH03",
+   "group": null,
+   "text": "Условия работы",
+   "quote": "входные маршруты → условия работы. У профессии",
+   "rows": null,
+   "q": "Q19.03",
+   "conf": "low",
+   "branch": "Q19",
+   "note": "Условия работы частично близки статистике труда и дохода"
+  },
+  {
+   "code": "CH-016",
+   "branch_code": "CH04",
+   "group": null,
+   "text": "Gymnasium",
+   "quote": "Gymnasium, FMS, gymnasiale Maturität, Fachmaturität, Berufsmaturität",
+   "rows": null,
+   "q": "Q04.01",
+   "conf": "medium",
+   "branch": "Q04",
+   "note": "Школьная программа как карточка программы"
+  },
+  {
+   "code": "CH-017",
+   "branch_code": "CH04",
+   "group": null,
+   "text": "FMS (Fachmittelschule)",
+   "quote": "Gymnasium, FMS, gymnasiale Maturität, Fachmaturität",
+   "rows": null,
+   "q": "Q04.01",
+   "conf": "medium",
+   "branch": "Q04",
+   "note": "Частный тип школьной программы"
+  },
+  {
+   "code": "CH-018",
+   "branch_code": "CH04",
+   "group": null,
+   "text": "gymnasiale Maturität",
+   "quote": "FMS, gymnasiale Maturität, Fachmaturität, Berufsmaturität, 10. Schuljahr",
+   "rows": null,
+   "q": "Q04.06",
+   "conf": "medium",
+   "branch": "Q04",
+   "note": "Присуждаемый результат программы"
+  },
+  {
+   "code": "CH-019",
+   "branch_code": "CH04",
+   "group": null,
+   "text": "Fachmaturität",
+   "quote": "gymnasiale Maturität, Fachmaturität, Berufsmaturität, 10. Schuljahr",
+   "rows": null,
+   "q": "Q04.06",
+   "conf": "medium",
+   "branch": "Q04",
+   "note": "Присуждаемый результат программы"
+  },
+  {
+   "code": "CH-020",
+   "branch_code": "CH04",
+   "group": null,
+   "text": "Berufsmaturität",
+   "quote": "Fachmaturität, Berufsmaturität, 10. Schuljahr, Berufsvorbereitungsjahr.",
+   "rows": null,
+   "q": "Q04.06",
+   "conf": "medium",
+   "branch": "Q04",
+   "note": "Присуждаемый результат программы"
+  },
+  {
+   "code": "CH-021",
+   "branch_code": "CH04",
+   "group": null,
+   "text": "10. Schuljahr",
+   "quote": "Berufsmaturität, 10. Schuljahr, Berufsvorbereitungsjahr.",
+   "rows": null,
+   "q": "Q02.06",
+   "conf": "medium",
+   "branch": "Q02",
+   "note": "Подготовительный год — роль подготовительной ступени"
+  },
+  {
+   "code": "CH-022",
+   "branch_code": "CH04",
+   "group": null,
+   "text": "Berufsvorbereitungsjahr",
+   "quote": "10. Schuljahr, Berufsvorbereitungsjahr. Passerelle описывается",
+   "rows": null,
+   "q": "Q02.06",
+   "conf": "medium",
+   "branch": "Q02",
+   "note": "Подготовительный год — роль подготовительной ступени"
+  },
+  {
+   "code": "CH-023",
+   "branch_code": "CH04",
+   "group": null,
+   "text": "Passerelle — переход с входными условиями и целями",
+   "quote": "Passerelle описывается как переход с входными условиями и целями.",
+   "rows": null,
+   "q": "Q09.03",
+   "conf": "medium",
+   "branch": "Q09",
+   "note": "Альтернативный путь допуска; также Q02.05"
+  },
+  {
+   "code": "CH-024",
+   "branch_code": "CH05",
+   "group": null,
+   "text": "Профессия",
+   "quote": "Профессия → EBA или EFZ → Schnupperlehre → Lehrstelle",
+   "rows": null,
+   "q": "Q19.01",
+   "conf": "medium",
+   "branch": "Q19",
+   "note": "Выбор профессии — карточка профессии"
+  },
+  {
+   "code": "CH-025",
+   "branch_code": "CH05",
+   "group": null,
+   "text": "EBA или EFZ",
+   "quote": "Профессия → EBA или EFZ → Schnupperlehre → Lehrstelle",
+   "rows": null,
+   "q": "Q04.06",
+   "conf": "medium",
+   "branch": "Q04",
+   "note": "Присуждаемая квалификация программы"
+  },
+  {
+   "code": "CH-026",
+   "branch_code": "CH05",
+   "group": null,
+   "text": "Schnupperlehre",
+   "quote": "EBA или EFZ → Schnupperlehre → Lehrstelle → заявка",
+   "rows": null,
+   "q": "Q21.03",
+   "conf": "medium",
+   "branch": "Q21",
+   "note": "Ознакомительная практика — пробное знакомство"
+  },
+  {
+   "code": "CH-027",
+   "branch_code": "CH05",
+   "group": null,
+   "text": "Lehrstelle",
+   "quote": "Schnupperlehre → Lehrstelle → заявка → Lehrvertrag.",
+   "rows": null,
+   "q": "Q19.04",
+   "conf": "medium",
+   "branch": "Q19",
+   "note": "Поиск учебно-трудового места"
+  },
+  {
+   "code": "CH-028",
+   "branch_code": "CH05",
+   "group": null,
+   "text": "Заявка на место",
+   "quote": "Lehrstelle → заявка → Lehrvertrag. На карточке места",
+   "rows": null,
+   "q": "Q11.06",
+   "conf": "medium",
+   "branch": "Q11",
+   "note": "Отправка заявления"
+  },
+  {
+   "code": "CH-029",
+   "branch_code": "CH05",
+   "group": null,
+   "text": "Lehrvertrag",
+   "quote": "заявка → Lehrvertrag. На карточке места указываются",
+   "rows": null,
+   "q": "Q12.06",
+   "conf": "low",
+   "branch": "Q12",
+   "note": "Договор ученичества как подтверждение зачисления"
+  },
+  {
+   "code": "CH-030",
+   "branch_code": "CH05",
+   "group": null,
+   "text": "Шаблоны резюме и письма",
+   "quote": "Шаблоны резюме, письма и подготовка к собеседованию",
+   "rows": null,
+   "q": "Q11.04",
+   "conf": "low",
+   "branch": "Q11",
+   "note": "Подготовка документов к подаче"
+  },
+  {
+   "code": "CH-031",
+   "branch_code": "CH05",
+   "group": null,
+   "text": "Подготовка к собеседованию",
+   "quote": "письма и подготовка к собеседованию привязаны к этапу подачи.",
+   "rows": null,
+   "q": "Q11.x10",
+   "conf": "medium",
+   "branch": "Q11",
+   "note": "Подготовка к интервью при подаче"
+  },
+  {
+   "code": "CH-032",
+   "branch_code": "CH06",
+   "group": null,
+   "text": "HF: специальность и провайдер",
+   "quote": "HF → специальность и провайдер. BP и HFP",
+   "rows": null,
+   "q": "Q04.01",
+   "conf": "medium",
+   "branch": "Q04",
+   "note": "Программа HF у провайдера"
+  },
+  {
+   "code": "CH-033",
+   "branch_code": "CH06",
+   "group": null,
+   "text": "BP и HFP: экзамен",
+   "quote": "BP и HFP → экзамен, условия, квалификация и подготовительные",
+   "rows": null,
+   "q": "Q10.01",
+   "conf": "medium",
+   "branch": "Q10",
+   "note": "Профэкзамен как карточка экзамена"
+  },
+  {
+   "code": "CH-034",
+   "branch_code": "CH06",
+   "group": null,
+   "text": "Условия допуска к BP и HFP",
+   "quote": "экзамен, условия, квалификация и подготовительные программы.",
+   "rows": null,
+   "q": "Q09.01",
+   "conf": "medium",
+   "branch": "Q09",
+   "note": "Условия допуска к экзамену"
+  },
+  {
+   "code": "CH-035",
+   "branch_code": "CH06",
+   "group": null,
+   "text": "Квалификация BP и HFP",
+   "quote": "условия, квалификация и подготовительные программы.",
+   "rows": null,
+   "q": "Q04.06",
+   "conf": "medium",
+   "branch": "Q04",
+   "note": "Присуждаемый результат"
+  },
+  {
+   "code": "CH-036",
+   "branch_code": "CH06",
+   "group": null,
+   "text": "Подготовительные программы к экзамену",
+   "quote": "квалификация и подготовительные программы.",
+   "rows": null,
+   "q": "Q20.04",
+   "conf": "medium",
+   "branch": "Q20",
+   "note": "Выбор подготовительного предложения"
+  },
+  {
+   "code": "CH-037",
+   "branch_code": "CH06",
+   "group": null,
+   "text": "Поиск «профессия + HF» связывает обе сущности",
+   "quote": "Поиск «профессия + HF» связывает обе сущности.",
+   "rows": null,
+   "q": "Q19.06",
+   "conf": "low",
+   "branch": "Q19",
+   "note": "Связка профессии и маршрута HF"
+  },
+  {
+   "code": "CH-038",
+   "branch_code": "CH07",
+   "group": null,
+   "text": "Тип UH / FH / PH",
+   "quote": "Тип UH / FH / PH → организация → подразделение → кампус.",
+   "rows": null,
+   "q": "Q03.x01",
+   "conf": "medium",
+   "branch": "Q03",
+   "note": "Тип вуза — типы учебных заведений"
+  },
+  {
+   "code": "CH-039",
+   "branch_code": "CH07",
+   "group": null,
+   "text": "Организация",
+   "quote": "UH / FH / PH → организация → подразделение → кампус.",
+   "rows": null,
+   "q": "Q03.01",
+   "conf": "high",
+   "branch": "Q03",
+   "note": "Карточка организации"
+  },
+  {
+   "code": "CH-040",
+   "branch_code": "CH07",
+   "group": null,
+   "text": "Подразделение",
+   "quote": "PH → организация → подразделение → кампус.",
+   "rows": null,
+   "q": "Q03.02",
+   "conf": "high",
+   "branch": "Q03",
+   "note": "Карточка подразделения"
+  },
+  {
+   "code": "CH-041",
+   "branch_code": "CH07",
+   "group": null,
+   "text": "Кампус",
+   "quote": "организация → подразделение → кампус.",
+   "rows": null,
+   "q": "Q03.03",
+   "conf": "high",
+   "branch": "Q03",
+   "note": "Карточка площадки обучения"
+  },
+  {
+   "code": "CH-042",
+   "branch_code": "CH07",
+   "group": null,
+   "text": "Аккредитация с областью и сроком",
+   "quote": "Аккредитация хранится с областью и сроком действия.",
+   "rows": null,
+   "q": "Q08.02b",
+   "conf": "medium",
+   "branch": "Q08",
+   "note": "Аккредитация; срок — Q08.07"
+  },
+  {
+   "code": "CH-043",
+   "branch_code": "CH07",
+   "group": null,
+   "text": "Организации-участники сети вузов",
+   "quote": "У сети вузов могут быть организации-участники.",
+   "rows": null,
+   "q": "Q03.12",
+   "conf": "high",
+   "branch": "Q03",
+   "note": "Принадлежность организации к сети"
+  },
+  {
+   "code": "CH-044",
+   "branch_code": "CH08",
+   "group": null,
+   "text": "Предметная область",
+   "quote": "Предметная область → направление → программа → квалификация",
+   "rows": null,
+   "q": "Q04.x01",
+   "conf": "low",
+   "branch": "Q04",
+   "note": "Область и направление — ближайший подбор по интересам"
+  },
+  {
+   "code": "CH-045",
+   "branch_code": "CH08",
+   "group": null,
+   "text": "Направление",
+   "quote": "область → направление → программа → квалификация",
+   "rows": null,
+   "q": "Q04.x01",
+   "conf": "low",
+   "branch": "Q04",
+   "note": "Направление как предмет выбора"
+  },
+  {
+   "code": "CH-046",
+   "branch_code": "CH08",
+   "group": null,
+   "text": "Программа",
+   "quote": "направление → программа → квалификация → вариант реализации",
+   "rows": null,
+   "q": "Q04.01",
+   "conf": "high",
+   "branch": "Q04",
+   "note": "Карточка программы"
+  },
+  {
+   "code": "CH-047",
+   "branch_code": "CH08",
+   "group": null,
+   "text": "Квалификация",
+   "quote": "программа → квалификация → вариант реализации → набор.",
+   "rows": null,
+   "q": "Q04.06",
+   "conf": "high",
+   "branch": "Q04",
+   "note": "Присуждаемый результат программы"
+  },
+  {
+   "code": "CH-048",
+   "branch_code": "CH08",
+   "group": null,
+   "text": "Вариант реализации",
+   "quote": "квалификация → вариант реализации → набор. Каталог поддерживает",
+   "rows": null,
+   "q": "Q05.01",
+   "conf": "high",
+   "branch": "Q05",
+   "note": "Реализации известной программы"
+  },
+  {
+   "code": "CH-049",
+   "branch_code": "CH08",
+   "group": null,
+   "text": "Набор",
+   "quote": "вариант реализации → набор. Каталог поддерживает Bachelor",
+   "rows": null,
+   "q": "Q05.04",
+   "conf": "medium",
+   "branch": "Q05",
+   "note": "Календарь наборов"
+  },
+  {
+   "code": "CH-050",
+   "branch_code": "CH08",
+   "group": null,
+   "text": "Поиск по предмету, месту и типу учреждения",
+   "quote": "поиск по предмету, месту и типу учреждения.",
+   "rows": null,
+   "q": "Q06.01",
+   "conf": "medium",
+   "branch": "Q06",
+   "note": "Подбор по критериям"
+  },
+  {
+   "code": "CH-051",
+   "branch_code": "CH09",
+   "group": null,
+   "text": "Weiterbildung (повышение квалификации)",
+   "quote": "Weiterbildung / formation continue / formazione continua → CAS, DAS, MAS",
+   "rows": null,
+   "q": "Q02.13",
+   "conf": "low",
+   "branch": "Q02",
+   "note": "Дополнительное образование взрослых; частично"
+  },
+  {
+   "code": "CH-052",
+   "branch_code": "CH09",
+   "group": null,
+   "text": "CAS, DAS, MAS",
+   "quote": "→ CAS, DAS, MAS, NDS HF или краткие курсы → программа",
+   "rows": null,
+   "q": "Q04.06",
+   "conf": "medium",
+   "branch": "Q04",
+   "note": "Тип присуждаемого результата"
+  },
+  {
+   "code": "CH-053",
+   "branch_code": "CH09",
+   "group": null,
+   "text": "NDS HF или краткие курсы",
+   "quote": "CAS, DAS, MAS, NDS HF или краткие курсы → программа → набор.",
+   "rows": null,
+   "q": "Q04.14",
+   "conf": "medium",
+   "branch": "Q04",
+   "note": "Статус короткого курса"
+  },
+  {
+   "code": "CH-054",
+   "branch_code": "CH09",
+   "group": null,
+   "text": "Программа дополнительного образования",
+   "quote": "NDS HF или краткие курсы → программа → набор.",
+   "rows": null,
+   "q": "Q04.01",
+   "conf": "medium",
+   "branch": "Q04",
+   "note": "Карточка программы"
+  },
+  {
+   "code": "CH-055",
+   "branch_code": "CH09",
+   "group": null,
+   "text": "Набор на программу",
+   "quote": "краткие курсы → программа → набор. Выбор новой профессии",
+   "rows": null,
+   "q": "Q05.04",
+   "conf": "medium",
+   "branch": "Q05",
+   "note": "Календарь наборов"
+  },
+  {
+   "code": "CH-056",
+   "branch_code": "CH10",
+   "group": null,
+   "text": "Требования к поступлению",
+   "quote": "Требования, условия без Matura, документы, сроки и отбор.",
+   "rows": null,
+   "q": "Q09.01",
+   "conf": "high",
+   "branch": "Q09",
+   "note": "Условия допуска"
+  },
+  {
+   "code": "CH-057",
+   "branch_code": "CH10",
+   "group": null,
+   "text": "Условия без Matura",
+   "quote": "Требования, условия без Matura, документы, сроки и отбор.",
+   "rows": null,
+   "q": "Q09.03",
+   "conf": "medium",
+   "branch": "Q09",
+   "note": "Альтернативный путь допуска"
+  },
+  {
+   "code": "CH-058",
+   "branch_code": "CH10",
+   "group": null,
+   "text": "Документы",
+   "quote": "условия без Matura, документы, сроки и отбор. Для",
+   "rows": null,
+   "q": "Q11.03a",
+   "conf": "medium",
+   "branch": "Q11",
+   "note": "Состав пакета документов"
+  },
+  {
+   "code": "CH-059",
+   "branch_code": "CH10",
+   "group": null,
+   "text": "Сроки",
+   "quote": "без Matura, документы, сроки и отбор. Для",
+   "rows": null,
+   "q": "Q11.02",
+   "conf": "medium",
+   "branch": "Q11",
+   "note": "Срок подачи заявления"
+  },
+  {
+   "code": "CH-060",
+   "branch_code": "CH10",
+   "group": null,
+   "text": "Отбор",
+   "quote": "документы, сроки и отбор. Для",
+   "rows": null,
+   "q": "Q09.06",
+   "conf": "medium",
+   "branch": "Q09",
+   "note": "Формула отбора"
+  },
+  {
+   "code": "CH-061",
+   "branch_code": "CH10",
+   "group": null,
+   "text": "Медицина: процедуры с Numerus clausus и EMS",
+   "quote": "медицины предусмотрены процедуры с Numerus clausus и EMS",
+   "rows": null,
+   "q": "Q10.01",
+   "conf": "medium",
+   "branch": "Q10",
+   "note": "EMS — тест; также отбор Q09.06"
+  },
+  {
+   "code": "CH-062",
+   "branch_code": "CH10",
+   "group": null,
+   "text": "Медицина: процедуры без Numerus clausus",
+   "quote": "а также процедуры без Numerus clausus.",
+   "rows": null,
+   "q": "Q09.03",
+   "conf": "low",
+   "branch": "Q09",
+   "note": "Отдельная процедура допуска без квоты"
+  },
+  {
+   "code": "CH-063",
+   "branch_code": "CH11",
+   "group": null,
+   "text": "Документ",
+   "quote": "Документ → цель признания → ответственный орган → процедура.",
+   "rows": null,
+   "q": "Q13.08",
+   "conf": "low",
+   "branch": "Q13",
+   "note": "Документ как материал для признания"
+  },
+  {
+   "code": "CH-064",
+   "branch_code": "CH11",
+   "group": null,
+   "text": "Цель признания",
+   "quote": "Документ → цель признания → ответственный орган",
+   "rows": null,
+   "q": "Q13.05a",
+   "conf": "medium",
+   "branch": "Q13",
+   "note": "Решение об академическом признании по цели"
+  },
+  {
+   "code": "CH-065",
+   "branch_code": "CH11",
+   "group": null,
+   "text": "Ответственный орган",
+   "quote": "цель признания → ответственный орган → процедура.",
+   "rows": null,
+   "q": "Q13.04",
+   "conf": "low",
+   "branch": "Q13",
+   "note": "Орган определяет выбор процедуры признания"
+  },
+  {
+   "code": "CH-066",
+   "branch_code": "CH11",
+   "group": null,
+   "text": "Процедура признания",
+   "quote": "ответственный орган → процедура.",
+   "rows": null,
+   "q": "Q13.04",
+   "conf": "medium",
+   "branch": "Q13",
+   "note": "Выбор процедуры признания"
+  },
+  {
+   "code": "CH-067",
+   "branch_code": "CH11",
+   "group": null,
+   "text": "Допуск к учёбе и право работать по регулируемой профессии",
+   "quote": "Допуск к учёбе и право работать по регулируемой профессии",
+   "rows": null,
+   "q": "Q13.13",
+   "conf": "medium",
+   "branch": "Q13",
+   "note": "Область действия признания; также Q19.02a"
+  },
+  {
+   "code": "CH-068",
+   "branch_code": "CH12",
+   "group": null,
+   "text": "Плата за обучение",
+   "quote": "Плата за обучение, стипендия, грант, кредит.",
+   "rows": null,
+   "q": "Q14.01",
+   "conf": "high",
+   "branch": "Q14",
+   "note": "Тариф обучения"
+  },
+  {
+   "code": "CH-069",
+   "branch_code": "CH12",
+   "group": null,
+   "text": "Стипендия",
+   "quote": "Плата за обучение, стипендия, грант, кредит.",
+   "rows": null,
+   "q": "Q15.01",
+   "conf": "medium",
+   "branch": "Q15",
+   "note": "Каталог финансовых инструментов"
+  },
+  {
+   "code": "CH-070",
+   "branch_code": "CH12",
+   "group": null,
+   "text": "Грант",
+   "quote": "обучение, стипендия, грант, кредит.",
+   "rows": null,
+   "q": "Q15.01",
+   "conf": "medium",
+   "branch": "Q15",
+   "note": "Каталог финансовых инструментов"
+  },
+  {
+   "code": "CH-071",
+   "branch_code": "CH12",
+   "group": null,
+   "text": "Кредит",
+   "quote": "стипендия, грант, кредит. Сумма связывается",
+   "rows": null,
+   "q": "Q15.01",
+   "conf": "medium",
+   "branch": "Q15",
+   "note": "Каталог финансовых инструментов"
+  },
+  {
+   "code": "CH-072",
+   "branch_code": "CH13",
+   "group": null,
+   "text": "Виза",
+   "quote": "Виза, разрешение на пребывание, жильё, стоимость жизни.",
+   "rows": null,
+   "q": "Q16.01a",
+   "conf": "medium",
+   "branch": "Q16",
+   "note": "Выбор процедуры разрешения"
+  },
+  {
+   "code": "CH-073",
+   "branch_code": "CH13",
+   "group": null,
+   "text": "Разрешение на пребывание",
+   "quote": "Виза, разрешение на пребывание, жильё, стоимость жизни.",
+   "rows": null,
+   "q": "Q16.01a",
+   "conf": "medium",
+   "branch": "Q16",
+   "note": "Выбор процедуры разрешения"
+  },
+  {
+   "code": "CH-074",
+   "branch_code": "CH13",
+   "group": null,
+   "text": "Жильё",
+   "quote": "разрешение на пребывание, жильё, стоимость жизни.",
+   "rows": null,
+   "q": "Q18.01",
+   "conf": "high",
+   "branch": "Q18",
+   "note": "Варианты проживания"
+  },
+  {
+   "code": "CH-075",
+   "branch_code": "CH13",
+   "group": null,
+   "text": "Стоимость жизни",
+   "quote": "пребывание, жильё, стоимость жизни. Для определения",
+   "rows": null,
+   "q": "Q14.05",
+   "conf": "high",
+   "branch": "Q14",
+   "note": "Оценка расходов на проживание"
+  },
+  {
+   "code": "CH-076",
+   "branch_code": "CH14",
+   "group": null,
+   "text": "День открытых дверей",
+   "quote": "День открытых дверей, информационная встреча, консультация учреждения.",
+   "rows": null,
+   "q": "Q21.02",
+   "conf": "high",
+   "branch": "Q21",
+   "note": "Дни открытых дверей"
+  },
+  {
+   "code": "CH-077",
+   "branch_code": "CH14",
+   "group": null,
+   "text": "Информационная встреча",
+   "quote": "информационная встреча, консультация учреждения. Событие",
+   "rows": null,
+   "q": "Q21.02",
+   "conf": "medium",
+   "branch": "Q21",
+   "note": "Событие знакомства с программой"
+  },
+  {
+   "code": "CH-078",
+   "branch_code": "CH14",
+   "group": null,
+   "text": "Консультация учреждения",
+   "quote": "информационная встреча, консультация учреждения.",
+   "rows": null,
+   "q": "Q21.04",
+   "conf": "medium",
+   "branch": "Q21",
+   "note": "Консультация до выбора"
+  },
+  {
+   "code": "CH-079",
+   "branch_code": "CH15",
+   "group": null,
+   "text": "Стажировка",
+   "quote": "Стажировка, практика и первый выход на работу.",
+   "rows": null,
+   "q": "Q19.04",
+   "conf": "medium",
+   "branch": "Q19",
+   "note": "Поиск стажировки"
+  },
+  {
+   "code": "CH-080",
+   "branch_code": "CH15",
+   "group": null,
+   "text": "Практика",
+   "quote": "Стажировка, практика и первый выход на работу.",
+   "rows": null,
+   "q": "Q19.x02",
+   "conf": "medium",
+   "branch": "Q19",
+   "note": "Форматы практического опыта"
+  },
+  {
+   "code": "CH-081",
+   "branch_code": "CH15",
+   "group": null,
+   "text": "Первый выход на работу",
+   "quote": "практика и первый выход на работу. Ученичество",
+   "rows": null,
+   "q": "Q19.06",
+   "conf": "medium",
+   "branch": "Q19",
+   "note": "Маршрут от обучения к работе; также Q19.05"
+  },
+  {
+   "code": "CH-082",
+   "branch_code": "CH15",
+   "group": null,
+   "text": "Позиция для начинающих",
+   "quote": "учебная практика и позиция для начинающих",
+   "rows": null,
+   "q": "Q19.05",
+   "conf": "medium",
+   "branch": "Q19",
+   "note": "Вакансии, связанные с обучением"
+  }
+ ],
+ "specifics": [
+  {
+   "title": "Berufslehre: EBA и EFZ",
+   "text": "Дуальное ученичество с квалификациями EBA или EFZ; Berufsmaturität сочетается с EFZ.",
+   "q_branches": [
+    "Q04",
+    "Q19"
+   ]
+  },
+  {
+   "title": "Schnupperlehre и Lehrvertrag",
+   "text": "Ознакомительная практика при выборе профессии и договор ученичества между лицом и работодателем.",
+   "q_branches": [
+    "Q21",
+    "Q19"
+   ]
+  },
+  {
+   "title": "Passerelle",
+   "text": "Переход от Berufsmaturität или Fachmaturität к поступлению в UH по правилам программы.",
+   "q_branches": [
+    "Q09",
+    "Q02"
+   ]
+  },
+  {
+   "title": "Три типа вузов UH, FH, PH",
+   "text": "Университеты и федеральные технические вузы, вузы прикладных наук, педагогические вузы.",
+   "q_branches": [
+    "Q03"
+   ]
+  },
+  {
+   "title": "Медицина: Numerus clausus и EMS",
+   "text": "Процедуры с Numerus clausus и тестом EMS, а также процедура без Numerus clausus (swissuniversities).",
+   "q_branches": [
+    "Q09",
+    "Q10"
+   ]
+  },
+  {
+   "title": "Высшее профобразование HF, BP, HFP",
+   "text": "Höhere Fachschule, Berufsprüfung с федеральным Fachausweis, Höhere Fachprüfung с федеральным дипломом.",
+   "q_branches": [
+    "Q10",
+    "Q04"
+   ]
+  },
+  {
+   "title": "Вузовское дополнительное образование",
+   "text": "Hochschulweiterbildung с CAS, DAS, MAS; отдельно NDS HF и курсы.",
+   "q_branches": [
+    "Q04"
+   ]
+  },
+  {
+   "title": "Многоязычные названия квалификаций",
+   "text": "EFZ / CFC / AFC и EBA / AFP / CFP сопоставляются с едиными типами квалификации.",
+   "q_branches": [
+    "Q04"
+   ]
+  }
+ ],
+ "stats_note": "Источник не называет числа конечных узлов; их нет кодов, узлы выделены из ячеек таблиц (цепочки стрелок и перечни) и имеют синтетические коды. Число зависит от разбиения."
+}

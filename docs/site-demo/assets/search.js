@@ -1,0 +1,3 @@
+(function(){var q=document.getElementById('q');if(!q)return;var u=new URLSearchParams(location.search).get('q')||'';q.value=u;var r=document.getElementById('res');var idx=null;
+function run(){var v=q.value.toLowerCase();if(!idx||!v){r.innerHTML='';return}r.innerHTML=idx.filter(function(x){return x.t.toLowerCase().indexOf(v)>=0}).slice(0,30).map(function(x){return '<li><a href="'+x.u+'">'+x.t+'</a></li>'}).join('')}
+fetch('../assets/search.json').then(function(a){return a.json()}).then(function(j){idx=j;run()}).catch(function(){});q.addEventListener('input',run)})();

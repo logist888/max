@@ -1,0 +1,1036 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2980 4039" width="2980" height="4039" font-family="Liberation Sans, Arial, sans-serif"><rect width="2980" height="4039" fill="#f4f6f8"/><text x="50" y="78" font-size="21" letter-spacing="3.4" fill="#4b5a55" font-weight="700">MAINEXPERTS / ЕДИНАЯ КАРТА ОБРАЗОВАТЕЛЬНОГО СПРОСА И ПРЕДЛОЖЕНИЯ</text>
+<text x="50" y="152" font-size="62" font-weight="700" fill="#16313a">Спрос слева, предложение справа, ценность в центре</text>
+<text x="50" y="236" font-size="46" font-weight="700" fill="#2f5aa8">70 + 25</text><text x="50" y="264" font-size="16.5" fill="#4b5a55">листьев спроса: онтология V4 и онтология экспертов</text>
+<text x="670" y="236" font-size="46" font-weight="700" fill="#2f5aa8">42</text><text x="670" y="264" font-size="16.5" fill="#4b5a55">ценностей: 36 из канона и 6 добавлено из онтологии экспертов</text>
+<text x="1290" y="236" font-size="46" font-weight="700" fill="#2f5aa8">22</text><text x="1290" y="264" font-size="16.5" fill="#4b5a55">типов предложения (задано автором)</text>
+<text x="1910" y="236" font-size="46" font-weight="700" fill="#2f5aa8">10</text><text x="1910" y="264" font-size="16.5" fill="#4b5a55">областей поставщиков: вузы, школы, репетиторы, эксперты, платформы и др.</text>
+<text x="50" y="312" font-size="15.5" fill="#2b3b3f">Читать слева направо и справа налево: наведите курсор на любой узел, подсветится вся цепочка спроса, ценности, предложения и поставщика.</text>
+<text x="50" y="336" font-size="15.5" fill="#2b3b3f">Синий — спрос из V4 (доля фраз в дереве, среднее 14 рынков с равным весом); золотой — онтология экспертов (доля строк охвата 154 374, в основном США). Корпуса разные, их доли не складываются и не сравниваются по высоте.</text>
+<text x="50" y="360" font-size="15.5" fill="#2b3b3f">Сплошные линии лист → ценность взяты из данных и канона. Пунктир (ценность → предложение → поставщик) задан автором: в источниках стороны предложения нет, это гипотеза для проверки на каталоге, а не измерение.</text>
+<text x="50" y="384" font-size="15.5" fill="#2b3b3f">Доля у предложения и поставщика — спрос, прошедший по пунктирным связям. Первая связь несёт половину веса, остальные делят вторую половину. При равном делении веса цифры меняются, но порядок крупнейших блоков сохраняется (платформа, затем государство в V4; платформа, репетиторы, эксперты у экспертов), ниже по списку места меняются.</text>
+<text x="50" y="512" font-size="29" font-weight="700" fill="#16313a">01   ДОМЕН СПРОСА</text><text x="50" y="536" font-size="15" fill="#5a6a66">что человек ищет: 11 доменов</text>
+<text x="470" y="512" font-size="29" font-weight="700" fill="#16313a">02   ЗАДАЧА ПОЛЬЗОВАТЕЛЯ</text><text x="470" y="536" font-size="15" fill="#5a6a66">70 листьев V4 и 25 листьев экспертов; золотая полоса — онтология экспертов</text>
+<text x="1140" y="512" font-size="29" font-weight="700" fill="#16313a">03   ЦЕННОСТЬ (ЦЕНТР)</text><text x="1140" y="536" font-size="15" fill="#5a6a66">что человек получает: 42 ценности, 16 групп</text>
+<text x="1890" y="512" font-size="29" font-weight="700" fill="#16313a">04   ПРЕДЛОЖЕНИЕ</text><text x="1890" y="536" font-size="15" fill="#5a6a66">какую услугу поставщик отдаёт: 22 типа</text>
+<text x="2550" y="512" font-size="29" font-weight="700" fill="#16313a">05   ПОСТАВЩИК</text><text x="2550" y="536" font-size="15" fill="#5a6a66">кто отдаёт: 10 областей</text>
+<rect x="1126" y="464" width="548" height="3249" rx="16" fill="none" stroke="#c0a870" stroke-width="2.5" stroke-dasharray="3 6"/>
+<text x="50" y="484" font-size="13" font-weight="700" fill="#2f5aa8" letter-spacing="2">СТОРОНА ПОЛЬЗОВАТЕЛЯ ←</text><text x="2930" y="484" text-anchor="end" font-size="13" font-weight="700" fill="#27345a" letter-spacing="2">→ СТОРОНА ПРЕДЛОЖЕНИЯ</text>
+<text x="50" y="3755" font-size="24" font-weight="700" fill="#16313a">Что видно по карте</text>
+<text x="50" y="3791" font-size="15.5" fill="#2b3b3f">· Спрос V4 по поставщикам: Платформа MainExperts 36,4 %, Государство, регуляторы, экзаменаторы 23,3 %, Вузы и колледжи 12,0 %, Эксперты: консультанты, наставники, психологи 8,8 %, Репетиторы и преподаватели 5,1 %. Спрос экспертов: Платформа MainExperts 38,1 %, Репетиторы и преподаватели 24,8 %, Эксперты: консультанты, наставники,</text>
+<text x="64" y="3815" font-size="15.5" fill="#2b3b3f">психологи 19,0 %, Онлайн-школы и платформы курсов 11,3 %, Вузы и колледжи 4,1 %.</text>
+<text x="50" y="3839" font-size="15.5" fill="#2b3b3f">· Доля платформы (36,4 % в V4 и 38,1 % у экспертов) — это спрос, который закрывают данные, подбор и кабинет самой платформы, а не внешний поставщик: этот слой строится, а не привлекается.</text>
+<text x="50" y="3863" font-size="15.5" fill="#2b3b3f">· Профили разные: после платформы V4 тянет к государству и регуляторам (P7 23,3 %: реестры, экзамены, признание, виза), эксперты — к репетиторам (P3 24,8 %) и экспертам (P4 19,0 %). Вузы (P1 12,0 %) и эксперты в V4 меняются местами при равном делении веса: этот порядок не устойчив.</text>
+<text x="50" y="3887" font-size="15.5" fill="#2b3b3f">· Репетиторы в V4 почти не видны: домен «Найти персональную помощь» даёт 0,1 % дерева, а в корпусе экспертов ветка I2 одна — 88 153 строки. Разница в составе выгрузок, а не обязательно в реальном спросе: корпуса собраны под разные запросы.</text>
+<text x="50" y="3911" font-size="15.5" fill="#2b3b3f">· Ценности без листьев в обоих корпусах: V33, V25, V26, V27, V28, V29, V32. Это клубный и семейный слой, он задаётся продуктом. Ценности только в корпусе экспертов: V36, V30, X01, X02, X03, X04, X05, X06 — запись, оплата, возврат, заказы и закупка организаций.</text>
+<line x1="50" y1="3969" x2="2930" y2="3969" stroke="#c4cdc9"/><text x="50" y="3999" font-size="15" fill="#5a6a66">Источники: data/ontology-v4 и docs/38 (спрос, 14 рынков, снимок 05.12.2026); docs/44, data/tutor-sitemap и PDF «Онтология спроса на тьюторов v1.0» (08.12.2026); словарь ценностей docs/site-lk/ontology.json. Сторона предложения — вывод автора, 09.12.2026.</text>
+<path class="e" data-s="W01.01" data-t="V01" data-k="lv4" d="M910.0,602.0 C1025.0,602.0 1025.0,617.5 1140.0,617.5" fill="none" stroke="#6f93d6" stroke-width="1.09" opacity="0.5"/>
+<path class="e" data-s="W01.01" data-t="V02" data-k="lv4" d="M910.0,602.0 C1025.0,602.0 1025.0,675.5 1140.0,675.5" fill="none" stroke="#6f93d6" stroke-width="0.92" opacity="0.5"/>
+<path class="e" data-s="W01.01" data-t="V03" data-k="lv4" d="M910.0,602.0 C1025.0,602.0 1025.0,733.5 1140.0,733.5" fill="none" stroke="#6f93d6" stroke-width="0.92" opacity="0.5"/>
+<path class="e" data-s="W01.02" data-t="V05" data-k="lv4" d="M910.0,629.0 C1025.0,629.0 1025.0,949.2 1140.0,949.2" fill="none" stroke="#6f93d6" stroke-width="3.07" opacity="0.5"/>
+<path class="e" data-s="W01.02" data-t="V01" data-k="lv4" d="M910.0,629.0 C1025.0,629.0 1025.0,617.5 1140.0,617.5" fill="none" stroke="#6f93d6" stroke-width="3.07" opacity="0.5"/>
+<path class="e" data-s="W01.03" data-t="V05" data-k="lv4" d="M910.0,656.0 C1025.0,656.0 1025.0,949.2 1140.0,949.2" fill="none" stroke="#6f93d6" stroke-width="1.74" opacity="0.5"/>
+<path class="e" data-s="W01.03" data-t="V06" data-k="lv4" d="M910.0,656.0 C1025.0,656.0 1025.0,1007.2 1140.0,1007.2" fill="none" stroke="#6f93d6" stroke-width="1.74" opacity="0.5"/>
+<path class="e" data-s="W01.04" data-t="V06" data-k="lv4" d="M910.0,683.0 C1025.0,683.0 1025.0,1007.2 1140.0,1007.2" fill="none" stroke="#6f93d6" stroke-width="1.79" opacity="0.5"/>
+<path class="e" data-s="W01.04" data-t="V05" data-k="lv4" d="M910.0,683.0 C1025.0,683.0 1025.0,949.2 1140.0,949.2" fill="none" stroke="#6f93d6" stroke-width="1.41" opacity="0.5"/>
+<path class="e" data-s="W01.04" data-t="V03" data-k="lv4" d="M910.0,683.0 C1025.0,683.0 1025.0,733.5 1140.0,733.5" fill="none" stroke="#6f93d6" stroke-width="1.41" opacity="0.5"/>
+<path class="e" data-s="W01.05" data-t="V06" data-k="lv4" d="M910.0,717.0 C1025.0,717.0 1025.0,1007.2 1140.0,1007.2" fill="none" stroke="#6f93d6" stroke-width="1.11" opacity="0.5"/>
+<path class="e" data-s="W01.05" data-t="V31" data-k="lv4" d="M910.0,717.0 C1025.0,717.0 1025.0,2800.3 1140.0,2800.3" fill="none" stroke="#6f93d6" stroke-width="0.93" opacity="0.5"/>
+<path class="e" data-s="W01.05" data-t="V05" data-k="lv4" d="M910.0,717.0 C1025.0,717.0 1025.0,949.2 1140.0,949.2" fill="none" stroke="#6f93d6" stroke-width="0.93" opacity="0.5"/>
+<path class="e" data-s="W02.01" data-t="V04" data-k="lv4" d="M910.0,751.0 C1025.0,751.0 1025.0,791.5 1140.0,791.5" fill="none" stroke="#6f93d6" stroke-width="1.57" opacity="0.5"/>
+<path class="e" data-s="W02.01" data-t="V07" data-k="lv4" d="M910.0,751.0 C1025.0,751.0 1025.0,1106.8 1140.0,1106.8" fill="none" stroke="#6f93d6" stroke-width="1.57" opacity="0.5"/>
+<path class="e" data-s="W02.02" data-t="V04" data-k="lv4" d="M910.0,778.0 C1025.0,778.0 1025.0,791.5 1140.0,791.5" fill="none" stroke="#6f93d6" stroke-width="1.65" opacity="0.5"/>
+<path class="e" data-s="W02.02" data-t="V15" data-k="lv4" d="M910.0,778.0 C1025.0,778.0 1025.0,1654.2 1140.0,1654.2" fill="none" stroke="#6f93d6" stroke-width="1.32" opacity="0.5"/>
+<path class="e" data-s="W02.02" data-t="V11" data-k="lv4" d="M910.0,778.0 C1025.0,778.0 1025.0,1380.5 1140.0,1380.5" fill="none" stroke="#6f93d6" stroke-width="1.32" opacity="0.5"/>
+<path class="e" data-s="W02.03" data-t="V04" data-k="lv4" d="M910.0,805.0 C1025.0,805.0 1025.0,791.5 1140.0,791.5" fill="none" stroke="#6f93d6" stroke-width="1.27" opacity="0.5"/>
+<path class="e" data-s="W02.03" data-t="V20" data-k="lv4" d="M910.0,805.0 C1025.0,805.0 1025.0,2086.2 1140.0,2086.2" fill="none" stroke="#6f93d6" stroke-width="1.05" opacity="0.5"/>
+<path class="e" data-s="W02.03" data-t="V21" data-k="lv4" d="M910.0,805.0 C1025.0,805.0 1025.0,2144.2 1140.0,2144.2" fill="none" stroke="#6f93d6" stroke-width="1.05" opacity="0.5"/>
+<path class="e" data-s="W02.04" data-t="V04" data-k="lv4" d="M910.0,832.0 C1025.0,832.0 1025.0,791.5 1140.0,791.5" fill="none" stroke="#6f93d6" stroke-width="1.17" opacity="0.5"/>
+<path class="e" data-s="W02.04" data-t="V06" data-k="lv4" d="M910.0,832.0 C1025.0,832.0 1025.0,1007.2 1140.0,1007.2" fill="none" stroke="#6f93d6" stroke-width="0.97" opacity="0.5"/>
+<path class="e" data-s="W02.04" data-t="V07" data-k="lv4" d="M910.0,832.0 C1025.0,832.0 1025.0,1106.8 1140.0,1106.8" fill="none" stroke="#6f93d6" stroke-width="0.97" opacity="0.5"/>
+<path class="e" data-s="W03.01" data-t="V10" data-k="lv4" d="M910.0,903.9 C1025.0,903.9 1025.0,1280.8 1140.0,1280.8" fill="none" stroke="#d9a728" stroke-width="1.28" opacity="0.5"/>
+<path class="e" data-s="W03.01" data-t="V07" data-k="lv4" d="M910.0,903.9 C1025.0,903.9 1025.0,1106.8 1140.0,1106.8" fill="none" stroke="#d9a728" stroke-width="1.28" opacity="0.5"/>
+<path class="e" data-s="W03.02" data-t="V10" data-k="lv4" d="M910.0,930.9 C1025.0,930.9 1025.0,1280.8 1140.0,1280.8" fill="none" stroke="#d9a728" stroke-width="0.82" opacity="0.5"/>
+<path class="e" data-s="W03.02" data-t="V09" data-k="lv4" d="M910.0,930.9 C1025.0,930.9 1025.0,1222.8 1140.0,1222.8" fill="none" stroke="#d9a728" stroke-width="0.72" opacity="0.5"/>
+<path class="e" data-s="W03.02" data-t="V08" data-k="lv4" d="M910.0,930.9 C1025.0,930.9 1025.0,1164.8 1140.0,1164.8" fill="none" stroke="#d9a728" stroke-width="0.72" opacity="0.5"/>
+<path class="e" data-s="W03.03" data-t="V10" data-k="lv4" d="M910.0,957.9 C1025.0,957.9 1025.0,1280.8 1140.0,1280.8" fill="none" stroke="#d9a728" stroke-width="0.76" opacity="0.5"/>
+<path class="e" data-s="W03.03" data-t="V14" data-k="lv4" d="M910.0,957.9 C1025.0,957.9 1025.0,1596.2 1140.0,1596.2" fill="none" stroke="#d9a728" stroke-width="0.68" opacity="0.5"/>
+<path class="e" data-s="W03.03" data-t="V15" data-k="lv4" d="M910.0,957.9 C1025.0,957.9 1025.0,1654.2 1140.0,1654.2" fill="none" stroke="#d9a728" stroke-width="0.68" opacity="0.5"/>
+<path class="e" data-s="W03.04" data-t="V10" data-k="lv4" d="M910.0,991.9 C1025.0,991.9 1025.0,1280.8 1140.0,1280.8" fill="none" stroke="#d9a728" stroke-width="0.77" opacity="0.5"/>
+<path class="e" data-s="W03.04" data-t="V31" data-k="lv4" d="M910.0,991.9 C1025.0,991.9 1025.0,2800.3 1140.0,2800.3" fill="none" stroke="#d9a728" stroke-width="0.69" opacity="0.5"/>
+<path class="e" data-s="W03.04" data-t="V24" data-k="lv4" d="M910.0,991.9 C1025.0,991.9 1025.0,2692.2 1140.0,2692.2" fill="none" stroke="#d9a728" stroke-width="0.69" opacity="0.5"/>
+<path class="e" data-s="W03.05" data-t="V31" data-k="lv4" d="M910.0,1025.9 C1025.0,1025.9 1025.0,2800.3 1140.0,2800.3" fill="none" stroke="#d9a728" stroke-width="0.77" opacity="0.5"/>
+<path class="e" data-s="W03.05" data-t="V24" data-k="lv4" d="M910.0,1025.9 C1025.0,1025.9 1025.0,2692.2 1140.0,2692.2" fill="none" stroke="#d9a728" stroke-width="0.69" opacity="0.5"/>
+<path class="e" data-s="W03.05" data-t="V12" data-k="lv4" d="M910.0,1025.9 C1025.0,1025.9 1025.0,1438.5 1140.0,1438.5" fill="none" stroke="#d9a728" stroke-width="0.69" opacity="0.5"/>
+<path class="e" data-s="W04.01" data-t="V07" data-k="lv4" d="M910.0,1097.8 C1025.0,1097.8 1025.0,1106.8 1140.0,1106.8" fill="none" stroke="#d46a9f" stroke-width="2.25" opacity="0.5"/>
+<path class="e" data-s="W04.01" data-t="V08" data-k="lv4" d="M910.0,1097.8 C1025.0,1097.8 1025.0,1164.8 1140.0,1164.8" fill="none" stroke="#d46a9f" stroke-width="2.25" opacity="0.5"/>
+<path class="e" data-s="W04.02" data-t="V07" data-k="lv4" d="M910.0,1131.8 C1025.0,1131.8 1025.0,1106.8 1140.0,1106.8" fill="none" stroke="#d46a9f" stroke-width="1.50" opacity="0.5"/>
+<path class="e" data-s="W04.02" data-t="V08" data-k="lv4" d="M910.0,1131.8 C1025.0,1131.8 1025.0,1164.8 1140.0,1164.8" fill="none" stroke="#d46a9f" stroke-width="1.50" opacity="0.5"/>
+<path class="e" data-s="W04.03" data-t="V09" data-k="lv4" d="M910.0,1165.8 C1025.0,1165.8 1025.0,1222.8 1140.0,1222.8" fill="none" stroke="#d46a9f" stroke-width="5.01" opacity="0.5"/>
+<path class="e" data-s="W04.03" data-t="V07" data-k="lv4" d="M910.0,1165.8 C1025.0,1165.8 1025.0,1106.8 1140.0,1106.8" fill="none" stroke="#d46a9f" stroke-width="3.69" opacity="0.5"/>
+<path class="e" data-s="W04.03" data-t="V24" data-k="lv4" d="M910.0,1165.8 C1025.0,1165.8 1025.0,2692.2 1140.0,2692.2" fill="none" stroke="#d46a9f" stroke-width="3.69" opacity="0.5"/>
+<path class="e" data-s="W04.04" data-t="V24" data-k="lv4" d="M910.0,1192.8 C1025.0,1192.8 1025.0,2692.2 1140.0,2692.2" fill="none" stroke="#d46a9f" stroke-width="1.22" opacity="0.5"/>
+<path class="e" data-s="W04.04" data-t="V09" data-k="lv4" d="M910.0,1192.8 C1025.0,1192.8 1025.0,1222.8 1140.0,1222.8" fill="none" stroke="#d46a9f" stroke-width="1.22" opacity="0.5"/>
+<path class="e" data-s="W04.05" data-t="V09" data-k="lv4" d="M910.0,1219.8 C1025.0,1219.8 1025.0,1222.8 1140.0,1222.8" fill="none" stroke="#d46a9f" stroke-width="1.71" opacity="0.5"/>
+<path class="e" data-s="W04.05" data-t="V08" data-k="lv4" d="M910.0,1219.8 C1025.0,1219.8 1025.0,1164.8 1140.0,1164.8" fill="none" stroke="#d46a9f" stroke-width="1.71" opacity="0.5"/>
+<path class="e" data-s="W04.06" data-t="V24" data-k="lv4" d="M910.0,1246.8 C1025.0,1246.8 1025.0,2692.2 1140.0,2692.2" fill="none" stroke="#d46a9f" stroke-width="1.02" opacity="0.5"/>
+<path class="e" data-s="W04.06" data-t="V15" data-k="lv4" d="M910.0,1246.8 C1025.0,1246.8 1025.0,1654.2 1140.0,1654.2" fill="none" stroke="#d46a9f" stroke-width="0.87" opacity="0.5"/>
+<path class="e" data-s="W04.06" data-t="V14" data-k="lv4" d="M910.0,1246.8 C1025.0,1246.8 1025.0,1596.2 1140.0,1596.2" fill="none" stroke="#d46a9f" stroke-width="0.87" opacity="0.5"/>
+<path class="e" data-s="W04.07" data-t="V09" data-k="lv4" d="M910.0,1273.8 C1025.0,1273.8 1025.0,1222.8 1140.0,1222.8" fill="none" stroke="#d46a9f" stroke-width="2.65" opacity="0.5"/>
+<path class="e" data-s="W04.07" data-t="V08" data-k="lv4" d="M910.0,1273.8 C1025.0,1273.8 1025.0,1164.8 1140.0,1164.8" fill="none" stroke="#d46a9f" stroke-width="2.65" opacity="0.5"/>
+<path class="e" data-s="W04.08" data-t="V08" data-k="lv4" d="M910.0,1300.8 C1025.0,1300.8 1025.0,1164.8 1140.0,1164.8" fill="none" stroke="#d46a9f" stroke-width="0.63" opacity="0.5"/>
+<path class="e" data-s="W04.08" data-t="V07" data-k="lv4" d="M910.0,1300.8 C1025.0,1300.8 1025.0,1106.8 1140.0,1106.8" fill="none" stroke="#d46a9f" stroke-width="0.63" opacity="0.5"/>
+<path class="e" data-s="W04.09" data-t="V09" data-k="lv4" d="M910.0,1334.8 C1025.0,1334.8 1025.0,1222.8 1140.0,1222.8" fill="none" stroke="#d46a9f" stroke-width="1.21" opacity="0.5"/>
+<path class="e" data-s="W04.09" data-t="V13" data-k="lv4" d="M910.0,1334.8 C1025.0,1334.8 1025.0,1538.2 1140.0,1538.2" fill="none" stroke="#d46a9f" stroke-width="1.21" opacity="0.5"/>
+<path class="e" data-s="W04.10" data-t="V09" data-k="lv4" d="M910.0,1368.8 C1025.0,1368.8 1025.0,1222.8 1140.0,1222.8" fill="none" stroke="#d46a9f" stroke-width="0.88" opacity="0.5"/>
+<path class="e" data-s="W04.10" data-t="V07" data-k="lv4" d="M910.0,1368.8 C1025.0,1368.8 1025.0,1106.8 1140.0,1106.8" fill="none" stroke="#d46a9f" stroke-width="0.88" opacity="0.5"/>
+<path class="e" data-s="W04.11" data-t="V24" data-k="lv4" d="M910.0,1395.8 C1025.0,1395.8 1025.0,2692.2 1140.0,2692.2" fill="none" stroke="#d46a9f" stroke-width="0.84" opacity="0.5"/>
+<path class="e" data-s="W04.11" data-t="V10" data-k="lv4" d="M910.0,1395.8 C1025.0,1395.8 1025.0,1280.8 1140.0,1280.8" fill="none" stroke="#d46a9f" stroke-width="0.74" opacity="0.5"/>
+<path class="e" data-s="W04.11" data-t="V07" data-k="lv4" d="M910.0,1395.8 C1025.0,1395.8 1025.0,1106.8 1140.0,1106.8" fill="none" stroke="#d46a9f" stroke-width="0.74" opacity="0.5"/>
+<path class="e" data-s="W05.01" data-t="V07" data-k="lv4" d="M910.0,1422.8 C1025.0,1422.8 1025.0,1106.8 1140.0,1106.8" fill="none" stroke="#d46a9f" stroke-width="3.37" opacity="0.5"/>
+<path class="e" data-s="W05.01" data-t="V01" data-k="lv4" d="M910.0,1422.8 C1025.0,1422.8 1025.0,617.5 1140.0,617.5" fill="none" stroke="#d46a9f" stroke-width="3.37" opacity="0.5"/>
+<path class="e" data-s="W05.02" data-t="V07" data-k="lv4" d="M910.0,1449.8 C1025.0,1449.8 1025.0,1106.8 1140.0,1106.8" fill="none" stroke="#d46a9f" stroke-width="1.88" opacity="0.5"/>
+<path class="e" data-s="W05.02" data-t="V08" data-k="lv4" d="M910.0,1449.8 C1025.0,1449.8 1025.0,1164.8 1140.0,1164.8" fill="none" stroke="#d46a9f" stroke-width="1.88" opacity="0.5"/>
+<path class="e" data-s="W05.03" data-t="V07" data-k="lv4" d="M910.0,1476.8 C1025.0,1476.8 1025.0,1106.8 1140.0,1106.8" fill="none" stroke="#d46a9f" stroke-width="1.27" opacity="0.5"/>
+<path class="e" data-s="W05.03" data-t="V08" data-k="lv4" d="M910.0,1476.8 C1025.0,1476.8 1025.0,1164.8 1140.0,1164.8" fill="none" stroke="#d46a9f" stroke-width="1.05" opacity="0.5"/>
+<path class="e" data-s="W05.03" data-t="V34" data-k="lv4" d="M910.0,1476.8 C1025.0,1476.8 1025.0,2908.5 1140.0,2908.5" fill="none" stroke="#d46a9f" stroke-width="1.05" opacity="0.5"/>
+<path class="e" data-s="W05.04" data-t="V07" data-k="lv4" d="M910.0,1503.8 C1025.0,1503.8 1025.0,1106.8 1140.0,1106.8" fill="none" stroke="#d46a9f" stroke-width="2.47" opacity="0.5"/>
+<path class="e" data-s="W05.04" data-t="V31" data-k="lv4" d="M910.0,1503.8 C1025.0,1503.8 1025.0,2800.3 1140.0,2800.3" fill="none" stroke="#d46a9f" stroke-width="1.89" opacity="0.5"/>
+<path class="e" data-s="W05.04" data-t="V12" data-k="lv4" d="M910.0,1503.8 C1025.0,1503.8 1025.0,1438.5 1140.0,1438.5" fill="none" stroke="#d46a9f" stroke-width="1.89" opacity="0.5"/>
+<path class="e" data-s="W05.05" data-t="V07" data-k="lv4" d="M910.0,1537.8 C1025.0,1537.8 1025.0,1106.8 1140.0,1106.8" fill="none" stroke="#d46a9f" stroke-width="1.93" opacity="0.5"/>
+<path class="e" data-s="W05.05" data-t="V31" data-k="lv4" d="M910.0,1537.8 C1025.0,1537.8 1025.0,2800.3 1140.0,2800.3" fill="none" stroke="#d46a9f" stroke-width="1.93" opacity="0.5"/>
+<path class="e" data-s="W05.06" data-t="V07" data-k="lv4" d="M910.0,1571.8 C1025.0,1571.8 1025.0,1106.8 1140.0,1106.8" fill="none" stroke="#d46a9f" stroke-width="1.10" opacity="0.5"/>
+<path class="e" data-s="W05.06" data-t="V08" data-k="lv4" d="M910.0,1571.8 C1025.0,1571.8 1025.0,1164.8 1140.0,1164.8" fill="none" stroke="#d46a9f" stroke-width="0.92" opacity="0.5"/>
+<path class="e" data-s="W05.06" data-t="V06" data-k="lv4" d="M910.0,1571.8 C1025.0,1571.8 1025.0,1007.2 1140.0,1007.2" fill="none" stroke="#d46a9f" stroke-width="0.92" opacity="0.5"/>
+<path class="e" data-s="W05.07" data-t="V07" data-k="lv4" d="M910.0,1598.8 C1025.0,1598.8 1025.0,1106.8 1140.0,1106.8" fill="none" stroke="#d46a9f" stroke-width="1.70" opacity="0.5"/>
+<path class="e" data-s="W05.07" data-t="V09" data-k="lv4" d="M910.0,1598.8 C1025.0,1598.8 1025.0,1222.8 1140.0,1222.8" fill="none" stroke="#d46a9f" stroke-width="1.35" opacity="0.5"/>
+<path class="e" data-s="W05.07" data-t="V14" data-k="lv4" d="M910.0,1598.8 C1025.0,1598.8 1025.0,1596.2 1140.0,1596.2" fill="none" stroke="#d46a9f" stroke-width="1.35" opacity="0.5"/>
+<path class="e" data-s="W06.01" data-t="V13" data-k="lv4" d="M910.0,1670.7 C1025.0,1670.7 1025.0,1538.2 1140.0,1538.2" fill="none" stroke="#e0894a" stroke-width="1.31" opacity="0.5"/>
+<path class="e" data-s="W06.01" data-t="V14" data-k="lv4" d="M910.0,1670.7 C1025.0,1670.7 1025.0,1596.2 1140.0,1596.2" fill="none" stroke="#e0894a" stroke-width="1.08" opacity="0.5"/>
+<path class="e" data-s="W06.01" data-t="V19" data-k="lv4" d="M910.0,1670.7 C1025.0,1670.7 1025.0,1978.0 1140.0,1978.0" fill="none" stroke="#e0894a" stroke-width="1.08" opacity="0.5"/>
+<path class="e" data-s="W06.02" data-t="V13" data-k="lv4" d="M910.0,1697.7 C1025.0,1697.7 1025.0,1538.2 1140.0,1538.2" fill="none" stroke="#e0894a" stroke-width="1.59" opacity="0.5"/>
+<path class="e" data-s="W06.02" data-t="V08" data-k="lv4" d="M910.0,1697.7 C1025.0,1697.7 1025.0,1164.8 1140.0,1164.8" fill="none" stroke="#e0894a" stroke-width="1.59" opacity="0.5"/>
+<path class="e" data-s="W06.03" data-t="V13" data-k="lv4" d="M910.0,1724.7 C1025.0,1724.7 1025.0,1538.2 1140.0,1538.2" fill="none" stroke="#e0894a" stroke-width="1.17" opacity="0.5"/>
+<path class="e" data-s="W06.03" data-t="V03" data-k="lv4" d="M910.0,1724.7 C1025.0,1724.7 1025.0,733.5 1140.0,733.5" fill="none" stroke="#e0894a" stroke-width="0.97" opacity="0.5"/>
+<path class="e" data-s="W06.03" data-t="V08" data-k="lv4" d="M910.0,1724.7 C1025.0,1724.7 1025.0,1164.8 1140.0,1164.8" fill="none" stroke="#e0894a" stroke-width="0.97" opacity="0.5"/>
+<path class="e" data-s="W06.04" data-t="V14" data-k="lv4" d="M910.0,1751.7 C1025.0,1751.7 1025.0,1596.2 1140.0,1596.2" fill="none" stroke="#e0894a" stroke-width="1.32" opacity="0.5"/>
+<path class="e" data-s="W06.04" data-t="V15" data-k="lv4" d="M910.0,1751.7 C1025.0,1751.7 1025.0,1654.2 1140.0,1654.2" fill="none" stroke="#e0894a" stroke-width="1.32" opacity="0.5"/>
+<path class="e" data-s="W06.05" data-t="V14" data-k="lv4" d="M910.0,1778.7 C1025.0,1778.7 1025.0,1596.2 1140.0,1596.2" fill="none" stroke="#e0894a" stroke-width="1.37" opacity="0.5"/>
+<path class="e" data-s="W06.05" data-t="V19" data-k="lv4" d="M910.0,1778.7 C1025.0,1778.7 1025.0,1978.0 1140.0,1978.0" fill="none" stroke="#e0894a" stroke-width="1.11" opacity="0.5"/>
+<path class="e" data-s="W06.05" data-t="V13" data-k="lv4" d="M910.0,1778.7 C1025.0,1778.7 1025.0,1538.2 1140.0,1538.2" fill="none" stroke="#e0894a" stroke-width="1.11" opacity="0.5"/>
+<path class="e" data-s="W06.06" data-t="V14" data-k="lv4" d="M910.0,1805.7 C1025.0,1805.7 1025.0,1596.2 1140.0,1596.2" fill="none" stroke="#e0894a" stroke-width="0.67" opacity="0.5"/>
+<path class="e" data-s="W06.06" data-t="V15" data-k="lv4" d="M910.0,1805.7 C1025.0,1805.7 1025.0,1654.2 1140.0,1654.2" fill="none" stroke="#e0894a" stroke-width="0.67" opacity="0.5"/>
+<path class="e" data-s="W06.07" data-t="V13" data-k="lv4" d="M910.0,1839.7 C1025.0,1839.7 1025.0,1538.2 1140.0,1538.2" fill="none" stroke="#e0894a" stroke-width="0.56" opacity="0.5"/>
+<path class="e" data-s="W06.07" data-t="V09" data-k="lv4" d="M910.0,1839.7 C1025.0,1839.7 1025.0,1222.8 1140.0,1222.8" fill="none" stroke="#e0894a" stroke-width="0.56" opacity="0.5"/>
+<path class="e" data-s="W06.08" data-t="V16" data-k="lv4" d="M910.0,1873.7 C1025.0,1873.7 1025.0,1712.2 1140.0,1712.2" fill="none" stroke="#e0894a" stroke-width="0.71" opacity="0.5"/>
+<path class="e" data-s="W06.08" data-t="V15" data-k="lv4" d="M910.0,1873.7 C1025.0,1873.7 1025.0,1654.2 1140.0,1654.2" fill="none" stroke="#e0894a" stroke-width="0.65" opacity="0.5"/>
+<path class="e" data-s="W06.08" data-t="V18" data-k="lv4" d="M910.0,1873.7 C1025.0,1873.7 1025.0,1869.8 1140.0,1869.8" fill="none" stroke="#e0894a" stroke-width="0.65" opacity="0.5"/>
+<path class="e" data-s="W07.01" data-t="V11" data-k="lv4" d="M910.0,1900.7 C1025.0,1900.7 1025.0,1380.5 1140.0,1380.5" fill="none" stroke="#e0894a" stroke-width="1.43" opacity="0.5"/>
+<path class="e" data-s="W07.01" data-t="V12" data-k="lv4" d="M910.0,1900.7 C1025.0,1900.7 1025.0,1438.5 1140.0,1438.5" fill="none" stroke="#e0894a" stroke-width="1.43" opacity="0.5"/>
+<path class="e" data-s="W07.02" data-t="V11" data-k="lv4" d="M910.0,1927.7 C1025.0,1927.7 1025.0,1380.5 1140.0,1380.5" fill="none" stroke="#e0894a" stroke-width="1.16" opacity="0.5"/>
+<path class="e" data-s="W07.02" data-t="V15" data-k="lv4" d="M910.0,1927.7 C1025.0,1927.7 1025.0,1654.2 1140.0,1654.2" fill="none" stroke="#e0894a" stroke-width="1.16" opacity="0.5"/>
+<path class="e" data-s="W07.03" data-t="V11" data-k="lv4" d="M910.0,1954.7 C1025.0,1954.7 1025.0,1380.5 1140.0,1380.5" fill="none" stroke="#e0894a" stroke-width="1.07" opacity="0.5"/>
+<path class="e" data-s="W07.03" data-t="V13" data-k="lv4" d="M910.0,1954.7 C1025.0,1954.7 1025.0,1538.2 1140.0,1538.2" fill="none" stroke="#e0894a" stroke-width="1.07" opacity="0.5"/>
+<path class="e" data-s="W07.04" data-t="V12" data-k="lv4" d="M910.0,1981.7 C1025.0,1981.7 1025.0,1438.5 1140.0,1438.5" fill="none" stroke="#e0894a" stroke-width="1.30" opacity="0.5"/>
+<path class="e" data-s="W07.04" data-t="V03" data-k="lv4" d="M910.0,1981.7 C1025.0,1981.7 1025.0,733.5 1140.0,733.5" fill="none" stroke="#e0894a" stroke-width="1.30" opacity="0.5"/>
+<path class="e" data-s="W08.01" data-t="V19" data-k="lv4" d="M910.0,2053.6 C1025.0,2053.6 1025.0,1978.0 1140.0,1978.0" fill="none" stroke="#52a98a" stroke-width="0.76" opacity="0.5"/>
+<path class="e" data-s="W08.01" data-t="V13" data-k="lv4" d="M910.0,2053.6 C1025.0,2053.6 1025.0,1538.2 1140.0,1538.2" fill="none" stroke="#52a98a" stroke-width="0.76" opacity="0.5"/>
+<path class="e" data-s="W08.02" data-t="V19" data-k="lv4" d="M910.0,2080.6 C1025.0,2080.6 1025.0,1978.0 1140.0,1978.0" fill="none" stroke="#52a98a" stroke-width="0.83" opacity="0.5"/>
+<path class="e" data-s="W08.02" data-t="V13" data-k="lv4" d="M910.0,2080.6 C1025.0,2080.6 1025.0,1538.2 1140.0,1538.2" fill="none" stroke="#52a98a" stroke-width="0.73" opacity="0.5"/>
+<path class="e" data-s="W08.02" data-t="V04" data-k="lv4" d="M910.0,2080.6 C1025.0,2080.6 1025.0,791.5 1140.0,791.5" fill="none" stroke="#52a98a" stroke-width="0.73" opacity="0.5"/>
+<path class="e" data-s="W08.03" data-t="V19" data-k="lv4" d="M910.0,2107.6 C1025.0,2107.6 1025.0,1978.0 1140.0,1978.0" fill="none" stroke="#52a98a" stroke-width="0.85" opacity="0.5"/>
+<path class="e" data-s="W08.03" data-t="V06" data-k="lv4" d="M910.0,2107.6 C1025.0,2107.6 1025.0,1007.2 1140.0,1007.2" fill="none" stroke="#52a98a" stroke-width="0.75" opacity="0.5"/>
+<path class="e" data-s="W08.03" data-t="V20" data-k="lv4" d="M910.0,2107.6 C1025.0,2107.6 1025.0,2086.2 1140.0,2086.2" fill="none" stroke="#52a98a" stroke-width="0.75" opacity="0.5"/>
+<path class="e" data-s="W10.01" data-t="V20" data-k="lv4" d="M910.0,2134.6 C1025.0,2134.6 1025.0,2086.2 1140.0,2086.2" fill="none" stroke="#52a98a" stroke-width="1.31" opacity="0.5"/>
+<path class="e" data-s="W10.01" data-t="V19" data-k="lv4" d="M910.0,2134.6 C1025.0,2134.6 1025.0,1978.0 1140.0,1978.0" fill="none" stroke="#52a98a" stroke-width="1.31" opacity="0.5"/>
+<path class="e" data-s="W10.02" data-t="V20" data-k="lv4" d="M910.0,2161.6 C1025.0,2161.6 1025.0,2086.2 1140.0,2086.2" fill="none" stroke="#52a98a" stroke-width="1.54" opacity="0.5"/>
+<path class="e" data-s="W10.02" data-t="V06" data-k="lv4" d="M910.0,2161.6 C1025.0,2161.6 1025.0,1007.2 1140.0,1007.2" fill="none" stroke="#52a98a" stroke-width="1.24" opacity="0.5"/>
+<path class="e" data-s="W10.02" data-t="V23" data-k="lv4" d="M910.0,2161.6 C1025.0,2161.6 1025.0,2301.8 1140.0,2301.8" fill="none" stroke="#52a98a" stroke-width="1.24" opacity="0.5"/>
+<path class="e" data-s="W10.03" data-t="V20" data-k="lv4" d="M910.0,2188.6 C1025.0,2188.6 1025.0,2086.2 1140.0,2086.2" fill="none" stroke="#52a98a" stroke-width="0.66" opacity="0.5"/>
+<path class="e" data-s="W10.03" data-t="V21" data-k="lv4" d="M910.0,2188.6 C1025.0,2188.6 1025.0,2144.2 1140.0,2144.2" fill="none" stroke="#52a98a" stroke-width="0.61" opacity="0.5"/>
+<path class="e" data-s="W10.03" data-t="V04" data-k="lv4" d="M910.0,2188.6 C1025.0,2188.6 1025.0,791.5 1140.0,791.5" fill="none" stroke="#52a98a" stroke-width="0.61" opacity="0.5"/>
+<path class="e" data-s="W09.01" data-t="V17" data-k="lv4" d="M910.0,2260.5 C1025.0,2260.5 1025.0,1811.8 1140.0,1811.8" fill="none" stroke="#8a6fc0" stroke-width="2.02" opacity="0.5"/>
+<path class="e" data-s="W09.01" data-t="V08" data-k="lv4" d="M910.0,2260.5 C1025.0,2260.5 1025.0,1164.8 1140.0,1164.8" fill="none" stroke="#8a6fc0" stroke-width="1.58" opacity="0.5"/>
+<path class="e" data-s="W09.01" data-t="V18" data-k="lv4" d="M910.0,2260.5 C1025.0,2260.5 1025.0,1869.8 1140.0,1869.8" fill="none" stroke="#8a6fc0" stroke-width="1.58" opacity="0.5"/>
+<path class="e" data-s="W09.02" data-t="V17" data-k="lv4" d="M910.0,2287.5 C1025.0,2287.5 1025.0,1811.8 1140.0,1811.8" fill="none" stroke="#8a6fc0" stroke-width="0.80" opacity="0.5"/>
+<path class="e" data-s="W09.02" data-t="V21" data-k="lv4" d="M910.0,2287.5 C1025.0,2287.5 1025.0,2144.2 1140.0,2144.2" fill="none" stroke="#8a6fc0" stroke-width="0.80" opacity="0.5"/>
+<path class="e" data-s="W09.03" data-t="V18" data-k="lv4" d="M910.0,2314.5 C1025.0,2314.5 1025.0,1869.8 1140.0,1869.8" fill="none" stroke="#8a6fc0" stroke-width="1.74" opacity="0.5"/>
+<path class="e" data-s="W09.03" data-t="V17" data-k="lv4" d="M910.0,2314.5 C1025.0,2314.5 1025.0,1811.8 1140.0,1811.8" fill="none" stroke="#8a6fc0" stroke-width="1.74" opacity="0.5"/>
+<path class="e" data-s="W09.04" data-t="V18" data-k="lv4" d="M910.0,2341.5 C1025.0,2341.5 1025.0,1869.8 1140.0,1869.8" fill="none" stroke="#8a6fc0" stroke-width="1.01" opacity="0.5"/>
+<path class="e" data-s="W09.04" data-t="V17" data-k="lv4" d="M910.0,2341.5 C1025.0,2341.5 1025.0,1811.8 1140.0,1811.8" fill="none" stroke="#8a6fc0" stroke-width="1.01" opacity="0.5"/>
+<path class="e" data-s="W09.05" data-t="V18" data-k="lv4" d="M910.0,2368.5 C1025.0,2368.5 1025.0,1869.8 1140.0,1869.8" fill="none" stroke="#8a6fc0" stroke-width="1.27" opacity="0.5"/>
+<path class="e" data-s="W09.05" data-t="V17" data-k="lv4" d="M910.0,2368.5 C1025.0,2368.5 1025.0,1811.8 1140.0,1811.8" fill="none" stroke="#8a6fc0" stroke-width="1.04" opacity="0.5"/>
+<path class="e" data-s="W09.05" data-t="V07" data-k="lv4" d="M910.0,2368.5 C1025.0,2368.5 1025.0,1106.8 1140.0,1106.8" fill="none" stroke="#8a6fc0" stroke-width="1.04" opacity="0.5"/>
+<path class="e" data-s="W11.01" data-t="V21" data-k="lv4" d="M910.0,2395.5 C1025.0,2395.5 1025.0,2144.2 1140.0,2144.2" fill="none" stroke="#8a6fc0" stroke-width="0.86" opacity="0.5"/>
+<path class="e" data-s="W11.01" data-t="V17" data-k="lv4" d="M910.0,2395.5 C1025.0,2395.5 1025.0,1811.8 1140.0,1811.8" fill="none" stroke="#8a6fc0" stroke-width="0.86" opacity="0.5"/>
+<path class="e" data-s="W11.02" data-t="V21" data-k="lv4" d="M910.0,2422.5 C1025.0,2422.5 1025.0,2144.2 1140.0,2144.2" fill="none" stroke="#8a6fc0" stroke-width="0.74" opacity="0.5"/>
+<path class="e" data-s="W11.02" data-t="V22" data-k="lv4" d="M910.0,2422.5 C1025.0,2422.5 1025.0,2243.8 1140.0,2243.8" fill="none" stroke="#8a6fc0" stroke-width="0.74" opacity="0.5"/>
+<path class="e" data-s="W11.03" data-t="V21" data-k="lv4" d="M910.0,2449.5 C1025.0,2449.5 1025.0,2144.2 1140.0,2144.2" fill="none" stroke="#8a6fc0" stroke-width="0.67" opacity="0.5"/>
+<path class="e" data-s="W11.03" data-t="V19" data-k="lv4" d="M910.0,2449.5 C1025.0,2449.5 1025.0,1978.0 1140.0,1978.0" fill="none" stroke="#8a6fc0" stroke-width="0.67" opacity="0.5"/>
+<path class="e" data-s="W12.01" data-t="V22" data-k="lv4" d="M910.0,2521.4 C1025.0,2521.4 1025.0,2243.8 1140.0,2243.8" fill="none" stroke="#7a8aa0" stroke-width="0.67" opacity="0.5"/>
+<path class="e" data-s="W12.01" data-t="V12" data-k="lv4" d="M910.0,2521.4 C1025.0,2521.4 1025.0,1438.5 1140.0,1438.5" fill="none" stroke="#7a8aa0" stroke-width="0.67" opacity="0.5"/>
+<path class="e" data-s="W12.02" data-t="V22" data-k="lv4" d="M910.0,2548.4 C1025.0,2548.4 1025.0,2243.8 1140.0,2243.8" fill="none" stroke="#7a8aa0" stroke-width="1.15" opacity="0.5"/>
+<path class="e" data-s="W12.02" data-t="V12" data-k="lv4" d="M910.0,2548.4 C1025.0,2548.4 1025.0,1438.5 1140.0,1438.5" fill="none" stroke="#7a8aa0" stroke-width="1.15" opacity="0.5"/>
+<path class="e" data-s="W12.03" data-t="V23" data-k="lv4" d="M910.0,2582.4 C1025.0,2582.4 1025.0,2301.8 1140.0,2301.8" fill="none" stroke="#7a8aa0" stroke-width="0.87" opacity="0.5"/>
+<path class="e" data-s="W12.03" data-t="V22" data-k="lv4" d="M910.0,2582.4 C1025.0,2582.4 1025.0,2243.8 1140.0,2243.8" fill="none" stroke="#7a8aa0" stroke-width="0.87" opacity="0.5"/>
+<path class="e" data-s="W12.04" data-t="V22" data-k="lv4" d="M910.0,2616.4 C1025.0,2616.4 1025.0,2243.8 1140.0,2243.8" fill="none" stroke="#7a8aa0" stroke-width="0.93" opacity="0.5"/>
+<path class="e" data-s="W12.04" data-t="V12" data-k="lv4" d="M910.0,2616.4 C1025.0,2616.4 1025.0,1438.5 1140.0,1438.5" fill="none" stroke="#7a8aa0" stroke-width="0.80" opacity="0.5"/>
+<path class="e" data-s="W12.04" data-t="V34" data-k="lv4" d="M910.0,2616.4 C1025.0,2616.4 1025.0,2908.5 1140.0,2908.5" fill="none" stroke="#7a8aa0" stroke-width="0.80" opacity="0.5"/>
+<path class="e" data-s="W13.01" data-t="V12" data-k="lv4" d="M910.0,2643.4 C1025.0,2643.4 1025.0,1438.5 1140.0,1438.5" fill="none" stroke="#7a8aa0" stroke-width="2.13" opacity="0.5"/>
+<path class="e" data-s="W13.01" data-t="V31" data-k="lv4" d="M910.0,2643.4 C1025.0,2643.4 1025.0,2800.3 1140.0,2800.3" fill="none" stroke="#7a8aa0" stroke-width="2.13" opacity="0.5"/>
+<path class="e" data-s="W13.02" data-t="V12" data-k="lv4" d="M910.0,2670.4 C1025.0,2670.4 1025.0,1438.5 1140.0,1438.5" fill="none" stroke="#7a8aa0" stroke-width="0.87" opacity="0.5"/>
+<path class="e" data-s="W13.03" data-t="V12" data-k="lv4" d="M910.0,2697.4 C1025.0,2697.4 1025.0,1438.5 1140.0,1438.5" fill="none" stroke="#7a8aa0" stroke-width="1.97" opacity="0.5"/>
+<path class="e" data-s="W13.03" data-t="V31" data-k="lv4" d="M910.0,2697.4 C1025.0,2697.4 1025.0,2800.3 1140.0,2800.3" fill="none" stroke="#7a8aa0" stroke-width="1.97" opacity="0.5"/>
+<path class="e" data-s="W13.04" data-t="V12" data-k="lv4" d="M910.0,2724.4 C1025.0,2724.4 1025.0,1438.5 1140.0,1438.5" fill="none" stroke="#7a8aa0" stroke-width="1.78" opacity="0.5"/>
+<path class="e" data-s="W13.04" data-t="V22" data-k="lv4" d="M910.0,2724.4 C1025.0,2724.4 1025.0,2243.8 1140.0,2243.8" fill="none" stroke="#7a8aa0" stroke-width="1.78" opacity="0.5"/>
+<path class="e" data-s="W13.05" data-t="V31" data-k="lv4" d="M910.0,2751.4 C1025.0,2751.4 1025.0,2800.3 1140.0,2800.3" fill="none" stroke="#7a8aa0" stroke-width="1.05" opacity="0.5"/>
+<path class="e" data-s="W13.05" data-t="V12" data-k="lv4" d="M910.0,2751.4 C1025.0,2751.4 1025.0,1438.5 1140.0,1438.5" fill="none" stroke="#7a8aa0" stroke-width="1.05" opacity="0.5"/>
+<path class="e" data-s="W13.06" data-t="V12" data-k="lv4" d="M910.0,2778.4 C1025.0,2778.4 1025.0,1438.5 1140.0,1438.5" fill="none" stroke="#7a8aa0" stroke-width="0.69" opacity="0.5"/>
+<path class="e" data-s="W13.06" data-t="V34" data-k="lv4" d="M910.0,2778.4 C1025.0,2778.4 1025.0,2908.5 1140.0,2908.5" fill="none" stroke="#7a8aa0" stroke-width="0.64" opacity="0.5"/>
+<path class="e" data-s="W13.06" data-t="V31" data-k="lv4" d="M910.0,2778.4 C1025.0,2778.4 1025.0,2800.3 1140.0,2800.3" fill="none" stroke="#7a8aa0" stroke-width="0.64" opacity="0.5"/>
+<path class="e" data-s="W14.01" data-t="V34" data-k="lv4" d="M910.0,2985.3 C1025.0,2985.3 1025.0,2908.5 1140.0,2908.5" fill="none" stroke="#d06b6b" stroke-width="0.83" opacity="0.5"/>
+<path class="e" data-s="W14.01" data-t="V03" data-k="lv4" d="M910.0,2985.3 C1025.0,2985.3 1025.0,733.5 1140.0,733.5" fill="none" stroke="#d06b6b" stroke-width="0.73" opacity="0.5"/>
+<path class="e" data-s="W14.01" data-t="V35" data-k="lv4" d="M910.0,2985.3 C1025.0,2985.3 1025.0,2966.5 1140.0,2966.5" fill="none" stroke="#d06b6b" stroke-width="0.73" opacity="0.5"/>
+<path class="e" data-s="W14.02" data-t="V19" data-k="lv4" d="M910.0,3012.3 C1025.0,3012.3 1025.0,1978.0 1140.0,1978.0" fill="none" stroke="#d06b6b" stroke-width="0.60" opacity="0.5"/>
+<path class="e" data-s="W14.02" data-t="V34" data-k="lv4" d="M910.0,3012.3 C1025.0,3012.3 1025.0,2908.5 1140.0,2908.5" fill="none" stroke="#d06b6b" stroke-width="0.57" opacity="0.5"/>
+<path class="e" data-s="W14.02" data-t="V21" data-k="lv4" d="M910.0,3012.3 C1025.0,3012.3 1025.0,2144.2 1140.0,2144.2" fill="none" stroke="#d06b6b" stroke-width="0.57" opacity="0.5"/>
+<path class="e" data-s="B01" data-t="V12" data-k="lvx" d="M910.0,2805.4 C1025.0,2805.4 1025.0,1438.5 1140.0,1438.5" fill="none" stroke="#c0a870" stroke-width="2.83" opacity="0.65"/>
+<path class="e" data-s="B01" data-t="V31" data-k="lvx" d="M910.0,2805.4 C1025.0,2805.4 1025.0,2800.3 1140.0,2800.3" fill="none" stroke="#c0a870" stroke-width="2.83" opacity="0.65"/>
+<path class="e" data-s="B02" data-t="V12" data-k="lvx" d="M910.0,2832.4 C1025.0,2832.4 1025.0,1438.5 1140.0,1438.5" fill="none" stroke="#c0a870" stroke-width="2.05" opacity="0.65"/>
+<path class="e" data-s="B03" data-t="V12" data-k="lvx" d="M910.0,2859.4 C1025.0,2859.4 1025.0,1438.5 1140.0,1438.5" fill="none" stroke="#c0a870" stroke-width="1.68" opacity="0.65"/>
+<path class="e" data-s="B03" data-t="V31" data-k="lvx" d="M910.0,2859.4 C1025.0,2859.4 1025.0,2800.3 1140.0,2800.3" fill="none" stroke="#c0a870" stroke-width="1.68" opacity="0.65"/>
+<path class="e" data-s="B04" data-t="V12" data-k="lvx" d="M910.0,2886.4 C1025.0,2886.4 1025.0,1438.5 1140.0,1438.5" fill="none" stroke="#c0a870" stroke-width="2.59" opacity="0.65"/>
+<path class="e" data-s="B05" data-t="V22" data-k="lvx" d="M910.0,2913.4 C1025.0,2913.4 1025.0,2243.8 1140.0,2243.8" fill="none" stroke="#c0a870" stroke-width="1.16" opacity="0.65"/>
+<path class="e" data-s="B05" data-t="V12" data-k="lvx" d="M910.0,2913.4 C1025.0,2913.4 1025.0,1438.5 1140.0,1438.5" fill="none" stroke="#c0a870" stroke-width="1.16" opacity="0.65"/>
+<path class="e" data-s="I1" data-t="X01" data-k="lvx" d="M910.0,3039.3 C1025.0,3039.3 1025.0,3024.5 1140.0,3024.5" fill="none" stroke="#c0a870" stroke-width="1.06" opacity="0.65"/>
+<path class="e" data-s="I2" data-t="V34" data-k="lvx" d="M910.0,3066.3 C1025.0,3066.3 1025.0,2908.5 1140.0,2908.5" fill="none" stroke="#c0a870" stroke-width="6.60" opacity="0.65"/>
+<path class="e" data-s="I3" data-t="V09" data-k="lvx" d="M910.0,3093.3 C1025.0,3093.3 1025.0,1222.8 1140.0,1222.8" fill="none" stroke="#c0a870" stroke-width="1.39" opacity="0.65"/>
+<path class="e" data-s="I3" data-t="V08" data-k="lvx" d="M910.0,3093.3 C1025.0,3093.3 1025.0,1164.8 1140.0,1164.8" fill="none" stroke="#c0a870" stroke-width="1.39" opacity="0.65"/>
+<path class="e" data-s="I4" data-t="V17" data-k="lvx" d="M910.0,3120.3 C1025.0,3120.3 1025.0,1811.8 1140.0,1811.8" fill="none" stroke="#c0a870" stroke-width="2.07" opacity="0.65"/>
+<path class="e" data-s="I51" data-t="V24" data-k="lvx" d="M910.0,3192.2 C1025.0,3192.2 1025.0,2692.2 1140.0,2692.2" fill="none" stroke="#c0a870" stroke-width="0.86" opacity="0.65"/>
+<path class="e" data-s="I52" data-t="X02" data-k="lvx" d="M910.0,3219.2 C1025.0,3219.2 1025.0,2476.5 1140.0,2476.5" fill="none" stroke="#c0a870" stroke-width="0.77" opacity="0.65"/>
+<path class="e" data-s="I53" data-t="X03" data-k="lvx" d="M910.0,3246.2 C1025.0,3246.2 1025.0,2534.5 1140.0,2534.5" fill="none" stroke="#c0a870" stroke-width="0.79" opacity="0.65"/>
+<path class="e" data-s="I7" data-t="X03" data-k="lvx" d="M910.0,3273.2 C1025.0,3273.2 1025.0,2534.5 1140.0,2534.5" fill="none" stroke="#c0a870" stroke-width="0.66" opacity="0.65"/>
+<path class="e" data-s="I61" data-t="V36" data-k="lvx" d="M910.0,3300.2 C1025.0,3300.2 1025.0,2368.3 1140.0,2368.3" fill="none" stroke="#c0a870" stroke-width="0.74" opacity="0.65"/>
+<path class="e" data-s="I62" data-t="V36" data-k="lvx" d="M910.0,3327.2 C1025.0,3327.2 1025.0,2368.3 1140.0,2368.3" fill="none" stroke="#d9c9a0" stroke-width="0.60" opacity="0.65"/>
+<path class="e" data-s="I63" data-t="X04" data-k="lvx" d="M910.0,3354.2 C1025.0,3354.2 1025.0,2592.5 1140.0,2592.5" fill="none" stroke="#c0a870" stroke-width="0.65" opacity="0.65"/>
+<path class="e" data-s="I64" data-t="V36" data-k="lvx" d="M910.0,3381.2 C1025.0,3381.2 1025.0,2368.3 1140.0,2368.3" fill="none" stroke="#d9c9a0" stroke-width="0.60" opacity="0.65"/>
+<path class="e" data-s="I65" data-t="V36" data-k="lvx" d="M910.0,3408.2 C1025.0,3408.2 1025.0,2368.3 1140.0,2368.3" fill="none" stroke="#d9c9a0" stroke-width="0.60" opacity="0.65"/>
+<path class="e" data-s="I66" data-t="X03" data-k="lvx" d="M910.0,3435.2 C1025.0,3435.2 1025.0,2534.5 1140.0,2534.5" fill="none" stroke="#d9c9a0" stroke-width="0.60" opacity="0.65"/>
+<path class="e" data-s="O01" data-t="X06" data-k="lvx" d="M910.0,3507.1 C1025.0,3507.1 1025.0,3671.5 1140.0,3671.5" fill="none" stroke="#c0a870" stroke-width="0.78" opacity="0.65"/>
+<path class="e" data-s="O02" data-t="X06" data-k="lvx" d="M910.0,3534.1 C1025.0,3534.1 1025.0,3671.5 1140.0,3671.5" fill="none" stroke="#c0a870" stroke-width="0.77" opacity="0.65"/>
+<path class="e" data-s="S01" data-t="X05" data-k="lvx" d="M910.0,3606.0 C1025.0,3606.0 1025.0,3571.8 1140.0,3571.8" fill="none" stroke="#c0a870" stroke-width="2.51" opacity="0.65"/>
+<path class="e" data-s="S02" data-t="V30" data-k="lvx" d="M910.0,3633.0 C1025.0,3633.0 1025.0,3513.8 1140.0,3513.8" fill="none" stroke="#c0a870" stroke-width="0.80" opacity="0.65"/>
+<path class="e" data-s="S03" data-t="V30" data-k="lvx" d="M910.0,3660.0 C1025.0,3660.0 1025.0,3513.8 1140.0,3513.8" fill="none" stroke="#c0a870" stroke-width="1.33" opacity="0.65"/>
+<path class="e" data-s="S04" data-t="V30" data-k="lvx" d="M910.0,3687.0 C1025.0,3687.0 1025.0,3513.8 1140.0,3513.8" fill="none" stroke="#c0a870" stroke-width="0.73" opacity="0.65"/>
+<path class="e" data-s="V01" data-t="OF09" data-k="vo" d="M1660.0,617.5 C1775.0,617.5 1775.0,737.6 1890.0,737.6" fill="none" stroke="#2f5aa8" stroke-width="3.85" opacity="0.42" stroke-dasharray="8 5"/>
+<path class="e" data-s="V02" data-t="OF09" data-k="vo" d="M1660.0,675.5 C1775.0,675.5 1775.0,737.6 1890.0,737.6" fill="none" stroke="#2f5aa8" stroke-width="0.95" opacity="0.42" stroke-dasharray="8 5"/>
+<path class="e" data-s="V03" data-t="OF08" data-k="vo" d="M1660.0,733.5 C1775.0,733.5 1775.0,881.8 1890.0,881.8" fill="none" stroke="#2f5aa8" stroke-width="1.76" opacity="0.42" stroke-dasharray="8 5"/>
+<path class="e" data-s="V04" data-t="OF18" data-k="vo" d="M1660.0,791.5 C1775.0,791.5 1775.0,593.5 1890.0,593.5" fill="none" stroke="#2f5aa8" stroke-width="2.18" opacity="0.42" stroke-dasharray="8 5"/>
+<path class="e" data-s="V33" data-t="OF08" data-k="vo" d="M1660.0,849.5 C1775.0,849.5 1775.0,881.8 1890.0,881.8" fill="none" stroke="#2f5aa8" stroke-width="0.60" opacity="0.42" stroke-dasharray="8 5"/>
+<path class="e" data-s="V05" data-t="OF18" data-k="vo" d="M1660.0,949.2 C1775.0,949.2 1775.0,593.5 1890.0,593.5" fill="none" stroke="#a8346f" stroke-width="2.38" opacity="0.42" stroke-dasharray="8 5"/>
+<path class="e" data-s="V05" data-t="OF16" data-k="vo" d="M1660.0,949.2 C1775.0,949.2 1775.0,3202.1 1890.0,3202.1" fill="none" stroke="#a8346f" stroke-width="2.38" opacity="0.42" stroke-dasharray="8 5"/>
+<path class="e" data-s="V06" data-t="OF16" data-k="vo" d="M1660.0,1007.2 C1775.0,1007.2 1775.0,3202.1 1890.0,3202.1" fill="none" stroke="#a8346f" stroke-width="1.86" opacity="0.42" stroke-dasharray="8 5"/>
+<path class="e" data-s="V06" data-t="OF18" data-k="vo" d="M1660.0,1007.2 C1775.0,1007.2 1775.0,593.5 1890.0,593.5" fill="none" stroke="#a8346f" stroke-width="1.86" opacity="0.42" stroke-dasharray="8 5"/>
+<path class="e" data-s="V07" data-t="OF18" data-k="vo" d="M1660.0,1106.8 C1775.0,1106.8 1775.0,593.5 1890.0,593.5" fill="none" stroke="#8a6410" stroke-width="4.10" opacity="0.42" stroke-dasharray="8 5"/>
+<path class="e" data-s="V07" data-t="OF19" data-k="vo" d="M1660.0,1106.8 C1775.0,1106.8 1775.0,1032.9 1890.0,1032.9" fill="none" stroke="#8a6410" stroke-width="4.10" opacity="0.42" stroke-dasharray="8 5"/>
+<path class="e" data-s="V08" data-t="OF18" data-k="vo" d="M1660.0,1164.8 C1775.0,1164.8 1775.0,593.5 1890.0,593.5" fill="none" stroke="#8a6410" stroke-width="3.85" opacity="0.42" stroke-dasharray="8 5"/>
+<path class="e" data-s="V09" data-t="OF18" data-k="vo" d="M1660.0,1222.8 C1775.0,1222.8 1775.0,593.5 1890.0,593.5" fill="none" stroke="#8a6410" stroke-width="5.04" opacity="0.42" stroke-dasharray="8 5"/>
+<path class="e" data-s="V10" data-t="OF03" data-k="vo" d="M1660.0,1280.8 C1775.0,1280.8 1775.0,1328.2 1890.0,1328.2" fill="none" stroke="#8a6410" stroke-width="1.16" opacity="0.42" stroke-dasharray="8 5"/>
+<path class="e" data-s="V10" data-t="OF18" data-k="vo" d="M1660.0,1280.8 C1775.0,1280.8 1775.0,593.5 1890.0,593.5" fill="none" stroke="#8a6410" stroke-width="1.16" opacity="0.42" stroke-dasharray="8 5"/>
+<path class="e" data-s="V11" data-t="OF11" data-k="vo" d="M1660.0,1380.5 C1775.0,1380.5 1775.0,1760.6 1890.0,1760.6" fill="none" stroke="#b2561a" stroke-width="1.86" opacity="0.42" stroke-dasharray="8 5"/>
+<path class="e" data-s="V12" data-t="OF05" data-k="vo" d="M1660.0,1438.5 C1775.0,1438.5 1775.0,1904.8 1890.0,1904.8" fill="none" stroke="#b2561a" stroke-width="2.68" opacity="0.42" stroke-dasharray="8 5"/>
+<path class="e" data-s="V12" data-t="OF06" data-k="vo" d="M1660.0,1438.5 C1775.0,1438.5 1775.0,2048.9 1890.0,2048.9" fill="none" stroke="#b2561a" stroke-width="2.07" opacity="0.42" stroke-dasharray="8 5"/>
+<path class="e" data-s="V12" data-t="OF10" data-k="vo" d="M1660.0,1438.5 C1775.0,1438.5 1775.0,2337.2 1890.0,2337.2" fill="none" stroke="#b2561a" stroke-width="2.07" opacity="0.42" stroke-dasharray="8 5"/>
+<path class="e" data-s="V13" data-t="OF02" data-k="vo" d="M1660.0,1538.2 C1775.0,1538.2 1775.0,1616.5 1890.0,1616.5" fill="none" stroke="#1f7a5c" stroke-width="2.19" opacity="0.42" stroke-dasharray="8 5"/>
+<path class="e" data-s="V14" data-t="OF02" data-k="vo" d="M1660.0,1596.2 C1775.0,1596.2 1775.0,1616.5 1890.0,1616.5" fill="none" stroke="#1f7a5c" stroke-width="1.56" opacity="0.42" stroke-dasharray="8 5"/>
+<path class="e" data-s="V14" data-t="OF08" data-k="vo" d="M1660.0,1596.2 C1775.0,1596.2 1775.0,881.8 1890.0,881.8" fill="none" stroke="#1f7a5c" stroke-width="1.56" opacity="0.42" stroke-dasharray="8 5"/>
+<path class="e" data-s="V15" data-t="OF02" data-k="vo" d="M1660.0,1654.2 C1775.0,1654.2 1775.0,1616.5 1890.0,1616.5" fill="none" stroke="#1f7a5c" stroke-width="1.78" opacity="0.42" stroke-dasharray="8 5"/>
+<path class="e" data-s="V16" data-t="OF02" data-k="vo" d="M1660.0,1712.2 C1775.0,1712.2 1775.0,1616.5 1890.0,1616.5" fill="none" stroke="#1f7a5c" stroke-width="0.78" opacity="0.42" stroke-dasharray="8 5"/>
+<path class="e" data-s="V17" data-t="OF01" data-k="vo" d="M1660.0,1811.8 C1775.0,1811.8 1775.0,1184.1 1890.0,1184.1" fill="none" stroke="#5b3f95" stroke-width="1.87" opacity="0.42" stroke-dasharray="8 5"/>
+<path class="e" data-s="V17" data-t="OF13" data-k="vo" d="M1660.0,1811.8 C1775.0,1811.8 1775.0,3057.9 1890.0,3057.9" fill="none" stroke="#5b3f95" stroke-width="1.87" opacity="0.42" stroke-dasharray="8 5"/>
+<path class="e" data-s="V18" data-t="OF13" data-k="vo" d="M1660.0,1869.8 C1775.0,1869.8 1775.0,3057.9 1890.0,3057.9" fill="none" stroke="#5b3f95" stroke-width="2.17" opacity="0.42" stroke-dasharray="8 5"/>
+<path class="e" data-s="V19" data-t="OF12" data-k="vo" d="M1660.0,1978.0 C1775.0,1978.0 1775.0,2625.5 1890.0,2625.5" fill="none" stroke="#46576f" stroke-width="1.68" opacity="0.42" stroke-dasharray="8 5"/>
+<path class="e" data-s="V20" data-t="OF14" data-k="vo" d="M1660.0,2086.2 C1775.0,2086.2 1775.0,2769.6 1890.0,2769.6" fill="none" stroke="#a83a3a" stroke-width="1.81" opacity="0.42" stroke-dasharray="8 5"/>
+<path class="e" data-s="V21" data-t="OF15" data-k="vo" d="M1660.0,2144.2 C1775.0,2144.2 1775.0,2913.8 1890.0,2913.8" fill="none" stroke="#a83a3a" stroke-width="1.26" opacity="0.42" stroke-dasharray="8 5"/>
+<path class="e" data-s="V22" data-t="OF01" data-k="vo" d="M1660.0,2243.8 C1775.0,2243.8 1775.0,1184.1 1890.0,1184.1" fill="none" stroke="#2a7f8f" stroke-width="1.53" opacity="0.42" stroke-dasharray="8 5"/>
+<path class="e" data-s="V22" data-t="OF06" data-k="vo" d="M1660.0,2243.8 C1775.0,2243.8 1775.0,2048.9 1890.0,2048.9" fill="none" stroke="#2a7f8f" stroke-width="1.26" opacity="0.42" stroke-dasharray="8 5"/>
+<path class="e" data-s="V22" data-t="OF10" data-k="vo" d="M1660.0,2243.8 C1775.0,2243.8 1775.0,2337.2 1890.0,2337.2" fill="none" stroke="#2a7f8f" stroke-width="1.26" opacity="0.42" stroke-dasharray="8 5"/>
+<path class="e" data-s="V23" data-t="OF01" data-k="vo" d="M1660.0,2301.8 C1775.0,2301.8 1775.0,1184.1 1890.0,1184.1" fill="none" stroke="#2a7f8f" stroke-width="1.09" opacity="0.42" stroke-dasharray="8 5"/>
+<path class="e" data-s="V23" data-t="OF08" data-k="vo" d="M1660.0,2301.8 C1775.0,2301.8 1775.0,881.8 1890.0,881.8" fill="none" stroke="#2a7f8f" stroke-width="1.09" opacity="0.42" stroke-dasharray="8 5"/>
+<path class="e" data-s="V36" data-t="OF20" data-k="vo" d="M1660.0,2368.3 C1775.0,2368.3 1775.0,3498.9 1890.0,3498.9" fill="none" stroke="#2a7f8f" stroke-width="0.72" opacity="0.42" stroke-dasharray="8 5"/>
+<path class="e" data-s="V24" data-t="OF17" data-k="vo" d="M1660.0,2692.2 C1775.0,2692.2 1775.0,2481.4 1890.0,2481.4" fill="none" stroke="#7a3f7f" stroke-width="3.38" opacity="0.42" stroke-dasharray="8 5"/>
+<path class="e" data-s="V25" data-t="OF20" data-k="vo" d="M1660.0,3124.2 C1775.0,3124.2 1775.0,3498.9 1890.0,3498.9" fill="none" stroke="#2a5a7f" stroke-width="0.60" opacity="0.42" stroke-dasharray="8 5"/>
+<path class="e" data-s="V26" data-t="OF20" data-k="vo" d="M1660.0,3182.2 C1775.0,3182.2 1775.0,3498.9 1890.0,3498.9" fill="none" stroke="#2a5a7f" stroke-width="0.60" opacity="0.42" stroke-dasharray="8 5"/>
+<path class="e" data-s="V27" data-t="OF20" data-k="vo" d="M1660.0,3240.2 C1775.0,3240.2 1775.0,3498.9 1890.0,3498.9" fill="none" stroke="#2a5a7f" stroke-width="0.60" opacity="0.42" stroke-dasharray="8 5"/>
+<path class="e" data-s="V28" data-t="OF20" data-k="vo" d="M1660.0,3298.2 C1775.0,3298.2 1775.0,3498.9 1890.0,3498.9" fill="none" stroke="#2a5a7f" stroke-width="0.60" opacity="0.42" stroke-dasharray="8 5"/>
+<path class="e" data-s="V29" data-t="OF08" data-k="vo" d="M1660.0,3356.2 C1775.0,3356.2 1775.0,881.8 1890.0,881.8" fill="none" stroke="#2a5a7f" stroke-width="0.60" opacity="0.42" stroke-dasharray="8 5"/>
+<path class="e" data-s="V29" data-t="OF20" data-k="vo" d="M1660.0,3356.2 C1775.0,3356.2 1775.0,3498.9 1890.0,3498.9" fill="none" stroke="#2a5a7f" stroke-width="0.60" opacity="0.42" stroke-dasharray="8 5"/>
+<path class="e" data-s="V32" data-t="OF20" data-k="vo" d="M1660.0,3414.2 C1775.0,3414.2 1775.0,3498.9 1890.0,3498.9" fill="none" stroke="#2a5a7f" stroke-width="0.60" opacity="0.42" stroke-dasharray="8 5"/>
+<path class="e" data-s="V31" data-t="OF04" data-k="vo" d="M1660.0,2800.3 C1775.0,2800.3 1775.0,1472.4 1890.0,1472.4" fill="none" stroke="#3f6f3f" stroke-width="2.41" opacity="0.42" stroke-dasharray="8 5"/>
+<path class="e" data-s="V31" data-t="OF06" data-k="vo" d="M1660.0,2800.3 C1775.0,2800.3 1775.0,2048.9 1890.0,2048.9" fill="none" stroke="#3f6f3f" stroke-width="1.65" opacity="0.42" stroke-dasharray="8 5"/>
+<path class="e" data-s="V31" data-t="OF07" data-k="vo" d="M1660.0,2800.3 C1775.0,2800.3 1775.0,2193.1 1890.0,2193.1" fill="none" stroke="#3f6f3f" stroke-width="1.65" opacity="0.42" stroke-dasharray="8 5"/>
+<path class="e" data-s="V31" data-t="OF10" data-k="vo" d="M1660.0,2800.3 C1775.0,2800.3 1775.0,2337.2 1890.0,2337.2" fill="none" stroke="#3f6f3f" stroke-width="1.65" opacity="0.42" stroke-dasharray="8 5"/>
+<path class="e" data-s="V34" data-t="OF19" data-k="vo" d="M1660.0,2908.5 C1775.0,2908.5 1775.0,1032.9 1890.0,1032.9" fill="none" stroke="#9a5a2a" stroke-width="4.14" opacity="0.42" stroke-dasharray="8 5"/>
+<path class="e" data-s="V34" data-t="OF06" data-k="vo" d="M1660.0,2908.5 C1775.0,2908.5 1775.0,2048.9 1890.0,2048.9" fill="none" stroke="#9a5a2a" stroke-width="4.14" opacity="0.42" stroke-dasharray="8 5"/>
+<path class="e" data-s="V35" data-t="OF19" data-k="vo" d="M1660.0,2966.5 C1775.0,2966.5 1775.0,1032.9 1890.0,1032.9" fill="none" stroke="#9a5a2a" stroke-width="0.74" opacity="0.42" stroke-dasharray="8 5"/>
+<path class="e" data-s="V35" data-t="OF08" data-k="vo" d="M1660.0,2966.5 C1775.0,2966.5 1775.0,881.8 1890.0,881.8" fill="none" stroke="#9a5a2a" stroke-width="0.74" opacity="0.42" stroke-dasharray="8 5"/>
+<path class="e" data-s="V30" data-t="OF21" data-k="vo" d="M1660.0,3513.8 C1775.0,3513.8 1775.0,3658.5 1890.0,3658.5" fill="none" stroke="#7a2a4a" stroke-width="1.24" opacity="0.42" stroke-dasharray="8 5"/>
+<path class="e" data-s="X01" data-t="OF10" data-k="vo" d="M1660.0,3024.5 C1775.0,3024.5 1775.0,2337.2 1890.0,2337.2" fill="none" stroke="#9a5a2a" stroke-width="0.87" opacity="0.42" stroke-dasharray="8 5"/>
+<path class="e" data-s="X01" data-t="OF08" data-k="vo" d="M1660.0,3024.5 C1775.0,3024.5 1775.0,881.8 1890.0,881.8" fill="none" stroke="#9a5a2a" stroke-width="0.87" opacity="0.42" stroke-dasharray="8 5"/>
+<path class="e" data-s="X02" data-t="OF06" data-k="vo" d="M1660.0,2476.5 C1775.0,2476.5 1775.0,2048.9 1890.0,2048.9" fill="none" stroke="#6b7a2a" stroke-width="0.70" opacity="0.42" stroke-dasharray="8 5"/>
+<path class="e" data-s="X02" data-t="OF07" data-k="vo" d="M1660.0,2476.5 C1775.0,2476.5 1775.0,2193.1 1890.0,2193.1" fill="none" stroke="#6b7a2a" stroke-width="0.67" opacity="0.42" stroke-dasharray="8 5"/>
+<path class="e" data-s="X02" data-t="OF20" data-k="vo" d="M1660.0,2476.5 C1775.0,2476.5 1775.0,3498.9 1890.0,3498.9" fill="none" stroke="#6b7a2a" stroke-width="0.67" opacity="0.42" stroke-dasharray="8 5"/>
+<path class="e" data-s="X03" data-t="OF20" data-k="vo" d="M1660.0,2534.5 C1775.0,2534.5 1775.0,3498.9 1890.0,3498.9" fill="none" stroke="#6b7a2a" stroke-width="0.76" opacity="0.42" stroke-dasharray="8 5"/>
+<path class="e" data-s="X04" data-t="OF20" data-k="vo" d="M1660.0,2592.5 C1775.0,2592.5 1775.0,3498.9 1890.0,3498.9" fill="none" stroke="#6b7a2a" stroke-width="0.64" opacity="0.42" stroke-dasharray="8 5"/>
+<path class="e" data-s="X05" data-t="OF21" data-k="vo" d="M1660.0,3571.8 C1775.0,3571.8 1775.0,3658.5 1890.0,3658.5" fill="none" stroke="#7a2a4a" stroke-width="2.19" opacity="0.42" stroke-dasharray="8 5"/>
+<path class="e" data-s="X06" data-t="OF22" data-k="vo" d="M1660.0,3671.5 C1775.0,3671.5 1775.0,3346.2 1890.0,3346.2" fill="none" stroke="#4a4a8a" stroke-width="0.81" opacity="0.42" stroke-dasharray="8 5"/>
+<path class="e" data-s="OF18" data-t="P10" data-k="op" d="M2320.0,593.5 C2435.0,593.5 2435.0,3653.5 2550.0,3653.5" fill="none" stroke="#5a6f9a" stroke-width="6.80" opacity="0.5" stroke-dasharray="8 5"/>
+<path class="e" data-s="OF18" data-t="P7" data-k="op" d="M2320.0,593.5 C2435.0,593.5 2435.0,2656.0 2550.0,2656.0" fill="none" stroke="#5a6f9a" stroke-width="6.80" opacity="0.5" stroke-dasharray="8 5"/>
+<path class="e" data-s="OF09" data-t="P10" data-k="op" d="M2320.0,737.6 C2435.0,737.6 2435.0,3653.5 2550.0,3653.5" fill="none" stroke="#5a6f9a" stroke-width="3.57" opacity="0.5" stroke-dasharray="8 5"/>
+<path class="e" data-s="OF09" data-t="P4" data-k="op" d="M2320.0,737.6 C2435.0,737.6 2435.0,1642.0 2550.0,1642.0" fill="none" stroke="#5a6f9a" stroke-width="3.57" opacity="0.5" stroke-dasharray="8 5"/>
+<path class="e" data-s="OF08" data-t="P4" data-k="op" d="M2320.0,881.8 C2435.0,881.8 2435.0,1642.0 2550.0,1642.0" fill="none" stroke="#5a6f9a" stroke-width="2.15" opacity="0.5" stroke-dasharray="8 5"/>
+<path class="e" data-s="OF08" data-t="P9" data-k="op" d="M2320.0,881.8 C2435.0,881.8 2435.0,2318.5 2550.0,2318.5" fill="none" stroke="#5a6f9a" stroke-width="2.15" opacity="0.5" stroke-dasharray="8 5"/>
+<path class="e" data-s="OF19" data-t="P10" data-k="op" d="M2320.0,1032.9 C2435.0,1032.9 2435.0,3653.5 2550.0,3653.5" fill="none" stroke="#5a6f9a" stroke-width="5.04" opacity="0.5" stroke-dasharray="8 5"/>
+<path class="e" data-s="OF01" data-t="P1" data-k="op" d="M2320.0,1184.1 C2435.0,1184.1 2435.0,613.0 2550.0,613.0" fill="none" stroke="#5a6f9a" stroke-width="2.77" opacity="0.5" stroke-dasharray="8 5"/>
+<path class="e" data-s="OF03" data-t="P2" data-k="op" d="M2320.0,1328.2 C2435.0,1328.2 2435.0,950.5 2550.0,950.5" fill="none" stroke="#5a6f9a" stroke-width="1.47" opacity="0.5" stroke-dasharray="8 5"/>
+<path class="e" data-s="OF04" data-t="P5" data-k="op" d="M2320.0,1472.4 C2435.0,1472.4 2435.0,1988.5 2550.0,1988.5" fill="none" stroke="#5a6f9a" stroke-width="2.34" opacity="0.5" stroke-dasharray="8 5"/>
+<path class="e" data-s="OF04" data-t="P1" data-k="op" d="M2320.0,1472.4 C2435.0,1472.4 2435.0,613.0 2550.0,613.0" fill="none" stroke="#5a6f9a" stroke-width="1.89" opacity="0.5" stroke-dasharray="8 5"/>
+<path class="e" data-s="OF04" data-t="P4" data-k="op" d="M2320.0,1472.4 C2435.0,1472.4 2435.0,1642.0 2550.0,1642.0" fill="none" stroke="#5a6f9a" stroke-width="1.89" opacity="0.5" stroke-dasharray="8 5"/>
+<path class="e" data-s="OF02" data-t="P1" data-k="op" d="M2320.0,1616.5 C2435.0,1616.5 2435.0,613.0 2550.0,613.0" fill="none" stroke="#5a6f9a" stroke-width="2.67" opacity="0.5" stroke-dasharray="8 5"/>
+<path class="e" data-s="OF02" data-t="P2" data-k="op" d="M2320.0,1616.5 C2435.0,1616.5 2435.0,950.5 2550.0,950.5" fill="none" stroke="#5a6f9a" stroke-width="2.13" opacity="0.5" stroke-dasharray="8 5"/>
+<path class="e" data-s="OF02" data-t="P9" data-k="op" d="M2320.0,1616.5 C2435.0,1616.5 2435.0,2318.5 2550.0,2318.5" fill="none" stroke="#5a6f9a" stroke-width="2.13" opacity="0.5" stroke-dasharray="8 5"/>
+<path class="e" data-s="OF11" data-t="P7" data-k="op" d="M2320.0,1760.6 C2435.0,1760.6 2435.0,2656.0 2550.0,2656.0" fill="none" stroke="#5a6f9a" stroke-width="2.32" opacity="0.5" stroke-dasharray="8 5"/>
+<path class="e" data-s="OF05" data-t="P5" data-k="op" d="M2320.0,1904.8 C2435.0,1904.8 2435.0,1988.5 2550.0,1988.5" fill="none" stroke="#5a6f9a" stroke-width="2.57" opacity="0.5" stroke-dasharray="8 5"/>
+<path class="e" data-s="OF05" data-t="P3" data-k="op" d="M2320.0,1904.8 C2435.0,1904.8 2435.0,1288.0 2550.0,1288.0" fill="none" stroke="#5a6f9a" stroke-width="2.57" opacity="0.5" stroke-dasharray="8 5"/>
+<path class="e" data-s="OF06" data-t="P3" data-k="op" d="M2320.0,2048.9 C2435.0,2048.9 2435.0,1288.0 2550.0,1288.0" fill="none" stroke="#5a6f9a" stroke-width="4.14" opacity="0.5" stroke-dasharray="8 5"/>
+<path class="e" data-s="OF06" data-t="P4" data-k="op" d="M2320.0,2048.9 C2435.0,2048.9 2435.0,1642.0 2550.0,1642.0" fill="none" stroke="#5a6f9a" stroke-width="4.14" opacity="0.5" stroke-dasharray="8 5"/>
+<path class="e" data-s="OF07" data-t="P2" data-k="op" d="M2320.0,2193.1 C2435.0,2193.1 2435.0,950.5 2550.0,950.5" fill="none" stroke="#5a6f9a" stroke-width="1.69" opacity="0.5" stroke-dasharray="8 5"/>
+<path class="e" data-s="OF07" data-t="P5" data-k="op" d="M2320.0,2193.1 C2435.0,2193.1 2435.0,1988.5 2550.0,1988.5" fill="none" stroke="#5a6f9a" stroke-width="1.43" opacity="0.5" stroke-dasharray="8 5"/>
+<path class="e" data-s="OF07" data-t="P3" data-k="op" d="M2320.0,2193.1 C2435.0,2193.1 2435.0,1288.0 2550.0,1288.0" fill="none" stroke="#5a6f9a" stroke-width="1.43" opacity="0.5" stroke-dasharray="8 5"/>
+<path class="e" data-s="OF10" data-t="P5" data-k="op" d="M2320.0,2337.2 C2435.0,2337.2 2435.0,1988.5 2550.0,1988.5" fill="none" stroke="#5a6f9a" stroke-width="2.37" opacity="0.5" stroke-dasharray="8 5"/>
+<path class="e" data-s="OF10" data-t="P10" data-k="op" d="M2320.0,2337.2 C2435.0,2337.2 2435.0,3653.5 2550.0,3653.5" fill="none" stroke="#5a6f9a" stroke-width="1.91" opacity="0.5" stroke-dasharray="8 5"/>
+<path class="e" data-s="OF10" data-t="P3" data-k="op" d="M2320.0,2337.2 C2435.0,2337.2 2435.0,1288.0 2550.0,1288.0" fill="none" stroke="#5a6f9a" stroke-width="1.91" opacity="0.5" stroke-dasharray="8 5"/>
+<path class="e" data-s="OF17" data-t="P1" data-k="op" d="M2320.0,2481.4 C2435.0,2481.4 2435.0,613.0 2550.0,613.0" fill="none" stroke="#5a6f9a" stroke-width="3.16" opacity="0.5" stroke-dasharray="8 5"/>
+<path class="e" data-s="OF17" data-t="P2" data-k="op" d="M2320.0,2481.4 C2435.0,2481.4 2435.0,950.5 2550.0,950.5" fill="none" stroke="#5a6f9a" stroke-width="2.16" opacity="0.5" stroke-dasharray="8 5"/>
+<path class="e" data-s="OF17" data-t="P3" data-k="op" d="M2320.0,2481.4 C2435.0,2481.4 2435.0,1288.0 2550.0,1288.0" fill="none" stroke="#5a6f9a" stroke-width="2.16" opacity="0.5" stroke-dasharray="8 5"/>
+<path class="e" data-s="OF17" data-t="P4" data-k="op" d="M2320.0,2481.4 C2435.0,2481.4 2435.0,1642.0 2550.0,1642.0" fill="none" stroke="#5a6f9a" stroke-width="2.16" opacity="0.5" stroke-dasharray="8 5"/>
+<path class="e" data-s="OF12" data-t="P7" data-k="op" d="M2320.0,2625.5 C2435.0,2625.5 2435.0,2656.0 2550.0,2656.0" fill="none" stroke="#5a6f9a" stroke-width="1.72" opacity="0.5" stroke-dasharray="8 5"/>
+<path class="e" data-s="OF12" data-t="P9" data-k="op" d="M2320.0,2625.5 C2435.0,2625.5 2435.0,2318.5 2550.0,2318.5" fill="none" stroke="#5a6f9a" stroke-width="1.72" opacity="0.5" stroke-dasharray="8 5"/>
+<path class="e" data-s="OF14" data-t="P7" data-k="op" d="M2320.0,2769.6 C2435.0,2769.6 2435.0,2656.0 2550.0,2656.0" fill="none" stroke="#5a6f9a" stroke-width="1.83" opacity="0.5" stroke-dasharray="8 5"/>
+<path class="e" data-s="OF14" data-t="P9" data-k="op" d="M2320.0,2769.6 C2435.0,2769.6 2435.0,2318.5 2550.0,2318.5" fill="none" stroke="#5a6f9a" stroke-width="1.83" opacity="0.5" stroke-dasharray="8 5"/>
+<path class="e" data-s="OF15" data-t="P9" data-k="op" d="M2320.0,2913.8 C2435.0,2913.8 2435.0,2318.5 2550.0,2318.5" fill="none" stroke="#5a6f9a" stroke-width="1.36" opacity="0.5" stroke-dasharray="8 5"/>
+<path class="e" data-s="OF15" data-t="P1" data-k="op" d="M2320.0,2913.8 C2435.0,2913.8 2435.0,613.0 2550.0,613.0" fill="none" stroke="#5a6f9a" stroke-width="1.19" opacity="0.5" stroke-dasharray="8 5"/>
+<path class="e" data-s="OF15" data-t="P8" data-k="op" d="M2320.0,2913.8 C2435.0,2913.8 2435.0,2993.5 2550.0,2993.5" fill="none" stroke="#5a6f9a" stroke-width="1.19" opacity="0.5" stroke-dasharray="8 5"/>
+<path class="e" data-s="OF13" data-t="P8" data-k="op" d="M2320.0,3057.9 C2435.0,3057.9 2435.0,2993.5 2550.0,2993.5" fill="none" stroke="#5a6f9a" stroke-width="2.51" opacity="0.5" stroke-dasharray="8 5"/>
+<path class="e" data-s="OF13" data-t="P1" data-k="op" d="M2320.0,3057.9 C2435.0,3057.9 2435.0,613.0 2550.0,613.0" fill="none" stroke="#5a6f9a" stroke-width="2.51" opacity="0.5" stroke-dasharray="8 5"/>
+<path class="e" data-s="OF16" data-t="P6" data-k="op" d="M2320.0,3202.1 C2435.0,3202.1 2435.0,3323.5 2550.0,3323.5" fill="none" stroke="#5a6f9a" stroke-width="2.65" opacity="0.5" stroke-dasharray="8 5"/>
+<path class="e" data-s="OF16" data-t="P1" data-k="op" d="M2320.0,3202.1 C2435.0,3202.1 2435.0,613.0 2550.0,613.0" fill="none" stroke="#5a6f9a" stroke-width="2.65" opacity="0.5" stroke-dasharray="8 5"/>
+<path class="e" data-s="OF22" data-t="P3" data-k="op" d="M2320.0,3346.2 C2435.0,3346.2 2435.0,1288.0 2550.0,1288.0" fill="none" stroke="#5a6f9a" stroke-width="0.98" opacity="0.5" stroke-dasharray="8 5"/>
+<path class="e" data-s="OF22" data-t="P4" data-k="op" d="M2320.0,3346.2 C2435.0,3346.2 2435.0,1642.0 2550.0,1642.0" fill="none" stroke="#5a6f9a" stroke-width="0.92" opacity="0.5" stroke-dasharray="8 5"/>
+<path class="e" data-s="OF22" data-t="P5" data-k="op" d="M2320.0,3346.2 C2435.0,3346.2 2435.0,1988.5 2550.0,1988.5" fill="none" stroke="#5a6f9a" stroke-width="0.92" opacity="0.5" stroke-dasharray="8 5"/>
+<path class="e" data-s="OF20" data-t="P10" data-k="op" d="M2320.0,3498.9 C2435.0,3498.9 2435.0,3653.5 2550.0,3653.5" fill="none" stroke="#5a6f9a" stroke-width="1.06" opacity="0.5" stroke-dasharray="8 5"/>
+<path class="e" data-s="OF21" data-t="P10" data-k="op" d="M2320.0,3658.5 C2435.0,3658.5 2435.0,3653.5 2550.0,3653.5" fill="none" stroke="#5a6f9a" stroke-width="2.86" opacity="0.5" stroke-dasharray="8 5"/>
+<g class="n" data-id="D1"><rect x="50" y="560" width="250" height="284.0" rx="10" fill="#dbe7fb" stroke="#6f93d6" stroke-width="2"/>
+<text x="62" y="584" font-size="15" font-weight="700" fill="#2f5aa8">Цель и маршрут</text>
+<text x="62" y="607" font-size="12" fill="#2f5aa8">9 листьев V4</text>
+<text x="62" y="622" font-size="12" font-weight="700" fill="#2f5aa8">спрос V4 16,2 %</text>
+</g>
+<text x="470" y="580" font-size="12.5" font-weight="700" fill="#2f5aa8" letter-spacing="1">ЦЕЛЬ И МАРШРУТ</text>
+<g class="n" data-id="W01.01"><rect x="470" y="590" width="440" height="24" rx="5" fill="#dbe7fb" stroke="#6f93d6" stroke-width="1.4"/><text x="480" y="603.5" font-size="10.5" font-family="Liberation Mono, monospace" font-weight="700" fill="#2f5aa8">W01.01</text>
+<text x="526" y="603.5" font-size="11.5" fill="#1d2b33">Определить направление: тест, диагностика интересов</text>
+<text x="902" y="603" text-anchor="end" font-size="10.5" font-weight="700" fill="#2f5aa8">0,4 %</text><rect x="896.1" y="608" width="5.9" height="3" rx="1.5" fill="#2f5aa8"/></g>
+<g class="n" data-id="W01.02"><rect x="470" y="617" width="440" height="24" rx="5" fill="#dbe7fb" stroke="#6f93d6" stroke-width="1.4"/><text x="480" y="630.5" font-size="10.5" font-family="Liberation Mono, monospace" font-weight="700" fill="#2f5aa8">W01.02</text>
+<text x="526" y="630.5" font-size="11.5" fill="#1d2b33">Изучить профессию или перечень профессий</text>
+<text x="902" y="630" text-anchor="end" font-size="10.5" font-weight="700" fill="#2f5aa8">7,6 %</text><rect x="876.3" y="635" width="25.7" height="3" rx="1.5" fill="#2f5aa8"/></g>
+<g class="n" data-id="W01.03"><rect x="470" y="644" width="440" height="24" rx="5" fill="#dbe7fb" stroke="#6f93d6" stroke-width="1.4"/><text x="480" y="657.5" font-size="10.5" font-family="Liberation Mono, monospace" font-weight="700" fill="#2f5aa8">W01.03</text>
+<text x="526" y="657.5" font-size="11.5" fill="#1d2b33">Узнать зарплату и спрос на профессию</text>
+<text x="902" y="657" text-anchor="end" font-size="10.5" font-weight="700" fill="#2f5aa8">1,8 %</text><rect x="889.6" y="662" width="12.4" height="3" rx="1.5" fill="#2f5aa8"/></g>
+<g class="n" data-id="W01.04"><rect x="470" y="671" width="440" height="24" rx="5" fill="#dbe7fb" stroke="#6f93d6" stroke-width="1.4"/><text x="480" y="684.5" font-size="10.5" font-family="Liberation Mono, monospace" font-weight="700" fill="#2f5aa8">W01.04</text>
+<text x="526" y="684.5" font-size="11.5" fill="#1d2b33">Узнать путь и требования к профессии</text>
+<text x="902" y="684" text-anchor="end" font-size="10.5" font-weight="700" fill="#2f5aa8">1,9 %</text><rect x="889.1" y="689" width="12.9" height="3" rx="1.5" fill="#2f5aa8"/></g>
+<g class="n" data-id="W01.05"><rect x="470" y="698" width="440" height="38" rx="5" fill="#dbe7fb" stroke="#6f93d6" stroke-width="1.4"/><text x="480" y="711.5" font-size="10.5" font-family="Liberation Mono, monospace" font-weight="700" fill="#2f5aa8">W01.05</text>
+<text x="526" y="711.5" font-size="11.5" fill="#1d2b33">Найти практику, стажировку, подработку, работу</text>
+<text x="480" y="725.5" font-size="11.5" fill="#1d2b33">студента</text>
+<text x="902" y="711" text-anchor="end" font-size="10.5" font-weight="700" fill="#2f5aa8">0,4 %</text><rect x="895.9" y="730" width="6.1" height="3" rx="1.5" fill="#2f5aa8"/></g>
+<g class="n" data-id="W02.01"><rect x="470" y="739" width="440" height="24" rx="5" fill="#dbe7fb" stroke="#6f93d6" stroke-width="1.4"/><text x="480" y="752.5" font-size="10.5" font-family="Liberation Mono, monospace" font-weight="700" fill="#2f5aa8">W02.01</text>
+<text x="526" y="752.5" font-size="11.5" fill="#1d2b33">Понять ступени и систему образования страны</text>
+<text x="902" y="752" text-anchor="end" font-size="10.5" font-weight="700" fill="#2f5aa8">1,3 %</text><rect x="891.3" y="757" width="10.7" height="3" rx="1.5" fill="#2f5aa8"/></g>
+<g class="n" data-id="W02.02"><rect x="470" y="766" width="440" height="24" rx="5" fill="#dbe7fb" stroke="#6f93d6" stroke-width="1.4"/><text x="480" y="779.5" font-size="10.5" font-family="Liberation Mono, monospace" font-weight="700" fill="#2f5aa8">W02.02</text>
+<text x="526" y="779.5" font-size="11.5" fill="#1d2b33">Узнать календарь: учебный год, каникулы, семестры</text>
+<text x="902" y="779" text-anchor="end" font-size="10.5" font-weight="700" fill="#2f5aa8">1,5 %</text><rect x="890.5" y="784" width="11.5" height="3" rx="1.5" fill="#2f5aa8"/></g>
+<g class="n" data-id="W02.03"><rect x="470" y="793" width="440" height="24" rx="5" fill="#dbe7fb" stroke="#6f93d6" stroke-width="1.4"/><text x="480" y="806.5" font-size="10.5" font-family="Liberation Mono, monospace" font-weight="700" fill="#2f5aa8">W02.03</text>
+<text x="526" y="806.5" font-size="11.5" fill="#1d2b33">Узнать условия учёбы в стране</text>
+<text x="902" y="806" text-anchor="end" font-size="10.5" font-weight="700" fill="#2f5aa8">0,7 %</text><rect x="894.3" y="811" width="7.7" height="3" rx="1.5" fill="#2f5aa8"/></g>
+<g class="n" data-id="W02.04"><rect x="470" y="820" width="440" height="24" rx="5" fill="#dbe7fb" stroke="#6f93d6" stroke-width="1.4"/><text x="480" y="833.5" font-size="10.5" font-family="Liberation Mono, monospace" font-weight="700" fill="#2f5aa8">W02.04</text>
+<text x="526" y="833.5" font-size="11.5" fill="#1d2b33">Выбрать путь после ступени</text>
+<text x="902" y="833" text-anchor="end" font-size="10.5" font-weight="700" fill="#2f5aa8">0,5 %</text><rect x="895.3" y="838" width="6.7" height="3" rx="1.5" fill="#2f5aa8"/></g>
+<g class="n" data-id="D2"><rect x="50" y="861.9" width="250" height="176.0" rx="10" fill="#fde8a6" stroke="#d9a728" stroke-width="2"/>
+<text x="62" y="885.9" font-size="15" font-weight="700" fill="#8a6410">Школа и дошкольное</text>
+<text x="62" y="908.9" font-size="12" fill="#8a6410">5 листьев V4</text>
+<text x="62" y="923.9" font-size="12" font-weight="700" fill="#2f5aa8">спрос V4 1,1 %</text>
+</g>
+<text x="470" y="881.9" font-size="12.5" font-weight="700" fill="#8a6410" letter-spacing="1">ШКОЛА И ДОШКОЛЬНОЕ</text>
+<g class="n" data-id="W03.01"><rect x="470" y="891.9" width="440" height="24" rx="5" fill="#fde8a6" stroke="#d9a728" stroke-width="1.4"/><text x="480" y="905.4" font-size="10.5" font-family="Liberation Mono, monospace" font-weight="700" fill="#8a6410">W03.01</text>
+<text x="526" y="905.4" font-size="11.5" fill="#1d2b33">Выбрать детский сад или дошкольную программу</text>
+<text x="902" y="904.9" text-anchor="end" font-size="10.5" font-weight="700" fill="#8a6410">0,7 %</text><rect x="894.2" y="909.9" width="7.8" height="3" rx="1.5" fill="#2f5aa8"/></g>
+<g class="n" data-id="W03.02"><rect x="470" y="918.9" width="440" height="24" rx="5" fill="#fde8a6" stroke="#d9a728" stroke-width="1.4"/><text x="480" y="932.4" font-size="10.5" font-family="Liberation Mono, monospace" font-weight="700" fill="#8a6410">W03.02</text>
+<text x="526" y="932.4" font-size="11.5" fill="#1d2b33">Выбрать школу по типу, району, рейтингу</text>
+<text x="902" y="931.9" text-anchor="end" font-size="10.5" font-weight="700" fill="#8a6410">0,1 %</text><rect x="898.8" y="936.9" width="3.2" height="3" rx="1.5" fill="#2f5aa8"/></g>
+<g class="n" data-id="W03.03"><rect x="470" y="945.9" width="440" height="24" rx="5" fill="#fde8a6" stroke="#d9a728" stroke-width="1.4"/><text x="480" y="959.4" font-size="10.5" font-family="Liberation Mono, monospace" font-weight="700" fill="#8a6410">W03.03</text>
+<text x="526" y="959.4" font-size="11.5" fill="#1d2b33">Записаться и пройти распределение</text>
+<text x="902" y="958.9" text-anchor="end" font-size="10.5" font-weight="700" fill="#8a6410">0,1 %</text><rect x="899.4" y="963.9" width="2.6" height="3" rx="1.5" fill="#2f5aa8"/></g>
+<g class="n" data-id="W03.04"><rect x="470" y="972.9" width="440" height="38" rx="5" fill="#fde8a6" stroke="#d9a728" stroke-width="1.4"/><text x="480" y="986.4" font-size="10.5" font-family="Liberation Mono, monospace" font-weight="700" fill="#8a6410">W03.04</text>
+<text x="526" y="986.4" font-size="11.5" fill="#1d2b33">Выбрать кружок, лагерь, внеучебное, альтернативное</text>
+<text x="480" y="1000.4" font-size="11.5" fill="#1d2b33">обучение</text>
+<text x="902" y="985.9" text-anchor="end" font-size="10.5" font-weight="700" fill="#8a6410">0,1 %</text><rect x="899.3" y="1004.9" width="2.7" height="3" rx="1.5" fill="#2f5aa8"/></g>
+<g class="n" data-id="W03.05"><rect x="470" y="1013.9" width="440" height="24" rx="5" fill="#fde8a6" stroke="#d9a728" stroke-width="1.4"/><text x="480" y="1027.4" font-size="10.5" font-family="Liberation Mono, monospace" font-weight="700" fill="#8a6410">W03.05</text>
+<text x="526" y="1027.4" font-size="11.5" fill="#1d2b33">Найти олимпиады, награды, медали</text>
+<text x="902" y="1026.9" text-anchor="end" font-size="10.5" font-weight="700" fill="#8a6410">0,1 %</text><rect x="899.3" y="1031.9" width="2.7" height="3" rx="1.5" fill="#2f5aa8"/></g>
+<g class="n" data-id="D3"><rect x="50" y="1055.8000000000002" width="250" height="555.0" rx="10" fill="#fad7e7" stroke="#d46a9f" stroke-width="2"/>
+<text x="62" y="1079.8000000000002" font-size="15" font-weight="700" fill="#a8346f">Найти организацию и</text>
+<text x="62" y="1098.8000000000002" font-size="15" font-weight="700" fill="#a8346f">программу</text>
+<text x="62" y="1121.8000000000002" font-size="12" fill="#a8346f">18 листьев V4</text>
+<text x="62" y="1136.8000000000002" font-size="12" font-weight="700" fill="#2f5aa8">спрос V4 58,5 %</text>
+</g>
+<text x="470" y="1075.8000000000002" font-size="12.5" font-weight="700" fill="#a8346f" letter-spacing="1">НАЙТИ ОРГАНИЗАЦИЮ И ПРОГРАММУ</text>
+<g class="n" data-id="W04.01"><rect x="470" y="1085.8000000000002" width="440" height="24" rx="5" fill="#fad7e7" stroke="#d46a9f" stroke-width="1.4"/><text x="480" y="1099.3000000000002" font-size="10.5" font-family="Liberation Mono, monospace" font-weight="700" fill="#a8346f">W04.01</text>
+<text x="526" y="1099.3000000000002" font-size="11.5" fill="#1d2b33">Получить перечень организаций по территории</text>
+<text x="902" y="1098.8000000000002" text-anchor="end" font-size="10.5" font-weight="700" fill="#a8346f">3,6 %</text><rect x="884.5" y="1103.8000000000002" width="17.5" height="3" rx="1.5" fill="#2f5aa8"/></g>
+<g class="n" data-id="W04.02"><rect x="470" y="1112.8000000000002" width="440" height="38" rx="5" fill="#fad7e7" stroke="#d46a9f" stroke-width="1.4"/><text x="480" y="1126.3000000000002" font-size="10.5" font-family="Liberation Mono, monospace" font-weight="700" fill="#a8346f">W04.02</text>
+<text x="526" y="1126.3000000000002" font-size="11.5" fill="#1d2b33">Получить перечень организаций по типу, ступени,</text>
+<text x="480" y="1140.3000000000002" font-size="11.5" fill="#1d2b33">направлению</text>
+<text x="902" y="1125.8000000000002" text-anchor="end" font-size="10.5" font-weight="700" fill="#a8346f">1,2 %</text><rect x="892.0" y="1144.8000000000002" width="10.0" height="3" rx="1.5" fill="#2f5aa8"/></g>
+<g class="n" data-id="W04.03"><rect x="470" y="1153.8000000000002" width="440" height="24" rx="5" fill="#fad7e7" stroke="#d46a9f" stroke-width="1.4"/><text x="480" y="1167.3000000000002" font-size="10.5" font-family="Liberation Mono, monospace" font-weight="700" fill="#a8346f">W04.03</text>
+<text x="526" y="1167.3000000000002" font-size="11.5" fill="#1d2b33">Узнать о конкретной организации</text>
+<text x="902" y="1166.8000000000002" text-anchor="end" font-size="10.5" font-weight="700" fill="#a8346f">23,5 %</text><rect x="856.9" y="1171.8000000000002" width="45.1" height="3" rx="1.5" fill="#2f5aa8"/></g>
+<g class="n" data-id="W04.04"><rect x="470" y="1180.8000000000002" width="440" height="24" rx="5" fill="#fad7e7" stroke="#d46a9f" stroke-width="1.4"/><text x="480" y="1194.3000000000002" font-size="10.5" font-family="Liberation Mono, monospace" font-weight="700" fill="#a8346f">W04.04</text>
+<text x="526" y="1194.3000000000002" font-size="11.5" fill="#1d2b33">Найти контакты, адрес, символику, фото</text>
+<text x="902" y="1193.8000000000002" text-anchor="end" font-size="10.5" font-weight="700" fill="#a8346f">0,6 %</text><rect x="894.8" y="1198.8000000000002" width="7.2" height="3" rx="1.5" fill="#2f5aa8"/></g>
+<g class="n" data-id="W04.05"><rect x="470" y="1207.8000000000002" width="440" height="24" rx="5" fill="#fad7e7" stroke="#d46a9f" stroke-width="1.4"/><text x="480" y="1221.3000000000002" font-size="10.5" font-family="Liberation Mono, monospace" font-weight="700" fill="#a8346f">W04.05</text>
+<text x="526" y="1221.3000000000002" font-size="11.5" fill="#1d2b33">Прочитать отзывы об организации</text>
+<text x="902" y="1220.8000000000002" text-anchor="end" font-size="10.5" font-weight="700" fill="#a8346f">1,7 %</text><rect x="889.9" y="1225.8000000000002" width="12.1" height="3" rx="1.5" fill="#2f5aa8"/></g>
+<g class="n" data-id="W04.06"><rect x="470" y="1234.8000000000002" width="440" height="24" rx="5" fill="#fad7e7" stroke="#d46a9f" stroke-width="1.4"/><text x="480" y="1248.3000000000002" font-size="10.5" font-family="Liberation Mono, monospace" font-weight="700" fill="#a8346f">W04.06</text>
+<text x="526" y="1248.3000000000002" font-size="11.5" fill="#1d2b33">Войти в кабинет или портал организации</text>
+<text x="902" y="1247.8000000000002" text-anchor="end" font-size="10.5" font-weight="700" fill="#a8346f">0,3 %</text><rect x="896.8" y="1252.8000000000002" width="5.2" height="3" rx="1.5" fill="#2f5aa8"/></g>
+<g class="n" data-id="W04.07"><rect x="470" y="1261.8000000000002" width="440" height="24" rx="5" fill="#fad7e7" stroke="#d46a9f" stroke-width="1.4"/><text x="480" y="1275.3000000000002" font-size="10.5" font-family="Liberation Mono, monospace" font-weight="700" fill="#a8346f">W04.07</text>
+<text x="526" y="1275.3000000000002" font-size="11.5" fill="#1d2b33">Узнать рейтинг, место, качество организации</text>
+<text x="902" y="1274.8000000000002" text-anchor="end" font-size="10.5" font-weight="700" fill="#a8346f">5,4 %</text><rect x="880.5" y="1279.8000000000002" width="21.5" height="3" rx="1.5" fill="#2f5aa8"/></g>
+<g class="n" data-id="W04.08"><rect x="470" y="1288.8000000000002" width="440" height="24" rx="5" fill="#fad7e7" stroke="#d46a9f" stroke-width="1.4"/><text x="480" y="1302.3000000000002" font-size="10.5" font-family="Liberation Mono, monospace" font-weight="700" fill="#a8346f">W04.08</text>
+<text x="526" y="1302.3000000000002" font-size="11.5" fill="#1d2b33">Сравнить организации между собой</text>
+<text x="902" y="1301.8000000000002" text-anchor="end" font-size="10.5" font-weight="700" fill="#a8346f">0,0 %</text><rect x="900.7" y="1306.8000000000002" width="1.3" height="3" rx="1.5" fill="#2f5aa8"/></g>
+<g class="n" data-id="W04.09"><rect x="470" y="1315.8000000000002" width="440" height="38" rx="5" fill="#fad7e7" stroke="#d46a9f" stroke-width="1.4"/><text x="480" y="1329.3000000000002" font-size="10.5" font-family="Liberation Mono, monospace" font-weight="700" fill="#a8346f">W04.09</text>
+<text x="526" y="1329.3000000000002" font-size="11.5" fill="#1d2b33">Узнать размер, состав, статистику выпускников,</text>
+<text x="480" y="1343.3000000000002" font-size="11.5" fill="#1d2b33">аккредитацию</text>
+<text x="902" y="1328.8000000000002" text-anchor="end" font-size="10.5" font-weight="700" fill="#a8346f">0,6 %</text><rect x="894.9" y="1347.8000000000002" width="7.1" height="3" rx="1.5" fill="#2f5aa8"/></g>
+<g class="n" data-id="W04.10"><rect x="470" y="1356.8000000000002" width="440" height="24" rx="5" fill="#fad7e7" stroke="#d46a9f" stroke-width="1.4"/><text x="480" y="1370.3000000000002" font-size="10.5" font-family="Liberation Mono, monospace" font-weight="700" fill="#a8346f">W04.10</text>
+<text x="526" y="1370.3000000000002" font-size="11.5" fill="#1d2b33">Расшифровать название или сокращение организации</text>
+<text x="902" y="1369.8000000000002" text-anchor="end" font-size="10.5" font-weight="700" fill="#a8346f">0,2 %</text><rect x="898.2" y="1374.8000000000002" width="3.8" height="3" rx="1.5" fill="#2f5aa8"/></g>
+<g class="n" data-id="W04.11"><rect x="470" y="1383.8000000000002" width="440" height="24" rx="5" fill="#fad7e7" stroke="#d46a9f" stroke-width="1.4"/><text x="480" y="1397.3000000000002" font-size="10.5" font-family="Liberation Mono, monospace" font-weight="700" fill="#a8346f">W04.11</text>
+<text x="526" y="1397.3000000000002" font-size="11.5" fill="#1d2b33">Узнать о кампусе, днях открытых дверей, экскурсиях</text>
+<text x="902" y="1396.8000000000002" text-anchor="end" font-size="10.5" font-weight="700" fill="#a8346f">0,1 %</text><rect x="898.6" y="1401.8000000000002" width="3.4" height="3" rx="1.5" fill="#2f5aa8"/></g>
+<g class="n" data-id="W05.01"><rect x="470" y="1410.8000000000002" width="440" height="24" rx="5" fill="#fad7e7" stroke="#d46a9f" stroke-width="1.4"/><text x="480" y="1424.3000000000002" font-size="10.5" font-family="Liberation Mono, monospace" font-weight="700" fill="#a8346f">W05.01</text>
+<text x="526" y="1424.3000000000002" font-size="11.5" fill="#1d2b33">Найти программы по направлению или предмету</text>
+<text x="902" y="1423.8000000000002" text-anchor="end" font-size="10.5" font-weight="700" fill="#a8346f">9,6 %</text><rect x="873.3" y="1428.8000000000002" width="28.7" height="3" rx="1.5" fill="#2f5aa8"/></g>
+<g class="n" data-id="W05.02"><rect x="470" y="1437.8000000000002" width="440" height="24" rx="5" fill="#fad7e7" stroke="#d46a9f" stroke-width="1.4"/><text x="480" y="1451.3000000000002" font-size="10.5" font-family="Liberation Mono, monospace" font-weight="700" fill="#a8346f">W05.02</text>
+<text x="526" y="1451.3000000000002" font-size="11.5" fill="#1d2b33">Найти программы по ступени, формату, стране, городу</text>
+<text x="902" y="1450.8000000000002" text-anchor="end" font-size="10.5" font-weight="700" fill="#a8346f">2,2 %</text><rect x="888.2" y="1455.8000000000002" width="13.8" height="3" rx="1.5" fill="#2f5aa8"/></g>
+<g class="n" data-id="W05.03"><rect x="470" y="1464.8000000000002" width="440" height="24" rx="5" fill="#fad7e7" stroke="#d46a9f" stroke-width="1.4"/><text x="480" y="1478.3000000000002" font-size="10.5" font-family="Liberation Mono, monospace" font-weight="700" fill="#a8346f">W05.03</text>
+<text x="526" y="1478.3000000000002" font-size="11.5" fill="#1d2b33">Выбрать программу в общем виде</text>
+<text x="902" y="1477.8000000000002" text-anchor="end" font-size="10.5" font-weight="700" fill="#a8346f">0,7 %</text><rect x="894.3" y="1482.8000000000002" width="7.7" height="3" rx="1.5" fill="#2f5aa8"/></g>
+<g class="n" data-id="W05.04"><rect x="470" y="1491.8000000000002" width="440" height="24" rx="5" fill="#fad7e7" stroke="#d46a9f" stroke-width="1.4"/><text x="480" y="1505.3000000000002" font-size="10.5" font-family="Liberation Mono, monospace" font-weight="700" fill="#a8346f">W05.04</text>
+<text x="526" y="1505.3000000000002" font-size="11.5" fill="#1d2b33">Найти курсы, сертификаты, краткие программы</text>
+<text x="902" y="1504.8000000000002" text-anchor="end" font-size="10.5" font-weight="700" fill="#a8346f">4,5 %</text><rect x="882.3" y="1509.8000000000002" width="19.7" height="3" rx="1.5" fill="#2f5aa8"/></g>
+<g class="n" data-id="W05.05"><rect x="470" y="1518.8000000000002" width="440" height="38" rx="5" fill="#fad7e7" stroke="#d46a9f" stroke-width="1.4"/><text x="480" y="1532.3000000000002" font-size="10.5" font-family="Liberation Mono, monospace" font-weight="700" fill="#a8346f">W05.05</text>
+<text x="526" y="1532.3000000000002" font-size="11.5" fill="#1d2b33">Найти профессиональное или подготовительное</text>
+<text x="480" y="1546.3000000000002" font-size="11.5" fill="#1d2b33">обучение</text>
+<text x="902" y="1531.8000000000002" text-anchor="end" font-size="10.5" font-weight="700" fill="#a8346f">2,4 %</text><rect x="887.7" y="1550.8000000000002" width="14.3" height="3" rx="1.5" fill="#2f5aa8"/></g>
+<g class="n" data-id="W05.06"><rect x="470" y="1559.8000000000002" width="440" height="24" rx="5" fill="#fad7e7" stroke="#d46a9f" stroke-width="1.4"/><text x="480" y="1573.3000000000002" font-size="10.5" font-family="Liberation Mono, monospace" font-weight="700" fill="#a8346f">W05.06</text>
+<text x="526" y="1573.3000000000002" font-size="11.5" fill="#1d2b33">Узнать содержание, срок и объём программы</text>
+<text x="902" y="1572.8000000000002" text-anchor="end" font-size="10.5" font-weight="700" fill="#a8346f">0,4 %</text><rect x="896.0" y="1577.8000000000002" width="6.0" height="3" rx="1.5" fill="#2f5aa8"/></g>
+<g class="n" data-id="W05.07"><rect x="470" y="1586.8000000000002" width="440" height="24" rx="5" fill="#fad7e7" stroke="#d46a9f" stroke-width="1.4"/><text x="480" y="1600.3000000000002" font-size="10.5" font-family="Liberation Mono, monospace" font-weight="700" fill="#a8346f">W05.07</text>
+<text x="526" y="1600.3000000000002" font-size="11.5" fill="#1d2b33">Найти программу в конкретной организации</text>
+<text x="902" y="1599.8000000000002" text-anchor="end" font-size="10.5" font-weight="700" fill="#a8346f">1,7 %</text><rect x="890.0" y="1604.8000000000002" width="12.0" height="3" rx="1.5" fill="#2f5aa8"/></g>
+<g class="n" data-id="D4"><rect x="50" y="1628.7000000000003" width="250" height="365.0" rx="10" fill="#fcdcc4" stroke="#e0894a" stroke-width="2"/>
+<text x="62" y="1652.7000000000003" font-size="15" font-weight="700" fill="#b2561a">Приём и экзамены</text>
+<text x="62" y="1675.7000000000003" font-size="12" fill="#b2561a">12 листьев V4</text>
+<text x="62" y="1690.7000000000003" font-size="12" font-weight="700" fill="#2f5aa8">спрос V4 7,0 %</text>
+</g>
+<text x="470" y="1648.7000000000003" font-size="12.5" font-weight="700" fill="#b2561a" letter-spacing="1">ПРИЁМ И ЭКЗАМЕНЫ</text>
+<g class="n" data-id="W06.01"><rect x="470" y="1658.7000000000003" width="440" height="24" rx="5" fill="#fcdcc4" stroke="#e0894a" stroke-width="1.4"/><text x="480" y="1672.2000000000003" font-size="10.5" font-family="Liberation Mono, monospace" font-weight="700" fill="#b2561a">W06.01</text>
+<text x="526" y="1672.2000000000003" font-size="11.5" fill="#1d2b33">Узнать требования к поступающему</text>
+<text x="902" y="1671.7000000000003" text-anchor="end" font-size="10.5" font-weight="700" fill="#b2561a">0,8 %</text><rect x="893.9" y="1676.7000000000003" width="8.1" height="3" rx="1.5" fill="#2f5aa8"/></g>
+<g class="n" data-id="W06.02"><rect x="470" y="1685.7000000000003" width="440" height="24" rx="5" fill="#fcdcc4" stroke="#e0894a" stroke-width="1.4"/><text x="480" y="1699.2000000000003" font-size="10.5" font-family="Liberation Mono, monospace" font-weight="700" fill="#b2561a">W06.02</text>
+<text x="526" y="1699.2000000000003" font-size="11.5" fill="#1d2b33">Узнать проходной балл и рассчитать баллы</text>
+<text x="902" y="1698.7000000000003" text-anchor="end" font-size="10.5" font-weight="700" fill="#b2561a">1,4 %</text><rect x="891.1" y="1703.7000000000003" width="10.9" height="3" rx="1.5" fill="#2f5aa8"/></g>
+<g class="n" data-id="W06.03"><rect x="470" y="1712.7000000000003" width="440" height="24" rx="5" fill="#fcdcc4" stroke="#e0894a" stroke-width="1.4"/><text x="480" y="1726.2000000000003" font-size="10.5" font-family="Liberation Mono, monospace" font-weight="700" fill="#b2561a">W06.03</text>
+<text x="526" y="1726.2000000000003" font-size="11.5" fill="#1d2b33">Оценить шансы поступить</text>
+<text x="902" y="1725.7000000000003" text-anchor="end" font-size="10.5" font-weight="700" fill="#b2561a">0,5 %</text><rect x="895.3" y="1730.7000000000003" width="6.7" height="3" rx="1.5" fill="#2f5aa8"/></g>
+<g class="n" data-id="W06.04"><rect x="470" y="1739.7000000000003" width="440" height="24" rx="5" fill="#fcdcc4" stroke="#e0894a" stroke-width="1.4"/><text x="480" y="1753.2000000000003" font-size="10.5" font-family="Liberation Mono, monospace" font-weight="700" fill="#b2561a">W06.04</text>
+<text x="526" y="1753.2000000000003" font-size="11.5" fill="#1d2b33">Узнать порядок и сроки подачи</text>
+<text x="902" y="1752.7000000000003" text-anchor="end" font-size="10.5" font-weight="700" fill="#b2561a">0,8 %</text><rect x="893.8" y="1757.7000000000003" width="8.2" height="3" rx="1.5" fill="#2f5aa8"/></g>
+<g class="n" data-id="W06.05"><rect x="470" y="1766.7000000000003" width="440" height="24" rx="5" fill="#fcdcc4" stroke="#e0894a" stroke-width="1.4"/><text x="480" y="1780.2000000000003" font-size="10.5" font-family="Liberation Mono, monospace" font-weight="700" fill="#b2561a">W06.05</text>
+<text x="526" y="1780.2000000000003" font-size="11.5" fill="#1d2b33">Подготовить документы заявки</text>
+<text x="902" y="1779.7000000000003" text-anchor="end" font-size="10.5" font-weight="700" fill="#b2561a">0,9 %</text><rect x="893.3" y="1784.7000000000003" width="8.7" height="3" rx="1.5" fill="#2f5aa8"/></g>
+<g class="n" data-id="W06.06"><rect x="470" y="1793.7000000000003" width="440" height="24" rx="5" fill="#fcdcc4" stroke="#e0894a" stroke-width="1.4"/><text x="480" y="1807.2000000000003" font-size="10.5" font-family="Liberation Mono, monospace" font-weight="700" fill="#b2561a">W06.06</text>
+<text x="526" y="1807.2000000000003" font-size="11.5" fill="#1d2b33">Найти портал централизованной подачи</text>
+<text x="902" y="1806.7000000000003" text-anchor="end" font-size="10.5" font-weight="700" fill="#b2561a">0,0 %</text><rect x="900.3" y="1811.7000000000003" width="1.7" height="3" rx="1.5" fill="#2f5aa8"/></g>
+<g class="n" data-id="W06.07"><rect x="470" y="1820.7000000000003" width="440" height="38" rx="5" fill="#fcdcc4" stroke="#e0894a" stroke-width="1.4"/><text x="480" y="1834.2000000000003" font-size="10.5" font-family="Liberation Mono, monospace" font-weight="700" fill="#b2561a">W06.07</text>
+<text x="526" y="1834.2000000000003" font-size="11.5" fill="#1d2b33">Узнать о квотах, ограничении мест, вступительных</text>
+<text x="480" y="1848.2000000000003" font-size="11.5" fill="#1d2b33">испытаниях организации</text>
+<text x="902" y="1833.7000000000003" text-anchor="end" font-size="10.5" font-weight="700" fill="#b2561a">0,0 %</text><rect x="901.4" y="1852.7000000000003" width="0.6" height="3" rx="1.5" fill="#2f5aa8"/></g>
+<g class="n" data-id="W06.08"><rect x="470" y="1861.7000000000003" width="440" height="24" rx="5" fill="#fcdcc4" stroke="#e0894a" stroke-width="1.4"/><text x="480" y="1875.2000000000003" font-size="10.5" font-family="Liberation Mono, monospace" font-weight="700" fill="#b2561a">W06.08</text>
+<text x="526" y="1875.2000000000003" font-size="11.5" fill="#1d2b33">Узнать решение, статус предложения, зачисление</text>
+<text x="902" y="1874.7000000000003" text-anchor="end" font-size="10.5" font-weight="700" fill="#b2561a">0,1 %</text><rect x="899.9" y="1879.7000000000003" width="2.1" height="3" rx="1.5" fill="#2f5aa8"/></g>
+<g class="n" data-id="W07.01"><rect x="470" y="1888.7000000000003" width="440" height="24" rx="5" fill="#fcdcc4" stroke="#e0894a" stroke-width="1.4"/><text x="480" y="1902.2000000000003" font-size="10.5" font-family="Liberation Mono, monospace" font-weight="700" fill="#b2561a">W07.01</text>
+<text x="526" y="1902.2000000000003" font-size="11.5" fill="#1d2b33">Понять устройство экзамена</text>
+<text x="902" y="1901.7000000000003" text-anchor="end" font-size="10.5" font-weight="700" fill="#b2561a">1,0 %</text><rect x="892.7" y="1906.7000000000003" width="9.3" height="3" rx="1.5" fill="#2f5aa8"/></g>
+<g class="n" data-id="W07.02"><rect x="470" y="1915.7000000000003" width="440" height="24" rx="5" fill="#fcdcc4" stroke="#e0894a" stroke-width="1.4"/><text x="480" y="1929.2000000000003" font-size="10.5" font-family="Liberation Mono, monospace" font-weight="700" fill="#b2561a">W07.02</text>
+<text x="526" y="1929.2000000000003" font-size="11.5" fill="#1d2b33">Узнать даты, регистрацию, результаты</text>
+<text x="902" y="1928.7000000000003" text-anchor="end" font-size="10.5" font-weight="700" fill="#b2561a">0,5 %</text><rect x="895.4" y="1933.7000000000003" width="6.6" height="3" rx="1.5" fill="#2f5aa8"/></g>
+<g class="n" data-id="W07.03"><rect x="470" y="1942.7000000000003" width="440" height="24" rx="5" fill="#fcdcc4" stroke="#e0894a" stroke-width="1.4"/><text x="480" y="1956.2000000000003" font-size="10.5" font-family="Liberation Mono, monospace" font-weight="700" fill="#b2561a">W07.03</text>
+<text x="526" y="1956.2000000000003" font-size="11.5" fill="#1d2b33">Понять шкалу и пересчитать баллы</text>
+<text x="902" y="1955.7000000000003" text-anchor="end" font-size="10.5" font-weight="700" fill="#b2561a">0,4 %</text><rect x="896.3" y="1960.7000000000003" width="5.7" height="3" rx="1.5" fill="#2f5aa8"/></g>
+<g class="n" data-id="W07.04"><rect x="470" y="1969.7000000000003" width="440" height="24" rx="5" fill="#fcdcc4" stroke="#e0894a" stroke-width="1.4"/><text x="480" y="1983.2000000000003" font-size="10.5" font-family="Liberation Mono, monospace" font-weight="700" fill="#b2561a">W07.04</text>
+<text x="526" y="1983.2000000000003" font-size="11.5" fill="#1d2b33">Подготовиться к экзамену или собеседованию</text>
+<text x="902" y="1982.7000000000003" text-anchor="end" font-size="10.5" font-weight="700" fill="#b2561a">0,7 %</text><rect x="894.0" y="1987.7000000000003" width="8.0" height="3" rx="1.5" fill="#2f5aa8"/></g>
+<g class="n" data-id="D5"><rect x="50" y="2011.6000000000004" width="250" height="189.0" rx="10" fill="#d6efe6" stroke="#52a98a" stroke-width="2"/>
+<text x="62" y="2035.6000000000004" font-size="15" font-weight="700" fill="#1f7a5c">Признание, виза, страна</text>
+<text x="62" y="2058.6000000000004" font-size="12" fill="#1f7a5c">6 листьев V4</text>
+<text x="62" y="2073.6000000000004" font-size="12" font-weight="700" fill="#2f5aa8">спрос V4 2,4 %</text>
+</g>
+<text x="470" y="2031.6000000000004" font-size="12.5" font-weight="700" fill="#1f7a5c" letter-spacing="1">ПРИЗНАНИЕ, ВИЗА, СТРАНА</text>
+<g class="n" data-id="W08.01"><rect x="470" y="2041.6000000000004" width="440" height="24" rx="5" fill="#d6efe6" stroke="#52a98a" stroke-width="1.4"/><text x="480" y="2055.1000000000004" font-size="10.5" font-family="Liberation Mono, monospace" font-weight="700" fill="#1f7a5c">W08.01</text>
+<text x="526" y="2055.1000000000004" font-size="11.5" fill="#1d2b33">Признать иностранный диплом</text>
+<text x="902" y="2054.6000000000004" text-anchor="end" font-size="10.5" font-weight="700" fill="#1f7a5c">0,1 %</text><rect x="899.4" y="2059.6000000000004" width="2.6" height="3" rx="1.5" fill="#2f5aa8"/></g>
+<g class="n" data-id="W08.02"><rect x="470" y="2068.6000000000004" width="440" height="24" rx="5" fill="#d6efe6" stroke="#52a98a" stroke-width="1.4"/><text x="480" y="2082.1000000000004" font-size="10.5" font-family="Liberation Mono, monospace" font-weight="700" fill="#1f7a5c">W08.02</text>
+<text x="526" y="2082.1000000000004" font-size="11.5" fill="#1d2b33">Сопоставить уровни и квалификации</text>
+<text x="902" y="2081.6000000000004" text-anchor="end" font-size="10.5" font-weight="700" fill="#1f7a5c">0,1 %</text><rect x="898.7" y="2086.6000000000004" width="3.3" height="3" rx="1.5" fill="#2f5aa8"/></g>
+<g class="n" data-id="W08.03"><rect x="470" y="2095.6000000000004" width="440" height="24" rx="5" fill="#d6efe6" stroke="#52a98a" stroke-width="1.4"/><text x="480" y="2109.1000000000004" font-size="10.5" font-family="Liberation Mono, monospace" font-weight="700" fill="#1f7a5c">W08.03</text>
+<text x="526" y="2109.1000000000004" font-size="11.5" fill="#1d2b33">Получить профессиональную лицензию или допуск</text>
+<text x="902" y="2108.6000000000004" text-anchor="end" font-size="10.5" font-weight="700" fill="#1f7a5c">0,1 %</text><rect x="898.5" y="2113.6000000000004" width="3.5" height="3" rx="1.5" fill="#2f5aa8"/></g>
+<g class="n" data-id="W10.01"><rect x="470" y="2122.6000000000004" width="440" height="24" rx="5" fill="#d6efe6" stroke="#52a98a" stroke-width="1.4"/><text x="480" y="2136.1000000000004" font-size="10.5" font-family="Liberation Mono, monospace" font-weight="700" fill="#1f7a5c">W10.01</text>
+<text x="526" y="2136.1000000000004" font-size="11.5" fill="#1d2b33">Получить студенческую визу</text>
+<text x="902" y="2135.6000000000004" text-anchor="end" font-size="10.5" font-weight="700" fill="#1f7a5c">0,8 %</text><rect x="893.9" y="2140.6000000000004" width="8.1" height="3" rx="1.5" fill="#2f5aa8"/></g>
+<g class="n" data-id="W10.02"><rect x="470" y="2149.6000000000004" width="440" height="24" rx="5" fill="#d6efe6" stroke="#52a98a" stroke-width="1.4"/><text x="480" y="2163.1000000000004" font-size="10.5" font-family="Liberation Mono, monospace" font-weight="700" fill="#1f7a5c">W10.02</text>
+<text x="526" y="2163.1000000000004" font-size="11.5" fill="#1d2b33">Получить право работать и остаться после учёбы</text>
+<text x="902" y="2162.6000000000004" text-anchor="end" font-size="10.5" font-weight="700" fill="#1f7a5c">1,3 %</text><rect x="891.6" y="2167.6000000000004" width="10.4" height="3" rx="1.5" fill="#2f5aa8"/></g>
+<g class="n" data-id="W10.03"><rect x="470" y="2176.6000000000004" width="440" height="24" rx="5" fill="#d6efe6" stroke="#52a98a" stroke-width="1.4"/><text x="480" y="2190.1000000000004" font-size="10.5" font-family="Liberation Mono, monospace" font-weight="700" fill="#1f7a5c">W10.03</text>
+<text x="526" y="2190.1000000000004" font-size="11.5" fill="#1d2b33">Узнать о стране и городе</text>
+<text x="902" y="2189.6000000000004" text-anchor="end" font-size="10.5" font-weight="700" fill="#1f7a5c">0,0 %</text><rect x="900.4" y="2194.6000000000004" width="1.6" height="3" rx="1.5" fill="#2f5aa8"/></g>
+<g class="n" data-id="D6"><rect x="50" y="2218.5000000000005" width="250" height="243.0" rx="10" fill="#e4dcf1" stroke="#8a6fc0" stroke-width="2"/>
+<text x="62" y="2242.5000000000005" font-size="15" font-weight="700" fill="#5b3f95">Деньги и жизнь</text>
+<text x="62" y="2265.5000000000005" font-size="12" fill="#5b3f95">8 листьев V4</text>
+<text x="62" y="2280.5000000000005" font-size="12" font-weight="700" fill="#2f5aa8">спрос V4 5,8 %</text>
+</g>
+<text x="470" y="2238.5000000000005" font-size="12.5" font-weight="700" fill="#5b3f95" letter-spacing="1">ДЕНЬГИ И ЖИЗНЬ</text>
+<g class="n" data-id="W09.01"><rect x="470" y="2248.5000000000005" width="440" height="24" rx="5" fill="#e4dcf1" stroke="#8a6fc0" stroke-width="1.4"/><text x="480" y="2262.0000000000005" font-size="10.5" font-family="Liberation Mono, monospace" font-weight="700" fill="#5b3f95">W09.01</text>
+<text x="526" y="2262.0000000000005" font-size="11.5" fill="#1d2b33">Узнать стоимость обучения</text>
+<text x="902" y="2261.5000000000005" text-anchor="end" font-size="10.5" font-weight="700" fill="#5b3f95">2,7 %</text><rect x="886.8" y="2266.5000000000005" width="15.2" height="3" rx="1.5" fill="#2f5aa8"/></g>
+<g class="n" data-id="W09.02"><rect x="470" y="2275.5000000000005" width="440" height="24" rx="5" fill="#e4dcf1" stroke="#8a6fc0" stroke-width="1.4"/><text x="480" y="2289.0000000000005" font-size="10.5" font-family="Liberation Mono, monospace" font-weight="700" fill="#5b3f95">W09.02</text>
+<text x="526" y="2289.0000000000005" font-size="11.5" fill="#1d2b33">Узнать стоимость жизни и бюджет студента</text>
+<text x="902" y="2288.5000000000005" text-anchor="end" font-size="10.5" font-weight="700" fill="#5b3f95">0,1 %</text><rect x="899.0" y="2293.5000000000005" width="3.0" height="3" rx="1.5" fill="#2f5aa8"/></g>
+<g class="n" data-id="W09.03"><rect x="470" y="2302.5000000000005" width="440" height="24" rx="5" fill="#e4dcf1" stroke="#8a6fc0" stroke-width="1.4"/><text x="480" y="2316.0000000000005" font-size="10.5" font-family="Liberation Mono, monospace" font-weight="700" fill="#5b3f95">W09.03</text>
+<text x="526" y="2316.0000000000005" font-size="11.5" fill="#1d2b33">Найти стипендии и гранты</text>
+<text x="902" y="2315.5000000000005" text-anchor="end" font-size="10.5" font-weight="700" fill="#5b3f95">1,8 %</text><rect x="889.6" y="2320.5000000000005" width="12.4" height="3" rx="1.5" fill="#2f5aa8"/></g>
+<g class="n" data-id="W09.04"><rect x="470" y="2329.5000000000005" width="440" height="24" rx="5" fill="#e4dcf1" stroke="#8a6fc0" stroke-width="1.4"/><text x="480" y="2343.0000000000005" font-size="10.5" font-family="Liberation Mono, monospace" font-weight="700" fill="#5b3f95">W09.04</text>
+<text x="526" y="2343.0000000000005" font-size="11.5" fill="#1d2b33">Оформить кредит, рассрочку, пособие</text>
+<text x="902" y="2342.5000000000005" text-anchor="end" font-size="10.5" font-weight="700" fill="#5b3f95">0,3 %</text><rect x="896.9" y="2347.5000000000005" width="5.1" height="3" rx="1.5" fill="#2f5aa8"/></g>
+<g class="n" data-id="W09.05"><rect x="470" y="2356.5000000000005" width="440" height="24" rx="5" fill="#e4dcf1" stroke="#8a6fc0" stroke-width="1.4"/><text x="480" y="2370.0000000000005" font-size="10.5" font-family="Liberation Mono, monospace" font-weight="700" fill="#5b3f95">W09.05</text>
+<text x="526" y="2370.0000000000005" font-size="11.5" fill="#1d2b33">Найти бесплатное и недорогое обучение</text>
+<text x="902" y="2369.5000000000005" text-anchor="end" font-size="10.5" font-weight="700" fill="#5b3f95">0,7 %</text><rect x="894.3" y="2374.5000000000005" width="7.7" height="3" rx="1.5" fill="#2f5aa8"/></g>
+<g class="n" data-id="W11.01"><rect x="470" y="2383.5000000000005" width="440" height="24" rx="5" fill="#e4dcf1" stroke="#8a6fc0" stroke-width="1.4"/><text x="480" y="2397.0000000000005" font-size="10.5" font-family="Liberation Mono, monospace" font-weight="700" fill="#5b3f95">W11.01</text>
+<text x="526" y="2397.0000000000005" font-size="11.5" fill="#1d2b33">Найти жильё</text>
+<text x="902" y="2396.5000000000005" text-anchor="end" font-size="10.5" font-weight="700" fill="#5b3f95">0,2 %</text><rect x="898.4" y="2401.5000000000005" width="3.6" height="3" rx="1.5" fill="#2f5aa8"/></g>
+<g class="n" data-id="W11.02"><rect x="470" y="2410.5000000000005" width="440" height="24" rx="5" fill="#e4dcf1" stroke="#8a6fc0" stroke-width="1.4"/><text x="480" y="2424.0000000000005" font-size="10.5" font-family="Liberation Mono, monospace" font-weight="700" fill="#5b3f95">W11.02</text>
+<text x="526" y="2424.0000000000005" font-size="11.5" fill="#1d2b33">Узнать о студенческом статусе, услугах и поддержке</text>
+<text x="902" y="2423.5000000000005" text-anchor="end" font-size="10.5" font-weight="700" fill="#5b3f95">0,1 %</text><rect x="899.6" y="2428.5000000000005" width="2.4" height="3" rx="1.5" fill="#2f5aa8"/></g>
+<g class="n" data-id="W11.03"><rect x="470" y="2437.5000000000005" width="440" height="24" rx="5" fill="#e4dcf1" stroke="#8a6fc0" stroke-width="1.4"/><text x="480" y="2451.0000000000005" font-size="10.5" font-family="Liberation Mono, monospace" font-weight="700" fill="#5b3f95">W11.03</text>
+<text x="526" y="2451.0000000000005" font-size="11.5" fill="#1d2b33">Оформить страхование и медицинское обслуживание</text>
+<text x="902" y="2450.5000000000005" text-anchor="end" font-size="10.5" font-weight="700" fill="#5b3f95">0,0 %</text><rect x="900.3" y="2455.5000000000005" width="1.7" height="3" rx="1.5" fill="#2f5aa8"/></g>
+<g class="n" data-id="D7"><rect x="50" y="2479.4000000000005" width="250" height="446.0" rx="10" fill="#dde3ea" stroke="#7a8aa0" stroke-width="2"/>
+<text x="62" y="2503.4000000000005" font-size="15" font-weight="700" fill="#46576f">Учёба и самостоятельная</text>
+<text x="62" y="2522.4000000000005" font-size="15" font-weight="700" fill="#46576f">работа</text>
+<text x="62" y="2545.4000000000005" font-size="12" fill="#46576f">10 листьев V4</text>
+<text x="62" y="2560.4000000000005" font-size="12" fill="#46576f">5 листьев экспертов</text>
+<text x="62" y="2575.4000000000005" font-size="12" font-weight="700" fill="#2f5aa8">спрос V4 8,9 %</text>
+<text x="62" y="2590.4000000000005" font-size="12" font-weight="700" fill="#8a6f2a">строк экспертов 46,5k</text>
+</g>
+<text x="470" y="2499.4000000000005" font-size="12.5" font-weight="700" fill="#46576f" letter-spacing="1">УЧЁБА И САМОСТОЯТЕЛЬНАЯ РАБОТА</text>
+<g class="n" data-id="W12.01"><rect x="470" y="2509.4000000000005" width="440" height="24" rx="5" fill="#dde3ea" stroke="#7a8aa0" stroke-width="1.4"/><text x="480" y="2522.9000000000005" font-size="10.5" font-family="Liberation Mono, monospace" font-weight="700" fill="#46576f">W12.01</text>
+<text x="526" y="2522.9000000000005" font-size="11.5" fill="#1d2b33">Составить расписание и найти ресурсы</text>
+<text x="902" y="2522.4000000000005" text-anchor="end" font-size="10.5" font-weight="700" fill="#46576f">0,0 %</text><rect x="900.3" y="2527.4000000000005" width="1.7" height="3" rx="1.5" fill="#2f5aa8"/></g>
+<g class="n" data-id="W12.02"><rect x="470" y="2536.4000000000005" width="440" height="24" rx="5" fill="#dde3ea" stroke="#7a8aa0" stroke-width="1.4"/><text x="480" y="2549.9000000000005" font-size="10.5" font-family="Liberation Mono, monospace" font-weight="700" fill="#46576f">W12.02</text>
+<text x="526" y="2549.9000000000005" font-size="11.5" fill="#1d2b33">Понять оценки, средний балл, систему оценок</text>
+<text x="902" y="2549.4000000000005" text-anchor="end" font-size="10.5" font-weight="700" fill="#46576f">0,5 %</text><rect x="895.5" y="2554.4000000000005" width="6.5" height="3" rx="1.5" fill="#2f5aa8"/></g>
+<g class="n" data-id="W12.03"><rect x="470" y="2563.4000000000005" width="440" height="38" rx="5" fill="#dde3ea" stroke="#7a8aa0" stroke-width="1.4"/><text x="480" y="2576.9000000000005" font-size="10.5" font-family="Liberation Mono, monospace" font-weight="700" fill="#46576f">W12.03</text>
+<text x="526" y="2576.9000000000005" font-size="11.5" fill="#1d2b33">Узнать правила учёбы: посещаемость, перевод, отпуск,</text>
+<text x="480" y="2590.9000000000005" font-size="11.5" fill="#1d2b33">отчисление</text>
+<text x="902" y="2576.4000000000005" text-anchor="end" font-size="10.5" font-weight="700" fill="#46576f">0,2 %</text><rect x="898.3" y="2595.4000000000005" width="3.7" height="3" rx="1.5" fill="#2f5aa8"/></g>
+<g class="n" data-id="W12.04"><rect x="470" y="2604.4000000000005" width="440" height="24" rx="5" fill="#dde3ea" stroke="#7a8aa0" stroke-width="1.4"/><text x="480" y="2617.9000000000005" font-size="10.5" font-family="Liberation Mono, monospace" font-weight="700" fill="#46576f">W12.04</text>
+<text x="526" y="2617.9000000000005" font-size="11.5" fill="#1d2b33">Подготовить письменную работу</text>
+<text x="902" y="2617.4000000000005" text-anchor="end" font-size="10.5" font-weight="700" fill="#46576f">0,2 %</text><rect x="897.7" y="2622.4000000000005" width="4.3" height="3" rx="1.5" fill="#2f5aa8"/></g>
+<g class="n" data-id="W13.01"><rect x="470" y="2631.4000000000005" width="440" height="24" rx="5" fill="#dde3ea" stroke="#7a8aa0" stroke-width="1.4"/><text x="480" y="2644.9000000000005" font-size="10.5" font-family="Liberation Mono, monospace" font-weight="700" fill="#46576f">W13.01</text>
+<text x="526" y="2644.9000000000005" font-size="11.5" fill="#1d2b33">Изучить школьный предмет</text>
+<text x="902" y="2644.4000000000005" text-anchor="end" font-size="10.5" font-weight="700" fill="#46576f">3,1 %</text><rect x="885.7" y="2649.4000000000005" width="16.3" height="3" rx="1.5" fill="#2f5aa8"/></g>
+<g class="n" data-id="W13.02"><rect x="470" y="2658.4000000000005" width="440" height="24" rx="5" fill="#dde3ea" stroke="#7a8aa0" stroke-width="1.4"/><text x="480" y="2671.9000000000005" font-size="10.5" font-family="Liberation Mono, monospace" font-weight="700" fill="#46576f">W13.02</text>
+<text x="526" y="2671.9000000000005" font-size="11.5" fill="#1d2b33">Найти решение, ответ, задание</text>
+<text x="902" y="2671.4000000000005" text-anchor="end" font-size="10.5" font-weight="700" fill="#46576f">0,1 %</text><rect x="899.4" y="2676.4000000000005" width="2.6" height="3" rx="1.5" fill="#2f5aa8"/></g>
+<g class="n" data-id="W13.03"><rect x="470" y="2685.4000000000005" width="440" height="24" rx="5" fill="#dde3ea" stroke="#7a8aa0" stroke-width="1.4"/><text x="480" y="2698.9000000000005" font-size="10.5" font-family="Liberation Mono, monospace" font-weight="700" fill="#46576f">W13.03</text>
+<text x="526" y="2698.9000000000005" font-size="11.5" fill="#1d2b33">Найти учебник, конспект, краткое содержание, образец</text>
+<text x="902" y="2698.4000000000005" text-anchor="end" font-size="10.5" font-weight="700" fill="#46576f">2,5 %</text><rect x="887.3" y="2703.4000000000005" width="14.7" height="3" rx="1.5" fill="#2f5aa8"/></g>
+<g class="n" data-id="W13.04"><rect x="470" y="2712.4000000000005" width="440" height="24" rx="5" fill="#dde3ea" stroke="#7a8aa0" stroke-width="1.4"/><text x="480" y="2725.9000000000005" font-size="10.5" font-family="Liberation Mono, monospace" font-weight="700" fill="#46576f">W13.04</text>
+<text x="526" y="2725.9000000000005" font-size="11.5" fill="#1d2b33">Узнать правила предмета</text>
+<text x="902" y="2725.4000000000005" text-anchor="end" font-size="10.5" font-weight="700" fill="#46576f">1,9 %</text><rect x="889.2" y="2730.4000000000005" width="12.8" height="3" rx="1.5" fill="#2f5aa8"/></g>
+<g class="n" data-id="W13.05"><rect x="470" y="2739.4000000000005" width="440" height="24" rx="5" fill="#dde3ea" stroke="#7a8aa0" stroke-width="1.4"/><text x="480" y="2752.9000000000005" font-size="10.5" font-family="Liberation Mono, monospace" font-weight="700" fill="#46576f">W13.05</text>
+<text x="526" y="2752.9000000000005" font-size="11.5" fill="#1d2b33">Выучить иностранный язык</text>
+<text x="902" y="2752.4000000000005" text-anchor="end" font-size="10.5" font-weight="700" fill="#46576f">0,4 %</text><rect x="896.5" y="2757.4000000000005" width="5.5" height="3" rx="1.5" fill="#2f5aa8"/></g>
+<g class="n" data-id="W13.06"><rect x="470" y="2766.4000000000005" width="440" height="24" rx="5" fill="#dde3ea" stroke="#7a8aa0" stroke-width="1.4"/><text x="480" y="2779.9000000000005" font-size="10.5" font-family="Liberation Mono, monospace" font-weight="700" fill="#46576f">W13.06</text>
+<text x="526" y="2779.9000000000005" font-size="11.5" fill="#1d2b33">Найти онлайн-курс, видеоурок, репетитора</text>
+<text x="902" y="2779.4000000000005" text-anchor="end" font-size="10.5" font-weight="700" fill="#46576f">0,0 %</text><rect x="900.1" y="2784.4000000000005" width="1.9" height="3" rx="1.5" fill="#2f5aa8"/></g>
+<g class="n" data-id="B01"><rect x="470" y="2793.4000000000005" width="440" height="24" rx="5" fill="#dde3ea" stroke="#7a8aa0" stroke-width="1.4"/><rect x="470" y="2793.4000000000005" width="5" height="24" rx="2" fill="#c0a870"/><text x="480" y="2806.9000000000005" font-size="10.5" font-family="Liberation Mono, monospace" font-weight="700" fill="#46576f">B01</text>
+<text x="526" y="2806.9000000000005" font-size="11.5" fill="#1d2b33">Разобраться в содержании</text>
+<text x="902" y="2806.4000000000005" text-anchor="end" font-size="10.5" font-weight="700" fill="#46576f">24,4k строк</text><rect x="870.4" y="2811.4000000000005" width="31.6" height="3" rx="1.5" fill="#c0a870"/></g>
+<g class="n" data-id="B02"><rect x="470" y="2820.4000000000005" width="440" height="24" rx="5" fill="#dde3ea" stroke="#7a8aa0" stroke-width="1.4"/><rect x="470" y="2820.4000000000005" width="5" height="24" rx="2" fill="#c0a870"/><text x="480" y="2833.9000000000005" font-size="10.5" font-family="Liberation Mono, monospace" font-weight="700" fill="#46576f">B02</text>
+<text x="526" y="2833.9000000000005" font-size="11.5" fill="#1d2b33">Получить решение задания</text>
+<text x="902" y="2833.4000000000005" text-anchor="end" font-size="10.5" font-weight="700" fill="#46576f">5,1k строк</text><rect x="887.5" y="2838.4000000000005" width="14.5" height="3" rx="1.5" fill="#c0a870"/></g>
+<g class="n" data-id="B03"><rect x="470" y="2847.4000000000005" width="440" height="24" rx="5" fill="#dde3ea" stroke="#7a8aa0" stroke-width="1.4"/><rect x="470" y="2847.4000000000005" width="5" height="24" rx="2" fill="#c0a870"/><text x="480" y="2860.9000000000005" font-size="10.5" font-family="Liberation Mono, monospace" font-weight="700" fill="#46576f">B03</text>
+<text x="526" y="2860.9000000000005" font-size="11.5" fill="#1d2b33">Воспользоваться инструментом</text>
+<text x="902" y="2860.4000000000005" text-anchor="end" font-size="10.5" font-weight="700" fill="#46576f">5,7k строк</text><rect x="886.8" y="2865.4000000000005" width="15.2" height="3" rx="1.5" fill="#c0a870"/></g>
+<g class="n" data-id="B04"><rect x="470" y="2874.4000000000005" width="440" height="24" rx="5" fill="#dde3ea" stroke="#7a8aa0" stroke-width="1.4"/><rect x="470" y="2874.4000000000005" width="5" height="24" rx="2" fill="#c0a870"/><text x="480" y="2887.9000000000005" font-size="10.5" font-family="Liberation Mono, monospace" font-weight="700" fill="#46576f">B04</text>
+<text x="526" y="2887.9000000000005" font-size="11.5" fill="#1d2b33">Получить материал для практики</text>
+<text x="902" y="2887.4000000000005" text-anchor="end" font-size="10.5" font-weight="700" fill="#46576f">9,7k строк</text><rect x="882.1" y="2892.4000000000005" width="19.9" height="3" rx="1.5" fill="#c0a870"/></g>
+<g class="n" data-id="B05"><rect x="470" y="2901.4000000000005" width="440" height="24" rx="5" fill="#dde3ea" stroke="#7a8aa0" stroke-width="1.4"/><rect x="470" y="2901.4000000000005" width="5" height="24" rx="2" fill="#c0a870"/><text x="480" y="2914.9000000000005" font-size="10.5" font-family="Liberation Mono, monospace" font-weight="700" fill="#46576f">B05</text>
+<text x="526" y="2914.9000000000005" font-size="11.5" fill="#1d2b33">Получить учебную справку</text>
+<text x="902" y="2914.4000000000005" text-anchor="end" font-size="10.5" font-weight="700" fill="#46576f">1,6k строк</text><rect x="894.0" y="2919.4000000000005" width="8.0" height="3" rx="1.5" fill="#c0a870"/></g>
+<g class="n" data-id="D8"><rect x="50" y="2943.3000000000006" width="250" height="189.0" rx="10" fill="#f6d6d6" stroke="#d06b6b" stroke-width="2"/>
+<text x="62" y="2967.3000000000006" font-size="15" font-weight="700" fill="#a83a3a">Найти персональную</text>
+<text x="62" y="2986.3000000000006" font-size="15" font-weight="700" fill="#a83a3a">помощь</text>
+<text x="62" y="3009.3000000000006" font-size="12" fill="#a83a3a">2 листьев V4</text>
+<text x="62" y="3024.3000000000006" font-size="12" fill="#a83a3a">4 листьев экспертов</text>
+<text x="62" y="3039.3000000000006" font-size="12" font-weight="700" fill="#2f5aa8">спрос V4 0,1 %</text>
+<text x="62" y="3054.3000000000006" font-size="12" font-weight="700" fill="#8a6f2a">строк экспертов 97k</text>
+</g>
+<text x="470" y="2963.3000000000006" font-size="12.5" font-weight="700" fill="#a83a3a" letter-spacing="1">НАЙТИ ПЕРСОНАЛЬНУЮ ПОМОЩЬ</text>
+<g class="n" data-id="W14.01"><rect x="470" y="2973.3000000000006" width="440" height="24" rx="5" fill="#f6d6d6" stroke="#d06b6b" stroke-width="1.4"/><text x="480" y="2986.8000000000006" font-size="10.5" font-family="Liberation Mono, monospace" font-weight="700" fill="#a83a3a">W14.01</text>
+<text x="526" y="2986.8000000000006" font-size="11.5" fill="#1d2b33">Найти консультанта, наставника, агентство</text>
+<text x="902" y="2986.3000000000006" text-anchor="end" font-size="10.5" font-weight="700" fill="#a83a3a">0,1 %</text><rect x="898.7" y="2991.3000000000006" width="3.3" height="3" rx="1.5" fill="#2f5aa8"/></g>
+<g class="n" data-id="W14.02"><rect x="470" y="3000.3000000000006" width="440" height="24" rx="5" fill="#f6d6d6" stroke="#d06b6b" stroke-width="1.4"/><text x="480" y="3013.8000000000006" font-size="10.5" font-family="Liberation Mono, monospace" font-weight="700" fill="#a83a3a">W14.02</text>
+<text x="526" y="3013.8000000000006" font-size="11.5" fill="#1d2b33">Заказать перевод или оформление документов</text>
+<text x="902" y="3013.3000000000006" text-anchor="end" font-size="10.5" font-weight="700" fill="#a83a3a">0,0 %</text><rect x="901.0" y="3018.3000000000006" width="1.0" height="3" rx="1.5" fill="#2f5aa8"/></g>
+<g class="n" data-id="I1"><rect x="470" y="3027.3000000000006" width="440" height="24" rx="5" fill="#f6d6d6" stroke="#d06b6b" stroke-width="1.4"/><rect x="470" y="3027.3000000000006" width="5" height="24" rx="2" fill="#c0a870"/><text x="480" y="3040.8000000000006" font-size="10.5" font-family="Liberation Mono, monospace" font-weight="700" fill="#a83a3a">I1</text>
+<text x="526" y="3040.8000000000006" font-size="11.5" fill="#1d2b33">Понять вид помощи</text>
+<text x="902" y="3040.3000000000006" text-anchor="end" font-size="10.5" font-weight="700" fill="#a83a3a">509 строк</text><rect x="897.4" y="3045.3000000000006" width="4.6" height="3" rx="1.5" fill="#c0a870"/></g>
+<g class="n" data-id="I2"><rect x="470" y="3054.3000000000006" width="440" height="24" rx="5" fill="#f6d6d6" stroke="#d06b6b" stroke-width="1.4"/><rect x="470" y="3054.3000000000006" width="5" height="24" rx="2" fill="#c0a870"/><text x="480" y="3067.8000000000006" font-size="10.5" font-family="Liberation Mono, monospace" font-weight="700" fill="#a83a3a">I2</text>
+<text x="526" y="3067.8000000000006" font-size="11.5" fill="#1d2b33">Найти предложение</text>
+<text x="902" y="3067.3000000000006" text-anchor="end" font-size="10.5" font-weight="700" fill="#a83a3a">88,2k строк</text><rect x="842.0" y="3072.3000000000006" width="60.0" height="3" rx="1.5" fill="#c0a870"/></g>
+<g class="n" data-id="I3"><rect x="470" y="3081.3000000000006" width="440" height="24" rx="5" fill="#f6d6d6" stroke="#d06b6b" stroke-width="1.4"/><rect x="470" y="3081.3000000000006" width="5" height="24" rx="2" fill="#c0a870"/><text x="480" y="3094.8000000000006" font-size="10.5" font-family="Liberation Mono, monospace" font-weight="700" fill="#a83a3a">I3</text>
+<text x="526" y="3094.8000000000006" font-size="11.5" fill="#1d2b33">Оценить предложение</text>
+<text x="902" y="3094.3000000000006" text-anchor="end" font-size="10.5" font-weight="700" fill="#a83a3a">3k строк</text><rect x="890.9" y="3099.3000000000006" width="11.1" height="3" rx="1.5" fill="#c0a870"/></g>
+<g class="n" data-id="I4"><rect x="470" y="3108.3000000000006" width="440" height="24" rx="5" fill="#f6d6d6" stroke="#d06b6b" stroke-width="1.4"/><rect x="470" y="3108.3000000000006" width="5" height="24" rx="2" fill="#c0a870"/><text x="480" y="3121.8000000000006" font-size="10.5" font-family="Liberation Mono, monospace" font-weight="700" fill="#a83a3a">I4</text>
+<text x="526" y="3121.8000000000006" font-size="11.5" fill="#1d2b33">Узнать цену</text>
+<text x="902" y="3121.3000000000006" text-anchor="end" font-size="10.5" font-weight="700" fill="#a83a3a">5,3k строк</text><rect x="887.3" y="3126.3000000000006" width="14.7" height="3" rx="1.5" fill="#c0a870"/></g>
+<g class="n" data-id="D9"><rect x="50" y="3150.2000000000007" width="250" height="297.0" rx="10" fill="#d5eef2" stroke="#4fa6b6" stroke-width="2"/>
+<text x="62" y="3174.2000000000007" font-size="15" font-weight="700" fill="#2a7f8f">Записаться, оплатить,</text>
+<text x="62" y="3193.2000000000007" font-size="15" font-weight="700" fill="#2a7f8f">управлять услугой</text>
+<text x="62" y="3216.2000000000007" font-size="12" fill="#2a7f8f">10 листьев экспертов</text>
+<text x="62" y="3231.2000000000007" font-size="12" font-weight="700" fill="#8a6f2a">строк экспертов 385</text>
+</g>
+<text x="470" y="3170.2000000000007" font-size="12.5" font-weight="700" fill="#2a7f8f" letter-spacing="1">ЗАПИСАТЬСЯ, ОПЛАТИТЬ, УПРАВЛЯТЬ УСЛУГОЙ</text>
+<g class="n" data-id="I51"><rect x="470" y="3180.2000000000007" width="440" height="24" rx="5" fill="#d5eef2" stroke="#4fa6b6" stroke-width="1.4"/><rect x="470" y="3180.2000000000007" width="5" height="24" rx="2" fill="#c0a870"/><text x="480" y="3193.7000000000007" font-size="10.5" font-family="Liberation Mono, monospace" font-weight="700" fill="#2a7f8f">I51</text>
+<text x="526" y="3193.7000000000007" font-size="11.5" fill="#1d2b33">Связаться с исполнителем</text>
+<text x="902" y="3193.2000000000007" text-anchor="end" font-size="10.5" font-weight="700" fill="#2a7f8f">164 строк</text><rect x="899.4" y="3198.2000000000007" width="2.6" height="3" rx="1.5" fill="#c0a870"/></g>
+<g class="n" data-id="I52"><rect x="470" y="3207.2000000000007" width="440" height="24" rx="5" fill="#d5eef2" stroke="#4fa6b6" stroke-width="1.4"/><rect x="470" y="3207.2000000000007" width="5" height="24" rx="2" fill="#c0a870"/><text x="480" y="3220.7000000000007" font-size="10.5" font-family="Liberation Mono, monospace" font-weight="700" fill="#2a7f8f">I52</text>
+<text x="526" y="3220.7000000000007" font-size="11.5" fill="#1d2b33">Записаться на сессию</text>
+<text x="902" y="3220.2000000000007" text-anchor="end" font-size="10.5" font-weight="700" fill="#2a7f8f">71 строк</text><rect x="900.3" y="3225.2000000000007" width="1.7" height="3" rx="1.5" fill="#c0a870"/></g>
+<g class="n" data-id="I53"><rect x="470" y="3234.2000000000007" width="440" height="24" rx="5" fill="#d5eef2" stroke="#4fa6b6" stroke-width="1.4"/><rect x="470" y="3234.2000000000007" width="5" height="24" rx="2" fill="#c0a870"/><text x="480" y="3247.7000000000007" font-size="10.5" font-family="Liberation Mono, monospace" font-weight="700" fill="#2a7f8f">I53</text>
+<text x="526" y="3247.7000000000007" font-size="11.5" fill="#1d2b33">Создать учётную запись</text>
+<text x="902" y="3247.2000000000007" text-anchor="end" font-size="10.5" font-weight="700" fill="#2a7f8f">84 строк</text><rect x="900.1" y="3252.2000000000007" width="1.9" height="3" rx="1.5" fill="#c0a870"/></g>
+<g class="n" data-id="I7"><rect x="470" y="3261.2000000000007" width="440" height="24" rx="5" fill="#d5eef2" stroke="#4fa6b6" stroke-width="1.4"/><rect x="470" y="3261.2000000000007" width="5" height="24" rx="2" fill="#c0a870"/><text x="480" y="3274.7000000000007" font-size="10.5" font-family="Liberation Mono, monospace" font-weight="700" fill="#2a7f8f">I7</text>
+<text x="526" y="3274.7000000000007" font-size="11.5" fill="#1d2b33">Внести оплату</text>
+<text x="902" y="3274.2000000000007" text-anchor="end" font-size="10.5" font-weight="700" fill="#2a7f8f">10 строк</text><rect x="901.4" y="3279.2000000000007" width="0.6" height="3" rx="1.5" fill="#c0a870"/></g>
+<g class="n" data-id="I61"><rect x="470" y="3288.2000000000007" width="440" height="24" rx="5" fill="#d5eef2" stroke="#4fa6b6" stroke-width="1.4"/><rect x="470" y="3288.2000000000007" width="5" height="24" rx="2" fill="#c0a870"/><text x="480" y="3301.7000000000007" font-size="10.5" font-family="Liberation Mono, monospace" font-weight="700" fill="#2a7f8f">I61</text>
+<text x="526" y="3301.7000000000007" font-size="11.5" fill="#1d2b33">Отменить запись</text>
+<text x="902" y="3301.2000000000007" text-anchor="end" font-size="10.5" font-weight="700" fill="#2a7f8f">50 строк</text><rect x="900.6" y="3306.2000000000007" width="1.4" height="3" rx="1.5" fill="#c0a870"/></g>
+<g class="n" data-id="I62"><rect x="470" y="3315.2000000000007" width="440" height="24" rx="5" fill="#d5eef2" stroke="#4fa6b6" stroke-width="1.4"/><rect x="470" y="3315.2000000000007" width="5" height="24" rx="2" fill="#c0a870"/><text x="480" y="3328.7000000000007" font-size="10.5" font-family="Liberation Mono, monospace" font-weight="700" fill="#2a7f8f">I62</text>
+<text x="526" y="3328.7000000000007" font-size="11.5" fill="#1d2b33">Перенести запись</text>
+<text x="902" y="3328.2000000000007" text-anchor="end" font-size="10.5" font-weight="700" fill="#2a7f8f">0 строк</text><rect x="902.0" y="3333.2000000000007" width="0.0" height="3" rx="1.5" fill="#c0a870"/></g>
+<g class="n" data-id="I63"><rect x="470" y="3342.2000000000007" width="440" height="24" rx="5" fill="#d5eef2" stroke="#4fa6b6" stroke-width="1.4"/><rect x="470" y="3342.2000000000007" width="5" height="24" rx="2" fill="#c0a870"/><text x="480" y="3355.7000000000007" font-size="10.5" font-family="Liberation Mono, monospace" font-weight="700" fill="#2a7f8f">I63</text>
+<text x="526" y="3355.7000000000007" font-size="11.5" fill="#1d2b33">Вернуть оплату</text>
+<text x="902" y="3355.2000000000007" text-anchor="end" font-size="10.5" font-weight="700" fill="#2a7f8f">6 строк</text><rect x="901.5" y="3360.2000000000007" width="0.5" height="3" rx="1.5" fill="#c0a870"/></g>
+<g class="n" data-id="I64"><rect x="470" y="3369.2000000000007" width="440" height="24" rx="5" fill="#d5eef2" stroke="#4fa6b6" stroke-width="1.4"/><rect x="470" y="3369.2000000000007" width="5" height="24" rx="2" fill="#c0a870"/><text x="480" y="3382.7000000000007" font-size="10.5" font-family="Liberation Mono, monospace" font-weight="700" fill="#2a7f8f">I64</text>
+<text x="526" y="3382.7000000000007" font-size="11.5" fill="#1d2b33">Заменить исполнителя</text>
+<text x="902" y="3382.2000000000007" text-anchor="end" font-size="10.5" font-weight="700" fill="#2a7f8f">0 строк</text><rect x="902.0" y="3387.2000000000007" width="0.0" height="3" rx="1.5" fill="#c0a870"/></g>
+<g class="n" data-id="I65"><rect x="470" y="3396.2000000000007" width="440" height="24" rx="5" fill="#d5eef2" stroke="#4fa6b6" stroke-width="1.4"/><rect x="470" y="3396.2000000000007" width="5" height="24" rx="2" fill="#c0a870"/><text x="480" y="3409.7000000000007" font-size="10.5" font-family="Liberation Mono, monospace" font-weight="700" fill="#2a7f8f">I65</text>
+<text x="526" y="3409.7000000000007" font-size="11.5" fill="#1d2b33">Продлить доступ</text>
+<text x="902" y="3409.2000000000007" text-anchor="end" font-size="10.5" font-weight="700" fill="#2a7f8f">0 строк</text><rect x="902.0" y="3414.2000000000007" width="0.0" height="3" rx="1.5" fill="#c0a870"/></g>
+<g class="n" data-id="I66"><rect x="470" y="3423.2000000000007" width="440" height="24" rx="5" fill="#d5eef2" stroke="#4fa6b6" stroke-width="1.4"/><rect x="470" y="3423.2000000000007" width="5" height="24" rx="2" fill="#c0a870"/><text x="480" y="3436.7000000000007" font-size="10.5" font-family="Liberation Mono, monospace" font-weight="700" fill="#2a7f8f">I66</text>
+<text x="526" y="3436.7000000000007" font-size="11.5" fill="#1d2b33">Восстановить оплату</text>
+<text x="902" y="3436.2000000000007" text-anchor="end" font-size="10.5" font-weight="700" fill="#2a7f8f">0 строк</text><rect x="902.0" y="3441.2000000000007" width="0.0" height="3" rx="1.5" fill="#c0a870"/></g>
+<g class="n" data-id="D10"><rect x="50" y="3465.100000000001" width="250" height="81.0" rx="10" fill="#e8efc6" stroke="#a3b54a" stroke-width="2"/>
+<text x="62" y="3489.100000000001" font-size="15" font-weight="700" fill="#6b7a2a">Заказ организации:</text>
+<text x="62" y="3508.100000000001" font-size="15" font-weight="700" fill="#6b7a2a">школа, вуз, компания</text>
+<text x="62" y="3531.100000000001" font-size="12" fill="#6b7a2a">2 листьев экспертов</text>
+<text x="62" y="3546.100000000001" font-size="12" font-weight="700" fill="#8a6f2a">строк экспертов 150</text>
+</g>
+<text x="470" y="3485.100000000001" font-size="12.5" font-weight="700" fill="#6b7a2a" letter-spacing="1">ЗАКАЗ ОРГАНИЗАЦИИ: ШКОЛА, ВУЗ, КОМПАНИЯ</text>
+<g class="n" data-id="O01"><rect x="470" y="3495.100000000001" width="440" height="24" rx="5" fill="#e8efc6" stroke="#a3b54a" stroke-width="1.4"/><rect x="470" y="3495.100000000001" width="5" height="24" rx="2" fill="#c0a870"/><text x="480" y="3508.600000000001" font-size="10.5" font-family="Liberation Mono, monospace" font-weight="700" fill="#6b7a2a">O01</text>
+<text x="526" y="3508.600000000001" font-size="11.5" fill="#1d2b33">Найти программу для учебной организации</text>
+<text x="902" y="3508.100000000001" text-anchor="end" font-size="10.5" font-weight="700" fill="#6b7a2a">78 строк</text><rect x="900.2" y="3513.100000000001" width="1.8" height="3" rx="1.5" fill="#c0a870"/></g>
+<g class="n" data-id="O02"><rect x="470" y="3522.100000000001" width="440" height="24" rx="5" fill="#e8efc6" stroke="#a3b54a" stroke-width="1.4"/><rect x="470" y="3522.100000000001" width="5" height="24" rx="2" fill="#c0a870"/><text x="480" y="3535.600000000001" font-size="10.5" font-family="Liberation Mono, monospace" font-weight="700" fill="#6b7a2a">O02</text>
+<text x="526" y="3535.600000000001" font-size="11.5" fill="#1d2b33">Найти программу для работодателя</text>
+<text x="902" y="3535.100000000001" text-anchor="end" font-size="10.5" font-weight="700" fill="#6b7a2a">72 строк</text><rect x="900.3" y="3540.100000000001" width="1.7" height="3" rx="1.5" fill="#c0a870"/></g>
+<g class="n" data-id="D11"><rect x="50" y="3564.000000000001" width="250" height="135.0" rx="10" fill="#efd8ee" stroke="#b46fb0" stroke-width="2"/>
+<text x="62" y="3588.000000000001" font-size="15" font-weight="700" fill="#7a3f7f">Поставщик ищет работу и</text>
+<text x="62" y="3607.000000000001" font-size="15" font-weight="700" fill="#7a3f7f">учеников</text>
+<text x="62" y="3630.000000000001" font-size="12" fill="#7a3f7f">4 листьев экспертов</text>
+<text x="62" y="3645.000000000001" font-size="12" font-weight="700" fill="#8a6f2a">строк экспертов 10,4k</text>
+</g>
+<text x="470" y="3584.000000000001" font-size="12.5" font-weight="700" fill="#7a3f7f" letter-spacing="1">ПОСТАВЩИК ИЩЕТ РАБОТУ И УЧЕНИКОВ</text>
+<g class="n" data-id="S01"><rect x="470" y="3594.000000000001" width="440" height="24" rx="5" fill="#efd8ee" stroke="#b46fb0" stroke-width="1.4"/><rect x="470" y="3594.000000000001" width="5" height="24" rx="2" fill="#c0a870"/><text x="480" y="3607.500000000001" font-size="10.5" font-family="Liberation Mono, monospace" font-weight="700" fill="#7a3f7f">S01</text>
+<text x="526" y="3607.500000000001" font-size="11.5" fill="#1d2b33">Найти вакансию или заказ</text>
+<text x="902" y="3607.000000000001" text-anchor="end" font-size="10.5" font-weight="700" fill="#7a3f7f">8,9k строк</text><rect x="882.9" y="3612.000000000001" width="19.1" height="3" rx="1.5" fill="#c0a870"/></g>
+<g class="n" data-id="S02"><rect x="470" y="3621.000000000001" width="440" height="24" rx="5" fill="#efd8ee" stroke="#b46fb0" stroke-width="1.4"/><rect x="470" y="3621.000000000001" width="5" height="24" rx="2" fill="#c0a870"/><text x="480" y="3634.500000000001" font-size="10.5" font-family="Liberation Mono, monospace" font-weight="700" fill="#7a3f7f">S02</text>
+<text x="526" y="3634.500000000001" font-size="11.5" fill="#1d2b33">Узнать условия заработка</text>
+<text x="902" y="3634.000000000001" text-anchor="end" font-size="10.5" font-weight="700" fill="#7a3f7f">100 строк</text><rect x="900.0" y="3639.000000000001" width="2.0" height="3" rx="1.5" fill="#c0a870"/></g>
+<g class="n" data-id="S03"><rect x="470" y="3648.000000000001" width="440" height="24" rx="5" fill="#efd8ee" stroke="#b46fb0" stroke-width="1.4"/><rect x="470" y="3648.000000000001" width="5" height="24" rx="2" fill="#c0a870"/><text x="480" y="3661.500000000001" font-size="10.5" font-family="Liberation Mono, monospace" font-weight="700" fill="#7a3f7f">S03</text>
+<text x="526" y="3661.500000000001" font-size="11.5" fill="#1d2b33">Получить право оказывать услугу</text>
+<text x="902" y="3661.000000000001" text-anchor="end" font-size="10.5" font-weight="700" fill="#7a3f7f">1,3k строк</text><rect x="894.7" y="3666.000000000001" width="7.3" height="3" rx="1.5" fill="#c0a870"/></g>
+<g class="n" data-id="S04"><rect x="470" y="3675.000000000001" width="440" height="24" rx="5" fill="#efd8ee" stroke="#b46fb0" stroke-width="1.4"/><rect x="470" y="3675.000000000001" width="5" height="24" rx="2" fill="#c0a870"/><text x="480" y="3688.500000000001" font-size="10.5" font-family="Liberation Mono, monospace" font-weight="700" fill="#7a3f7f">S04</text>
+<text x="526" y="3688.500000000001" font-size="11.5" fill="#1d2b33">Привлечь учеников</text>
+<text x="902" y="3688.000000000001" text-anchor="end" font-size="10.5" font-weight="700" fill="#7a3f7f">43 строк</text><rect x="900.7" y="3693.000000000001" width="1.3" height="3" rx="1.5" fill="#c0a870"/></g>
+<g class="n" data-id="VD1"><rect x="1140" y="560" width="520" height="28" rx="7" fill="#2f5aa8"/><text x="1152" y="579" font-size="14" font-weight="700" fill="#fff">Понять себя и цель</text></g>
+<g class="n" data-id="V01"><rect x="1140" y="590" width="520" height="55" rx="8" fill="#fff" stroke="#2f5aa8" stroke-width="2.2"/><text x="1152" y="610" font-size="13.5" font-weight="700" fill="#2f5aa8"><tspan font-family="Liberation Mono, monospace">V01</tspan>
+</text>
+<text x="1198" y="610" font-size="13.5" font-weight="700" fill="#16313a">Первое знакомство с направлениями</text>
+<text x="1152" y="637" font-size="10.5" fill="#2f5aa8" font-weight="700">V4 8,8 %</text><rect x="1224" y="630" width="68.9" height="5" rx="2" fill="#2f5aa8"/><text x="1402" y="637" font-size="10.5" fill="#8a6f2a" font-weight="700">эксперты —</text><rect x="1506" y="630" width="0.0" height="5" rx="2" fill="#c0a870"/></g>
+<g class="n" data-id="V02"><rect x="1140" y="648" width="520" height="55" rx="8" fill="#fff" stroke="#2f5aa8" stroke-width="2.2"/><text x="1152" y="668" font-size="13.5" font-weight="700" fill="#2f5aa8"><tspan font-family="Liberation Mono, monospace">V02</tspan>
+</text>
+<text x="1198" y="668" font-size="13.5" font-weight="700" fill="#16313a">Профиль интересов и способностей</text>
+<text x="1152" y="695" font-size="10.5" fill="#2f5aa8" font-weight="700">V4 0,1 %</text><rect x="1224" y="688" width="7.4" height="5" rx="2" fill="#2f5aa8"/><text x="1402" y="695" font-size="10.5" fill="#8a6f2a" font-weight="700">эксперты —</text><rect x="1506" y="688" width="0.0" height="5" rx="2" fill="#c0a870"/></g>
+<g class="n" data-id="V03"><rect x="1140" y="706" width="520" height="55" rx="8" fill="#fff" stroke="#2f5aa8" stroke-width="2.2"/><text x="1152" y="726" font-size="13.5" font-weight="700" fill="#2f5aa8"><tspan font-family="Liberation Mono, monospace">V03</tspan>
+</text>
+<text x="1198" y="726" font-size="13.5" font-weight="700" fill="#16313a">Разбор результатов и маршрут с экспертом</text>
+<text x="1152" y="753" font-size="10.5" fill="#2f5aa8" font-weight="700">V4 1,1 %</text><rect x="1224" y="746" width="24.5" height="5" rx="2" fill="#2f5aa8"/><text x="1402" y="753" font-size="10.5" fill="#8a6f2a" font-weight="700">эксперты —</text><rect x="1506" y="746" width="0.0" height="5" rx="2" fill="#c0a870"/></g>
+<g class="n" data-id="V04"><rect x="1140" y="764" width="520" height="55" rx="8" fill="#fff" stroke="#2f5aa8" stroke-width="2.2"/><text x="1152" y="784" font-size="13.5" font-weight="700" fill="#2f5aa8"><tspan font-family="Liberation Mono, monospace">V04</tspan>
+</text>
+<text x="1198" y="784" font-size="13.5" font-weight="700" fill="#16313a">Понимание устройства системы образования</text>
+<text x="1152" y="811" font-size="10.5" fill="#2f5aa8" font-weight="700">V4 2,1 %</text><rect x="1224" y="804" width="33.5" height="5" rx="2" fill="#2f5aa8"/><text x="1402" y="811" font-size="10.5" fill="#8a6f2a" font-weight="700">эксперты —</text><rect x="1506" y="804" width="0.0" height="5" rx="2" fill="#c0a870"/></g>
+<g class="n" data-id="V33"><rect x="1140" y="822" width="520" height="55" rx="8" fill="#fff" stroke="#2f5aa8" stroke-width="2.2" stroke-dasharray="6 4"/><text x="1152" y="842" font-size="13.5" font-weight="700" fill="#2f5aa8"><tspan font-family="Liberation Mono, monospace">V33</tspan>
+</text>
+<text x="1198" y="842" font-size="13.5" font-weight="700" fill="#16313a">Понять другого</text>
+<text x="1650" y="840" text-anchor="end" font-size="10.5" fill="#7a8696">листьев нет: задаётся продуктом</text>
+<text x="1152" y="869" font-size="10.5" fill="#2f5aa8" font-weight="700">V4 —</text><rect x="1224" y="862" width="0.0" height="5" rx="2" fill="#2f5aa8"/><text x="1402" y="869" font-size="10.5" fill="#8a6f2a" font-weight="700">эксперты —</text><rect x="1506" y="862" width="0.0" height="5" rx="2" fill="#c0a870"/></g>
+<g class="n" data-id="VD2"><rect x="1140" y="891.6666666666666" width="520" height="28" rx="7" fill="#a8346f"/><text x="1152" y="910.6666666666666" font-size="14" font-weight="700" fill="#fff">Профессия и работа</text></g>
+<g class="n" data-id="V05"><rect x="1140" y="921.6666666666666" width="520" height="55" rx="8" fill="#fff" stroke="#a8346f" stroke-width="2.2"/><text x="1152" y="941.6666666666666" font-size="13.5" font-weight="700" fill="#a8346f"><tspan font-family="Liberation Mono, monospace">V05</tspan>
+</text>
+<text x="1198" y="941.6666666666666" font-size="13.5" font-weight="700" fill="#16313a">Содержание профессии, доход, спрос</text>
+<text x="1152" y="968.6666666666666" font-size="10.5" fill="#2f5aa8" font-weight="700">V4 5,3 %</text><rect x="1224" y="961.6666666666666" width="53.5" height="5" rx="2" fill="#2f5aa8"/><text x="1402" y="968.6666666666666" font-size="10.5" fill="#8a6f2a" font-weight="700">эксперты —</text><rect x="1506" y="961.6666666666666" width="0.0" height="5" rx="2" fill="#c0a870"/></g>
+<g class="n" data-id="V06"><rect x="1140" y="979.6666666666666" width="520" height="55" rx="8" fill="#fff" stroke="#a8346f" stroke-width="2.2"/><text x="1152" y="999.6666666666666" font-size="13.5" font-weight="700" fill="#a8346f"><tspan font-family="Liberation Mono, monospace">V06</tspan>
+</text>
+<text x="1198" y="999.6666666666666" font-size="13.5" font-weight="700" fill="#16313a">Путь от учёбы к работе</text>
+<text x="1152" y="1026.6666666666665" font-size="10.5" fill="#2f5aa8" font-weight="700">V4 2,6 %</text><rect x="1224" y="1019.6666666666665" width="37.8" height="5" rx="2" fill="#2f5aa8"/><text x="1402" y="1026.6666666666665" font-size="10.5" fill="#8a6f2a" font-weight="700">эксперты —</text><rect x="1506" y="1019.6666666666665" width="0.0" height="5" rx="2" fill="#c0a870"/></g>
+<g class="n" data-id="VD3"><rect x="1140" y="1049.3333333333333" width="520" height="28" rx="7" fill="#8a6410"/><text x="1152" y="1068.3333333333333" font-size="14" font-weight="700" fill="#fff">Найти и сравнить, где учиться</text></g>
+<g class="n" data-id="V07"><rect x="1140" y="1079.3333333333333" width="520" height="55" rx="8" fill="#fff" stroke="#8a6410" stroke-width="2.2"/><text x="1152" y="1099.3333333333333" font-size="13.5" font-weight="700" fill="#8a6410"><tspan font-family="Liberation Mono, monospace">V07</tspan>
+</text>
+<text x="1198" y="1099.3333333333333" font-size="13.5" font-weight="700" fill="#16313a">Подборка вариантов</text>
+<text x="1152" y="1126.3333333333333" font-size="10.5" fill="#2f5aa8" font-weight="700">V4 20,4 %</text><rect x="1224" y="1119.3333333333333" width="104.9" height="5" rx="2" fill="#2f5aa8"/><text x="1402" y="1126.3333333333333" font-size="10.5" fill="#8a6f2a" font-weight="700">эксперты —</text><rect x="1506" y="1119.3333333333333" width="0.0" height="5" rx="2" fill="#c0a870"/></g>
+<g class="n" data-id="V08"><rect x="1140" y="1137.3333333333333" width="520" height="55" rx="8" fill="#fff" stroke="#8a6410" stroke-width="2.2"/><text x="1152" y="1157.3333333333333" font-size="13.5" font-weight="700" fill="#8a6410"><tspan font-family="Liberation Mono, monospace">V08</tspan>
+</text>
+<text x="1198" y="1157.3333333333333" font-size="13.5" font-weight="700" fill="#16313a">Сравнение вариантов</text>
+<text x="1152" y="1184.3333333333333" font-size="10.5" fill="#2f5aa8" font-weight="700">V4 8,8 %</text><rect x="1224" y="1177.3333333333333" width="68.8" height="5" rx="2" fill="#2f5aa8"/><text x="1402" y="1184.3333333333333" font-size="10.5" fill="#8a6f2a" font-weight="700">эксперты 1,0 %</text><rect x="1506" y="1177.3333333333333" width="18.4" height="5" rx="2" fill="#c0a870"/></g>
+<g class="n" data-id="V09"><rect x="1140" y="1195.3333333333333" width="520" height="55" rx="8" fill="#fff" stroke="#8a6410" stroke-width="2.2"/><text x="1152" y="1215.3333333333333" font-size="13.5" font-weight="700" fill="#8a6410"><tspan font-family="Liberation Mono, monospace">V09</tspan>
+</text>
+<text x="1198" y="1215.3333333333333" font-size="13.5" font-weight="700" fill="#16313a">Проверка статуса и репутации</text>
+<text x="1152" y="1242.3333333333333" font-size="10.5" fill="#2f5aa8" font-weight="700">V4 16,4 %</text><rect x="1224" y="1235.3333333333333" width="94.1" height="5" rx="2" fill="#2f5aa8"/><text x="1402" y="1242.3333333333333" font-size="10.5" fill="#8a6f2a" font-weight="700">эксперты 1,0 %</text><rect x="1506" y="1235.3333333333333" width="18.4" height="5" rx="2" fill="#c0a870"/></g>
+<g class="n" data-id="V10"><rect x="1140" y="1253.3333333333333" width="520" height="55" rx="8" fill="#fff" stroke="#8a6410" stroke-width="2.2"/><text x="1152" y="1273.3333333333333" font-size="13.5" font-weight="700" fill="#8a6410"><tspan font-family="Liberation Mono, monospace">V10</tspan>
+</text>
+<text x="1198" y="1273.3333333333333" font-size="13.5" font-weight="700" fill="#16313a">Выбор школы K-12 или детского центра</text>
+<text x="1152" y="1300.3333333333333" font-size="10.5" fill="#2f5aa8" font-weight="700">V4 0,5 %</text><rect x="1224" y="1293.3333333333333" width="16.8" height="5" rx="2" fill="#2f5aa8"/><text x="1402" y="1300.3333333333333" font-size="10.5" fill="#8a6f2a" font-weight="700">эксперты —</text><rect x="1506" y="1293.3333333333333" width="0.0" height="5" rx="2" fill="#c0a870"/></g>
+<g class="n" data-id="VD4"><rect x="1140" y="1323.0" width="520" height="28" rx="7" fill="#b2561a"/><text x="1152" y="1342.0" font-size="14" font-weight="700" fill="#fff">Экзамены и подготовка</text></g>
+<g class="n" data-id="V11"><rect x="1140" y="1353.0" width="520" height="55" rx="8" fill="#fff" stroke="#b2561a" stroke-width="2.2"/><text x="1152" y="1373.0" font-size="13.5" font-weight="700" fill="#b2561a"><tspan font-family="Liberation Mono, monospace">V11</tspan>
+</text>
+<text x="1198" y="1373.0" font-size="13.5" font-weight="700" fill="#16313a">Выбор и запись на экзамен</text>
+<text x="1152" y="1400.0" font-size="10.5" fill="#2f5aa8" font-weight="700">V4 1,3 %</text><rect x="1224" y="1393.0" width="26.8" height="5" rx="2" fill="#2f5aa8"/><text x="1402" y="1400.0" font-size="10.5" fill="#8a6f2a" font-weight="700">эксперты —</text><rect x="1506" y="1393.0" width="0.0" height="5" rx="2" fill="#c0a870"/></g>
+<g class="n" data-id="V12"><rect x="1140" y="1411.0" width="520" height="55" rx="8" fill="#fff" stroke="#b2561a" stroke-width="2.2"/><text x="1152" y="1431.0" font-size="13.5" font-weight="700" fill="#b2561a"><tspan font-family="Liberation Mono, monospace">V12</tspan>
+</text>
+<text x="1198" y="1431.0" font-size="13.5" font-weight="700" fill="#16313a">Подготовка к экзамену</text>
+<text x="1152" y="1458.0" font-size="10.5" fill="#2f5aa8" font-weight="700">V4 6,4 %</text><rect x="1224" y="1451.0" width="58.6" height="5" rx="2" fill="#2f5aa8"/><text x="1402" y="1458.0" font-size="10.5" fill="#8a6f2a" font-weight="700">эксперты 19,9 %</text><rect x="1506" y="1451.0" width="82.5" height="5" rx="2" fill="#c0a870"/></g>
+<g class="n" data-id="VD5"><rect x="1140" y="1480.6666666666667" width="520" height="28" rx="7" fill="#1f7a5c"/><text x="1152" y="1499.6666666666667" font-size="14" font-weight="700" fill="#fff">Поступить</text></g>
+<g class="n" data-id="V13"><rect x="1140" y="1510.6666666666667" width="520" height="55" rx="8" fill="#fff" stroke="#1f7a5c" stroke-width="2.2"/><text x="1152" y="1530.6666666666667" font-size="13.5" font-weight="700" fill="#1f7a5c"><tspan font-family="Liberation Mono, monospace">V13</tspan>
+</text>
+<text x="1198" y="1530.6666666666667" font-size="13.5" font-weight="700" fill="#16313a">Проверка допуска</text>
+<text x="1152" y="1557.6666666666667" font-size="10.5" fill="#2f5aa8" font-weight="700">V4 2,1 %</text><rect x="1224" y="1550.6666666666667" width="33.7" height="5" rx="2" fill="#2f5aa8"/><text x="1402" y="1557.6666666666667" font-size="10.5" fill="#8a6f2a" font-weight="700">эксперты —</text><rect x="1506" y="1550.6666666666667" width="0.0" height="5" rx="2" fill="#c0a870"/></g>
+<g class="n" data-id="V14"><rect x="1140" y="1568.6666666666667" width="520" height="55" rx="8" fill="#fff" stroke="#1f7a5c" stroke-width="2.2"/><text x="1152" y="1588.6666666666667" font-size="13.5" font-weight="700" fill="#1f7a5c"><tspan font-family="Liberation Mono, monospace">V14</tspan>
+</text>
+<text x="1198" y="1588.6666666666667" font-size="13.5" font-weight="700" fill="#16313a">Подача заявки</text>
+<text x="1152" y="1615.6666666666667" font-size="10.5" fill="#2f5aa8" font-weight="700">V4 1,6 %</text><rect x="1224" y="1608.6666666666667" width="28.9" height="5" rx="2" fill="#2f5aa8"/><text x="1402" y="1615.6666666666667" font-size="10.5" fill="#8a6f2a" font-weight="700">эксперты —</text><rect x="1506" y="1608.6666666666667" width="0.0" height="5" rx="2" fill="#c0a870"/></g>
+<g class="n" data-id="V15"><rect x="1140" y="1626.6666666666667" width="520" height="55" rx="8" fill="#fff" stroke="#1f7a5c" stroke-width="2.2"/><text x="1152" y="1646.6666666666667" font-size="13.5" font-weight="700" fill="#1f7a5c"><tspan font-family="Liberation Mono, monospace">V15</tspan>
+</text>
+<text x="1198" y="1646.6666666666667" font-size="13.5" font-weight="700" fill="#16313a">Отслеживание заявок и сроков</text>
+<text x="1152" y="1673.6666666666667" font-size="10.5" fill="#2f5aa8" font-weight="700">V4 1,2 %</text><rect x="1224" y="1666.6666666666667" width="25.0" height="5" rx="2" fill="#2f5aa8"/><text x="1402" y="1673.6666666666667" font-size="10.5" fill="#8a6f2a" font-weight="700">эксперты —</text><rect x="1506" y="1666.6666666666667" width="0.0" height="5" rx="2" fill="#c0a870"/></g>
+<g class="n" data-id="V16"><rect x="1140" y="1684.6666666666667" width="520" height="55" rx="8" fill="#fff" stroke="#1f7a5c" stroke-width="2.2"/><text x="1152" y="1704.6666666666667" font-size="13.5" font-weight="700" fill="#1f7a5c"><tspan font-family="Liberation Mono, monospace">V16</tspan>
+</text>
+<text x="1198" y="1704.6666666666667" font-size="13.5" font-weight="700" fill="#16313a">Оффер и зачисление</text>
+<text x="1152" y="1731.6666666666667" font-size="10.5" fill="#2f5aa8" font-weight="700">V4 0,0 %</text><rect x="1224" y="1724.6666666666667" width="3.8" height="5" rx="2" fill="#2f5aa8"/><text x="1402" y="1731.6666666666667" font-size="10.5" fill="#8a6f2a" font-weight="700">эксперты —</text><rect x="1506" y="1724.6666666666667" width="0.0" height="5" rx="2" fill="#c0a870"/></g>
+<g class="n" data-id="VD6"><rect x="1140" y="1754.3333333333335" width="520" height="28" rx="7" fill="#5b3f95"/><text x="1152" y="1773.3333333333335" font-size="14" font-weight="700" fill="#fff">Деньги</text></g>
+<g class="n" data-id="V17"><rect x="1140" y="1784.3333333333335" width="520" height="55" rx="8" fill="#fff" stroke="#5b3f95" stroke-width="2.2"/><text x="1152" y="1804.3333333333335" font-size="13.5" font-weight="700" fill="#5b3f95"><tspan font-family="Liberation Mono, monospace">V17</tspan>
+</text>
+<text x="1198" y="1804.3333333333335" font-size="13.5" font-weight="700" fill="#16313a">Бюджет маршрута</text>
+<text x="1152" y="1831.3333333333335" font-size="10.5" fill="#2f5aa8" font-weight="700">V4 2,7 %</text><rect x="1224" y="1824.3333333333335" width="38.0" height="5" rx="2" fill="#2f5aa8"/><text x="1402" y="1831.3333333333335" font-size="10.5" fill="#8a6f2a" font-weight="700">эксперты 3,4 %</text><rect x="1506" y="1824.3333333333335" width="34.3" height="5" rx="2" fill="#c0a870"/></g>
+<g class="n" data-id="V18"><rect x="1140" y="1842.3333333333335" width="520" height="55" rx="8" fill="#fff" stroke="#5b3f95" stroke-width="2.2"/><text x="1152" y="1862.3333333333335" font-size="13.5" font-weight="700" fill="#5b3f95"><tspan font-family="Liberation Mono, monospace">V18</tspan>
+</text>
+<text x="1198" y="1862.3333333333335" font-size="13.5" font-weight="700" fill="#16313a">Финансирование</text>
+<text x="1152" y="1889.3333333333335" font-size="10.5" fill="#2f5aa8" font-weight="700">V4 2,1 %</text><rect x="1224" y="1882.3333333333335" width="33.3" height="5" rx="2" fill="#2f5aa8"/><text x="1402" y="1889.3333333333335" font-size="10.5" fill="#8a6f2a" font-weight="700">эксперты —</text><rect x="1506" y="1882.3333333333335" width="0.0" height="5" rx="2" fill="#c0a870"/></g>
+<g class="n" data-id="VD7"><rect x="1140" y="1912.0000000000002" width="520" height="28" rx="7" fill="#46576f"/><text x="1152" y="1931.0000000000002" font-size="14" font-weight="700" fill="#fff">Признание и документы</text></g>
+<g class="n" data-id="V19"><rect x="1140" y="1942.0000000000002" width="520" height="72" rx="8" fill="#fff" stroke="#46576f" stroke-width="2.2"/><text x="1152" y="1962.0000000000002" font-size="13.5" font-weight="700" fill="#46576f"><tspan font-family="Liberation Mono, monospace">V19</tspan>
+</text>
+<text x="1198" y="1962.0000000000002" font-size="13.5" font-weight="700" fill="#16313a">Признание квалификации и заверенные</text>
+<text x="1198" y="1979.0000000000002" font-size="13.5" font-weight="700" fill="#16313a">документы</text>
+<text x="1152" y="2006.0000000000002" font-size="10.5" fill="#2f5aa8" font-weight="700">V4 1,0 %</text><rect x="1224" y="1999.0000000000002" width="23.0" height="5" rx="2" fill="#2f5aa8"/><text x="1402" y="2006.0000000000002" font-size="10.5" fill="#8a6f2a" font-weight="700">эксперты —</text><rect x="1506" y="1999.0000000000002" width="0.0" height="5" rx="2" fill="#c0a870"/></g>
+<g class="n" data-id="VD8"><rect x="1140" y="2028.666666666667" width="520" height="28" rx="7" fill="#a83a3a"/><text x="1152" y="2047.666666666667" font-size="14" font-weight="700" fill="#fff">Виза и жизнь</text></g>
+<g class="n" data-id="V20"><rect x="1140" y="2058.666666666667" width="520" height="55" rx="8" fill="#fff" stroke="#a83a3a" stroke-width="2.2"/><text x="1152" y="2078.666666666667" font-size="13.5" font-weight="700" fill="#a83a3a"><tspan font-family="Liberation Mono, monospace">V20</tspan>
+</text>
+<text x="1198" y="2078.666666666667" font-size="13.5" font-weight="700" fill="#16313a">Въезд и право пребывания</text>
+<text x="1152" y="2105.666666666667" font-size="10.5" fill="#2f5aa8" font-weight="700">V4 1,2 %</text><rect x="1224" y="2098.666666666667" width="25.7" height="5" rx="2" fill="#2f5aa8"/><text x="1402" y="2105.666666666667" font-size="10.5" fill="#8a6f2a" font-weight="700">эксперты —</text><rect x="1506" y="2098.666666666667" width="0.0" height="5" rx="2" fill="#c0a870"/></g>
+<g class="n" data-id="V21"><rect x="1140" y="2116.666666666667" width="520" height="55" rx="8" fill="#fff" stroke="#a83a3a" stroke-width="2.2"/><text x="1152" y="2136.666666666667" font-size="13.5" font-weight="700" fill="#a83a3a"><tspan font-family="Liberation Mono, monospace">V21</tspan>
+</text>
+<text x="1198" y="2136.666666666667" font-size="13.5" font-weight="700" fill="#16313a">Жильё, страхование, быт</text>
+<text x="1152" y="2163.666666666667" font-size="10.5" fill="#2f5aa8" font-weight="700">V4 0,4 %</text><rect x="1224" y="2156.666666666667" width="13.9" height="5" rx="2" fill="#2f5aa8"/><text x="1402" y="2163.666666666667" font-size="10.5" fill="#8a6f2a" font-weight="700">эксперты —</text><rect x="1506" y="2156.666666666667" width="0.0" height="5" rx="2" fill="#c0a870"/></g>
+<g class="n" data-id="VD9"><rect x="1140" y="2186.3333333333335" width="520" height="28" rx="7" fill="#2a7f8f"/><text x="1152" y="2205.3333333333335" font-size="14" font-weight="700" fill="#fff">Учёба и переходы</text></g>
+<g class="n" data-id="V22"><rect x="1140" y="2216.3333333333335" width="520" height="55" rx="8" fill="#fff" stroke="#2a7f8f" stroke-width="2.2"/><text x="1152" y="2236.3333333333335" font-size="13.5" font-weight="700" fill="#2a7f8f"><tspan font-family="Liberation Mono, monospace">V22</tspan>
+</text>
+<text x="1198" y="2236.3333333333335" font-size="13.5" font-weight="700" fill="#16313a">Сопровождение учёбы</text>
+<text x="1152" y="2263.3333333333335" font-size="10.5" fill="#2f5aa8" font-weight="700">V4 1,4 %</text><rect x="1224" y="2256.3333333333335" width="27.8" height="5" rx="2" fill="#2f5aa8"/><text x="1402" y="2263.3333333333335" font-size="10.5" fill="#8a6f2a" font-weight="700">эксперты 0,5 %</text><rect x="1506" y="2256.3333333333335" width="13.2" height="5" rx="2" fill="#c0a870"/></g>
+<g class="n" data-id="V23"><rect x="1140" y="2274.3333333333335" width="520" height="55" rx="8" fill="#fff" stroke="#2a7f8f" stroke-width="2.2"/><text x="1152" y="2294.3333333333335" font-size="13.5" font-weight="700" fill="#2a7f8f"><tspan font-family="Liberation Mono, monospace">V23</tspan>
+</text>
+<text x="1198" y="2294.3333333333335" font-size="13.5" font-weight="700" fill="#16313a">Перевод, смена, перерыв и завершение</text>
+<text x="1152" y="2321.3333333333335" font-size="10.5" fill="#2f5aa8" font-weight="700">V4 0,4 %</text><rect x="1224" y="2314.3333333333335" width="14.6" height="5" rx="2" fill="#2f5aa8"/><text x="1402" y="2321.3333333333335" font-size="10.5" fill="#8a6f2a" font-weight="700">эксперты —</text><rect x="1506" y="2314.3333333333335" width="0.0" height="5" rx="2" fill="#c0a870"/></g>
+<g class="n" data-id="V36"><rect x="1140" y="2332.3333333333335" width="520" height="72" rx="8" fill="#fff" stroke="#2a7f8f" stroke-width="2.2"/><text x="1152" y="2352.3333333333335" font-size="13.5" font-weight="700" fill="#2a7f8f"><tspan font-family="Liberation Mono, monospace">V36</tspan>
+</text>
+<text x="1198" y="2352.3333333333335" font-size="13.5" font-weight="700" fill="#16313a">Управление оплаченными занятиями и</text>
+<text x="1198" y="2369.3333333333335" font-size="13.5" font-weight="700" fill="#16313a">пакетом</text>
+<text x="1152" y="2396.3333333333335" font-size="10.5" fill="#2f5aa8" font-weight="700">V4 —</text><rect x="1224" y="2389.3333333333335" width="0.0" height="5" rx="2" fill="#2f5aa8"/><text x="1402" y="2396.3333333333335" font-size="10.5" fill="#8a6f2a" font-weight="700">эксперты 0,0 %</text><rect x="1506" y="2389.3333333333335" width="3.3" height="5" rx="2" fill="#c0a870"/></g>
+<g class="n" data-id="VDX"><rect x="1140" y="2419.0" width="520" height="28" rx="7" fill="#6b7a2a"/><text x="1152" y="2438.0" font-size="14" font-weight="700" fill="#fff">Запись, оплата и возврат услуги</text></g>
+<g class="n" data-id="X02"><rect x="1140" y="2449.0" width="520" height="55" rx="8" fill="#fffdf3" stroke="#6b7a2a" stroke-width="2.2" stroke-dasharray="6 4"/><text x="1152" y="2469.0" font-size="13.5" font-weight="700" fill="#6b7a2a"><tspan font-family="Liberation Mono, monospace">X02</tspan>
+</text>
+<text x="1198" y="2469.0" font-size="13.5" font-weight="700" fill="#16313a">Запись на занятие в слот</text>
+<text x="1650" y="2467.0" text-anchor="end" font-size="10.5" font-weight="700" fill="#8a6f2a">НОВАЯ · из онтологии экспертов</text>
+<text x="1152" y="2496.0" font-size="10.5" fill="#2f5aa8" font-weight="700">V4 —</text><rect x="1224" y="2489.0" width="0.0" height="5" rx="2" fill="#2f5aa8"/><text x="1402" y="2496.0" font-size="10.5" fill="#8a6f2a" font-weight="700">эксперты 0,0 %</text><rect x="1506" y="2489.0" width="4.0" height="5" rx="2" fill="#c0a870"/></g>
+<g class="n" data-id="X03"><rect x="1140" y="2507.0" width="520" height="55" rx="8" fill="#fffdf3" stroke="#6b7a2a" stroke-width="2.2" stroke-dasharray="6 4"/><text x="1152" y="2527.0" font-size="13.5" font-weight="700" fill="#6b7a2a"><tspan font-family="Liberation Mono, monospace">X03</tspan>
+</text>
+<text x="1198" y="2527.0" font-size="13.5" font-weight="700" fill="#16313a">Вход и оплата услуги без риска</text>
+<text x="1650" y="2525.0" text-anchor="end" font-size="10.5" font-weight="700" fill="#8a6f2a">НОВАЯ · из онтологии экспертов</text>
+<text x="1152" y="2554.0" font-size="10.5" fill="#2f5aa8" font-weight="700">V4 —</text><rect x="1224" y="2547.0" width="0.0" height="5" rx="2" fill="#2f5aa8"/><text x="1402" y="2554.0" font-size="10.5" fill="#8a6f2a" font-weight="700">эксперты 0,1 %</text><rect x="1506" y="2547.0" width="4.6" height="5" rx="2" fill="#c0a870"/></g>
+<g class="n" data-id="X04"><rect x="1140" y="2565.0" width="520" height="55" rx="8" fill="#fffdf3" stroke="#6b7a2a" stroke-width="2.2" stroke-dasharray="6 4"/><text x="1152" y="2585.0" font-size="13.5" font-weight="700" fill="#6b7a2a"><tspan font-family="Liberation Mono, monospace">X04</tspan>
+</text>
+<text x="1198" y="2585.0" font-size="13.5" font-weight="700" fill="#16313a">Возврат оплаты</text>
+<text x="1650" y="2583.0" text-anchor="end" font-size="10.5" font-weight="700" fill="#8a6f2a">НОВАЯ · из онтологии экспертов</text>
+<text x="1152" y="2612.0" font-size="10.5" fill="#2f5aa8" font-weight="700">V4 —</text><rect x="1224" y="2605.0" width="0.0" height="5" rx="2" fill="#2f5aa8"/><text x="1402" y="2612.0" font-size="10.5" fill="#8a6f2a" font-weight="700">эксперты 0,0 %</text><rect x="1506" y="2605.0" width="1.2" height="5" rx="2" fill="#c0a870"/></g>
+<g class="n" data-id="VD10"><rect x="1140" y="2634.6666666666665" width="520" height="28" rx="7" fill="#7a3f7f"/><text x="1152" y="2653.6666666666665" font-size="14" font-weight="700" fill="#fff">Контакт и события</text></g>
+<g class="n" data-id="V24"><rect x="1140" y="2664.6666666666665" width="520" height="55" rx="8" fill="#fff" stroke="#7a3f7f" stroke-width="2.2"/><text x="1152" y="2684.6666666666665" font-size="13.5" font-weight="700" fill="#7a3f7f"><tspan font-family="Liberation Mono, monospace">V24</tspan>
+</text>
+<text x="1198" y="2684.6666666666665" font-size="13.5" font-weight="700" fill="#16313a">Живой контакт с организацией</text>
+<text x="1152" y="2711.6666666666665" font-size="10.5" fill="#2f5aa8" font-weight="700">V4 6,4 %</text><rect x="1224" y="2704.6666666666665" width="59.0" height="5" rx="2" fill="#2f5aa8"/><text x="1402" y="2711.6666666666665" font-size="10.5" fill="#8a6f2a" font-weight="700">эксперты 0,1 %</text><rect x="1506" y="2704.6666666666665" width="6.0" height="5" rx="2" fill="#c0a870"/></g>
+<g class="n" data-id="VD13"><rect x="1140" y="2734.333333333333" width="520" height="28" rx="7" fill="#3f6f3f"/><text x="1152" y="2753.333333333333" font-size="14" font-weight="700" fill="#fff">Развитие навыков</text></g>
+<g class="n" data-id="V31"><rect x="1140" y="2764.333333333333" width="520" height="72" rx="8" fill="#fff" stroke="#3f6f3f" stroke-width="2.2"/><text x="1152" y="2784.333333333333" font-size="13.5" font-weight="700" fill="#3f6f3f"><tspan font-family="Liberation Mono, monospace">V31</tspan>
+</text>
+<text x="1198" y="2784.333333333333" font-size="13.5" font-weight="700" fill="#16313a">Получение результатов: развитие навыков и</text>
+<text x="1198" y="2801.333333333333" font-size="13.5" font-weight="700" fill="#16313a">другое</text>
+<text x="1152" y="2828.333333333333" font-size="10.5" fill="#2f5aa8" font-weight="700">V4 5,5 %</text><rect x="1224" y="2821.333333333333" width="54.3" height="5" rx="2" fill="#2f5aa8"/><text x="1402" y="2828.333333333333" font-size="10.5" fill="#8a6f2a" font-weight="700">эксперты 9,7 %</text><rect x="1506" y="2821.333333333333" width="57.8" height="5" rx="2" fill="#c0a870"/></g>
+<g class="n" data-id="VD14"><rect x="1140" y="2850.9999999999995" width="520" height="28" rx="7" fill="#9a5a2a"/><text x="1152" y="2869.9999999999995" font-size="14" font-weight="700" fill="#fff">Подбор и распределение</text></g>
+<g class="n" data-id="V34"><rect x="1140" y="2880.9999999999995" width="520" height="55" rx="8" fill="#fff" stroke="#9a5a2a" stroke-width="2.2"/><text x="1152" y="2900.9999999999995" font-size="13.5" font-weight="700" fill="#9a5a2a"><tspan font-family="Liberation Mono, monospace">V34</tspan>
+</text>
+<text x="1198" y="2900.9999999999995" font-size="13.5" font-weight="700" fill="#16313a">Подбор подходящего эксперта или услуги</text>
+<text x="1152" y="2927.9999999999995" font-size="10.5" fill="#2f5aa8" font-weight="700">V4 0,3 %</text><rect x="1224" y="2920.9999999999995" width="12.8" height="5" rx="2" fill="#2f5aa8"/><text x="1402" y="2927.9999999999995" font-size="10.5" fill="#8a6f2a" font-weight="700">эксперты 57,1 %</text><rect x="1506" y="2920.9999999999995" width="140.0" height="5" rx="2" fill="#c0a870"/></g>
+<g class="n" data-id="V35"><rect x="1140" y="2938.9999999999995" width="520" height="55" rx="8" fill="#fff" stroke="#9a5a2a" stroke-width="2.2"/><text x="1152" y="2958.9999999999995" font-size="13.5" font-weight="700" fill="#9a5a2a"><tspan font-family="Liberation Mono, monospace">V35</tspan>
+</text>
+<text x="1198" y="2958.9999999999995" font-size="13.5" font-weight="700" fill="#16313a">Набор предложений после разговора</text>
+<text x="1152" y="2985.9999999999995" font-size="10.5" fill="#2f5aa8" font-weight="700">V4 0,0 %</text><rect x="1224" y="2978.9999999999995" width="4.1" height="5" rx="2" fill="#2f5aa8"/><text x="1402" y="2985.9999999999995" font-size="10.5" fill="#8a6f2a" font-weight="700">эксперты —</text><rect x="1506" y="2978.9999999999995" width="0.0" height="5" rx="2" fill="#c0a870"/></g>
+<g class="n" data-id="X01"><rect x="1140" y="2996.9999999999995" width="520" height="55" rx="8" fill="#fffdf3" stroke="#9a5a2a" stroke-width="2.2" stroke-dasharray="6 4"/><text x="1152" y="3016.9999999999995" font-size="13.5" font-weight="700" fill="#9a5a2a"><tspan font-family="Liberation Mono, monospace">X01</tspan>
+</text>
+<text x="1198" y="3016.9999999999995" font-size="13.5" font-weight="700" fill="#16313a">Понять вид помощи</text>
+<text x="1650" y="3014.9999999999995" text-anchor="end" font-size="10.5" font-weight="700" fill="#8a6f2a">НОВАЯ · из онтологии экспертов</text>
+<text x="1152" y="3043.9999999999995" font-size="10.5" fill="#2f5aa8" font-weight="700">V4 —</text><rect x="1224" y="3036.9999999999995" width="0.0" height="5" rx="2" fill="#2f5aa8"/><text x="1402" y="3043.9999999999995" font-size="10.5" fill="#8a6f2a" font-weight="700">эксперты 0,3 %</text><rect x="1506" y="3036.9999999999995" width="10.6" height="5" rx="2" fill="#c0a870"/></g>
+<g class="n" data-id="VD11"><rect x="1140" y="3066.666666666666" width="520" height="28" rx="7" fill="#2a5a7f"/><text x="1152" y="3085.666666666666" font-size="14" font-weight="700" fill="#fff">Клубные ценности</text></g>
+<g class="n" data-id="V25"><rect x="1140" y="3096.666666666666" width="520" height="55" rx="8" fill="#fff" stroke="#2a5a7f" stroke-width="2.2" stroke-dasharray="6 4"/><text x="1152" y="3116.666666666666" font-size="13.5" font-weight="700" fill="#2a5a7f"><tspan font-family="Liberation Mono, monospace">V25</tspan>
+</text>
+<text x="1198" y="3116.666666666666" font-size="13.5" font-weight="700" fill="#16313a">Привилегии по карте клуба</text>
+<text x="1650" y="3114.666666666666" text-anchor="end" font-size="10.5" fill="#7a8696">листьев нет: задаётся продуктом</text>
+<text x="1152" y="3143.666666666666" font-size="10.5" fill="#2f5aa8" font-weight="700">V4 —</text><rect x="1224" y="3136.666666666666" width="0.0" height="5" rx="2" fill="#2f5aa8"/><text x="1402" y="3143.666666666666" font-size="10.5" fill="#8a6f2a" font-weight="700">эксперты —</text><rect x="1506" y="3136.666666666666" width="0.0" height="5" rx="2" fill="#c0a870"/></g>
+<g class="n" data-id="V26"><rect x="1140" y="3154.666666666666" width="520" height="55" rx="8" fill="#fff" stroke="#2a5a7f" stroke-width="2.2" stroke-dasharray="6 4"/><text x="1152" y="3174.666666666666" font-size="13.5" font-weight="700" fill="#2a5a7f"><tspan font-family="Liberation Mono, monospace">V26</tspan>
+</text>
+<text x="1198" y="3174.666666666666" font-size="13.5" font-weight="700" fill="#16313a">Баллы и награды</text>
+<text x="1650" y="3172.666666666666" text-anchor="end" font-size="10.5" fill="#7a8696">листьев нет: задаётся продуктом</text>
+<text x="1152" y="3201.666666666666" font-size="10.5" fill="#2f5aa8" font-weight="700">V4 —</text><rect x="1224" y="3194.666666666666" width="0.0" height="5" rx="2" fill="#2f5aa8"/><text x="1402" y="3201.666666666666" font-size="10.5" fill="#8a6f2a" font-weight="700">эксперты —</text><rect x="1506" y="3194.666666666666" width="0.0" height="5" rx="2" fill="#c0a870"/></g>
+<g class="n" data-id="V27"><rect x="1140" y="3212.666666666666" width="520" height="55" rx="8" fill="#fff" stroke="#2a5a7f" stroke-width="2.2" stroke-dasharray="6 4"/><text x="1152" y="3232.666666666666" font-size="13.5" font-weight="700" fill="#2a5a7f"><tspan font-family="Liberation Mono, monospace">V27</tspan>
+</text>
+<text x="1198" y="3232.666666666666" font-size="13.5" font-weight="700" fill="#16313a">Рекомендации и приглашения</text>
+<text x="1650" y="3230.666666666666" text-anchor="end" font-size="10.5" fill="#7a8696">листьев нет: задаётся продуктом</text>
+<text x="1152" y="3259.666666666666" font-size="10.5" fill="#2f5aa8" font-weight="700">V4 —</text><rect x="1224" y="3252.666666666666" width="0.0" height="5" rx="2" fill="#2f5aa8"/><text x="1402" y="3259.666666666666" font-size="10.5" fill="#8a6f2a" font-weight="700">эксперты —</text><rect x="1506" y="3252.666666666666" width="0.0" height="5" rx="2" fill="#c0a870"/></g>
+<g class="n" data-id="V28"><rect x="1140" y="3270.666666666666" width="520" height="55" rx="8" fill="#fff" stroke="#2a5a7f" stroke-width="2.2" stroke-dasharray="6 4"/><text x="1152" y="3290.666666666666" font-size="13.5" font-weight="700" fill="#2a5a7f"><tspan font-family="Liberation Mono, monospace">V28</tspan>
+</text>
+<text x="1198" y="3290.666666666666" font-size="13.5" font-weight="700" fill="#16313a">Семейный доступ и контроль</text>
+<text x="1650" y="3288.666666666666" text-anchor="end" font-size="10.5" fill="#7a8696">листьев нет: задаётся продуктом</text>
+<text x="1152" y="3317.666666666666" font-size="10.5" fill="#2f5aa8" font-weight="700">V4 —</text><rect x="1224" y="3310.666666666666" width="0.0" height="5" rx="2" fill="#2f5aa8"/><text x="1402" y="3317.666666666666" font-size="10.5" fill="#8a6f2a" font-weight="700">эксперты —</text><rect x="1506" y="3310.666666666666" width="0.0" height="5" rx="2" fill="#c0a870"/></g>
+<g class="n" data-id="V29"><rect x="1140" y="3328.666666666666" width="520" height="55" rx="8" fill="#fff" stroke="#2a5a7f" stroke-width="2.2" stroke-dasharray="6 4"/><text x="1152" y="3348.666666666666" font-size="13.5" font-weight="700" fill="#2a5a7f"><tspan font-family="Liberation Mono, monospace">V29</tspan>
+</text>
+<text x="1198" y="3348.666666666666" font-size="13.5" font-weight="700" fill="#16313a">Личный куратор и сопровождение</text>
+<text x="1650" y="3346.666666666666" text-anchor="end" font-size="10.5" fill="#7a8696">листьев нет: задаётся продуктом</text>
+<text x="1152" y="3375.666666666666" font-size="10.5" fill="#2f5aa8" font-weight="700">V4 —</text><rect x="1224" y="3368.666666666666" width="0.0" height="5" rx="2" fill="#2f5aa8"/><text x="1402" y="3375.666666666666" font-size="10.5" fill="#8a6f2a" font-weight="700">эксперты —</text><rect x="1506" y="3368.666666666666" width="0.0" height="5" rx="2" fill="#c0a870"/></g>
+<g class="n" data-id="V32"><rect x="1140" y="3386.666666666666" width="520" height="55" rx="8" fill="#fff" stroke="#2a5a7f" stroke-width="2.2" stroke-dasharray="6 4"/><text x="1152" y="3406.666666666666" font-size="13.5" font-weight="700" fill="#2a5a7f"><tspan font-family="Liberation Mono, monospace">V32</tspan>
+</text>
+<text x="1198" y="3406.666666666666" font-size="13.5" font-weight="700" fill="#16313a">Голос клиента в дорожной карте</text>
+<text x="1650" y="3404.666666666666" text-anchor="end" font-size="10.5" fill="#7a8696">листьев нет: задаётся продуктом</text>
+<text x="1152" y="3433.666666666666" font-size="10.5" fill="#2f5aa8" font-weight="700">V4 —</text><rect x="1224" y="3426.666666666666" width="0.0" height="5" rx="2" fill="#2f5aa8"/><text x="1402" y="3433.666666666666" font-size="10.5" fill="#8a6f2a" font-weight="700">эксперты —</text><rect x="1506" y="3426.666666666666" width="0.0" height="5" rx="2" fill="#c0a870"/></g>
+<g class="n" data-id="VD12"><rect x="1140" y="3456.3333333333326" width="520" height="28" rx="7" fill="#7a2a4a"/><text x="1152" y="3475.3333333333326" font-size="14" font-weight="700" fill="#fff">Сторона эксперта</text></g>
+<g class="n" data-id="V30"><rect x="1140" y="3486.3333333333326" width="520" height="55" rx="8" fill="#fff" stroke="#7a2a4a" stroke-width="2.2"/><text x="1152" y="3506.3333333333326" font-size="13.5" font-weight="700" fill="#7a2a4a"><tspan font-family="Liberation Mono, monospace">V30</tspan>
+</text>
+<text x="1198" y="3506.3333333333326" font-size="13.5" font-weight="700" fill="#16313a">Клиенты, работа и выплаты эксперта</text>
+<text x="1152" y="3533.3333333333326" font-size="10.5" fill="#2f5aa8" font-weight="700">V4 —</text><rect x="1224" y="3526.3333333333326" width="0.0" height="5" rx="2" fill="#2f5aa8"/><text x="1402" y="3533.3333333333326" font-size="10.5" fill="#8a6f2a" font-weight="700">эксперты 0,9 %</text><rect x="1506" y="3526.3333333333326" width="17.9" height="5" rx="2" fill="#c0a870"/></g>
+<g class="n" data-id="X05"><rect x="1140" y="3544.3333333333326" width="520" height="55" rx="8" fill="#fffdf3" stroke="#7a2a4a" stroke-width="2.2" stroke-dasharray="6 4"/><text x="1152" y="3564.3333333333326" font-size="13.5" font-weight="700" fill="#7a2a4a"><tspan font-family="Liberation Mono, monospace">X05</tspan>
+</text>
+<text x="1198" y="3564.3333333333326" font-size="13.5" font-weight="700" fill="#16313a">Найти заказ (обратный рынок)</text>
+<text x="1650" y="3562.3333333333326" text-anchor="end" font-size="10.5" font-weight="700" fill="#8a6f2a">НОВАЯ · из онтологии экспертов</text>
+<text x="1152" y="3591.3333333333326" font-size="10.5" fill="#2f5aa8" font-weight="700">V4 —</text><rect x="1224" y="3584.3333333333326" width="0.0" height="5" rx="2" fill="#2f5aa8"/><text x="1402" y="3591.3333333333326" font-size="10.5" fill="#8a6f2a" font-weight="700">эксперты 5,8 %</text><rect x="1506" y="3584.3333333333326" width="44.6" height="5" rx="2" fill="#c0a870"/></g>
+<g class="n" data-id="VDY"><rect x="1140" y="3613.999999999999" width="520" height="28" rx="7" fill="#4a4a8a"/><text x="1152" y="3632.999999999999" font-size="14" font-weight="700" fill="#fff">Закупка организации</text></g>
+<g class="n" data-id="X06"><rect x="1140" y="3643.999999999999" width="520" height="55" rx="8" fill="#fffdf3" stroke="#4a4a8a" stroke-width="2.2" stroke-dasharray="6 4"/><text x="1152" y="3663.999999999999" font-size="13.5" font-weight="700" fill="#4a4a8a"><tspan font-family="Liberation Mono, monospace">X06</tspan>
+</text>
+<text x="1198" y="3663.999999999999" font-size="13.5" font-weight="700" fill="#16313a">Программа для организации</text>
+<text x="1650" y="3661.999999999999" text-anchor="end" font-size="10.5" font-weight="700" fill="#8a6f2a">НОВАЯ · из онтологии экспертов</text>
+<text x="1152" y="3690.999999999999" font-size="10.5" fill="#2f5aa8" font-weight="700">V4 —</text><rect x="1224" y="3683.999999999999" width="0.0" height="5" rx="2" fill="#2f5aa8"/><text x="1402" y="3690.999999999999" font-size="10.5" fill="#8a6f2a" font-weight="700">эксперты 0,1 %</text><rect x="1506" y="3683.999999999999" width="5.8" height="5" rx="2" fill="#c0a870"/></g>
+<g class="n" data-id="OF18"><rect x="1890" y="560" width="430" height="67" rx="9" fill="#eef1f8" stroke="#27345a" stroke-width="1.8" stroke-dasharray="6 3"/>
+<text x="1902" y="579" font-size="13.5" font-weight="700" fill="#27345a">Данные об организациях и системах</text>
+<text x="1902" y="595" font-size="11" fill="#4b5a70">каталоги, рейтинги, отзывы, реестры, проверка статуса</text>
+<text x="1902" y="621" font-size="10.5" font-weight="700" fill="#2f5aa8">V4 41,7 %</text><rect x="1968" y="614" width="120.0" height="5" rx="2" fill="#2f5aa8"/><text x="2114" y="621" font-size="10.5" font-weight="700" fill="#8a6f2a">эксперты 2,0 %</text><rect x="2206" y="614" width="18.6" height="5" rx="2" fill="#c0a870"/></g>
+<g class="n" data-id="OF09"><rect x="1890" y="704.1428571428571" width="430" height="67" rx="9" fill="#eef1f8" stroke="#27345a" stroke-width="1.8" stroke-dasharray="6 3"/>
+<text x="1902" y="723.1428571428571" font-size="13.5" font-weight="700" fill="#27345a">Диагностика и тестирование</text>
+<text x="1902" y="739.1428571428571" font-size="11" fill="#4b5a70">тест интересов и способностей, скрининг, отчёт</text>
+<text x="1902" y="765.1428571428571" font-size="10.5" font-weight="700" fill="#2f5aa8">V4 8,9 %</text><rect x="1968" y="758.1428571428571" width="55.5" height="5" rx="2" fill="#2f5aa8"/><text x="2114" y="765.1428571428571" font-size="10.5" font-weight="700" fill="#8a6f2a">эксперты 0,0 %</text><rect x="2206" y="758.1428571428571" width="0.0" height="5" rx="2" fill="#c0a870"/></g>
+<g class="n" data-id="OF08"><rect x="1890" y="848.2857142857142" width="430" height="67" rx="9" fill="#eef1f8" stroke="#27345a" stroke-width="1.8" stroke-dasharray="6 3"/>
+<text x="1902" y="867.2857142857142" font-size="13.5" font-weight="700" fill="#27345a">Консультация и наставничество</text>
+<text x="1902" y="883.2857142857142" font-size="11" fill="#4b5a70">разбор результатов, маршрут, поступление, карьера, коучинг</text>
+<text x="1902" y="909.2857142857142" font-size="10.5" font-weight="700" fill="#2f5aa8">V4 2,1 %</text><rect x="1968" y="902.2857142857142" width="26.9" height="5" rx="2" fill="#2f5aa8"/><text x="2114" y="909.2857142857142" font-size="10.5" font-weight="700" fill="#8a6f2a">эксперты 0,2 %</text><rect x="2206" y="902.2857142857142" width="5.4" height="5" rx="2" fill="#c0a870"/></g>
+<g class="n" data-id="OF19"><rect x="1890" y="992.4285714285713" width="430" height="81" rx="9" fill="#eef1f8" stroke="#27345a" stroke-width="1.8" stroke-dasharray="6 3"/>
+<text x="1902" y="1011.4285714285713" font-size="13.5" font-weight="700" fill="#27345a">Подбор исполнителя и набор предложений</text>
+<text x="1902" y="1027.4285714285713" font-size="11" fill="#4b5a70">сопоставление запроса с экспертами и услугами, предложения после</text>
+<text x="1902" y="1041.4285714285713" font-size="11" fill="#4b5a70">разговора</text>
+<text x="1902" y="1067.4285714285713" font-size="10.5" font-weight="700" fill="#2f5aa8">V4 10,4 %</text><rect x="1968" y="1060.4285714285713" width="59.8" height="5" rx="2" fill="#2f5aa8"/><text x="2114" y="1067.4285714285713" font-size="10.5" font-weight="700" fill="#8a6f2a">эксперты 28,6 %</text><rect x="2206" y="1060.4285714285713" width="70.7" height="5" rx="2" fill="#c0a870"/></g>
+<g class="n" data-id="OF01"><rect x="1890" y="1150.5714285714284" width="430" height="67" rx="9" fill="#eef1f8" stroke="#27345a" stroke-width="1.8" stroke-dasharray="6 3"/>
+<text x="1902" y="1169.5714285714284" font-size="13.5" font-weight="700" fill="#27345a">Программа степени и профессиональная подготовка</text>
+<text x="1902" y="1185.5714285714284" font-size="11" fill="#4b5a70">бакалавриат, магистратура, колледж, профессиональное обучение</text>
+<text x="1902" y="1211.5714285714284" font-size="10.5" font-weight="700" fill="#2f5aa8">V4 2,3 %</text><rect x="1968" y="1204.5714285714284" width="27.9" height="5" rx="2" fill="#2f5aa8"/><text x="2114" y="1211.5714285714284" font-size="10.5" font-weight="700" fill="#8a6f2a">эксперты 2,0 %</text><rect x="2206" y="1204.5714285714284" width="18.6" height="5" rx="2" fill="#c0a870"/></g>
+<g class="n" data-id="OF03"><rect x="1890" y="1294.7142857142856" width="430" height="67" rx="9" fill="#eef1f8" stroke="#27345a" stroke-width="1.8" stroke-dasharray="6 3"/>
+<text x="1902" y="1313.7142857142856" font-size="13.5" font-weight="700" fill="#27345a">Школьное и дошкольное место</text>
+<text x="1902" y="1329.7142857142856" font-size="11" fill="#4b5a70">школа, детский сад, зачисление, перевод</text>
+<text x="1902" y="1355.7142857142856" font-size="10.5" font-weight="700" fill="#2f5aa8">V4 0,3 %</text><rect x="1968" y="1348.7142857142856" width="9.5" height="5" rx="2" fill="#2f5aa8"/><text x="2114" y="1355.7142857142856" font-size="10.5" font-weight="700" fill="#8a6f2a">эксперты 0,0 %</text><rect x="2206" y="1348.7142857142856" width="0.0" height="5" rx="2" fill="#c0a870"/></g>
+<g class="n" data-id="OF04"><rect x="1890" y="1438.8571428571427" width="430" height="67" rx="9" fill="#eef1f8" stroke="#27345a" stroke-width="1.8" stroke-dasharray="6 3"/>
+<text x="1902" y="1457.8571428571427" font-size="13.5" font-weight="700" fill="#27345a">Короткие программы и курсы</text>
+<text x="1902" y="1473.8571428571427" font-size="11" fill="#4b5a70">курсы, сертификаты, летние школы, мастер-классы</text>
+<text x="1902" y="1499.8571428571427" font-size="10.5" font-weight="700" fill="#2f5aa8">V4 2,7 %</text><rect x="1968" y="1492.8571428571427" width="30.7" height="5" rx="2" fill="#2f5aa8"/><text x="2114" y="1499.8571428571427" font-size="10.5" font-weight="700" fill="#8a6f2a">эксперты 4,9 %</text><rect x="2206" y="1492.8571428571427" width="29.2" height="5" rx="2" fill="#c0a870"/></g>
+<g class="n" data-id="OF02"><rect x="1890" y="1582.9999999999998" width="430" height="67" rx="9" fill="#eef1f8" stroke="#27345a" stroke-width="1.8" stroke-dasharray="6 3"/>
+<text x="1902" y="1601.9999999999998" font-size="13.5" font-weight="700" fill="#27345a">Приём и отбор</text>
+<text x="1902" y="1617.9999999999998" font-size="11" fill="#4b5a70">требования, баллы, заявка, оффер, зачисление</text>
+<text x="1902" y="1643.9999999999998" font-size="10.5" font-weight="700" fill="#2f5aa8">V4 4,1 %</text><rect x="1968" y="1636.9999999999998" width="37.5" height="5" rx="2" fill="#2f5aa8"/><text x="2114" y="1643.9999999999998" font-size="10.5" font-weight="700" fill="#8a6f2a">эксперты 0,0 %</text><rect x="2206" y="1636.9999999999998" width="0.0" height="5" rx="2" fill="#c0a870"/></g>
+<g class="n" data-id="OF11"><rect x="1890" y="1727.1428571428569" width="430" height="67" rx="9" fill="#eef1f8" stroke="#27345a" stroke-width="1.8" stroke-dasharray="6 3"/>
+<text x="1902" y="1746.1428571428569" font-size="13.5" font-weight="700" fill="#27345a">Экзаменационные услуги</text>
+<text x="1902" y="1762.1428571428569" font-size="11" fill="#4b5a70">регистрация, сдача, результаты, пересчёт баллов</text>
+<text x="1902" y="1788.1428571428569" font-size="10.5" font-weight="700" fill="#2f5aa8">V4 1,3 %</text><rect x="1968" y="1781.1428571428569" width="21.4" height="5" rx="2" fill="#2f5aa8"/><text x="2114" y="1788.1428571428569" font-size="10.5" font-weight="700" fill="#8a6f2a">эксперты 0,0 %</text><rect x="2206" y="1781.1428571428569" width="0.0" height="5" rx="2" fill="#c0a870"/></g>
+<g class="n" data-id="OF05"><rect x="1890" y="1871.285714285714" width="430" height="67" rx="9" fill="#eef1f8" stroke="#27345a" stroke-width="1.8" stroke-dasharray="6 3"/>
+<text x="1902" y="1890.285714285714" font-size="13.5" font-weight="700" fill="#27345a">Подготовка к экзаменам</text>
+<text x="1902" y="1906.285714285714" font-size="11" fill="#4b5a70">курсы, пробные варианты, разбор</text>
+<text x="1902" y="1932.285714285714" font-size="10.5" font-weight="700" fill="#2f5aa8">V4 3,2 %</text><rect x="1968" y="1925.285714285714" width="33.1" height="5" rx="2" fill="#2f5aa8"/><text x="2114" y="1932.285714285714" font-size="10.5" font-weight="700" fill="#8a6f2a">эксперты 9,9 %</text><rect x="2206" y="1925.285714285714" width="41.7" height="5" rx="2" fill="#c0a870"/></g>
+<g class="n" data-id="OF06"><rect x="1890" y="2015.428571428571" width="430" height="67" rx="9" fill="#eef1f8" stroke="#27345a" stroke-width="1.8" stroke-dasharray="6 3"/>
+<text x="1902" y="2034.428571428571" font-size="13.5" font-weight="700" fill="#27345a">Индивидуальные занятия</text>
+<text x="1902" y="2050.428571428571" font-size="11" fill="#4b5a70">репетиторство, тьюторство, языковая практика, навык</text>
+<text x="1902" y="2076.428571428571" font-size="10.5" font-weight="700" fill="#2f5aa8">V4 3,0 %</text><rect x="1968" y="2069.428571428571" width="32.3" height="5" rx="2" fill="#2f5aa8"/><text x="2114" y="2076.428571428571" font-size="10.5" font-weight="700" fill="#8a6f2a">эксперты 35,3 %</text><rect x="2206" y="2069.428571428571" width="78.6" height="5" rx="2" fill="#c0a870"/></g>
+<g class="n" data-id="OF07"><rect x="1890" y="2159.5714285714284" width="430" height="67" rx="9" fill="#eef1f8" stroke="#27345a" stroke-width="1.8" stroke-dasharray="6 3"/>
+<text x="1902" y="2178.5714285714284" font-size="13.5" font-weight="700" fill="#27345a">Групповые занятия, кружки, клуб</text>
+<text x="1902" y="2194.5714285714284" font-size="11" fill="#4b5a70">группы, секции, творческие и спортивные кружки</text>
+<text x="1902" y="2220.5714285714284" font-size="10.5" font-weight="700" fill="#2f5aa8">V4 0,9 %</text><rect x="1968" y="2213.5714285714284" width="17.7" height="5" rx="2" fill="#2f5aa8"/><text x="2114" y="2220.5714285714284" font-size="10.5" font-weight="700" fill="#8a6f2a">эксперты 1,6 %</text><rect x="2206" y="2213.5714285714284" width="16.9" height="5" rx="2" fill="#c0a870"/></g>
+<g class="n" data-id="OF10"><rect x="1890" y="2303.714285714286" width="430" height="67" rx="9" fill="#eef1f8" stroke="#27345a" stroke-width="1.8" stroke-dasharray="6 3"/>
+<text x="1902" y="2322.714285714286" font-size="13.5" font-weight="700" fill="#27345a">Учебный контент и инструменты</text>
+<text x="1902" y="2338.714285714286" font-size="11" fill="#4b5a70">объяснения, упражнения, калькуляторы, справка</text>
+<text x="1902" y="2364.714285714286" font-size="10.5" font-weight="700" fill="#2f5aa8">V4 2,9 %</text><rect x="1968" y="2357.714285714286" width="31.4" height="5" rx="2" fill="#2f5aa8"/><text x="2114" y="2364.714285714286" font-size="10.5" font-weight="700" fill="#8a6f2a">эксперты 6,9 %</text><rect x="2206" y="2357.714285714286" width="34.7" height="5" rx="2" fill="#c0a870"/></g>
+<g class="n" data-id="OF17"><rect x="1890" y="2447.857142857143" width="430" height="67" rx="9" fill="#eef1f8" stroke="#27345a" stroke-width="1.8" stroke-dasharray="6 3"/>
+<text x="1902" y="2466.857142857143" font-size="13.5" font-weight="700" fill="#27345a">События и живой контакт</text>
+<text x="1902" y="2482.857142857143" font-size="11" fill="#4b5a70">дни открытых дверей, экскурсии, пробные занятия, встречи</text>
+<text x="1902" y="2508.857142857143" font-size="10.5" font-weight="700" fill="#2f5aa8">V4 6,4 %</text><rect x="1968" y="2501.857142857143" width="47.2" height="5" rx="2" fill="#2f5aa8"/><text x="2114" y="2508.857142857143" font-size="10.5" font-weight="700" fill="#8a6f2a">эксперты 0,1 %</text><rect x="2206" y="2501.857142857143" width="4.3" height="5" rx="2" fill="#c0a870"/></g>
+<g class="n" data-id="OF12"><rect x="1890" y="2592.0000000000005" width="430" height="67" rx="9" fill="#eef1f8" stroke="#27345a" stroke-width="1.8" stroke-dasharray="6 3"/>
+<text x="1902" y="2611.0000000000005" font-size="13.5" font-weight="700" fill="#27345a">Признание и документы</text>
+<text x="1902" y="2627.0000000000005" font-size="11" fill="#4b5a70">оценка квалификаций, перевод, апостиль</text>
+<text x="1902" y="2653.0000000000005" font-size="10.5" font-weight="700" fill="#2f5aa8">V4 1,0 %</text><rect x="1968" y="2646.0000000000005" width="18.4" height="5" rx="2" fill="#2f5aa8"/><text x="2114" y="2653.0000000000005" font-size="10.5" font-weight="700" fill="#8a6f2a">эксперты 0,0 %</text><rect x="2206" y="2646.0000000000005" width="0.0" height="5" rx="2" fill="#c0a870"/></g>
+<g class="n" data-id="OF14"><rect x="1890" y="2736.142857142858" width="430" height="67" rx="9" fill="#eef1f8" stroke="#27345a" stroke-width="1.8" stroke-dasharray="6 3"/>
+<text x="1902" y="2755.142857142858" font-size="13.5" font-weight="700" fill="#27345a">Виза, въезд, пребывание</text>
+<text x="1902" y="2771.142857142858" font-size="11" fill="#4b5a70">студенческая виза, право работать, оформление</text>
+<text x="1902" y="2797.142857142858" font-size="10.5" font-weight="700" fill="#2f5aa8">V4 1,2 %</text><rect x="1968" y="2790.142857142858" width="20.6" height="5" rx="2" fill="#2f5aa8"/><text x="2114" y="2797.142857142858" font-size="10.5" font-weight="700" fill="#8a6f2a">эксперты 0,0 %</text><rect x="2206" y="2790.142857142858" width="0.0" height="5" rx="2" fill="#c0a870"/></g>
+<g class="n" data-id="OF15"><rect x="1890" y="2880.285714285715" width="430" height="67" rx="9" fill="#eef1f8" stroke="#27345a" stroke-width="1.8" stroke-dasharray="6 3"/>
+<text x="1902" y="2899.285714285715" font-size="13.5" font-weight="700" fill="#27345a">Жильё, страхование, быт</text>
+<text x="1902" y="2915.285714285715" font-size="11" fill="#4b5a70">общежитие, аренда, страховка, переезд</text>
+<text x="1902" y="2941.285714285715" font-size="10.5" font-weight="700" fill="#2f5aa8">V4 0,4 %</text><rect x="1968" y="2934.285714285715" width="11.1" height="5" rx="2" fill="#2f5aa8"/><text x="2114" y="2941.285714285715" font-size="10.5" font-weight="700" fill="#8a6f2a">эксперты 0,0 %</text><rect x="2206" y="2934.285714285715" width="0.0" height="5" rx="2" fill="#c0a870"/></g>
+<g class="n" data-id="OF13"><rect x="1890" y="3024.4285714285725" width="430" height="67" rx="9" fill="#eef1f8" stroke="#27345a" stroke-width="1.8" stroke-dasharray="6 3"/>
+<text x="1902" y="3043.4285714285725" font-size="13.5" font-weight="700" fill="#27345a">Финансирование</text>
+<text x="1902" y="3059.4285714285725" font-size="11" fill="#4b5a70">стипендии, гранты, кредиты, рассрочка</text>
+<text x="1902" y="3085.4285714285725" font-size="10.5" font-weight="700" fill="#2f5aa8">V4 3,4 %</text><rect x="1968" y="3078.4285714285725" width="34.2" height="5" rx="2" fill="#2f5aa8"/><text x="2114" y="3085.4285714285725" font-size="10.5" font-weight="700" fill="#8a6f2a">эксперты 1,7 %</text><rect x="2206" y="3078.4285714285725" width="17.3" height="5" rx="2" fill="#c0a870"/></g>
+<g class="n" data-id="OF16"><rect x="1890" y="3168.57142857143" width="430" height="67" rx="9" fill="#eef1f8" stroke="#27345a" stroke-width="1.8" stroke-dasharray="6 3"/>
+<text x="1902" y="3187.57142857143" font-size="13.5" font-weight="700" fill="#27345a">Практика, стажировка, работа</text>
+<text x="1902" y="3203.57142857143" font-size="11" fill="#4b5a70">места практики, стажировки, первая работа</text>
+<text x="1902" y="3229.57142857143" font-size="10.5" font-weight="700" fill="#2f5aa8">V4 4,0 %</text><rect x="1968" y="3222.57142857143" width="37.0" height="5" rx="2" fill="#2f5aa8"/><text x="2114" y="3229.57142857143" font-size="10.5" font-weight="700" fill="#8a6f2a">эксперты 0,0 %</text><rect x="2206" y="3222.57142857143" width="0.0" height="5" rx="2" fill="#c0a870"/></g>
+<g class="n" data-id="OF22"><rect x="1890" y="3312.714285714287" width="430" height="67" rx="9" fill="#eef1f8" stroke="#27345a" stroke-width="1.8" stroke-dasharray="6 3"/>
+<text x="1902" y="3331.714285714287" font-size="13.5" font-weight="700" fill="#27345a">Программы для организаций</text>
+<text x="1902" y="3347.714285714287" font-size="11" fill="#4b5a70">обучение для школы, вуза, команды компании</text>
+<text x="1902" y="3373.714285714287" font-size="10.5" font-weight="700" fill="#2f5aa8">V4 0,0 %</text><rect x="1968" y="3366.714285714287" width="0.0" height="5" rx="2" fill="#2f5aa8"/><text x="2114" y="3373.714285714287" font-size="10.5" font-weight="700" fill="#8a6f2a">эксперты 0,1 %</text><rect x="2206" y="3366.714285714287" width="4.1" height="5" rx="2" fill="#c0a870"/></g>
+<g class="n" data-id="OF20"><rect x="1890" y="3456.8571428571445" width="430" height="84" rx="9" fill="#eef1f8" stroke="#27345a" stroke-width="1.8" stroke-dasharray="6 3"/>
+<text x="1902" y="3475.8571428571445" font-size="13.5" font-weight="700" fill="#27345a">Контур клиента: запись, оплата, возврат, семья,</text>
+<text x="1902" y="3492.8571428571445" font-size="13.5" font-weight="700" fill="#27345a">клуб</text>
+<text x="1902" y="3508.8571428571445" font-size="11" fill="#4b5a70">кабинет, корзина, перенос, возврат, баллы, семейный доступ</text>
+<text x="1902" y="3534.8571428571445" font-size="10.5" font-weight="700" fill="#2f5aa8">V4 0,0 %</text><rect x="1968" y="3527.8571428571445" width="0.0" height="5" rx="2" fill="#2f5aa8"/><text x="2114" y="3534.8571428571445" font-size="10.5" font-weight="700" fill="#8a6f2a">эксперты 0,1 %</text><rect x="2206" y="3527.8571428571445" width="4.4" height="5" rx="2" fill="#c0a870"/></g>
+<g class="n" data-id="OF21"><rect x="1890" y="3618.000000000002" width="430" height="81" rx="9" fill="#eef1f8" stroke="#27345a" stroke-width="1.8" stroke-dasharray="6 3"/>
+<text x="1902" y="3637.000000000002" font-size="13.5" font-weight="700" fill="#27345a">Рабочее место исполнителя</text>
+<text x="1902" y="3653.000000000002" font-size="11" fill="#4b5a70">заявка на подключение, заказы, расписание, выплаты, отчёты (задачи</text>
+<text x="1902" y="3667.000000000002" font-size="11" fill="#4b5a70">E01–E11)</text>
+<text x="1902" y="3693.000000000002" font-size="10.5" font-weight="700" fill="#2f5aa8">V4 0,0 %</text><rect x="1968" y="3686.000000000002" width="0.0" height="5" rx="2" fill="#2f5aa8"/><text x="2114" y="3693.000000000002" font-size="10.5" font-weight="700" fill="#8a6f2a">эксперты 6,7 %</text><rect x="2206" y="3686.000000000002" width="34.3" height="5" rx="2" fill="#c0a870"/></g>
+<g class="n" data-id="P1"><rect x="2550" y="560" width="380" height="106" rx="11" fill="#27345a"/>
+<text x="2564" y="585" font-size="14.5" font-weight="700" fill="#fff">Вузы и колледжи</text>
+<text x="2564" y="602" font-size="11.5" fill="#c8d0e6">университеты, колледжи, подразделения</text>
+<text x="2564" y="617" font-size="11.5" fill="#c8d0e6">дополнительного образования</text>
+<text x="2564" y="654" font-size="11.5" font-weight="700" fill="#9fc0ff">V4 12,0 %</text><rect x="2636" y="646" width="53.6" height="6" rx="3" fill="#9fc0ff"/><text x="2750" y="654" font-size="11.5" font-weight="700" fill="#c0a870">эксперты 4,1 %</text><rect x="2850" y="646" width="17.7" height="6" rx="3" fill="#c0a870"/></g>
+<g class="n" data-id="P2"><rect x="2550" y="905.0" width="380" height="91" rx="11" fill="#27345a"/>
+<text x="2564" y="930.0" font-size="14.5" font-weight="700" fill="#fff">Школы и детские центры</text>
+<text x="2564" y="947.0" font-size="11.5" fill="#c8d0e6">школы K-12, детские сады, кружки, лагеря</text>
+<text x="2564" y="984.0" font-size="11.5" font-weight="700" fill="#9fc0ff">V4 2,8 %</text><rect x="2636" y="976.0" width="26.0" height="6" rx="3" fill="#9fc0ff"/><text x="2750" y="984.0" font-size="11.5" font-weight="700" fill="#c0a870">эксперты 0,8 %</text><rect x="2850" y="976.0" width="8.0" height="6" rx="3" fill="#c0a870"/></g>
+<g class="n" data-id="P3"><rect x="2550" y="1235.0" width="380" height="106" rx="11" fill="#27345a"/>
+<text x="2564" y="1260.0" font-size="14.5" font-weight="700" fill="#fff">Репетиторы и преподаватели</text>
+<text x="2564" y="1277.0" font-size="11.5" fill="#c8d0e6">индивидуальные исполнители: предмет, экзамен, язык,</text>
+<text x="2564" y="1292.0" font-size="11.5" fill="#c8d0e6">навык</text>
+<text x="2564" y="1329.0" font-size="11.5" font-weight="700" fill="#9fc0ff">V4 5,1 %</text><rect x="2636" y="1321.0" width="35.0" height="6" rx="3" fill="#9fc0ff"/><text x="2750" y="1329.0" font-size="11.5" font-weight="700" fill="#c0a870">эксперты 24,8 %</text><rect x="2850" y="1321.0" width="43.5" height="6" rx="3" fill="#c0a870"/></g>
+<g class="n" data-id="P4"><rect x="2550" y="1580.0" width="380" height="124" rx="11" fill="#27345a"/>
+<text x="2564" y="1605.0" font-size="14.5" font-weight="700" fill="#fff">Эксперты: консультанты, наставники,</text>
+<text x="2564" y="1623.0" font-size="14.5" font-weight="700" fill="#fff">психологи</text>
+<text x="2564" y="1640.0" font-size="11.5" fill="#c8d0e6">профориентация, поступление, карьера, коучинг,</text>
+<text x="2564" y="1655.0" font-size="11.5" fill="#c8d0e6">диагностика</text>
+<text x="2564" y="1692.0" font-size="11.5" font-weight="700" fill="#9fc0ff">V4 8,8 %</text><rect x="2636" y="1684.0" width="45.9" height="6" rx="3" fill="#9fc0ff"/><text x="2750" y="1692.0" font-size="11.5" font-weight="700" fill="#c0a870">эксперты 19,0 %</text><rect x="2850" y="1684.0" width="38.1" height="6" rx="3" fill="#c0a870"/></g>
+<g class="n" data-id="P5"><rect x="2550" y="1943.0" width="380" height="91" rx="11" fill="#27345a"/>
+<text x="2564" y="1968.0" font-size="14.5" font-weight="700" fill="#fff">Онлайн-школы и платформы курсов</text>
+<text x="2564" y="1985.0" font-size="11.5" fill="#c8d0e6">курсы, сертификаты, учебный контент, инструменты</text>
+<text x="2564" y="2022.0" font-size="11.5" font-weight="700" fill="#9fc0ff">V4 4,6 %</text><rect x="2636" y="2014.0" width="33.3" height="6" rx="3" fill="#9fc0ff"/><text x="2750" y="2022.0" font-size="11.5" font-weight="700" fill="#c0a870">эксперты 11,3 %</text><rect x="2850" y="2014.0" width="29.3" height="6" rx="3" fill="#c0a870"/></g>
+<g class="n" data-id="P9"><rect x="2550" y="2273.0" width="380" height="91" rx="11" fill="#27345a"/>
+<text x="2564" y="2298.0" font-size="14.5" font-weight="700" fill="#fff">Агентства и сервисные посредники</text>
+<text x="2564" y="2315.0" font-size="11.5" fill="#c8d0e6">поступление под ключ, перевод и заверение, виза, жильё</text>
+<text x="2564" y="2352.0" font-size="11.5" font-weight="700" fill="#9fc0ff">V4 3,4 %</text><rect x="2636" y="2344.0" width="28.4" height="6" rx="3" fill="#9fc0ff"/><text x="2750" y="2352.0" font-size="11.5" font-weight="700" fill="#c0a870">эксперты 0,1 %</text><rect x="2850" y="2344.0" width="2.5" height="6" rx="3" fill="#c0a870"/></g>
+<g class="n" data-id="P7"><rect x="2550" y="2603.0" width="380" height="106" rx="11" fill="#27345a"/>
+<text x="2564" y="2628.0" font-size="14.5" font-weight="700" fill="#fff">Государство, регуляторы, экзаменаторы</text>
+<text x="2564" y="2645.0" font-size="11.5" fill="#c8d0e6">реестры, аккредитация, экзаменационные центры,</text>
+<text x="2564" y="2660.0" font-size="11.5" fill="#c8d0e6">визовые органы</text>
+<text x="2564" y="2697.0" font-size="11.5" font-weight="700" fill="#9fc0ff">V4 23,3 %</text><rect x="2636" y="2689.0" width="74.7" height="6" rx="3" fill="#9fc0ff"/><text x="2750" y="2697.0" font-size="11.5" font-weight="700" fill="#c0a870">эксперты 1,0 %</text><rect x="2850" y="2689.0" width="8.7" height="6" rx="3" fill="#c0a870"/></g>
+<g class="n" data-id="P8"><rect x="2550" y="2948.0" width="380" height="91" rx="11" fill="#27345a"/>
+<text x="2564" y="2973.0" font-size="14.5" font-weight="700" fill="#fff">Фонды, банки, страховщики</text>
+<text x="2564" y="2990.0" font-size="11.5" fill="#c8d0e6">стипендии, гранты, кредиты, страхование</text>
+<text x="2564" y="3027.0" font-size="11.5" font-weight="700" fill="#9fc0ff">V4 1,8 %</text><rect x="2636" y="3019.0" width="20.7" height="6" rx="3" fill="#9fc0ff"/><text x="2750" y="3027.0" font-size="11.5" font-weight="700" fill="#c0a870">эксперты 0,9 %</text><rect x="2850" y="3019.0" width="8.1" height="6" rx="3" fill="#c0a870"/></g>
+<g class="n" data-id="P6"><rect x="2550" y="3278.0" width="380" height="91" rx="11" fill="#27345a"/>
+<text x="2564" y="3303.0" font-size="14.5" font-weight="700" fill="#fff">Работодатели</text>
+<text x="2564" y="3320.0" font-size="11.5" fill="#c8d0e6">стажировки, практика, места работы после учёбы</text>
+<text x="2564" y="3357.0" font-size="11.5" font-weight="700" fill="#9fc0ff">V4 2,0 %</text><rect x="2636" y="3349.0" width="21.8" height="6" rx="3" fill="#9fc0ff"/><text x="2750" y="3357.0" font-size="11.5" font-weight="700" fill="#c0a870">эксперты 0,0 %</text><rect x="2850" y="3349.0" width="0.0" height="6" rx="3" fill="#c0a870"/></g>
+<g class="n" data-id="P10"><rect x="2550" y="3608.0" width="380" height="91" rx="11" fill="#27345a"/>
+<text x="2564" y="3633.0" font-size="14.5" font-weight="700" fill="#fff">Платформа MainExperts</text>
+<text x="2564" y="3650.0" font-size="11.5" fill="#c8d0e6">каталог, подбор, запись, оплата, кабинет, клуб, отзывы</text>
+<text x="2564" y="3687.0" font-size="11.5" font-weight="700" fill="#9fc0ff">V4 36,4 %</text><rect x="2636" y="3679.0" width="93.4" height="6" rx="3" fill="#9fc0ff"/><text x="2750" y="3687.0" font-size="11.5" font-weight="700" fill="#c0a870">эксперты 38,1 %</text><rect x="2850" y="3679.0" width="53.9" height="6" rx="3" fill="#c0a870"/></g></svg>

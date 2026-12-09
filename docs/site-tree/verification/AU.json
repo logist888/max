@@ -1,0 +1,22 @@
+[
+{"code":"Q02.5","node_ok":true,"verdict":"agree","better_q":null,"comment":"Навигационный вход в My School/Good Schools Guide; листа «открыть портал» нет"},
+{"code":"Q03.2","node_ok":true,"verdict":"wrong_q","better_q":"Q05.07","comment":"Семестры, перерывы, начало занятий — план учебных периодов (Q05.07), а не календарь наборов"},
+{"code":"Q05.2","node_ok":true,"verdict":"has_q","better_q":"Q20.04","comment":"ELICOS/EAP как языковой подготовительный маршрут — выбор подготовительного предложения"},
+{"code":"Q09.3","node_ok":true,"verdict":"agree","better_q":null,"comment":"Получение/восстановление личного USI; листа про личный идентификатор учащегося нет"},
+{"code":"Q15.3","node_ok":true,"verdict":"unsure","better_q":null,"comment":"Узел смешан (быт, транспорт, банк), 1 строка про переезд из UK; Q18.03 частично, Q18.x01 — заселение"},
+{"code":"Q07.3","node_ok":true,"verdict":"agree","better_q":null,"comment":"Действие «сравнить» → Q06.04; примеры про double degree тянут к Q04.08"},
+{"code":"Q05.1","node_ok":true,"verdict":"wrong_q","better_q":"Q20.04","comment":"Узел — выбрать конкретный Foundation/bridging курс, а не определить роль ступени"},
+{"code":"Q10.4","node_ok":true,"verdict":"agree","better_q":null,"comment":"Сопоставление и эквивалентность иностранной квалификации = Q13.07"},
+{"code":"Q13.4","node_ok":true,"verdict":"agree","better_q":null,"comment":"Основная масса — CCS и калькуляторы; Fee-Free TAFE и пособия ближе к Q15.02"},
+{"code":"Q16.1","node_ok":true,"verdict":"agree","better_q":null,"comment":"Описание профессии и обязанностей = Q19.01; карьерный тест и зарплата — смежные листы"},
+{"code":"Q12.4","node_ok":true,"verdict":"agree","better_q":null,"comment":"Разбор оффера и его условий; принятие/отказ дробятся в Q12.04a/b"},
+{"code":"Q11.3","node_ok":true,"verdict":"agree","better_q":null,"comment":"HSC, VCE, NAPLAN — школьные тесты штата; ICSEA и результаты по школе ближе к N01.10"},
+{"code":"Q01.2","node_ok":true,"verdict":"agree","better_q":null,"comment":"Тип и формат присмотра = N04.03; примеры ACECQA/NQS тянут к N04.06"},
+{"code":"Q11.2","node_ok":true,"verdict":"agree","better_q":null,"comment":"Adjustment factors и bonus points — элементы правила ранжирования (Q09.06)"},
+{"code":"Q08.3","node_ok":true,"verdict":"agree","better_q":null,"comment":"Поиск компонента training.gov.au по коду — идентификация квалификации по коду"},
+{"code":"Q14.2","node_ok":true,"verdict":"agree","better_q":null,"comment":"CoE — свидетельство зачисления, то есть доказательство оформления"},
+{"code":"Q05.3","node_ok":true,"verdict":"agree","better_q":null,"comment":"Вход без ATAR, через VET/Diploma, mature age — альтернативный путь допуска"},
+{"code":"Q01.3","node_ok":true,"verdict":"agree","better_q":null,"comment":"OSHC, before/after school, vacation care = N04.08"},
+{"code":"Q13.1","node_ok":true,"verdict":"agree","better_q":null,"comment":"Стоимость обучения, tuition = тариф обучения"},
+{"code":"Q07.2","node_ok":true,"verdict":"agree","better_q":null,"comment":"Названный курс у вуза — идентификация программы, карточка"}
+]

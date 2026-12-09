@@ -1,0 +1,5 @@
+# Demonstration build: fictional data. Do not publish.
+User-agent: *
+Disallow: /
+
+Sitemap: https://demo.mainexperts.invalid/sitemap.xml

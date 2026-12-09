@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Общая семантика EN</title>
+<style>
+:root{--bg:#f8f8f8;--card:#fff;--ink:#101010;--mute:#6b6b6b;--line:#e3e0d8;--gold:#c0a870;--gold-d:#8a7440;--chip:#f1ede2}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#101010;--card:#1a1a1a;--ink:#f1f1f1;--mute:#a0a0a0;--line:#2e2c27;--gold:#c0a870;--gold-d:#d8c48e;--chip:#26231b}}
+:root[data-theme="dark"]{--bg:#101010;--card:#1a1a1a;--ink:#f1f1f1;--mute:#a0a0a0;--line:#2e2c27;--gold:#c0a870;--gold-d:#d8c48e;--chip:#26231b}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:14px/1.45 -apple-system,"Segoe UI",Roboto,"DejaVu Sans",sans-serif}
+.wrap{max-width:1280px;margin:0 auto;padding:20px 16px 60px}
+h1{font-size:22px;margin:0 0 4px}
+.sub{color:var(--mute);margin:0 0 14px}
+.note{background:var(--card);border:1px solid var(--line);border-left:3px solid var(--gold);border-radius:8px;padding:10px 12px;margin:0 0 14px;color:var(--mute);font-size:13px}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px;margin-bottom:12px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:10px}
+label{display:block;font-size:12px;color:var(--mute);margin-bottom:3px}
+input,select{width:100%;padding:7px 8px;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink);font:inherit}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chip{border:1px solid var(--line);background:var(--chip);color:var(--ink);padding:3px 9px;border-radius:999px;cursor:pointer;font-size:12px;user-select:none}
+.chip.on{background:var(--gold);color:#101010;border-color:var(--gold)}
+button{border:1px solid var(--gold);background:var(--gold);color:#101010;border-radius:6px;padding:7px 12px;font:inherit;cursor:pointer}
+button.ghost{background:transparent;color:var(--ink)}
+.bar{display:flex;gap:10px;align-items:center;justify-content:space-between;flex-wrap:wrap;margin:10px 0}
+.tw{overflow-x:auto;background:var(--card);border:1px solid var(--line);border-radius:10px}
+table{border-collapse:collapse;width:100%;min-width:860px}
+th,td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+th{font-size:12px;color:var(--mute);font-weight:600;position:sticky;top:0;background:var(--card);cursor:pointer;white-space:nowrap}
+td.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.tag{display:inline-block;background:var(--chip);border-radius:4px;padding:1px 6px;margin:1px 3px 1px 0;font-size:11px}
+.ex{color:var(--mute);font-size:12px}
+.t{font-weight:600}
+.pg{display:flex;gap:8px;align-items:center}
+#msg{color:var(--mute)}
+</style>
+</head>
+<body>
+<div class="wrap">
+<h1>Общая семантика: все рынки на английском</h1>
+<p class="sub" id="meta"></p>
+<div class="note">Перевод машинный (opus-mt, NLLB), имена и бренды могут быть искажены; ключ интента — нормализованный английский текст. Метрики разных систем несопоставимы и не суммируются: Google/Ahrefs «объём в месяц», Google/Keys.so и Яндекс/Keys.so «точная частотность». «Страна» — папка источника (рынок конкурентов), а не страна пользователя. Объём — максимум по файлам внутри метрики, не сумма дублей. В обозревателе лишь верхняя часть интентов; полная таблица — файлы данных.</div>
+
+<div class="panel">
+ <div class="grid">
+  <div><label>Метрика</label><select id="metric"></select></div>
+  <div><label>Поиск (английский или оригинал)</label><input id="q" placeholder="например: tuition, егэ, abitur"></div>
+  <div><label>Тематика</label><select id="topic"><option value="">все</option></select></div>
+  <div><label>Язык оригинала</label><select id="lang"><option value="">все</option></select></div>
+  <div><label>Объём от</label><input id="vmin" type="number" min="0" value="0"></div>
+  <div><label>Объём до</label><input id="vmax" type="number" min="0" placeholder="без ограничения"></div>
+  <div><label>Минимум стран у интента</label><input id="cmin" type="number" min="1" value="1"></div>
+  <div><label>Сортировка</label><select id="sort"><option value="vol">по объёму</option><option value="cn">по числу стран</option><option value="ph">по числу фраз</option><option value="az">по алфавиту</option></select></div>
+ </div>
+ <div style="margin-top:10px"><label>Страны (папки источников)</label><div class="chips" id="regs"></div>
+  <div style="margin-top:6px"><button class="ghost" id="all">выбрать все</button> <button class="ghost" id="none">снять все</button></div></div>
+</div>
+
+<div class="bar"><div id="msg"></div><div class="pg"><button class="ghost" id="prev">←</button><span id="pn"></span><button class="ghost" id="next">→</button><button id="csv">Скачать CSV (до 20 000 строк)</button></div></div>
+<div class="tw"><table><thead><tr><th>Интент (EN)</th><th>Тематика</th><th class="n">Объём</th><th>Страны</th><th>Языки</th><th>Примеры оригиналов</th></tr></thead><tbody id="tb"></tbody></table></div>
+</div>
+<script>
+const META=__META__;
+const B64="__DATA__";
+const MN={A:"Google, Ahrefs: объём в месяц",G:"Google, Keys.so: точная частотность",Y:"Яндекс, Keys.so: точная частотность",U:"поисковик не указан"};
+const fmt=n=>n.toLocaleString("ru-RU");
+async function load(){
+  const bin=Uint8Array.from(atob(B64),c=>c.charCodeAt(0));
+  const s=new Blob([bin]).stream().pipeThrough(new DecompressionStream("gzip"));
+  return JSON.parse(await new Response(s).text());
+}
+let D,R,sel=new Set(),page=0,view=[];
+const $=id=>document.getElementById(id);
+function init(){
+  $("meta").textContent=`Строк в полной таблице: ${fmt(META.rows_total)}; уникальных фраз: ${fmt(META.phrases_total)}; интентов: ${fmt(META.intents_total)}; в обозревателе: ${fmt(META.shown)}. Переведено машиной: ${fmt(META.machine)}, вручную: ${fmt(META.manual)}, ожидает перевода: ${fmt(META.pending)}.`;
+  D.metrics.forEach((m,i)=>{const o=document.createElement("option");o.value=i;o.textContent=MN[m];$("metric").appendChild(o)});
+  D.topics.forEach((t,i)=>{const o=document.createElement("option");o.value=i;o.textContent=t;$("topic").appendChild(o)});
+  D.langs.forEach((l,i)=>{const o=document.createElement("option");o.value=i;o.textContent=l;$("lang").appendChild(o)});
+  D.regions.forEach((r,i)=>{sel.add(i);const b=document.createElement("span");b.className="chip on";b.textContent=r;b.onclick=()=>{sel.has(i)?sel.delete(i):sel.add(i);b.classList.toggle("on");page=0;render()};b.dataset.i=i;$("regs").appendChild(b)});
+  ["metric","q","topic","lang","vmin","vmax","cmin","sort"].forEach(id=>$(id).addEventListener("input",()=>{page=0;render()}));
+  $("all").onclick=()=>{D.regions.forEach((_,i)=>sel.add(i));document.querySelectorAll(".chip").forEach(c=>c.classList.add("on"));page=0;render()};
+  $("none").onclick=()=>{sel.clear();document.querySelectorAll(".chip").forEach(c=>c.classList.remove("on"));page=0;render()};
+  $("prev").onclick=()=>{if(page>0){page--;draw()}};$("next").onclick=()=>{if((page+1)*100<view.length){page++;draw()}};
+  $("csv").onclick=csv;render();
+}
+function render(){
+  const m=+$("metric").value,q=$("q").value.trim().toLowerCase(),tp=$("topic").value,lg=$("lang").value;
+  const vmin=+$("vmin").value||0,vmax=$("vmax").value===""?Infinity:+$("vmax").value,cmin=+$("cmin").value||1;
+  view=[];
+  for(const r of D.rows){
+    if(tp!==""&&r[2]!==+tp)continue;
+    if(lg!==""&&!r[4].includes(+lg))continue;
+    let v=0,cn=0;for(const x of r[5]){if(x[1]===m&&sel.has(x[0])){v+=x[2];cn++}}
+    if(v<vmin||v>vmax||cn<cmin||(cn===0))continue;
+    if(q){let hit=r[1].toLowerCase().includes(q);if(!hit)for(const e of r[6]){if(e[0].toLowerCase().includes(q)){hit=true;break}}if(!hit)continue}
+    view.push({r,v,cn});
+  }
+  const s=$("sort").value;
+  view.sort(s==="vol"?(a,b)=>b.v-a.v:s==="cn"?(a,b)=>b.cn-a.cn||b.v-a.v:s==="ph"?(a,b)=>b.r[3]-a.r[3]:(a,b)=>a.r[1].localeCompare(b.r[1]));
+  draw();
+}
+function draw(){
+  const m=+$("metric").value,sl=view.slice(page*100,page*100+100),tb=$("tb");tb.innerHTML="";
+  for(const {r,v} of sl){
+    const tr=document.createElement("tr");
+    const regs=r[5].filter(x=>x[1]===m&&sel.has(x[0])).sort((a,b)=>b[2]-a[2]).map(x=>`<span class="tag">${D.regions[x[0]]} ${fmt(x[2])}</span>`).join("");
+    const ex=r[6].map(e=>`${esc(e[0])} <span class="tag">${D.langs[e[1]]||"?"}/${D.regions[e[2]]}</span>`).join("<br>");
+    tr.innerHTML=`<td class="t">${esc(r[1])}</td><td>${esc(D.topics[r[2]])}</td><td class="n">${fmt(v)}</td><td>${regs}</td><td>${r[4].map(l=>`<span class="tag">${D.langs[l]}</span>`).join("")}</td><td class="ex">${ex}</td>`;
+    tb.appendChild(tr);
+  }
+  $("msg").textContent=`Найдено интентов: ${fmt(view.length)}`;
+  $("pn").textContent=`стр. ${page+1} из ${Math.max(1,Math.ceil(view.length/100))}`;
+}
+function esc(s){return String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]))}
+function csv(){
+  const m=+$("metric").value,rows=[["intent_en","topic","volume","metric","countries","languages","examples"]];
+  for(const {r,v} of view.slice(0,20000))rows.push([r[1],D.topics[r[2]],v,D.metrics[m],r[5].filter(x=>x[1]===m&&sel.has(x[0])).map(x=>D.regions[x[0]]+":"+x[2]).join(" "),r[4].map(l=>D.langs[l]).join(" "),r[6].map(e=>e[0]).join(" | ")]);
+  const t=rows.map(x=>x.map(c=>`"${String(c).replace(/"/g,'""')}"`).join(",")).join("\n");
+  const a=document.createElement("a");a.href=URL.createObjectURL(new Blob(["﻿"+t],{type:"text/csv"}));a.download="semantics-filtered.csv";a.click();
+}
+load().then(d=>{D=d;init()}).catch(e=>{$("msg").textContent="Ошибка загрузки данных: "+e});
+</script>
+</body>
+</html>

@@ -1,0 +1,2288 @@
+{
+ "name": "global-ontology-v4",
+ "version": "4.0",
+ "created": "2026-12-04",
+ "source": "out/semantics_en_full (14 countries, 7 553 213 observations)",
+ "language": "ru",
+ "primitives": [
+  {
+   "id": "entity",
+   "definition": "о чём спрашивают"
+  },
+  {
+   "id": "predicate",
+   "definition": "что хотят сделать (найти, выбрать, узнать, изучить, подготовиться, составить, решить, рассчитать)"
+  },
+  {
+   "id": "value",
+   "definition": "какого рода ответ нужен"
+  },
+  {
+   "id": "time",
+   "definition": "период и актуальность; вынесен в признак записи"
+  }
+ ],
+ "types": [
+  {
+   "id": "T10",
+   "name": "Организация",
+   "parent": null
+  },
+  {
+   "id": "T11",
+   "name": "Образовательная организация (вуз, колледж, школа как объект поиска)",
+   "parent": "T10"
+  },
+  {
+   "id": "T12",
+   "name": "Школа и детский сад (K‑12)",
+   "parent": "T10"
+  },
+  {
+   "id": "T13",
+   "name": "Посредник, преподаватель, услуга сопровождения",
+   "parent": "T10"
+  },
+  {
+   "id": "T20",
+   "name": "Программа",
+   "parent": null
+  },
+  {
+   "id": "T21",
+   "name": "Программа, курс, ступень",
+   "parent": "T20"
+  },
+  {
+   "id": "T30",
+   "name": "Профессия и занятие",
+   "parent": null
+  },
+  {
+   "id": "T40",
+   "name": "Испытание и оценка",
+   "parent": null
+  },
+  {
+   "id": "T41",
+   "name": "Тест",
+   "parent": "T40"
+  },
+  {
+   "id": "T42",
+   "name": "Балл, оценка, шкала",
+   "parent": "T40"
+  },
+  {
+   "id": "T43",
+   "name": "Экзамен",
+   "parent": "T40"
+  },
+  {
+   "id": "T50",
+   "name": "Документ и квалификация",
+   "parent": null
+  },
+  {
+   "id": "T60",
+   "name": "Деньги",
+   "parent": null
+  },
+  {
+   "id": "T61",
+   "name": "Цена и стоимость",
+   "parent": "T60"
+  },
+  {
+   "id": "T62",
+   "name": "Финансирование: стипендия, грант, кредит",
+   "parent": "T60"
+  },
+  {
+   "id": "T70",
+   "name": "Процедура",
+   "parent": null
+  },
+  {
+   "id": "T71",
+   "name": "Процедура: подача, зачисление, виза, признание",
+   "parent": "T70"
+  },
+  {
+   "id": "T80",
+   "name": "Место",
+   "parent": null
+  },
+  {
+   "id": "T81",
+   "name": "Страна, регион, город",
+   "parent": "T80"
+  },
+  {
+   "id": "T82",
+   "name": "Жильё",
+   "parent": "T80"
+  },
+  {
+   "id": "T90",
+   "name": "Знание и учебный материал",
+   "parent": null
+  },
+  {
+   "id": "T95",
+   "name": "Время и расписание",
+   "parent": null
+  },
+  {
+   "id": "T99",
+   "name": "Показатель и рейтинг",
+   "parent": null
+  }
+ ],
+ "relations": [
+  {
+   "id": "offers",
+   "from": "T10",
+   "to": "T20"
+  },
+  {
+   "id": "located_in",
+   "from": "T10",
+   "to": "T80"
+  },
+  {
+   "id": "measured_by",
+   "from": "T10",
+   "to": "T99"
+  },
+  {
+   "id": "requires",
+   "from": "T20",
+   "to": "T50|T40"
+  },
+  {
+   "id": "costs",
+   "from": "T20",
+   "to": "T61"
+  },
+  {
+   "id": "funded_by",
+   "from": "T20",
+   "to": "T62"
+  },
+  {
+   "id": "leads_to",
+   "from": "T20",
+   "to": "T30"
+  },
+  {
+   "id": "paid_for",
+   "from": "T30",
+   "to": "T60"
+  },
+  {
+   "id": "recognized_in",
+   "from": "T50",
+   "to": "T81"
+  },
+  {
+   "id": "permits",
+   "from": "T71",
+   "to": "T81"
+  },
+  {
+   "id": "describes",
+   "from": "T90",
+   "to": "T20|T30"
+  }
+ ],
+ "branches": [
+  {
+   "id": "W01",
+   "name": "Профессия и личный маршрут",
+   "created": "2026-12-04",
+   "status": "active"
+  },
+  {
+   "id": "W02",
+   "name": "Устройство системы образования и календарь",
+   "created": "2026-12-04",
+   "status": "active"
+  },
+  {
+   "id": "W03",
+   "name": "Школа и дошкольное: особые задачи",
+   "created": "2026-12-04",
+   "status": "active"
+  },
+  {
+   "id": "W04",
+   "name": "Поиск организации и сведения о ней",
+   "created": "2026-12-04",
+   "status": "active"
+  },
+  {
+   "id": "W05",
+   "name": "Поиск программы или курса",
+   "created": "2026-12-04",
+   "status": "active"
+  },
+  {
+   "id": "W06",
+   "name": "Приём: требования, баллы, подача",
+   "created": "2026-12-04",
+   "status": "active"
+  },
+  {
+   "id": "W07",
+   "name": "Экзамены и подготовка",
+   "created": "2026-12-04",
+   "status": "active"
+  },
+  {
+   "id": "W08",
+   "name": "Признание документов и квалификаций",
+   "created": "2026-12-04",
+   "status": "active"
+  },
+  {
+   "id": "W09",
+   "name": "Цена, финансирование, стипендии",
+   "created": "2026-12-04",
+   "status": "active"
+  },
+  {
+   "id": "W10",
+   "name": "Виза, миграция и страна",
+   "created": "2026-12-04",
+   "status": "active"
+  },
+  {
+   "id": "W11",
+   "name": "Жильё и жизнь студента",
+   "created": "2026-12-04",
+   "status": "active"
+  },
+  {
+   "id": "W12",
+   "name": "Учёба и прогресс",
+   "created": "2026-12-04",
+   "status": "active"
+  },
+  {
+   "id": "W13",
+   "name": "Учебные материалы и школьные предметы",
+   "created": "2026-12-04",
+   "status": "active"
+  },
+  {
+   "id": "W14",
+   "name": "Посредники и консультации",
+   "created": "2026-12-04",
+   "status": "active"
+  }
+ ],
+ "leaves": [
+  {
+   "id": "W01.01",
+   "branch": "W01",
+   "name": "Определить направление: тест, диагностика интересов",
+   "definition": "Профиль интересов и склонностей, гипотезы направлений.",
+   "boundary": "Выбор из карты профессий — W01.02.",
+   "type": "T41",
+   "status": "active",
+   "created": "2026-12-04",
+   "stats": {
+    "observations": 34874,
+    "share_all": 0.00462,
+    "share_balanced_countries": 0.00277,
+    "countries_present": 14,
+    "source_clusters": 5,
+    "agent_labeled": 57
+   }
+  },
+  {
+   "id": "W01.02",
+   "branch": "W01",
+   "name": "Изучить профессию или перечень профессий",
+   "definition": "Чем занимается специалист, рабочие задачи, виды профессий, отрасли.",
+   "boundary": "Зарплата — W01.03; путь к профессии — W01.04.",
+   "type": "T30",
+   "status": "active",
+   "created": "2026-12-04",
+   "stats": {
+    "observations": 499304,
+    "share_all": 0.0661,
+    "share_balanced_countries": 0.05099,
+    "countries_present": 14,
+    "source_clusters": 174,
+    "agent_labeled": 630
+   }
+  },
+  {
+   "id": "W01.03",
+   "branch": "W01",
+   "name": "Узнать зарплату и спрос на профессию",
+   "definition": "Диапазон дохода, спрос, состояние рынка труда по профессии или отрасли.",
+   "boundary": "Вакансии без связи с обучением — OUT.WORK.",
+   "type": "T30",
+   "status": "active",
+   "created": "2026-12-04",
+   "stats": {
+    "observations": 115401,
+    "share_all": 0.01528,
+    "share_balanced_countries": 0.01275,
+    "countries_present": 14,
+    "source_clusters": 24,
+    "agent_labeled": 226
+   }
+  },
+  {
+   "id": "W01.04",
+   "branch": "W01",
+   "name": "Узнать путь и требования к профессии",
+   "definition": "Образование, лицензия, допуск, шаги от старта до профессии.",
+   "boundary": "Лицензия как документ — W08.03.",
+   "type": "T30",
+   "status": "active",
+   "created": "2026-12-04",
+   "stats": {
+    "observations": 188432,
+    "share_all": 0.02495,
+    "share_balanced_countries": 0.01356,
+    "countries_present": 14,
+    "source_clusters": 16,
+    "agent_labeled": 221
+   }
+  },
+  {
+   "id": "W01.05",
+   "branch": "W01",
+   "name": "Найти практику, стажировку, подработку, работу студента",
+   "definition": "Варианты занятости при обучении или сразу после, правила занятости.",
+   "boundary": "Работа вне связи с обучением — OUT.WORK.",
+   "type": "T30",
+   "status": "active",
+   "created": "2026-12-04",
+   "stats": {
+    "observations": 13259,
+    "share_all": 0.00176,
+    "share_balanced_countries": 0.0033,
+    "countries_present": 14,
+    "source_clusters": 8,
+    "agent_labeled": 73
+   }
+  },
+  {
+   "id": "W02.01",
+   "branch": "W02",
+   "name": "Понять ступени и систему образования страны",
+   "definition": "Схема ступеней, возраст, переходы.",
+   "boundary": "Конкретная программа — W05.",
+   "type": "T21",
+   "status": "active",
+   "created": "2026-12-04",
+   "stats": {
+    "observations": 92234,
+    "share_all": 0.01221,
+    "share_balanced_countries": 0.00905,
+    "countries_present": 14,
+    "source_clusters": 7,
+    "agent_labeled": 108
+   }
+  },
+  {
+   "id": "W02.02",
+   "branch": "W02",
+   "name": "Узнать календарь: учебный год, каникулы, семестры",
+   "definition": "Даты периодов с годом и территорией.",
+   "boundary": "Даты экзаменов — W07.02; сроки подачи — W06.04.",
+   "type": "T95",
+   "status": "active",
+   "created": "2026-12-04",
+   "stats": {
+    "observations": 31103,
+    "share_all": 0.00412,
+    "share_balanced_countries": 0.00885,
+    "countries_present": 14,
+    "source_clusters": 8,
+    "agent_labeled": 110
+   }
+  },
+  {
+   "id": "W02.03",
+   "branch": "W02",
+   "name": "Узнать условия учёбы в стране",
+   "definition": "Общая картина «учиться в стране X»: условия, возможности, особенности.",
+   "boundary": "Виза — W10; цена — W09; перечень вузов — W04.01.",
+   "type": "T81",
+   "status": "active",
+   "created": "2026-12-04",
+   "stats": {
+    "observations": 20249,
+    "share_all": 0.00268,
+    "share_balanced_countries": 0.00541,
+    "countries_present": 14,
+    "source_clusters": 26,
+    "agent_labeled": 60
+   }
+  },
+  {
+   "id": "W02.04",
+   "branch": "W02",
+   "name": "Выбрать путь после ступени",
+   "definition": "Варианты продолжения после школы, 9 или 11 класса, колледжа.",
+   "boundary": "Подбор конкретной программы — W05.01.",
+   "type": "T21",
+   "status": "active",
+   "created": "2026-12-04",
+   "stats": {
+    "observations": 158859,
+    "share_all": 0.02103,
+    "share_balanced_countries": 0.00349,
+    "countries_present": 13,
+    "source_clusters": 1,
+    "agent_labeled": 53
+   }
+  },
+  {
+   "id": "W03.01",
+   "branch": "W03",
+   "name": "Выбрать детский сад или дошкольную программу",
+   "definition": "Варианты ухода и раннего обучения.",
+   "boundary": "",
+   "type": "T12",
+   "status": "active",
+   "created": "2026-12-04",
+   "stats": {
+    "observations": 22206,
+    "share_all": 0.00294,
+    "share_balanced_countries": 0.00496,
+    "countries_present": 12,
+    "source_clusters": 1,
+    "agent_labeled": 119
+   }
+  },
+  {
+   "id": "W03.02",
+   "branch": "W03",
+   "name": "Выбрать школу по типу, району, рейтингу",
+   "definition": "Школы с признаками отбора.",
+   "boundary": "Запись — W03.03.",
+   "type": "T12",
+   "status": "active",
+   "created": "2026-12-04",
+   "stats": {
+    "observations": 3093,
+    "share_all": 0.00041,
+    "share_balanced_countries": 0.00076,
+    "countries_present": 11,
+    "source_clusters": 0,
+    "agent_labeled": 28
+   }
+  },
+  {
+   "id": "W03.03",
+   "branch": "W03",
+   "name": "Записаться и пройти распределение",
+   "definition": "Порядок, сроки и правила записи.",
+   "boundary": "",
+   "type": "T71",
+   "status": "active",
+   "created": "2026-12-04",
+   "stats": {
+    "observations": 1298,
+    "share_all": 0.00017,
+    "share_balanced_countries": 0.00042,
+    "countries_present": 10,
+    "source_clusters": 0,
+    "agent_labeled": 20
+   }
+  },
+  {
+   "id": "W03.04",
+   "branch": "W03",
+   "name": "Выбрать кружок, лагерь, внеучебное, альтернативное обучение",
+   "definition": "Занятость вне основной школы, домашнее обучение.",
+   "boundary": "",
+   "type": "T21",
+   "status": "active",
+   "created": "2026-12-04",
+   "stats": {
+    "observations": 3592,
+    "share_all": 0.00048,
+    "share_balanced_countries": 0.00047,
+    "countries_present": 11,
+    "source_clusters": 2,
+    "agent_labeled": 24
+   }
+  },
+  {
+   "id": "W03.05",
+   "branch": "W03",
+   "name": "Найти олимпиады, награды, медали",
+   "definition": "Конкурсы, награды, их условия и значение.",
+   "boundary": "",
+   "type": "T40",
+   "status": "weak_support",
+   "created": "2026-12-04",
+   "stats": {
+    "observations": 28226,
+    "share_all": 0.00374,
+    "share_balanced_countries": 0.00054,
+    "countries_present": 8,
+    "source_clusters": 3,
+    "agent_labeled": 15
+   }
+  },
+  {
+   "id": "W04.01",
+   "branch": "W04",
+   "name": "Получить перечень организаций по территории",
+   "definition": "Перечень по стране, региону, городу или близости.",
+   "boundary": "С критерием качества — W04.07.",
+   "type": "T11",
+   "status": "active",
+   "created": "2026-12-04",
+   "stats": {
+    "observations": 105677,
+    "share_all": 0.01399,
+    "share_balanced_countries": 0.0251,
+    "countries_present": 14,
+    "source_clusters": 124,
+    "agent_labeled": 251
+   }
+  },
+  {
+   "id": "W04.02",
+   "branch": "W04",
+   "name": "Получить перечень организаций по типу, ступени, направлению",
+   "definition": "Отбор по виду, ступени, профилю, форме собственности.",
+   "boundary": "",
+   "type": "T11",
+   "status": "active",
+   "created": "2026-12-04",
+   "stats": {
+    "observations": 71497,
+    "share_all": 0.00947,
+    "share_balanced_countries": 0.00825,
+    "countries_present": 14,
+    "source_clusters": 16,
+    "agent_labeled": 132
+   }
+  },
+  {
+   "id": "W04.03",
+   "branch": "W04",
+   "name": "Узнать о конкретной организации",
+   "definition": "Карточка организации: основные факты.",
+   "boundary": "Контакты — W04.04; отзывы — W04.05; рейтинг — W04.07.",
+   "type": "T11",
+   "status": "active",
+   "created": "2026-12-04",
+   "stats": {
+    "observations": 1591801,
+    "share_all": 0.21074,
+    "share_balanced_countries": 0.15851,
+    "countries_present": 14,
+    "source_clusters": 119,
+    "agent_labeled": 2082
+   }
+  },
+  {
+   "id": "W04.04",
+   "branch": "W04",
+   "name": "Найти контакты, адрес, символику, фото",
+   "definition": "Подтверждённые контакты, адреса, изображения.",
+   "boundary": "",
+   "type": "T11",
+   "status": "active",
+   "created": "2026-12-04",
+   "stats": {
+    "observations": 66744,
+    "share_all": 0.00884,
+    "share_balanced_countries": 0.00394,
+    "countries_present": 13,
+    "source_clusters": 4,
+    "agent_labeled": 99
+   }
+  },
+  {
+   "id": "W04.05",
+   "branch": "W04",
+   "name": "Прочитать отзывы об организации",
+   "definition": "Отзывы и оценки с источником.",
+   "boundary": "",
+   "type": "T11",
+   "status": "active",
+   "created": "2026-12-04",
+   "stats": {
+    "observations": 64153,
+    "share_all": 0.00849,
+    "share_balanced_countries": 0.01041,
+    "countries_present": 13,
+    "source_clusters": 13,
+    "agent_labeled": 171
+   }
+  },
+  {
+   "id": "W04.06",
+   "branch": "W04",
+   "name": "Войти в кабинет или портал организации",
+   "definition": "Официальная ссылка и подсказка по доступу.",
+   "boundary": "",
+   "type": "T11",
+   "status": "active",
+   "created": "2026-12-04",
+   "stats": {
+    "observations": 9634,
+    "share_all": 0.00128,
+    "share_balanced_countries": 0.00184,
+    "countries_present": 14,
+    "source_clusters": 2,
+    "agent_labeled": 51
+   }
+  },
+  {
+   "id": "W04.07",
+   "branch": "W04",
+   "name": "Узнать рейтинг, место, качество организации",
+   "definition": "Место в рейтинге с методикой и издателем.",
+   "boundary": "Сравнение двух вариантов — W04.08.",
+   "type": "T99",
+   "status": "active",
+   "created": "2026-12-04",
+   "stats": {
+    "observations": 199703,
+    "share_all": 0.02644,
+    "share_balanced_countries": 0.03946,
+    "countries_present": 14,
+    "source_clusters": 37,
+    "agent_labeled": 449
+   }
+  },
+  {
+   "id": "W04.08",
+   "branch": "W04",
+   "name": "Сравнить организации между собой",
+   "definition": "Таблица сравнения по заданным параметрам.",
+   "boundary": "",
+   "type": "T99",
+   "status": "weak_support",
+   "created": "2026-12-04",
+   "stats": {
+    "observations": 1682,
+    "share_all": 0.00022,
+    "share_balanced_countries": 0.00017,
+    "countries_present": 4,
+    "source_clusters": 0,
+    "agent_labeled": 9
+   }
+  },
+  {
+   "id": "W04.09",
+   "branch": "W04",
+   "name": "Узнать размер, состав, статистику выпускников, аккредитацию",
+   "definition": "Измеримые показатели и статус записи в реестре.",
+   "boundary": "",
+   "type": "T99",
+   "status": "active",
+   "created": "2026-12-04",
+   "stats": {
+    "observations": 65008,
+    "share_all": 0.00861,
+    "share_balanced_countries": 0.00444,
+    "countries_present": 13,
+    "source_clusters": 5,
+    "agent_labeled": 84
+   }
+  },
+  {
+   "id": "W04.10",
+   "branch": "W04",
+   "name": "Расшифровать название или сокращение организации",
+   "definition": "Раскрытие аббревиатуры, соответствие названий.",
+   "boundary": "",
+   "type": "T11",
+   "status": "active",
+   "created": "2026-12-04",
+   "stats": {
+    "observations": 8922,
+    "share_all": 0.00118,
+    "share_balanced_countries": 0.00116,
+    "countries_present": 14,
+    "source_clusters": 2,
+    "agent_labeled": 40
+   }
+  },
+  {
+   "id": "W04.11",
+   "branch": "W04",
+   "name": "Узнать о кампусе, днях открытых дверей, экскурсиях",
+   "definition": "Объекты кампуса и события для знакомства.",
+   "boundary": "",
+   "type": "T11",
+   "status": "active",
+   "created": "2026-12-04",
+   "stats": {
+    "observations": 7783,
+    "share_all": 0.00103,
+    "share_balanced_countries": 0.00103,
+    "countries_present": 12,
+    "source_clusters": 3,
+    "agent_labeled": 31
+   }
+  },
+  {
+   "id": "W05.01",
+   "branch": "W05",
+   "name": "Найти программы по направлению или предмету",
+   "definition": "Перечень программ по предмету.",
+   "boundary": "По ступени — W05.02.",
+   "type": "T21",
+   "status": "active",
+   "created": "2026-12-04",
+   "stats": {
+    "observations": 489461,
+    "share_all": 0.0648,
+    "share_balanced_countries": 0.06622,
+    "countries_present": 14,
+    "source_clusters": 83,
+    "agent_labeled": 799
+   }
+  },
+  {
+   "id": "W05.02",
+   "branch": "W05",
+   "name": "Найти программы по ступени, формату, стране, городу",
+   "definition": "Перечень по ступени, форме, территории.",
+   "boundary": "",
+   "type": "T21",
+   "status": "active",
+   "created": "2026-12-04",
+   "stats": {
+    "observations": 120778,
+    "share_all": 0.01599,
+    "share_balanced_countries": 0.01565,
+    "countries_present": 14,
+    "source_clusters": 6,
+    "agent_labeled": 208
+   }
+  },
+  {
+   "id": "W05.03",
+   "branch": "W05",
+   "name": "Выбрать программу в общем виде",
+   "definition": "Общий запрос «куда пойти учиться» без уточнения предмета.",
+   "boundary": "",
+   "type": "T21",
+   "status": "active",
+   "created": "2026-12-04",
+   "stats": {
+    "observations": 41918,
+    "share_all": 0.00555,
+    "share_balanced_countries": 0.00476,
+    "countries_present": 14,
+    "source_clusters": 57,
+    "agent_labeled": 63
+   }
+  },
+  {
+   "id": "W05.04",
+   "branch": "W05",
+   "name": "Найти курсы, сертификаты, краткие программы",
+   "definition": "Короткие курсы без ступени.",
+   "boundary": "",
+   "type": "T21",
+   "status": "active",
+   "created": "2026-12-04",
+   "stats": {
+    "observations": 90063,
+    "share_all": 0.01192,
+    "share_balanced_countries": 0.03005,
+    "countries_present": 14,
+    "source_clusters": 16,
+    "agent_labeled": 420
+   }
+  },
+  {
+   "id": "W05.05",
+   "branch": "W05",
+   "name": "Найти профессиональное или подготовительное обучение",
+   "definition": "Профобучение, колледжи профессий, подготовительные курсы.",
+   "boundary": "",
+   "type": "T21",
+   "status": "active",
+   "created": "2026-12-04",
+   "stats": {
+    "observations": 128632,
+    "share_all": 0.01703,
+    "share_balanced_countries": 0.01676,
+    "countries_present": 14,
+    "source_clusters": 7,
+    "agent_labeled": 311
+   }
+  },
+  {
+   "id": "W05.06",
+   "branch": "W05",
+   "name": "Узнать содержание, срок и объём программы",
+   "definition": "Учебный план, длительность, нагрузка.",
+   "boundary": "",
+   "type": "T21",
+   "status": "active",
+   "created": "2026-12-04",
+   "stats": {
+    "observations": 18517,
+    "share_all": 0.00245,
+    "share_balanced_countries": 0.0029,
+    "countries_present": 14,
+    "source_clusters": 7,
+    "agent_labeled": 75
+   }
+  },
+  {
+   "id": "W05.07",
+   "branch": "W05",
+   "name": "Найти программу в конкретной организации",
+   "definition": "Перечень программ организации.",
+   "boundary": "",
+   "type": "T21",
+   "status": "active",
+   "created": "2026-12-04",
+   "stats": {
+    "observations": 142318,
+    "share_all": 0.01884,
+    "share_balanced_countries": 0.01263,
+    "countries_present": 14,
+    "source_clusters": 0,
+    "agent_labeled": 241
+   }
+  },
+  {
+   "id": "W06.01",
+   "branch": "W06",
+   "name": "Узнать требования к поступающему",
+   "definition": "Документы, предметы, условия входа.",
+   "boundary": "",
+   "type": "T50",
+   "status": "active",
+   "created": "2026-12-04",
+   "stats": {
+    "observations": 57323,
+    "share_all": 0.00759,
+    "share_balanced_countries": 0.00579,
+    "countries_present": 14,
+    "source_clusters": 4,
+    "agent_labeled": 110
+   }
+  },
+  {
+   "id": "W06.02",
+   "branch": "W06",
+   "name": "Узнать проходной балл и рассчитать баллы",
+   "definition": "Баллы прошлых циклов, формула расчёта.",
+   "boundary": "",
+   "type": "T42",
+   "status": "active",
+   "created": "2026-12-04",
+   "stats": {
+    "observations": 52713,
+    "share_all": 0.00698,
+    "share_balanced_countries": 0.00746,
+    "countries_present": 13,
+    "source_clusters": 21,
+    "agent_labeled": 129
+   }
+  },
+  {
+   "id": "W06.03",
+   "branch": "W06",
+   "name": "Оценить шансы поступить",
+   "definition": "Оценка вероятности по данным человека.",
+   "boundary": "",
+   "type": "T42",
+   "status": "active",
+   "created": "2026-12-04",
+   "stats": {
+    "observations": 60045,
+    "share_all": 0.00795,
+    "share_balanced_countries": 0.00424,
+    "countries_present": 10,
+    "source_clusters": 6,
+    "agent_labeled": 31
+   }
+  },
+  {
+   "id": "W06.04",
+   "branch": "W06",
+   "name": "Узнать порядок и сроки подачи",
+   "definition": "Шаги, каналы, окна подачи.",
+   "boundary": "",
+   "type": "T71",
+   "status": "active",
+   "created": "2026-12-04",
+   "stats": {
+    "observations": 41415,
+    "share_all": 0.00548,
+    "share_balanced_countries": 0.00572,
+    "countries_present": 14,
+    "source_clusters": 13,
+    "agent_labeled": 97
+   }
+  },
+  {
+   "id": "W06.05",
+   "branch": "W06",
+   "name": "Подготовить документы заявки",
+   "definition": "Резюме, мотивационное и сопроводительное письмо, эссе, портфолио, заявление, шаблоны.",
+   "boundary": "",
+   "type": "T50",
+   "status": "active",
+   "created": "2026-12-04",
+   "stats": {
+    "observations": 28989,
+    "share_all": 0.00384,
+    "share_balanced_countries": 0.00639,
+    "countries_present": 14,
+    "source_clusters": 15,
+    "agent_labeled": 95
+   }
+  },
+  {
+   "id": "W06.06",
+   "branch": "W06",
+   "name": "Найти портал централизованной подачи",
+   "definition": "Платформа приёма и инструкция.",
+   "boundary": "",
+   "type": "T71",
+   "status": "weak_support",
+   "created": "2026-12-04",
+   "stats": {
+    "observations": 1159,
+    "share_all": 0.00015,
+    "share_balanced_countries": 0.00022,
+    "countries_present": 6,
+    "source_clusters": 2,
+    "agent_labeled": 9
+   }
+  },
+  {
+   "id": "W06.07",
+   "branch": "W06",
+   "name": "Узнать о квотах, ограничении мест, вступительных испытаниях организации",
+   "definition": "Квоты, лимиты мест, собственные испытания.",
+   "boundary": "",
+   "type": "T71",
+   "status": "weak_support",
+   "created": "2026-12-04",
+   "stats": {
+    "observations": 432,
+    "share_all": 6e-05,
+    "share_balanced_countries": 2e-05,
+    "countries_present": 3,
+    "source_clusters": 3,
+    "agent_labeled": 7
+   }
+  },
+  {
+   "id": "W06.08",
+   "branch": "W06",
+   "name": "Узнать решение, статус предложения, зачисление",
+   "definition": "Срок решения, условное и безусловное предложение, зачисление.",
+   "boundary": "",
+   "type": "T71",
+   "status": "active",
+   "created": "2026-12-04",
+   "stats": {
+    "observations": 3130,
+    "share_all": 0.00041,
+    "share_balanced_countries": 0.00039,
+    "countries_present": 10,
+    "source_clusters": 1,
+    "agent_labeled": 19
+   }
+  },
+  {
+   "id": "W07.01",
+   "branch": "W07",
+   "name": "Понять устройство экзамена",
+   "definition": "Формат, содержание, допуск.",
+   "boundary": "",
+   "type": "T43",
+   "status": "active",
+   "created": "2026-12-04",
+   "stats": {
+    "observations": 63637,
+    "share_all": 0.00843,
+    "share_balanced_countries": 0.00595,
+    "countries_present": 14,
+    "source_clusters": 9,
+    "agent_labeled": 83
+   }
+  },
+  {
+   "id": "W07.02",
+   "branch": "W07",
+   "name": "Узнать даты, регистрацию, результаты",
+   "definition": "Сессии, регистрация, публикация результатов.",
+   "boundary": "",
+   "type": "T43",
+   "status": "active",
+   "created": "2026-12-04",
+   "stats": {
+    "observations": 22048,
+    "share_all": 0.00292,
+    "share_balanced_countries": 0.00335,
+    "countries_present": 13,
+    "source_clusters": 5,
+    "agent_labeled": 57
+   }
+  },
+  {
+   "id": "W07.03",
+   "branch": "W07",
+   "name": "Понять шкалу и пересчитать баллы",
+   "definition": "Шкала, пороги, перевод между шкалами.",
+   "boundary": "",
+   "type": "T42",
+   "status": "active",
+   "created": "2026-12-04",
+   "stats": {
+    "observations": 48650,
+    "share_all": 0.00644,
+    "share_balanced_countries": 0.00256,
+    "countries_present": 13,
+    "source_clusters": 3,
+    "agent_labeled": 37
+   }
+  },
+  {
+   "id": "W07.04",
+   "branch": "W07",
+   "name": "Подготовиться к экзамену или собеседованию",
+   "definition": "Материалы, образцы, план подготовки, вопросы собеседования, прослушивание.",
+   "boundary": "Школьные задания — W13.",
+   "type": "T43",
+   "status": "active",
+   "created": "2026-12-04",
+   "stats": {
+    "observations": 46133,
+    "share_all": 0.00611,
+    "share_balanced_countries": 0.00462,
+    "countries_present": 14,
+    "source_clusters": 16,
+    "agent_labeled": 84
+   }
+  },
+  {
+   "id": "W08.01",
+   "branch": "W08",
+   "name": "Признать иностранный диплом",
+   "definition": "Орган, порядок, сроки признания.",
+   "boundary": "",
+   "type": "T50",
+   "status": "active",
+   "created": "2026-12-04",
+   "stats": {
+    "observations": 1603,
+    "share_all": 0.00021,
+    "share_balanced_countries": 0.00041,
+    "countries_present": 10,
+    "source_clusters": 2,
+    "agent_labeled": 12
+   }
+  },
+  {
+   "id": "W08.02",
+   "branch": "W08",
+   "name": "Сопоставить уровни и квалификации",
+   "definition": "Эквиваленты и уровни между системами.",
+   "boundary": "",
+   "type": "T50",
+   "status": "active",
+   "created": "2026-12-04",
+   "stats": {
+    "observations": 5118,
+    "share_all": 0.00068,
+    "share_balanced_countries": 0.00091,
+    "countries_present": 13,
+    "source_clusters": 5,
+    "agent_labeled": 26
+   }
+  },
+  {
+   "id": "W08.03",
+   "branch": "W08",
+   "name": "Получить профессиональную лицензию или допуск",
+   "definition": "Требования и орган допуска.",
+   "boundary": "",
+   "type": "T50",
+   "status": "active",
+   "created": "2026-12-04",
+   "stats": {
+    "observations": 3778,
+    "share_all": 0.0005,
+    "share_balanced_countries": 0.00091,
+    "countries_present": 12,
+    "source_clusters": 1,
+    "agent_labeled": 30
+   }
+  },
+  {
+   "id": "W09.01",
+   "branch": "W09",
+   "name": "Узнать стоимость обучения",
+   "definition": "Тариф с валютой и периодом.",
+   "boundary": "",
+   "type": "T61",
+   "status": "active",
+   "created": "2026-12-04",
+   "stats": {
+    "observations": 117596,
+    "share_all": 0.01557,
+    "share_balanced_countries": 0.01754,
+    "countries_present": 14,
+    "source_clusters": 20,
+    "agent_labeled": 250
+   }
+  },
+  {
+   "id": "W09.02",
+   "branch": "W09",
+   "name": "Узнать стоимость жизни и бюджет студента",
+   "definition": "Статьи расходов, расчёт бюджета.",
+   "boundary": "",
+   "type": "T61",
+   "status": "weak_support",
+   "created": "2026-12-04",
+   "stats": {
+    "observations": 1864,
+    "share_all": 0.00025,
+    "share_balanced_countries": 0.00081,
+    "countries_present": 9,
+    "source_clusters": 4,
+    "agent_labeled": 15
+   }
+  },
+  {
+   "id": "W09.03",
+   "branch": "W09",
+   "name": "Найти стипендии и гранты",
+   "definition": "Перечень источников и их условия.",
+   "boundary": "",
+   "type": "T62",
+   "status": "active",
+   "created": "2026-12-04",
+   "stats": {
+    "observations": 41284,
+    "share_all": 0.00547,
+    "share_balanced_countries": 0.0124,
+    "countries_present": 14,
+    "source_clusters": 19,
+    "agent_labeled": 133
+   }
+  },
+  {
+   "id": "W09.04",
+   "branch": "W09",
+   "name": "Оформить кредит, рассрочку, пособие",
+   "definition": "Условия кредита, государственной помощи.",
+   "boundary": "",
+   "type": "T62",
+   "status": "active",
+   "created": "2026-12-04",
+   "stats": {
+    "observations": 8235,
+    "share_all": 0.00109,
+    "share_balanced_countries": 0.00215,
+    "countries_present": 13,
+    "source_clusters": 9,
+    "agent_labeled": 37
+   }
+  },
+  {
+   "id": "W09.05",
+   "branch": "W09",
+   "name": "Найти бесплатное и недорогое обучение",
+   "definition": "Отбор вариантов с низкой ценой.",
+   "boundary": "",
+   "type": "T61",
+   "status": "active",
+   "created": "2026-12-04",
+   "stats": {
+    "observations": 27178,
+    "share_all": 0.0036,
+    "share_balanced_countries": 0.00482,
+    "countries_present": 14,
+    "source_clusters": 3,
+    "agent_labeled": 47
+   }
+  },
+  {
+   "id": "W10.01",
+   "branch": "W10",
+   "name": "Получить студенческую визу",
+   "definition": "Требования, шаги, документы.",
+   "boundary": "",
+   "type": "T71",
+   "status": "active",
+   "created": "2026-12-04",
+   "stats": {
+    "observations": 11941,
+    "share_all": 0.00158,
+    "share_balanced_countries": 0.00617,
+    "countries_present": 13,
+    "source_clusters": 10,
+    "agent_labeled": 85
+   }
+  },
+  {
+   "id": "W10.02",
+   "branch": "W10",
+   "name": "Получить право работать и остаться после учёбы",
+   "definition": "Рабочая виза, ПМЖ, вид на жительство.",
+   "boundary": "",
+   "type": "T71",
+   "status": "active",
+   "created": "2026-12-04",
+   "stats": {
+    "observations": 11752,
+    "share_all": 0.00156,
+    "share_balanced_countries": 0.01054,
+    "countries_present": 13,
+    "source_clusters": 6,
+    "agent_labeled": 127
+   }
+  },
+  {
+   "id": "W10.03",
+   "branch": "W10",
+   "name": "Узнать о стране и городе",
+   "definition": "Справочные сведения, условия жизни, выбор города.",
+   "boundary": "Общая география без связи с образованием — OUT.GEN.",
+   "type": "T81",
+   "status": "active",
+   "created": "2026-12-04",
+   "stats": {
+    "observations": 1342,
+    "share_all": 0.00018,
+    "share_balanced_countries": 0.00022,
+    "countries_present": 10,
+    "source_clusters": 6,
+    "agent_labeled": 15
+   }
+  },
+  {
+   "id": "W11.01",
+   "branch": "W11",
+   "name": "Найти жильё",
+   "definition": "Общежитие, аренда, цена и условия.",
+   "boundary": "",
+   "type": "T82",
+   "status": "active",
+   "created": "2026-12-04",
+   "stats": {
+    "observations": 10060,
+    "share_all": 0.00133,
+    "share_balanced_countries": 0.00105,
+    "countries_present": 14,
+    "source_clusters": 4,
+    "agent_labeled": 20
+   }
+  },
+  {
+   "id": "W11.02",
+   "branch": "W11",
+   "name": "Узнать о студенческом статусе, услугах и поддержке",
+   "definition": "Права, услуги, поддержка студента.",
+   "boundary": "",
+   "type": "T13",
+   "status": "active",
+   "created": "2026-12-04",
+   "stats": {
+    "observations": 2822,
+    "share_all": 0.00037,
+    "share_balanced_countries": 0.00044,
+    "countries_present": 11,
+    "source_clusters": 3,
+    "agent_labeled": 19
+   }
+  },
+  {
+   "id": "W11.03",
+   "branch": "W11",
+   "name": "Оформить страхование и медицинское обслуживание",
+   "definition": "Обязательные требования и покрытие.",
+   "boundary": "",
+   "type": "T62",
+   "status": "weak_support",
+   "created": "2026-12-04",
+   "stats": {
+    "observations": 577,
+    "share_all": 8e-05,
+    "share_balanced_countries": 0.00026,
+    "countries_present": 7,
+    "source_clusters": 0,
+    "agent_labeled": 5
+   }
+  },
+  {
+   "id": "W12.01",
+   "branch": "W12",
+   "name": "Составить расписание и найти ресурсы",
+   "definition": "Расписание занятий и экзаменов, доступы.",
+   "boundary": "",
+   "type": "T95",
+   "status": "active",
+   "created": "2026-12-04",
+   "stats": {
+    "observations": 6052,
+    "share_all": 0.0008,
+    "share_balanced_countries": 0.00021,
+    "countries_present": 10,
+    "source_clusters": 2,
+    "agent_labeled": 10
+   }
+  },
+  {
+   "id": "W12.02",
+   "branch": "W12",
+   "name": "Понять оценки, средний балл, систему оценок",
+   "definition": "Шкалы, правила расчёта.",
+   "boundary": "",
+   "type": "T42",
+   "status": "active",
+   "created": "2026-12-04",
+   "stats": {
+    "observations": 32576,
+    "share_all": 0.00431,
+    "share_balanced_countries": 0.00351,
+    "countries_present": 13,
+    "source_clusters": 3,
+    "agent_labeled": 50
+   }
+  },
+  {
+   "id": "W12.03",
+   "branch": "W12",
+   "name": "Узнать правила учёбы: посещаемость, перевод, отпуск, отчисление",
+   "definition": "Нормы и последствия.",
+   "boundary": "",
+   "type": "T71",
+   "status": "active",
+   "created": "2026-12-04",
+   "stats": {
+    "observations": 13253,
+    "share_all": 0.00175,
+    "share_balanced_countries": 0.00104,
+    "countries_present": 11,
+    "source_clusters": 5,
+    "agent_labeled": 31
+   }
+  },
+  {
+   "id": "W12.04",
+   "branch": "W12",
+   "name": "Подготовить письменную работу",
+   "definition": "Дипломная, цитирование, оформление.",
+   "boundary": "",
+   "type": "T50",
+   "status": "active",
+   "created": "2026-12-04",
+   "stats": {
+    "observations": 6030,
+    "share_all": 0.0008,
+    "share_balanced_countries": 0.00123,
+    "countries_present": 12,
+    "source_clusters": 4,
+    "agent_labeled": 29
+   }
+  },
+  {
+   "id": "W13.01",
+   "branch": "W13",
+   "name": "Изучить школьный предмет",
+   "definition": "Материал по предмету, теме, возрасту.",
+   "boundary": "",
+   "type": "T90",
+   "status": "active",
+   "created": "2026-12-04",
+   "stats": {
+    "observations": 110403,
+    "share_all": 0.01462,
+    "share_balanced_countries": 0.01588,
+    "countries_present": 14,
+    "source_clusters": 67,
+    "agent_labeled": 286
+   }
+  },
+  {
+   "id": "W13.02",
+   "branch": "W13",
+   "name": "Найти решение, ответ, задание",
+   "definition": "Задание с решением и проверкой.",
+   "boundary": "",
+   "type": "T90",
+   "status": "active",
+   "created": "2026-12-04",
+   "stats": {
+    "observations": 3827,
+    "share_all": 0.00051,
+    "share_balanced_countries": 0.00048,
+    "countries_present": 10,
+    "source_clusters": 12,
+    "agent_labeled": 30
+   }
+  },
+  {
+   "id": "W13.03",
+   "branch": "W13",
+   "name": "Найти учебник, конспект, краткое содержание, образец",
+   "definition": "Издание или образец с доступом.",
+   "boundary": "",
+   "type": "T90",
+   "status": "active",
+   "created": "2026-12-04",
+   "stats": {
+    "observations": 45338,
+    "share_all": 0.006,
+    "share_balanced_countries": 0.0111,
+    "countries_present": 14,
+    "source_clusters": 7,
+    "agent_labeled": 173
+   }
+  },
+  {
+   "id": "W13.04",
+   "branch": "W13",
+   "name": "Узнать правила предмета",
+   "definition": "Грамматика, правописание, формулы.",
+   "boundary": "",
+   "type": "T90",
+   "status": "active",
+   "created": "2026-12-04",
+   "stats": {
+    "observations": 42271,
+    "share_all": 0.0056,
+    "share_balanced_countries": 0.0091,
+    "countries_present": 14,
+    "source_clusters": 4,
+    "agent_labeled": 136
+   }
+  },
+  {
+   "id": "W13.05",
+   "branch": "W13",
+   "name": "Выучить иностранный язык",
+   "definition": "Курс, уровень, способы.",
+   "boundary": "",
+   "type": "T90",
+   "status": "active",
+   "created": "2026-12-04",
+   "stats": {
+    "observations": 24987,
+    "share_all": 0.00331,
+    "share_balanced_countries": 0.00224,
+    "countries_present": 14,
+    "source_clusters": 4,
+    "agent_labeled": 45
+   }
+  },
+  {
+   "id": "W13.06",
+   "branch": "W13",
+   "name": "Найти онлайн-курс, видеоурок, репетитора",
+   "definition": "Платформа, исполнитель.",
+   "boundary": "",
+   "type": "T13",
+   "status": "active",
+   "created": "2026-12-04",
+   "stats": {
+    "observations": 3024,
+    "share_all": 0.0004,
+    "share_balanced_countries": 0.00027,
+    "countries_present": 11,
+    "source_clusters": 1,
+    "agent_labeled": 10
+   }
+  },
+  {
+   "id": "W14.01",
+   "branch": "W14",
+   "name": "Найти консультанта, наставника, агентство",
+   "definition": "Услуга сопровождения.",
+   "boundary": "",
+   "type": "T13",
+   "status": "active",
+   "created": "2026-12-04",
+   "stats": {
+    "observations": 3706,
+    "share_all": 0.00049,
+    "share_balanced_countries": 0.00095,
+    "countries_present": 13,
+    "source_clusters": 1,
+    "agent_labeled": 34
+   }
+  },
+  {
+   "id": "W14.02",
+   "branch": "W14",
+   "name": "Заказать перевод или оформление документов",
+   "definition": "Исполнитель услуги.",
+   "boundary": "",
+   "type": "T13",
+   "status": "weak_support",
+   "created": "2026-12-04",
+   "stats": {
+    "observations": 407,
+    "share_all": 5e-05,
+    "share_balanced_countries": 5e-05,
+    "countries_present": 3,
+    "source_clusters": 0,
+    "agent_labeled": 7
+   }
+  }
+ ],
+ "outcomes": [
+  {
+   "id": "OUT.GEN",
+   "definition": "вне области: общее знание, имена, бытовые темы, календарь, религия, единицы"
+  },
+  {
+   "id": "OUT.WORK",
+   "definition": "вне области: работа и резюме без связи с обучением"
+  },
+  {
+   "id": "OUT.ENT",
+   "definition": "вне области: названия брендов, игр, сервисов без образовательного смысла"
+  },
+  {
+   "id": "NAV",
+   "definition": "навигационный запрос на сайт или сервис источника"
+  },
+  {
+   "id": "UNK",
+   "definition": "неясно: смысл не определяется по фразе"
+  }
+ ],
+ "features_outside_tree": [
+  "country",
+  "search_market",
+  "level",
+  "format",
+  "teaching_language",
+  "cycle_year",
+  "currency",
+  "age_or_grade",
+  "organization_type"
+ ],
+ "transitions": [
+  {
+   "state": "Список вариантов составлен",
+   "event": "человек сравнил варианты",
+   "condition": "у каждого варианта известны условия допуска и цена",
+   "next": "короткий список; иначе запрос недостающих сведений",
+   "status": "hypothesis"
+  },
+  {
+   "state": "Окно подачи открыто",
+   "event": "наступила дата начала приёма",
+   "condition": "дата публикуется организацией",
+   "next": "подача возможна; иначе ожидание",
+   "status": "hypothesis"
+  },
+  {
+   "state": "Заявка подана",
+   "event": "организация зарегистрировала получение",
+   "condition": "пакет документов полон",
+   "next": "рассматривается; иначе запрос дополнений",
+   "status": "hypothesis"
+  },
+  {
+   "state": "Заявка рассматривается",
+   "event": "опубликовано решение",
+   "condition": "результат известен",
+   "next": "предложение, отказ или ожидание",
+   "status": "hypothesis"
+  },
+  {
+   "state": "Предложение места",
+   "event": "человек подтвердил место",
+   "condition": "подтверждение в срок и оплата депозита",
+   "next": "зачислен; иначе предложение теряет силу",
+   "status": "hypothesis"
+  },
+  {
+   "state": "Экзамен выбран",
+   "event": "регистрация на сессию",
+   "condition": "дата и место доступны, сбор оплачен",
+   "next": "зарегистрирован",
+   "status": "hypothesis"
+  },
+  {
+   "state": "Балл опубликован",
+   "event": "отправка результата получателю",
+   "condition": "срок действия балла допускает результат",
+   "next": "передан; иначе новая попытка",
+   "status": "hypothesis"
+  },
+  {
+   "state": "Документ получен",
+   "event": "подана заявка на признание",
+   "condition": "документ заверен по требованию страны назначения",
+   "next": "решение о признании; иначе запрос дополнений",
+   "status": "hypothesis"
+  },
+  {
+   "state": "Финансирование подобрано",
+   "event": "подана заявка на стипендию, грант или кредит",
+   "condition": "критерии права выполнены и срок не истёк",
+   "next": "решение; иначе поиск другого источника",
+   "status": "hypothesis"
+  },
+  {
+   "state": "Студенческая виза подана",
+   "event": "принято решение консульства",
+   "condition": "место, средства и страхование подтверждены",
+   "next": "виза выдана; иначе повторная подача",
+   "status": "hypothesis"
+  },
+  {
+   "state": "Обучение идёт",
+   "event": "подано заявление на отпуск или перевод",
+   "condition": "основание и срок допускаются правилами",
+   "next": "отпуск или перевод; иначе обучение продолжается",
+   "status": "hypothesis"
+  },
+  {
+   "state": "Интерес определён",
+   "event": "пройдена диагностика",
+   "condition": "результат даёт гипотезу направления",
+   "next": "гипотеза профессии; иначе повтор диагностики",
+   "status": "hypothesis"
+  }
+ ],
+ "node_history": [
+  {
+   "node": "W01",
+   "version": "4.0",
+   "date": "2026-12-04",
+   "event": "created",
+   "status": "active"
+  },
+  {
+   "node": "W02",
+   "version": "4.0",
+   "date": "2026-12-04",
+   "event": "created",
+   "status": "active"
+  },
+  {
+   "node": "W03",
+   "version": "4.0",
+   "date": "2026-12-04",
+   "event": "created",
+   "status": "active"
+  },
+  {
+   "node": "W04",
+   "version": "4.0",
+   "date": "2026-12-04",
+   "event": "created",
+   "status": "active"
+  },
+  {
+   "node": "W05",
+   "version": "4.0",
+   "date": "2026-12-04",
+   "event": "created",
+   "status": "active"
+  },
+  {
+   "node": "W06",
+   "version": "4.0",
+   "date": "2026-12-04",
+   "event": "created",
+   "status": "active"
+  },
+  {
+   "node": "W07",
+   "version": "4.0",
+   "date": "2026-12-04",
+   "event": "created",
+   "status": "active"
+  },
+  {
+   "node": "W08",
+   "version": "4.0",
+   "date": "2026-12-04",
+   "event": "created",
+   "status": "active"
+  },
+  {
+   "node": "W09",
+   "version": "4.0",
+   "date": "2026-12-04",
+   "event": "created",
+   "status": "active"
+  },
+  {
+   "node": "W10",
+   "version": "4.0",
+   "date": "2026-12-04",
+   "event": "created",
+   "status": "active"
+  },
+  {
+   "node": "W11",
+   "version": "4.0",
+   "date": "2026-12-04",
+   "event": "created",
+   "status": "active"
+  },
+  {
+   "node": "W12",
+   "version": "4.0",
+   "date": "2026-12-04",
+   "event": "created",
+   "status": "active"
+  },
+  {
+   "node": "W13",
+   "version": "4.0",
+   "date": "2026-12-04",
+   "event": "created",
+   "status": "active"
+  },
+  {
+   "node": "W14",
+   "version": "4.0",
+   "date": "2026-12-04",
+   "event": "created",
+   "status": "active"
+  },
+  {
+   "node": "W01.01",
+   "version": "4.0",
+   "date": "2026-12-04",
+   "event": "created",
+   "status": "active"
+  },
+  {
+   "node": "W01.02",
+   "version": "4.0",
+   "date": "2026-12-04",
+   "event": "created",
+   "status": "active"
+  },
+  {
+   "node": "W01.03",
+   "version": "4.0",
+   "date": "2026-12-04",
+   "event": "created",
+   "status": "active"
+  },
+  {
+   "node": "W01.04",
+   "version": "4.0",
+   "date": "2026-12-04",
+   "event": "created",
+   "status": "active"
+  },
+  {
+   "node": "W01.05",
+   "version": "4.0",
+   "date": "2026-12-04",
+   "event": "created",
+   "status": "active"
+  },
+  {
+   "node": "W02.01",
+   "version": "4.0",
+   "date": "2026-12-04",
+   "event": "created",
+   "status": "active"
+  },
+  {
+   "node": "W02.02",
+   "version": "4.0",
+   "date": "2026-12-04",
+   "event": "created",
+   "status": "active"
+  },
+  {
+   "node": "W02.03",
+   "version": "4.0",
+   "date": "2026-12-04",
+   "event": "created",
+   "status": "active"
+  },
+  {
+   "node": "W02.04",
+   "version": "4.0",
+   "date": "2026-12-04",
+   "event": "created",
+   "status": "active"
+  },
+  {
+   "node": "W03.01",
+   "version": "4.0",
+   "date": "2026-12-04",
+   "event": "created",
+   "status": "active"
+  },
+  {
+   "node": "W03.02",
+   "version": "4.0",
+   "date": "2026-12-04",
+   "event": "created",
+   "status": "active"
+  },
+  {
+   "node": "W03.03",
+   "version": "4.0",
+   "date": "2026-12-04",
+   "event": "created",
+   "status": "active"
+  },
+  {
+   "node": "W03.04",
+   "version": "4.0",
+   "date": "2026-12-04",
+   "event": "created",
+   "status": "active"
+  },
+  {
+   "node": "W03.05",
+   "version": "4.0",
+   "date": "2026-12-04",
+   "event": "created",
+   "status": "weak_support"
+  },
+  {
+   "node": "W04.01",
+   "version": "4.0",
+   "date": "2026-12-04",
+   "event": "created",
+   "status": "active"
+  },
+  {
+   "node": "W04.02",
+   "version": "4.0",
+   "date": "2026-12-04",
+   "event": "created",
+   "status": "active"
+  },
+  {
+   "node": "W04.03",
+   "version": "4.0",
+   "date": "2026-12-04",
+   "event": "created",
+   "status": "active"
+  },
+  {
+   "node": "W04.04",
+   "version": "4.0",
+   "date": "2026-12-04",
+   "event": "created",
+   "status": "active"
+  },
+  {
+   "node": "W04.05",
+   "version": "4.0",
+   "date": "2026-12-04",
+   "event": "created",
+   "status": "active"
+  },
+  {
+   "node": "W04.06",
+   "version": "4.0",
+   "date": "2026-12-04",
+   "event": "created",
+   "status": "active"
+  },
+  {
+   "node": "W04.07",
+   "version": "4.0",
+   "date": "2026-12-04",
+   "event": "created",
+   "status": "active"
+  },
+  {
+   "node": "W04.08",
+   "version": "4.0",
+   "date": "2026-12-04",
+   "event": "created",
+   "status": "weak_support"
+  },
+  {
+   "node": "W04.09",
+   "version": "4.0",
+   "date": "2026-12-04",
+   "event": "created",
+   "status": "active"
+  },
+  {
+   "node": "W04.10",
+   "version": "4.0",
+   "date": "2026-12-04",
+   "event": "created",
+   "status": "active"
+  },
+  {
+   "node": "W04.11",
+   "version": "4.0",
+   "date": "2026-12-04",
+   "event": "created",
+   "status": "active"
+  },
+  {
+   "node": "W05.01",
+   "version": "4.0",
+   "date": "2026-12-04",
+   "event": "created",
+   "status": "active"
+  },
+  {
+   "node": "W05.02",
+   "version": "4.0",
+   "date": "2026-12-04",
+   "event": "created",
+   "status": "active"
+  },
+  {
+   "node": "W05.03",
+   "version": "4.0",
+   "date": "2026-12-04",
+   "event": "created",
+   "status": "active"
+  },
+  {
+   "node": "W05.04",
+   "version": "4.0",
+   "date": "2026-12-04",
+   "event": "created",
+   "status": "active"
+  },
+  {
+   "node": "W05.05",
+   "version": "4.0",
+   "date": "2026-12-04",
+   "event": "created",
+   "status": "active"
+  },
+  {
+   "node": "W05.06",
+   "version": "4.0",
+   "date": "2026-12-04",
+   "event": "created",
+   "status": "active"
+  },
+  {
+   "node": "W05.07",
+   "version": "4.0",
+   "date": "2026-12-04",
+   "event": "created",
+   "status": "active"
+  },
+  {
+   "node": "W06.01",
+   "version": "4.0",
+   "date": "2026-12-04",
+   "event": "created",
+   "status": "active"
+  },
+  {
+   "node": "W06.02",
+   "version": "4.0",
+   "date": "2026-12-04",
+   "event": "created",
+   "status": "active"
+  },
+  {
+   "node": "W06.03",
+   "version": "4.0",
+   "date": "2026-12-04",
+   "event": "created",
+   "status": "active"
+  },
+  {
+   "node": "W06.04",
+   "version": "4.0",
+   "date": "2026-12-04",
+   "event": "created",
+   "status": "active"
+  },
+  {
+   "node": "W06.05",
+   "version": "4.0",
+   "date": "2026-12-04",
+   "event": "created",
+   "status": "active"
+  },
+  {
+   "node": "W06.06",
+   "version": "4.0",
+   "date": "2026-12-04",
+   "event": "created",
+   "status": "weak_support"
+  },
+  {
+   "node": "W06.07",
+   "version": "4.0",
+   "date": "2026-12-04",
+   "event": "created",
+   "status": "weak_support"
+  },
+  {
+   "node": "W06.08",
+   "version": "4.0",
+   "date": "2026-12-04",
+   "event": "created",
+   "status": "active"
+  },
+  {
+   "node": "W07.01",
+   "version": "4.0",
+   "date": "2026-12-04",
+   "event": "created",
+   "status": "active"
+  },
+  {
+   "node": "W07.02",
+   "version": "4.0",
+   "date": "2026-12-04",
+   "event": "created",
+   "status": "active"
+  },
+  {
+   "node": "W07.03",
+   "version": "4.0",
+   "date": "2026-12-04",
+   "event": "created",
+   "status": "active"
+  },
+  {
+   "node": "W07.04",
+   "version": "4.0",
+   "date": "2026-12-04",
+   "event": "created",
+   "status": "active"
+  },
+  {
+   "node": "W08.01",
+   "version": "4.0",
+   "date": "2026-12-04",
+   "event": "created",
+   "status": "active"
+  },
+  {
+   "node": "W08.02",
+   "version": "4.0",
+   "date": "2026-12-04",
+   "event": "created",
+   "status": "active"
+  },
+  {
+   "node": "W08.03",
+   "version": "4.0",
+   "date": "2026-12-04",
+   "event": "created",
+   "status": "active"
+  },
+  {
+   "node": "W09.01",
+   "version": "4.0",
+   "date": "2026-12-04",
+   "event": "created",
+   "status": "active"
+  },
+  {
+   "node": "W09.02",
+   "version": "4.0",
+   "date": "2026-12-04",
+   "event": "created",
+   "status": "weak_support"
+  },
+  {
+   "node": "W09.03",
+   "version": "4.0",
+   "date": "2026-12-04",
+   "event": "created",
+   "status": "active"
+  },
+  {
+   "node": "W09.04",
+   "version": "4.0",
+   "date": "2026-12-04",
+   "event": "created",
+   "status": "active"
+  },
+  {
+   "node": "W09.05",
+   "version": "4.0",
+   "date": "2026-12-04",
+   "event": "created",
+   "status": "active"
+  },
+  {
+   "node": "W10.01",
+   "version": "4.0",
+   "date": "2026-12-04",
+   "event": "created",
+   "status": "active"
+  },
+  {
+   "node": "W10.02",
+   "version": "4.0",
+   "date": "2026-12-04",
+   "event": "created",
+   "status": "active"
+  },
+  {
+   "node": "W10.03",
+   "version": "4.0",
+   "date": "2026-12-04",
+   "event": "created",
+   "status": "active"
+  },
+  {
+   "node": "W11.01",
+   "version": "4.0",
+   "date": "2026-12-04",
+   "event": "created",
+   "status": "active"
+  },
+  {
+   "node": "W11.02",
+   "version": "4.0",
+   "date": "2026-12-04",
+   "event": "created",
+   "status": "active"
+  },
+  {
+   "node": "W11.03",
+   "version": "4.0",
+   "date": "2026-12-04",
+   "event": "created",
+   "status": "weak_support"
+  },
+  {
+   "node": "W12.01",
+   "version": "4.0",
+   "date": "2026-12-04",
+   "event": "created",
+   "status": "active"
+  },
+  {
+   "node": "W12.02",
+   "version": "4.0",
+   "date": "2026-12-04",
+   "event": "created",
+   "status": "active"
+  },
+  {
+   "node": "W12.03",
+   "version": "4.0",
+   "date": "2026-12-04",
+   "event": "created",
+   "status": "active"
+  },
+  {
+   "node": "W12.04",
+   "version": "4.0",
+   "date": "2026-12-04",
+   "event": "created",
+   "status": "active"
+  },
+  {
+   "node": "W13.01",
+   "version": "4.0",
+   "date": "2026-12-04",
+   "event": "created",
+   "status": "active"
+  },
+  {
+   "node": "W13.02",
+   "version": "4.0",
+   "date": "2026-12-04",
+   "event": "created",
+   "status": "active"
+  },
+  {
+   "node": "W13.03",
+   "version": "4.0",
+   "date": "2026-12-04",
+   "event": "created",
+   "status": "active"
+  },
+  {
+   "node": "W13.04",
+   "version": "4.0",
+   "date": "2026-12-04",
+   "event": "created",
+   "status": "active"
+  },
+  {
+   "node": "W13.05",
+   "version": "4.0",
+   "date": "2026-12-04",
+   "event": "created",
+   "status": "active"
+  },
+  {
+   "node": "W13.06",
+   "version": "4.0",
+   "date": "2026-12-04",
+   "event": "created",
+   "status": "active"
+  },
+  {
+   "node": "W14.01",
+   "version": "4.0",
+   "date": "2026-12-04",
+   "event": "created",
+   "status": "active"
+  },
+  {
+   "node": "W14.02",
+   "version": "4.0",
+   "date": "2026-12-04",
+   "event": "created",
+   "status": "weak_support"
+  }
+ ],
+ "update_rules": {
+  "never_delete": true,
+  "statuses": [
+   "active",
+   "weak_support",
+   "split",
+   "merged",
+   "cancelled"
+  ],
+  "on_version_change": "explicit mapping old leaf -> new leaves and recount",
+  "recluster_trigger": "corpus growth > 20%"
+ },
+ "checks": {
+  "sum_equals_observations": true,
+  "observations": 7553213,
+  "all_codes_exist": true,
+  "leaves": 70,
+  "branches": 14,
+  "audit": {
+   "leaf": 0.591,
+   "branch": 0.6845,
+   "top3": 0.8284,
+   "n": 973,
+   "edu": 0.8263
+  },
+  "country_profile_cosine": {
+   "median": 0.595,
+   "min": 0.085,
+   "max": 0.964
+  }
+ },
+ "mapping_to_previous_versions": "not performed"
+}

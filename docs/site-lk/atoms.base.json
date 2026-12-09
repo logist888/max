@@ -1,0 +1,8766 @@
+{
+ "world_names": {
+  "root": "Корень клуба",
+  "orient": "Профориентация",
+  "edu": "Обучение",
+  "experts": "Эксперты",
+  "courses": "Курсы",
+  "events": "Афиша и карта",
+  "expert": "Аккаунт эксперта",
+  "guest": "Гость и вход",
+  "teen": "Приложение подростка"
+ },
+ "counts": {
+  "screen": 87,
+  "sheet": 53,
+  "action": 156,
+  "entity": 17
+ },
+ "action_kinds": {
+  "system": 20,
+  "navigate": 42,
+  "open_sheet": 7,
+  "state": 40,
+  "commit_free": 34,
+  "commit_paid": 13
+ },
+ "atoms": [
+  {
+   "id": "view:home",
+   "kind": "screen",
+   "name": "Добрый вечер, Максим",
+   "world": "root",
+   "tab": "Главная",
+   "nav": true,
+   "open_questions": 1,
+   "text": "",
+   "actions": [
+    "act",
+    "card",
+    "jump",
+    "member",
+    "profile",
+    "promo-off",
+    "quick",
+    "search",
+    "setup-mini",
+    "tab",
+    "test-start"
+   ]
+  },
+  {
+   "id": "view:services",
+   "kind": "screen",
+   "name": "Сервисы",
+   "world": "root",
+   "tab": "Сервисы",
+   "nav": true,
+   "open_questions": 2,
+   "text": "",
+   "actions": [
+    "card",
+    "jump",
+    "profile",
+    "quick",
+    "search"
+   ]
+  },
+  {
+   "id": "view:activity",
+   "kind": "screen",
+   "name": "Активности",
+   "world": "root",
+   "tab": "Активности",
+   "nav": true,
+   "open_questions": 0,
+   "text": "",
+   "actions": [
+    "act",
+    "act-tab",
+    "help"
+   ]
+  },
+  {
+   "id": "view:actDetail",
+   "kind": "screen",
+   "name": "Активности",
+   "world": "root",
+   "tab": null,
+   "nav": true,
+   "open_questions": 0,
+   "text": "",
+   "actions": [
+    "act",
+    "act-tab",
+    "help"
+   ]
+  },
+  {
+   "id": "view:family",
+   "kind": "screen",
+   "name": "Семья",
+   "world": "root",
+   "tab": "Семья",
+   "nav": true,
+   "open_questions": 0,
+   "text": "",
+   "actions": [
+    "card",
+    "jump",
+    "kid-off",
+    "member",
+    "profile",
+    "quick",
+    "search"
+   ]
+  },
+  {
+   "id": "view:kidsAcc",
+   "kind": "screen",
+   "name": "Детский аккаунт",
+   "world": "root",
+   "tab": null,
+   "nav": false,
+   "open_questions": 1,
+   "text": "",
+   "actions": [
+    "kid-off-back"
+   ]
+  },
+  {
+   "id": "view:club",
+   "kind": "screen",
+   "name": "МСПоискMainExperts ClubСемья0427 1186 3350Максим С.и ещё 3: Анна, Лев, ЕваПоказать QRТарифыТариф «Се",
+   "world": "root",
+   "tab": "Клуб",
+   "nav": true,
+   "open_questions": 5,
+   "text": "",
+   "actions": [
+    "card",
+    "jump",
+    "profile",
+    "quick",
+    "search"
+   ]
+  },
+  {
+   "id": "view:plans",
+   "kind": "screen",
+   "name": "ТарифСтартКлубСемьяPrivateПо приглашениюPrivate? £ в месяц?Личный куратор семьи и чат без выходныхПо",
+   "world": "root",
+   "tab": null,
+   "nav": false,
+   "open_questions": 1,
+   "text": "",
+   "actions": [
+    "plan-tab"
+   ]
+  },
+  {
+   "id": "view:points",
+   "kind": "screen",
+   "name": "Баллы за развитие",
+   "world": "root",
+   "tab": null,
+   "nav": true,
+   "open_questions": 1,
+   "text": "",
+   "actions": []
+  },
+  {
+   "id": "view:invites",
+   "kind": "screen",
+   "name": "Клуб по приглашениям",
+   "world": "root",
+   "tab": null,
+   "nav": true,
+   "open_questions": 1,
+   "text": "",
+   "actions": []
+  },
+  {
+   "id": "view:card",
+   "kind": "screen",
+   "name": "Карта клубаMainExperts ClubСемья0427 1186 3350Максим С.и ещё 3: Анна, Лев, ЕваПокажите QR на входеШк",
+   "world": "root",
+   "tab": null,
+   "nav": false,
+   "open_questions": 0,
+   "text": "",
+   "actions": [
+    "jump"
+   ]
+  },
+  {
+   "id": "view:search",
+   "kind": "screen",
+   "name": "Часто ищутITинженерияIBIELTSэкскурсияPythonДубайНедавноSt Clare's, Oxford: IB Diploma ProgrammeКолле",
+   "world": "root",
+   "tab": null,
+   "nav": false,
+   "open_questions": 0,
+   "text": "",
+   "actions": [
+    "jump",
+    "sq"
+   ]
+  },
+  {
+   "id": "view:proto",
+   "kind": "screen",
+   "name": "О прототипе Смотреть какРодительЭкспертПодростокГость Запись к эксперту: два вариантаA: как таксиB: ",
+   "world": "root",
+   "tab": null,
+   "nav": false,
+   "open_questions": 15,
+   "text": "",
+   "actions": [
+    "side-jump",
+    "side-variant"
+   ]
+  },
+  {
+   "id": "view:orient",
+   "kind": "screen",
+   "name": "Путь в профессию",
+   "world": "orient",
+   "tab": "Обзор",
+   "nav": true,
+   "open_questions": 1,
+   "text": "",
+   "actions": [
+    "card",
+    "jump",
+    "profile",
+    "quick",
+    "search",
+    "test-start"
+   ]
+  },
+  {
+   "id": "view:orientTests",
+   "kind": "screen",
+   "name": "Тесты",
+   "world": "orient",
+   "tab": "Тесты",
+   "nav": true,
+   "open_questions": 0,
+   "text": "",
+   "actions": [
+    "card",
+    "jump",
+    "profile",
+    "quick",
+    "search"
+   ]
+  },
+  {
+   "id": "view:orientPacks",
+   "kind": "screen",
+   "name": "Пакеты",
+   "world": "orient",
+   "tab": "Пакеты",
+   "nav": true,
+   "open_questions": 2,
+   "text": "",
+   "actions": [
+    "card",
+    "profile",
+    "quick",
+    "search",
+    "wait"
+   ]
+  },
+  {
+   "id": "view:packs",
+   "kind": "screen",
+   "name": "Услуги и пакеты",
+   "world": "edu",
+   "tab": null,
+   "nav": true,
+   "open_questions": 5,
+   "text": "",
+   "actions": [
+    "wait"
+   ]
+  },
+  {
+   "id": "view:experts",
+   "kind": "screen",
+   "name": "Спросите эксперта",
+   "world": "experts",
+   "tab": "Эксперты",
+   "nav": true,
+   "open_questions": 0,
+   "text": "",
+   "actions": [
+    "jump",
+    "profile",
+    "search",
+    "tab"
+   ]
+  },
+  {
+   "id": "view:expCat",
+   "kind": "screen",
+   "name": "Все экспертыИмена и рейтинги в прототипе вымышленные.",
+   "world": "experts",
+   "tab": null,
+   "nav": true,
+   "open_questions": 0,
+   "text": "",
+   "actions": []
+  },
+  {
+   "id": "view:bk",
+   "kind": "screen",
+   "name": "Ближайшее|Для Льва ЗапросЧто обсудить?ЭкспертВыберите ниже или доверьте нам ПрототипA: как таксиB: п",
+   "world": "experts",
+   "tab": null,
+   "nav": false,
+   "open_questions": 0,
+   "text": "",
+   "actions": [
+    "bk-auto",
+    "bk-exp",
+    "bk-f",
+    "tab-exp",
+    "variant"
+   ]
+  },
+  {
+   "id": "view:courses",
+   "kind": "screen",
+   "name": "Вкладывайте в навыки",
+   "world": "courses",
+   "tab": "Курсы",
+   "nav": true,
+   "open_questions": 1,
+   "text": "",
+   "actions": [
+    "card",
+    "crs-free",
+    "crs-seg",
+    "jump",
+    "profile",
+    "quick",
+    "search"
+   ]
+  },
+  {
+   "id": "view:eHome",
+   "kind": "screen",
+   "name": "Сегодня 2 сессии",
+   "world": "expert",
+   "tab": "Главная",
+   "nav": true,
+   "open_questions": 0,
+   "text": "",
+   "actions": [
+    "eProfile",
+    "jump",
+    "profile",
+    "search",
+    "tab"
+   ]
+  },
+  {
+   "id": "view:eReq",
+   "kind": "screen",
+   "name": "Заявки",
+   "world": "expert",
+   "tab": "Заявки",
+   "nav": true,
+   "open_questions": 0,
+   "text": "",
+   "actions": [
+    "ereq-tab",
+    "jump",
+    "profile",
+    "search"
+   ]
+  },
+  {
+   "id": "view:eReqDetail",
+   "kind": "screen",
+   "name": "Заявки",
+   "world": "expert",
+   "tab": null,
+   "nav": true,
+   "open_questions": 0,
+   "text": "",
+   "actions": [
+    "ereq-tab",
+    "jump",
+    "profile",
+    "search"
+   ]
+  },
+  {
+   "id": "view:eCal",
+   "kind": "screen",
+   "name": "Ноябрь – декабрь",
+   "world": "expert",
+   "tab": "Календарь",
+   "nav": true,
+   "open_questions": 0,
+   "text": "",
+   "actions": [
+    "eday",
+    "eslot",
+    "profile",
+    "search"
+   ]
+  },
+  {
+   "id": "view:eClients",
+   "kind": "screen",
+   "name": "Клиенты",
+   "world": "expert",
+   "tab": "Клиенты",
+   "nav": true,
+   "open_questions": 0,
+   "text": "",
+   "actions": [
+    "jump",
+    "profile",
+    "search"
+   ]
+  },
+  {
+   "id": "view:eClient",
+   "kind": "screen",
+   "name": "Тимур, 15 лет",
+   "world": "expert",
+   "tab": null,
+   "nav": true,
+   "open_questions": 0,
+   "text": "",
+   "actions": [
+    "jump"
+   ]
+  },
+  {
+   "id": "view:eFin",
+   "kind": "screen",
+   "name": "? £",
+   "world": "expert",
+   "tab": "Финансы",
+   "nav": true,
+   "open_questions": 1,
+   "text": "",
+   "actions": [
+    "jump",
+    "profile",
+    "search"
+   ]
+  },
+  {
+   "id": "view:eSession",
+   "kind": "screen",
+   "name": "Идёт сессияРазбор тестов Big Five и RIASEC00:13:13КлиентТимур, 15 лет. Семья: Елена В.ФорматВидеозво",
+   "world": "expert",
+   "tab": null,
+   "nav": false,
+   "open_questions": 1,
+   "text": "",
+   "actions": [
+    "esess-end",
+    "jump"
+   ]
+  },
+  {
+   "id": "view:eRating",
+   "kind": "screen",
+   "name": "4,9",
+   "world": "expert",
+   "tab": null,
+   "nav": true,
+   "open_questions": 1,
+   "text": "",
+   "actions": []
+  },
+  {
+   "id": "view:eProfile",
+   "kind": "screen",
+   "name": "Максим С.",
+   "world": "expert",
+   "tab": null,
+   "nav": false,
+   "open_questions": 0,
+   "text": "",
+   "actions": [
+    "eprof-edit"
+   ]
+  },
+  {
+   "id": "view:gHome",
+   "kind": "screen",
+   "name": "Клуб MainExperts",
+   "world": "guest",
+   "tab": "Главная",
+   "nav": true,
+   "open_questions": 1,
+   "text": "",
+   "actions": [
+    "onb-start",
+    "tab"
+   ]
+  },
+  {
+   "id": "view:gSearch",
+   "kind": "screen",
+   "name": "Найдите, где учиться",
+   "world": "guest",
+   "tab": "Поиск",
+   "nav": true,
+   "open_questions": 0,
+   "text": "",
+   "actions": [
+    "edu-d",
+    "edu-search",
+    "tab"
+   ]
+  },
+  {
+   "id": "view:gPlans",
+   "kind": "screen",
+   "name": "ТарифСтартКлубСемьяPrivateПо приглашениюPrivate? £ в месяц?Личный куратор семьи и чат без выходныхПо",
+   "world": "guest",
+   "tab": "Тарифы",
+   "nav": false,
+   "open_questions": 1,
+   "text": "",
+   "actions": [
+    "plan-tab"
+   ]
+  },
+  {
+   "id": "view:profile",
+   "kind": "screen",
+   "name": "Максим С.",
+   "world": "root",
+   "tab": null,
+   "nav": false,
+   "open_questions": 0,
+   "text": "",
+   "actions": [
+    "card",
+    "jump",
+    "tab-root"
+   ]
+  },
+  {
+   "id": "view:notifs",
+   "kind": "screen",
+   "name": "УведомленияПрочитать всеСегодняИрина Ковалёва получила запись на 2 декабряПодтвердит до вечераЛев пр",
+   "world": "root",
+   "tab": null,
+   "nav": true,
+   "open_questions": 0,
+   "text": "",
+   "actions": [
+    "jump",
+    "notif",
+    "notif-all"
+   ]
+  },
+  {
+   "id": "view:eNotifs",
+   "kind": "screen",
+   "name": "УведомленияПрочитать всеСегодняНовая заявка от Сауле Т.Алия, 17 лет: выбрать страну и вузЕлена В. от",
+   "world": "expert",
+   "tab": null,
+   "nav": true,
+   "open_questions": 0,
+   "text": "",
+   "actions": [
+    "enotif",
+    "notif-all"
+   ]
+  },
+  {
+   "id": "view:personal",
+   "kind": "screen",
+   "name": "Максим С.",
+   "world": "root",
+   "tab": null,
+   "nav": true,
+   "open_questions": 0,
+   "text": "",
+   "actions": []
+  },
+  {
+   "id": "view:security",
+   "kind": "screen",
+   "name": "БезопасностьВходКод-пароль4 цифры при входеFace IDВход и подтверждение оплатСменить код-пароль Устро",
+   "world": "root",
+   "tab": null,
+   "nav": true,
+   "open_questions": 0,
+   "text": "",
+   "actions": [
+    "acc-t",
+    "dev-out",
+    "sec-t"
+   ]
+  },
+  {
+   "id": "view:billing",
+   "kind": "screen",
+   "name": "Оплата и чекиТариф «Семья»Активен? £ в месяц?. Следующее списание 14 декабря с Visa •• 4417.Сменить ",
+   "world": "root",
+   "tab": null,
+   "nav": true,
+   "open_questions": 1,
+   "text": "",
+   "actions": [
+    "card-main",
+    "jump"
+   ]
+  },
+  {
+   "id": "view:receipt",
+   "kind": "screen",
+   "name": "ЧекКассовый чек№ ME-2611-0427, 14 ноября 2026Тариф «Семья», ноябрь? £Скидка баллами0Итого? £ОплатаVi",
+   "world": "root",
+   "tab": null,
+   "nav": false,
+   "open_questions": 1,
+   "text": "",
+   "actions": []
+  },
+  {
+   "id": "view:notifSet",
+   "kind": "screen",
+   "name": "Настройки уведомленийО чём сообщатьСроки подачиЗа 30, 7 и 1 день до срокаЗаписи к экспертамПодтвержд",
+   "world": "root",
+   "tab": null,
+   "nav": true,
+   "open_questions": 0,
+   "text": "",
+   "actions": [
+    "nset"
+   ]
+  },
+  {
+   "id": "view:helpc",
+   "kind": "screen",
+   "name": "Вопросы и помощьЧто входит в тариф «Семья»?Скрининг, тесты Big Five и RIASEC и разбор с экспертом дл",
+   "world": "root",
+   "tab": null,
+   "nav": true,
+   "open_questions": 0,
+   "text": "",
+   "actions": [
+    "jump"
+   ]
+  },
+  {
+   "id": "view:docs",
+   "kind": "screen",
+   "name": "Документы и отчётыОтчёты детейЛBig Five, Лев21 ноябряЛСкрининг о Льве10 ноябряЗаключение экспертаИри",
+   "world": "root",
+   "tab": null,
+   "nav": true,
+   "open_questions": 0,
+   "text": "",
+   "actions": [
+    "jump"
+   ]
+  },
+  {
+   "id": "view:docView",
+   "kind": "screen",
+   "name": "Условия клубаУсловия клубаДемо-текст для прототипа1. Что такое клубКлуб MainExperts объединяет семьи",
+   "world": "root",
+   "tab": null,
+   "nav": false,
+   "open_questions": 0,
+   "text": "",
+   "actions": []
+  },
+  {
+   "id": "view:member",
+   "kind": "screen",
+   "name": "Семья",
+   "world": "root",
+   "tab": null,
+   "nav": true,
+   "open_questions": 0,
+   "text": "",
+   "actions": [
+    "card",
+    "jump",
+    "kid-off",
+    "member",
+    "profile",
+    "quick",
+    "search"
+   ]
+  },
+  {
+   "id": "view:tHome",
+   "kind": "screen",
+   "name": "Привет, Лев",
+   "world": "teen",
+   "tab": "Главная",
+   "nav": true,
+   "open_questions": 0,
+   "text": "",
+   "actions": [
+    "tab",
+    "teen-exit"
+   ]
+  },
+  {
+   "id": "view:tTest",
+   "kind": "screen",
+   "name": "Насколько тебе нравится?",
+   "world": "teen",
+   "tab": "Тест",
+   "nav": true,
+   "open_questions": 1,
+   "text": "",
+   "actions": [
+    "teen-ans"
+   ]
+  },
+  {
+   "id": "view:tStudy",
+   "kind": "screen",
+   "name": "Твои варианты",
+   "world": "teen",
+   "tab": "Учёба",
+   "nav": true,
+   "open_questions": 0,
+   "text": "",
+   "actions": [
+    "teen-like"
+   ]
+  },
+  {
+   "id": "view:tPoints",
+   "kind": "screen",
+   "name": "320",
+   "world": "teen",
+   "tab": "Баллы",
+   "nav": true,
+   "open_questions": 1,
+   "text": "",
+   "actions": [
+    "teen-buy"
+   ]
+  },
+  {
+   "id": "view:screening",
+   "kind": "screen",
+   "name": "Какие профессии показать ребёнку?",
+   "world": "orient",
+   "tab": null,
+   "nav": false,
+   "open_questions": 1,
+   "text": "",
+   "actions": [
+    "scr-who"
+   ]
+  },
+  {
+   "id": "view:screenResult",
+   "kind": "screen",
+   "name": "Направления для знакомства",
+   "world": "orient",
+   "tab": null,
+   "nav": false,
+   "open_questions": 1,
+   "text": "",
+   "actions": [
+    "bm",
+    "tab-orient"
+   ]
+  },
+  {
+   "id": "view:orientReports",
+   "kind": "screen",
+   "name": "Отчёты",
+   "world": "orient",
+   "tab": "Отчёты",
+   "nav": true,
+   "open_questions": 0,
+   "text": "",
+   "actions": [
+    "card",
+    "jump",
+    "profile",
+    "quick",
+    "search"
+   ]
+  },
+  {
+   "id": "view:report",
+   "kind": "screen",
+   "name": "Big Five, Лев",
+   "world": "orient",
+   "tab": null,
+   "nav": false,
+   "open_questions": 0,
+   "text": "",
+   "actions": []
+  },
+  {
+   "id": "view:riasec",
+   "kind": "screen",
+   "name": "Лев проходит RIASEC",
+   "world": "orient",
+   "tab": null,
+   "nav": true,
+   "open_questions": 0,
+   "text": "",
+   "actions": [
+    "teen-open"
+   ]
+  },
+  {
+   "id": "view:edu",
+   "kind": "screen",
+   "name": "Найдите, где учиться",
+   "world": "edu",
+   "tab": "Поиск",
+   "nav": true,
+   "open_questions": 0,
+   "text": "",
+   "actions": [
+    "edu-d",
+    "edu-pop",
+    "edu-saved",
+    "edu-search",
+    "jump",
+    "profile",
+    "search",
+    "tab"
+   ]
+  },
+  {
+   "id": "view:eduResults",
+   "kind": "screen",
+   "name": "Колледжи, Великобритания20294 программыПроверили сроки и цены на сайтах вузов 25 октября. Данные дем",
+   "world": "edu",
+   "tab": null,
+   "nav": true,
+   "open_questions": 0,
+   "text": "",
+   "actions": [
+    "apply",
+    "cmp",
+    "edu-fit",
+    "fav",
+    "jump"
+   ]
+  },
+  {
+   "id": "view:program",
+   "kind": "screen",
+   "name": "Найдите, где учиться",
+   "world": "edu",
+   "tab": null,
+   "nav": true,
+   "open_questions": 0,
+   "text": "",
+   "actions": [
+    "edu-d",
+    "edu-pop",
+    "edu-saved",
+    "edu-search",
+    "jump",
+    "profile",
+    "search",
+    "tab"
+   ]
+  },
+  {
+   "id": "view:eduSaved",
+   "kind": "screen",
+   "name": "Избранное",
+   "world": "edu",
+   "tab": "Избранное",
+   "nav": true,
+   "open_questions": 0,
+   "text": "",
+   "actions": [
+    "card",
+    "jump",
+    "nset",
+    "profile",
+    "quick",
+    "search",
+    "tab"
+   ]
+  },
+  {
+   "id": "view:savedList",
+   "kind": "screen",
+   "name": "СохранённоеПоступление плюс визаСообщим, когда услуга появитсяУбрать",
+   "world": "edu",
+   "tab": null,
+   "nav": true,
+   "open_questions": 0,
+   "text": "",
+   "actions": [
+    "wait"
+   ]
+  },
+  {
+   "id": "view:eduCompare",
+   "kind": "screen",
+   "name": "Сравнение",
+   "world": "edu",
+   "tab": "Сравнение",
+   "nav": true,
+   "open_questions": 0,
+   "text": "",
+   "actions": [
+    "card",
+    "cmp",
+    "jump",
+    "profile",
+    "quick",
+    "search"
+   ]
+  },
+  {
+   "id": "view:eduApps",
+   "kind": "screen",
+   "name": "Заявки",
+   "world": "edu",
+   "tab": "Заявки",
+   "nav": true,
+   "open_questions": 0,
+   "text": "",
+   "actions": [
+    "card",
+    "jump",
+    "profile",
+    "quick",
+    "search"
+   ]
+  },
+  {
+   "id": "view:appDetail",
+   "kind": "screen",
+   "name": "Заявки",
+   "world": "edu",
+   "tab": null,
+   "nav": true,
+   "open_questions": 0,
+   "text": "",
+   "actions": [
+    "card",
+    "jump",
+    "profile",
+    "quick",
+    "search"
+   ]
+  },
+  {
+   "id": "view:appForm",
+   "kind": "screen",
+   "name": "Заявки",
+   "world": "edu",
+   "tab": null,
+   "nav": true,
+   "open_questions": 0,
+   "text": "",
+   "actions": [
+    "card",
+    "jump",
+    "profile",
+    "quick",
+    "search"
+   ]
+  },
+  {
+   "id": "view:expert",
+   "kind": "screen",
+   "name": "Спросите эксперта",
+   "world": "experts",
+   "tab": null,
+   "nav": true,
+   "open_questions": 0,
+   "text": "",
+   "actions": [
+    "jump",
+    "profile",
+    "search",
+    "tab"
+   ]
+  },
+  {
+   "id": "view:bkConfirm",
+   "kind": "screen",
+   "name": "Ближайшее|Для Льва ЗапросЧто обсудить?ЭкспертВыберите ниже или доверьте нам ПрототипA: как таксиB: п",
+   "world": "experts",
+   "tab": null,
+   "nav": false,
+   "open_questions": 0,
+   "text": "",
+   "actions": [
+    "bk-auto",
+    "bk-exp",
+    "bk-f",
+    "tab-exp",
+    "variant"
+   ]
+  },
+  {
+   "id": "view:booking",
+   "kind": "screen",
+   "name": "ЗаписьСессия начнётся2 декабря, 19:30Ждём подтверждения экспертаПроверить связьДемо: как выглядит се",
+   "world": "experts",
+   "tab": null,
+   "nav": true,
+   "open_questions": 0,
+   "text": "",
+   "actions": [
+    "jump"
+   ]
+  },
+  {
+   "id": "view:bookings",
+   "kind": "screen",
+   "name": "Записи",
+   "world": "experts",
+   "tab": "Записи",
+   "nav": true,
+   "open_questions": 0,
+   "text": "",
+   "actions": [
+    "card",
+    "jump",
+    "profile",
+    "quick",
+    "search"
+   ]
+  },
+  {
+   "id": "view:pastBooking",
+   "kind": "screen",
+   "name": "Знакомство и план тестов",
+   "world": "experts",
+   "tab": null,
+   "nav": true,
+   "open_questions": 0,
+   "text": "",
+   "actions": []
+  },
+  {
+   "id": "view:call",
+   "kind": "screen",
+   "name": "Сессия00:13ИКИрина КовалёваРазобрать тесты Big Five и RIASECЛ МикрофонКамераЧатОтчётыВыйти Видеосвяз",
+   "world": "experts",
+   "tab": null,
+   "nav": false,
+   "open_questions": 0,
+   "text": "",
+   "actions": [
+    "call-end",
+    "call-t",
+    "jump"
+   ]
+  },
+  {
+   "id": "view:chats",
+   "kind": "screen",
+   "name": "Чаты",
+   "world": "experts",
+   "tab": "Чаты",
+   "nav": true,
+   "open_questions": 0,
+   "text": "",
+   "actions": [
+    "card",
+    "jump",
+    "profile",
+    "quick",
+    "search"
+   ]
+  },
+  {
+   "id": "view:chat",
+   "kind": "screen",
+   "name": "Ирина КовалёваДобрый вечер! Пришлите, пожалуйста, отчёт Big Five Льва до среды, чтобы я подготовилас",
+   "world": "experts",
+   "tab": null,
+   "nav": false,
+   "open_questions": 0,
+   "text": "",
+   "actions": []
+  },
+  {
+   "id": "view:course",
+   "kind": "screen",
+   "name": "Вкладывайте в навыки",
+   "world": "courses",
+   "tab": null,
+   "nav": true,
+   "open_questions": 1,
+   "text": "",
+   "actions": [
+    "card",
+    "crs-free",
+    "crs-seg",
+    "jump",
+    "profile",
+    "quick",
+    "search"
+   ]
+  },
+  {
+   "id": "view:lesson",
+   "kind": "screen",
+   "name": "Рисование и скетчинг",
+   "world": "courses",
+   "tab": null,
+   "nav": true,
+   "open_questions": 0,
+   "text": "",
+   "actions": [
+    "jump"
+   ]
+  },
+  {
+   "id": "view:classCall",
+   "kind": "screen",
+   "name": "ЗанятиеГруппа, 6 человекАМАнна МироноваРисование и скетчингЕМикрофонКамераЧатДоскаВыйтиВидеосвязь в ",
+   "world": "courses",
+   "tab": null,
+   "nav": false,
+   "open_questions": 0,
+   "text": "",
+   "actions": []
+  },
+  {
+   "id": "view:schedule",
+   "kind": "screen",
+   "name": "Расписание",
+   "world": "courses",
+   "tab": "Расписание",
+   "nav": true,
+   "open_questions": 0,
+   "text": "",
+   "actions": [
+    "card",
+    "jump",
+    "profile",
+    "quick",
+    "search"
+   ]
+  },
+  {
+   "id": "view:myCourses",
+   "kind": "screen",
+   "name": "Мои курсы",
+   "world": "courses",
+   "tab": "Мои курсы",
+   "nav": true,
+   "open_questions": 0,
+   "text": "",
+   "actions": [
+    "card",
+    "jump",
+    "profile",
+    "quick",
+    "search"
+   ]
+  },
+  {
+   "id": "view:events",
+   "kind": "screen",
+   "name": "Карта открывает двери",
+   "world": "events",
+   "tab": "Афиша",
+   "nav": true,
+   "open_questions": 1,
+   "text": "",
+   "actions": [
+    "card",
+    "ev-f",
+    "jump",
+    "profile",
+    "quick",
+    "search"
+   ]
+  },
+  {
+   "id": "view:event",
+   "kind": "screen",
+   "name": "Школа «Горизонт»",
+   "world": "events",
+   "tab": null,
+   "nav": false,
+   "open_questions": 0,
+   "text": "",
+   "actions": [
+    "jump"
+   ]
+  },
+  {
+   "id": "view:partner",
+   "kind": "screen",
+   "name": "Международная школа «Горизонт»",
+   "world": "events",
+   "tab": null,
+   "nav": false,
+   "open_questions": 2,
+   "text": "",
+   "actions": []
+  },
+  {
+   "id": "view:myBookings",
+   "kind": "screen",
+   "name": "Брони",
+   "world": "events",
+   "tab": "Брони",
+   "nav": true,
+   "open_questions": 0,
+   "text": "",
+   "actions": [
+    "card",
+    "jump",
+    "profile",
+    "quick",
+    "search"
+   ]
+  },
+  {
+   "id": "view:pass",
+   "kind": "screen",
+   "name": "ПропускЭкскурсия: Школа «Горизонт»5 декабря, 10:00. Дубай, Аль-Барша, школа «Горизонт»Кто идётМСВыВы",
+   "world": "events",
+   "tab": null,
+   "nav": false,
+   "open_questions": 0,
+   "text": "",
+   "actions": [
+    "ev-cancel"
+   ]
+  },
+  {
+   "id": "view:clubCard",
+   "kind": "screen",
+   "name": "МСШкола, встреча или городMainExperts ClubСемья0427 1186 3350Максим С.и ещё 3: Анна, Лев, ЕваПокажит",
+   "world": "events",
+   "tab": "Карта",
+   "nav": true,
+   "open_questions": 0,
+   "text": "",
+   "actions": [
+    "card",
+    "profile",
+    "quick",
+    "search"
+   ]
+  },
+  {
+   "id": "view:eNote",
+   "kind": "screen",
+   "name": "Тимур, 15 лет",
+   "world": "expert",
+   "tab": null,
+   "nav": false,
+   "open_questions": 0,
+   "text": "",
+   "actions": []
+  },
+  {
+   "id": "view:eProfileEdit",
+   "kind": "screen",
+   "name": "ВитринаО себеПомогаю подросткам и родителям перейти от результатов тестов к понятному плану: какие п",
+   "world": "expert",
+   "tab": null,
+   "nav": false,
+   "open_questions": 1,
+   "text": "",
+   "actions": [
+    "esvc-add"
+   ]
+  },
+  {
+   "id": "view:onb",
+   "kind": "screen",
+   "name": "Код приглашения",
+   "world": "root",
+   "tab": null,
+   "nav": false,
+   "open_questions": 0,
+   "text": "",
+   "actions": []
+  },
+  {
+   "id": "view:gJoin",
+   "kind": "screen",
+   "name": "С возвращением",
+   "world": "guest",
+   "tab": "Войти",
+   "nav": true,
+   "open_questions": 0,
+   "text": "",
+   "actions": [
+    "login",
+    "onb-start"
+   ]
+  },
+  {
+   "id": "sheet:accounts",
+   "kind": "sheet",
+   "name": "Аккаунты",
+   "world": null,
+   "open_questions": 0,
+   "text": "ЛичныйМСМаксим С.Тариф «Семья», владелец СемьяААннаПолный доступ к тарифуЛЛев, 15 летДетский аккаунтЕЕва, 12 летАккаунта нет ЭкспертМаксим С., экспертЗаявки, календарь, клиенты, выплаты ГруппыКорпоративная группаУзнать о подключении",
+   "actions": [
+    "acc-member"
+   ]
+  },
+  {
+   "id": "sheet:quick",
+   "kind": "sheet",
+   "name": "Быстрые действия",
+   "world": null,
+   "open_questions": 0,
+   "text": "Записаться к экспертуПодобрать программуТест или скрининг ребёнкуЗаписать на курсЗабронировать экскурсиюПригласить друга",
+   "actions": [
+    "jump",
+    "test-start"
+   ]
+  },
+  {
+   "id": "sheet:setup",
+   "kind": "sheet",
+   "name": "Завершите настройку",
+   "world": null,
+   "open_questions": 0,
+   "text": "3/5Подтвердите личностьНужно для записи к экспертам и заявокОформите тарифКарта добавлена, тариф «Семья»Добавьте семьюАнна, Лев, ЕваОтветьте на 8 вопросов о ЕвеСкрининг «Первое знакомство с профессиями»Пригласите другаДруг получит месяц клуба",
+   "actions": [
+    "jump"
+   ]
+  },
+  {
+   "id": "sheet:addMember",
+   "kind": "sheet",
+   "name": "Добавить в семью",
+   "world": null,
+   "open_questions": 0,
+   "text": "Свободно 1 места из 5 в тарифе «Семья».РебёнкаДетский аккаунт с вашим контролемВторого взрослогоПолный или частичный доступГруппуКорпоративная группа или класс",
+   "actions": []
+  },
+  {
+   "id": "sheet:interest",
+   "kind": "sheet",
+   "name": "Сервис",
+   "world": null,
+   "open_questions": 0,
+   "text": "Сервиса пока нет. Отметьте интерес, и мы напишем первыми.",
+   "actions": []
+  },
+  {
+   "id": "sheet:invite",
+   "kind": "sheet",
+   "name": "Пригласить друга",
+   "world": null,
+   "open_questions": 1,
+   "text": "MAX-7K2QКод действует 14 дней. Осталось 2 приглашения в ноябре.?Скопировать ссылкуОтправить в TelegramОтправить в WhatsApp",
+   "actions": [
+    "invite-send"
+   ]
+  },
+  {
+   "id": "sheet:mycode",
+   "kind": "sheet",
+   "name": "Ваш код",
+   "world": null,
+   "open_questions": 0,
+   "text": "@maximПокажите код, чтобы вас добавили в группу или семью",
+   "actions": []
+  },
+  {
+   "id": "sheet:spend",
+   "kind": "sheet",
+   "name": "Потратить баллы",
+   "world": null,
+   "open_questions": 1,
+   "text": "На счету 1 240 баллов.?Скидка на консультацию эксперта500 балловЗанятие в кружке сверх тарифа300 балловСкидка на летний лагерь партнёра1 000 балловМерч клуба: блокнот и худи800 баллов",
+   "actions": [
+    "spend"
+   ]
+  },
+  {
+   "id": "sheet:benefits",
+   "kind": "sheet",
+   "name": "benefits",
+   "world": null,
+   "open_questions": 0,
+   "text": "",
+   "actions": []
+  },
+  {
+   "id": "sheet:privacy",
+   "kind": "sheet",
+   "name": "Что видит школа",
+   "world": null,
+   "open_questions": 0,
+   "text": "Имя и тарифИмя, тариф и возраст детейСейчас такТолько номер картыОтчёты тестов и контакты школа не видит никогда.",
+   "actions": []
+  },
+  {
+   "id": "sheet:kidCreate",
+   "kind": "sheet",
+   "name": "Аккаунт для Евы",
+   "world": null,
+   "open_questions": 1,
+   "text": "Телефон или почта ЕвыЕва получит ссылку на приложение. Отчёты тестов она увидит после вашего разрешения.?",
+   "actions": []
+  },
+  {
+   "id": "sheet:forWho",
+   "kind": "sheet",
+   "name": "Для кого подбор",
+   "world": null,
+   "open_questions": 0,
+   "text": "ЛЛев15 лет, 9 классЕЕва12 лет, 6 классМСДля себяВы, владелец тарифа",
+   "actions": [
+    "for-who"
+   ]
+  },
+  {
+   "id": "sheet:field",
+   "kind": "sheet",
+   "name": "field",
+   "world": null,
+   "open_questions": 0,
+   "text": "",
+   "actions": []
+  },
+  {
+   "id": "sheet:apply",
+   "kind": "sheet",
+   "name": "BSc Computer Science and Engineering",
+   "world": null,
+   "open_questions": 1,
+   "text": "TU Delft. Выберите, как двигаться дальше. Перейти на сайт вузаСайт откроется в новой вкладке, подборка останется здесь. Напомним о сроке. Подготовить заявку через портал гипотезаЦифровая копия анкеты. Заполните сами или с помощником. Подать с экспертом клубаЭксперт проверит документы и мотивационное письмо Услуги и пакеты?Поступление «под ключ», поступление плюс виза",
+   "actions": [
+    "af-start",
+    "jump",
+    "to-site"
+   ]
+  },
+  {
+   "id": "sheet:status",
+   "kind": "sheet",
+   "name": "Как продвигаются дела?",
+   "world": null,
+   "open_questions": 0,
+   "text": "TU Delft, BSc Computer Science and EngineeringГотовим заявкуПодал заявкуЗаписалсяПока думаюНе буду подавать",
+   "actions": [
+    "app-st"
+   ]
+  },
+  {
+   "id": "sheet:join",
+   "kind": "sheet",
+   "name": "Вступить в клуб",
+   "world": null,
+   "open_questions": 1,
+   "text": "Клуб пока принимает по приглашениям. Введите код от участника клуба.?Код приглашения",
+   "actions": []
+  },
+  {
+   "id": "sheet:topics",
+   "kind": "sheet",
+   "name": "Что обсудить",
+   "world": null,
+   "open_questions": 0,
+   "text": "Разобрать тесты Big Five и RIASECВыбрать страну и вузПодготовить мотивационное письмоПоговорить с психологомСоставить план к IELTSПодобрать школу или колледж",
+   "actions": [
+    "bk-topic"
+   ]
+  },
+  {
+   "id": "sheet:bkOpts",
+   "kind": "sheet",
+   "name": "Параметры записи",
+   "world": null,
+   "open_questions": 0,
+   "text": "Дата и времяБлижайшее времяЛДля когоЛев",
+   "actions": []
+  },
+  {
+   "id": "sheet:bkWhen",
+   "kind": "sheet",
+   "name": "bkWhen",
+   "world": null,
+   "open_questions": 1,
+   "text": "ноя27Когда удобно?Бесплатная отмена за 12 часов до начала?Сегодня27Завтра28Вс29Пн30Вт1Ср2Чт310:0011:0013:3015:0017:0018:0019:3020:00",
+   "actions": [
+    "bk-day",
+    "bk-time"
+   ]
+  },
+  {
+   "id": "sheet:bkWho",
+   "kind": "sheet",
+   "name": "Для кого запись",
+   "world": null,
+   "open_questions": 0,
+   "text": "Имя или телефонСемьяМСЯВы, владелец тарифаААнна С.Супруга, полный доступ к тарифуЛЛев15 лет, 9 классЕЕва12 лет, 6 классГруппыГрупп пока нет",
+   "actions": [
+    "bk-who"
+   ]
+  },
+  {
+   "id": "sheet:newContact",
+   "kind": "sheet",
+   "name": "Новый контакт",
+   "world": null,
+   "open_questions": 0,
+   "text": "ИмяТелефонЧеловек получит ссылку на сессию. Отчёты семьи он не увидит.",
+   "actions": []
+  },
+  {
+   "id": "sheet:enroll",
+   "kind": "sheet",
+   "name": "Кого записать",
+   "world": null,
+   "open_questions": 1,
+   "text": "ЛЛев15 лет, 9 классЕЕва12 лет, 6 классДата29 ноября, 11:006 декабря, 11:0013 декабря, 11:00Входит в тариф. В ноябре использовано 1 из 2 занятий.?",
+   "actions": [
+    "enr-d",
+    "enr-who"
+   ]
+  },
+  {
+   "id": "sheet:tourPick",
+   "kind": "sheet",
+   "name": "Куда пойдём?",
+   "world": null,
+   "open_questions": 0,
+   "text": "ГМеждународная школа «Горизонт»Дубай, школа, 11–18 летВКолледж «Вектор»Лондон, it-колледж, 16–19 летПШкола искусств «Палитра»Онлайн, кружки, 8–17 летЛЯзыковой лагерь «Линия»Мальта, лагерь, 12–17 лет",
+   "actions": [
+    "jump"
+   ]
+  },
+  {
+   "id": "sheet:tour",
+   "kind": "sheet",
+   "name": "Экскурсия: «Горизонт»",
+   "world": null,
+   "open_questions": 0,
+   "text": "Кто пойдётМСЯААннаЛЛевЕЕваКогда5 декабря, 10:006 декабря, 11:0012 декабря, 10:00По карте клуба бесплатно. На входе покажите QR.",
+   "actions": [
+    "tr-d",
+    "tr-who"
+   ]
+  },
+  {
+   "id": "sheet:evJoin",
+   "kind": "sheet",
+   "name": "Экскурсия",
+   "world": null,
+   "open_questions": 0,
+   "text": "Школа «Горизонт»Дубай, 5 декабря, 10:00. По карте клуба.",
+   "actions": []
+  },
+  {
+   "id": "sheet:payout",
+   "kind": "sheet",
+   "name": "Вывести деньги",
+   "world": null,
+   "open_questions": 1,
+   "text": "Сумма к выплате появится, когда утвердим ставки за сессии по подписке.?Карта •• 4417Выплата 5-го числа",
+   "actions": []
+  },
+  {
+   "id": "sheet:addSlots",
+   "kind": "sheet",
+   "name": "Открыть слоты",
+   "world": null,
+   "open_questions": 0,
+   "text": "Семьи увидят свободное время в вашей карточке.10:0011:0013:3015:0018:0019:3020:0021:00ПовторятьОдин разКаждую неделю",
+   "actions": []
+  },
+  {
+   "id": "sheet:eCourse",
+   "kind": "sheet",
+   "name": "Предложить курс",
+   "world": null,
+   "open_questions": 0,
+   "text": "НазваниеДля кого и в каком формате",
+   "actions": []
+  },
+  {
+   "id": "sheet:testPick",
+   "kind": "sheet",
+   "name": "Для кого тест",
+   "world": null,
+   "open_questions": 0,
+   "text": "ЛЛевПроходит RIASEC в своём приложенииЕЕваНачните со скрининга: 8 вопросов о ЕвеСкрининг проходите вы. Big Five и RIASEC ребёнок проходит сам, в своём приложении.",
+   "actions": [
+    "test-who"
+   ]
+  },
+  {
+   "id": "sheet:help",
+   "kind": "sheet",
+   "name": "Помощь",
+   "world": null,
+   "open_questions": 0,
+   "text": "Написать куратору клубаОтвечает в течение часаПоддержкаВопросы по оплате и доступу",
+   "actions": [
+    "jump"
+   ]
+  },
+  {
+   "id": "sheet:editMe",
+   "kind": "sheet",
+   "name": "editMe",
+   "world": null,
+   "open_questions": 0,
+   "text": "undefined",
+   "actions": []
+  },
+  {
+   "id": "sheet:region",
+   "kind": "sheet",
+   "name": "region",
+   "world": null,
+   "open_questions": 0,
+   "text": "",
+   "actions": []
+  },
+  {
+   "id": "sheet:pin",
+   "kind": "sheet",
+   "name": "Новый код-пароль",
+   "world": null,
+   "open_questions": 0,
+   "text": "Введите 4 цифры•• 1234567890⌫",
+   "actions": []
+  },
+  {
+   "id": "sheet:delAcc",
+   "kind": "sheet",
+   "name": "Удалить аккаунт?",
+   "world": null,
+   "open_questions": 0,
+   "text": "Удалим профиль семьи, отчёты детей, подборки и историю записей. Тариф отменится с 14 декабря. Это нельзя отменить.Перед удалением можно скачать данные в «Безопасность».",
+   "actions": []
+  },
+  {
+   "id": "sheet:addCard",
+   "kind": "sheet",
+   "name": "Новая карта",
+   "world": null,
+   "open_questions": 0,
+   "text": "Номер картыСрокCVCСпишем и вернём 1 £ для проверки.",
+   "actions": []
+  },
+  {
+   "id": "sheet:pausePlan",
+   "kind": "sheet",
+   "name": "Пауза тарифа",
+   "world": null,
+   "open_questions": 0,
+   "text": "Во время паузы тесты, записи и карта клуба недоступны. Отчёты и избранное сохранятся.Пауза на 1 месяцДо 14 январяПауза на 2 месяцаДо 14 февраляПауза доступна до двух месяцев в году.",
+   "actions": []
+  },
+  {
+   "id": "sheet:rmMember",
+   "kind": "sheet",
+   "name": "Убрать Льва из семьи?",
+   "world": null,
+   "open_questions": 0,
+   "text": "Лев потеряет доступ к тарифу «Семья». Отчёты детей останутся у вас.",
+   "actions": []
+  },
+  {
+   "id": "sheet:addChild",
+   "kind": "sheet",
+   "name": "Новый ребёнок",
+   "world": null,
+   "open_questions": 0,
+   "text": "ИмяВозраст1011121314151617Скрининг рассчитан на 12–17 лет.",
+   "actions": [
+    "kid-age"
+   ]
+  },
+  {
+   "id": "sheet:addAdult",
+   "kind": "sheet",
+   "name": "Второй взрослый",
+   "world": null,
+   "open_questions": 0,
+   "text": "ИмяТелефонВидит отчёты детейЗаписывается к экспертам",
+   "actions": []
+  },
+  {
+   "id": "sheet:filters",
+   "kind": "sheet",
+   "name": "Фильтры",
+   "world": null,
+   "open_questions": 0,
+   "text": "Бюджет на обучение в годЛюбойдо 20 000 £до 35 000 £до 50 000 £Рейтинг QSЛюбойТоп-50Топ-100Топ-300Бюджет считаем в фунтах по курсу на 25 ноября.",
+   "actions": [
+    "flt"
+   ]
+  },
+  {
+   "id": "sheet:sort",
+   "kind": "sheet",
+   "name": "Сортировка",
+   "world": null,
+   "open_questions": 0,
+   "text": "По сроку подачиСначала ближайшийСначала дешевлеПо стоимости обученияПо рейтингу QSСначала выше в рейтинге",
+   "actions": [
+    "sort"
+   ]
+  },
+  {
+   "id": "sheet:share",
+   "kind": "sheet",
+   "name": "Поделиться",
+   "world": null,
+   "open_questions": 0,
+   "text": "TU Delft, BSc Computer Science and EngineeringОтправить АннеАнна увидит в своём избранномОтправить ЛьвуЛев отметит, нравится лиСкопировать ссылкуTelegramWhatsApp",
+   "actions": []
+  },
+  {
+   "id": "sheet:site",
+   "kind": "sheet",
+   "name": "Сайт вуза",
+   "world": null,
+   "open_questions": 0,
+   "text": "Откроем официальный сайт в новой вкладке. Подборка и избранное останутся здесь.Когда вернётесь, спросим, как продвигаются дела, и напомним о сроке.",
+   "actions": []
+  },
+  {
+   "id": "sheet:pay",
+   "kind": "sheet",
+   "name": "pay",
+   "world": null,
+   "open_questions": 0,
+   "text": "",
+   "actions": []
+  },
+  {
+   "id": "sheet:resched",
+   "kind": "sheet",
+   "name": "Перенести запись",
+   "world": null,
+   "open_questions": 1,
+   "text": "Сейчас: 2 декабря, 19:30Сегодня27Завтра28Вс29Пн30Вт1Ср2Чт310:0011:0013:3015:0017:0018:0019:3020:00Перенос бесплатный, если до начала больше 12 часов.?",
+   "actions": [
+    "rs-day",
+    "rs-time"
+   ]
+  },
+  {
+   "id": "sheet:cancelBk",
+   "kind": "sheet",
+   "name": "Отменить запись?",
+   "world": null,
+   "open_questions": 1,
+   "text": "2 декабря, 19:30, Ирина Ковалёва.До начала больше 12 часов: отмена бесплатная. Разбор вернётся в лимит квартала.?",
+   "actions": []
+  },
+  {
+   "id": "sheet:rate",
+   "kind": "sheet",
+   "name": "Как прошла сессия?",
+   "world": null,
+   "open_questions": 0,
+   "text": "★★★★★Что понравилосьПонятно объясняетПодросток раскрылсяЧёткий план после встречиПунктуальноКомментарий для клуба",
+   "actions": [
+    "rt-n",
+    "rt-tag"
+   ]
+  },
+  {
+   "id": "sheet:attach",
+   "kind": "sheet",
+   "name": "Прикрепить",
+   "world": null,
+   "open_questions": 0,
+   "text": "Отчёт Big Five, ЛевСкрининг о ЛьвеТабель за 8 классФото с телефона",
+   "actions": [
+    "send-file"
+   ]
+  },
+  {
+   "id": "sheet:buyCourse",
+   "kind": "sheet",
+   "name": "Курс «Рисование и скетчинг»",
+   "world": null,
+   "open_questions": 1,
+   "text": "Стоимость курса? £?Скидка балламиДо 400 баллов, правила не утвержденыЧем оплатитьVisa •• 4417Основная, до 08/29Apple PayiPhone Максима",
+   "actions": []
+  },
+  {
+   "id": "sheet:pact",
+   "kind": "sheet",
+   "name": "pact",
+   "world": null,
+   "open_questions": 0,
+   "text": "",
+   "actions": []
+  },
+  {
+   "id": "sheet:planConfirm",
+   "kind": "sheet",
+   "name": "planConfirm",
+   "world": null,
+   "open_questions": 0,
+   "text": "",
+   "actions": []
+  },
+  {
+   "id": "sheet:privateReq",
+   "kind": "sheet",
+   "name": "Приглашение в Private",
+   "world": null,
+   "open_questions": 0,
+   "text": "Private открывается по приглашению. Куратор позвонит и расскажет, что входит.Что сейчас важнее всегоКогда удобно поговоритьУтромДнёмВечером",
+   "actions": []
+  },
+  {
+   "id": "sheet:propose",
+   "kind": "sheet",
+   "name": "Предложить другое время",
+   "world": null,
+   "open_questions": 0,
+   "text": "Семья выберет удобное из трёх вариантов.Пт 18:00Сб 10:00Сб 11:00Пн 17:00Пн 18:00Вт 19:30Ср 18:00Чт 10:00",
+   "actions": []
+  },
+  {
+   "id": "act:noop",
+   "kind": "action",
+   "name": "noop",
+   "action_kind": "system",
+   "opens_sheets": [],
+   "goes_to": [],
+   "data_nav": false,
+   "writes": [],
+   "labels": [
+    "Микрофон",
+    "Камера",
+    "Чат"
+   ],
+   "used_in": [
+    "view:classCall",
+    "sheet:addSlots",
+    "sheet:pin",
+    "sheet:pausePlan",
+    "sheet:addAdult",
+    "sheet:buyCourse",
+    "sheet:privateReq",
+    "sheet:propose"
+   ],
+   "src": "() => {}"
+  },
+  {
+   "id": "act:home",
+   "kind": "action",
+   "name": "home",
+   "action_kind": "navigate",
+   "opens_sheets": [],
+   "goes_to": [
+    "home"
+   ],
+   "data_nav": false,
+   "writes": [],
+   "labels": [],
+   "used_in": [],
+   "src": "() => { closeSheet(true); enter(\"root\", \"home\"); }"
+  },
+  {
+   "id": "act:back",
+   "kind": "action",
+   "name": "back",
+   "action_kind": "system",
+   "opens_sheets": [],
+   "goes_to": [],
+   "data_nav": false,
+   "writes": [],
+   "labels": [
+    "Назад",
+    "Закрыть",
+    "Назад к поиску"
+   ],
+   "used_in": [
+    "view:kidsAcc",
+    "view:plans",
+    "view:points",
+    "view:invites",
+    "view:card",
+    "view:search",
+    "view:proto",
+    "view:packs"
+   ],
+   "src": "() => { closeSheet(true); back(); }"
+  },
+  {
+   "id": "act:tab",
+   "kind": "action",
+   "name": "tab",
+   "action_kind": "navigate",
+   "opens_sheets": [],
+   "goes_to": [],
+   "data_nav": true,
+   "writes": [],
+   "labels": [
+    "Все",
+    "Записи",
+    "Войти"
+   ],
+   "used_in": [
+    "view:home",
+    "view:experts",
+    "view:eHome",
+    "view:gHome",
+    "view:gSearch",
+    "view:tHome",
+    "view:edu",
+    "view:program"
+   ],
+   "src": "d => { closeSheet(true); tab(d.v); }"
+  },
+  {
+   "id": "act:tab-root",
+   "kind": "action",
+   "name": "tab-root",
+   "action_kind": "navigate",
+   "opens_sheets": [],
+   "goes_to": [
+    "root"
+   ],
+   "data_nav": true,
+   "writes": [],
+   "labels": [
+    "Семья и доступ"
+   ],
+   "used_in": [
+    "view:profile"
+   ],
+   "src": "d => go(\"root\", d.v)"
+  },
+  {
+   "id": "act:tab-exp",
+   "kind": "action",
+   "name": "tab-exp",
+   "action_kind": "navigate",
+   "opens_sheets": [],
+   "goes_to": [
+    "experts"
+   ],
+   "data_nav": true,
+   "writes": [],
+   "labels": [
+    "Мои записи"
+   ],
+   "used_in": [
+    "view:bk",
+    "view:bkConfirm"
+   ],
+   "src": "d => go(\"experts\", d.v)"
+  },
+  {
+   "id": "act:jump",
+   "kind": "action",
+   "name": "jump",
+   "action_kind": "navigate",
+   "opens_sheets": [],
+   "goes_to": [],
+   "data_nav": true,
+   "writes": [],
+   "labels": [
+    "ГМеждународная школа «Горизонт»Дубай, школа, 11–18 лет",
+    "ВКолледж «Вектор»Лондон, it-колледж, 16–19 лет",
+    "ПШкола искусств «Палитра»Онлайн, кружки, 8–17 лет"
+   ],
+   "used_in": [
+    "view:home",
+    "view:services",
+    "view:family",
+    "view:club",
+    "view:card",
+    "view:search",
+    "view:orient",
+    "view:orientTests"
+   ],
+   "src": "d => go(d.w, d.v, d.p ? JSON.parse(d.p) : {})"
+  },
+  {
+   "id": "act:side-jump",
+   "kind": "action",
+   "name": "side-jump",
+   "action_kind": "navigate",
+   "opens_sheets": [],
+   "goes_to": [],
+   "data_nav": true,
+   "writes": [],
+   "labels": [
+    "Открыть",
+    "Главная",
+    "Поиск"
+   ],
+   "used_in": [
+    "view:proto"
+   ],
+   "src": "d => go(d.w, d.v, d.p ? JSON.parse(d.p) : {})"
+  },
+  {
+   "id": "act:profile",
+   "kind": "action",
+   "name": "profile",
+   "action_kind": "navigate",
+   "opens_sheets": [],
+   "goes_to": [
+    "profile"
+   ],
+   "data_nav": false,
+   "writes": [],
+   "labels": [
+    "МС"
+   ],
+   "used_in": [
+    "view:home",
+    "view:services",
+    "view:family",
+    "view:club",
+    "view:orient",
+    "view:orientTests",
+    "view:orientPacks",
+    "view:experts"
+   ],
+   "src": "() => { closeSheet(true); push(\"profile\"); }"
+  },
+  {
+   "id": "act:eProfile",
+   "kind": "action",
+   "name": "eProfile",
+   "action_kind": "navigate",
+   "opens_sheets": [],
+   "goes_to": [
+    "eProfile"
+   ],
+   "data_nav": false,
+   "writes": [],
+   "labels": [
+    "Витрина"
+   ],
+   "used_in": [
+    "view:eHome"
+   ],
+   "src": "() => { closeSheet(true); push(\"eProfile\"); }"
+  },
+  {
+   "id": "act:card",
+   "kind": "action",
+   "name": "card",
+   "action_kind": "navigate",
+   "opens_sheets": [],
+   "goes_to": [
+    "card"
+   ],
+   "data_nav": false,
+   "writes": [
+    "w"
+   ],
+   "labels": [
+    "Карта клуба",
+    "АфишаЭкскурсия в «Горизонт»5 декабря, 10:00, вся семьяПоказать карту",
+    "Показать QR"
+   ],
+   "used_in": [
+    "view:home",
+    "view:services",
+    "view:family",
+    "view:club",
+    "view:orient",
+    "view:orientTests",
+    "view:orientPacks",
+    "view:courses"
+   ],
+   "src": "() => { closeSheet(true); if (S.w === \"events\") tab(\"clubCard\"); else push(\"card\"); }"
+  },
+  {
+   "id": "act:search",
+   "kind": "action",
+   "name": "search",
+   "action_kind": "navigate",
+   "opens_sheets": [],
+   "goes_to": [
+    "search"
+   ],
+   "data_nav": false,
+   "writes": [],
+   "labels": [
+    "Вуз, программа или город",
+    "Клиенты и заявки",
+    "Поиск"
+   ],
+   "used_in": [
+    "view:home",
+    "view:services",
+    "view:family",
+    "view:club",
+    "view:orient",
+    "view:orientTests",
+    "view:orientPacks",
+    "view:experts"
+   ],
+   "src": "() => { closeSheet(true); push(\"search\"); }"
+  },
+  {
+   "id": "act:quick",
+   "kind": "action",
+   "name": "quick",
+   "action_kind": "open_sheet",
+   "opens_sheets": [
+    "quick"
+   ],
+   "goes_to": [],
+   "data_nav": false,
+   "writes": [],
+   "labels": [
+    "Быстрые действия",
+    "Ещё"
+   ],
+   "used_in": [
+    "view:home",
+    "view:services",
+    "view:family",
+    "view:club",
+    "view:orient",
+    "view:orientTests",
+    "view:orientPacks",
+    "view:courses"
+   ],
+   "src": "() => openSheet(\"quick\")"
+  },
+  {
+   "id": "act:sheet",
+   "kind": "action",
+   "name": "sheet",
+   "action_kind": "system",
+   "opens_sheets": [],
+   "goes_to": [],
+   "data_nav": false,
+   "writes": [],
+   "labels": [
+    "Узнать",
+    "ОткудаДубай",
+    "КудаВеликобритания"
+   ],
+   "used_in": [
+    "view:home",
+    "view:services",
+    "view:family",
+    "view:kidsAcc",
+    "view:points",
+    "view:invites",
+    "view:card",
+    "view:orient"
+   ],
+   "src": "d => openSheet(d.s, Object.assign({}, d))"
+  },
+  {
+   "id": "act:sh-close",
+   "kind": "action",
+   "name": "sh-close",
+   "action_kind": "system",
+   "opens_sheets": [],
+   "goes_to": [],
+   "data_nav": false,
+   "writes": [],
+   "labels": [],
+   "used_in": [],
+   "src": "() => closeSheet(true)"
+  },
+  {
+   "id": "act:sh-back",
+   "kind": "action",
+   "name": "sh-back",
+   "action_kind": "system",
+   "opens_sheets": [],
+   "goes_to": [],
+   "data_nav": false,
+   "writes": [],
+   "labels": [],
+   "used_in": [],
+   "src": "() => closeSheet()"
+  },
+  {
+   "id": "act:ov",
+   "kind": "action",
+   "name": "ov",
+   "action_kind": "system",
+   "opens_sheets": [],
+   "goes_to": [],
+   "data_nav": false,
+   "writes": [],
+   "labels": [],
+   "used_in": [],
+   "src": "(d, el, ev) => { if (ev.target === el) closeSheet(true); }"
+  },
+  {
+   "id": "act:toast",
+   "kind": "action",
+   "name": "toast",
+   "action_kind": "system",
+   "opens_sheets": [],
+   "goes_to": [],
+   "data_nav": false,
+   "writes": [],
+   "labels": [
+    "Поделиться",
+    "Добавить в Wallet",
+    "Пауза"
+   ],
+   "used_in": [
+    "view:card",
+    "view:eSession",
+    "view:security",
+    "view:receipt",
+    "view:helpc",
+    "view:docView",
+    "view:tHome",
+    "view:screenResult"
+   ],
+   "src": "d => { if (d.close) closeSheet(true); toast(d.t); }"
+  },
+  {
+   "id": "act:toast-act",
+   "kind": "action",
+   "name": "toast-act",
+   "action_kind": "system",
+   "opens_sheets": [],
+   "goes_to": [],
+   "data_nav": false,
+   "writes": [],
+   "labels": [],
+   "used_in": [],
+   "src": "() => { $(\"#toastRoot\").innerHTML = \"\"; if (toastFn) toastFn(); }"
+  },
+  {
+   "id": "act:q",
+   "kind": "action",
+   "name": "q",
+   "action_kind": "system",
+   "opens_sheets": [],
+   "goes_to": [],
+   "data_nav": false,
+   "writes": [],
+   "labels": [
+    "?"
+   ],
+   "used_in": [
+    "view:home",
+    "view:services",
+    "view:kidsAcc",
+    "view:club",
+    "view:plans",
+    "view:points",
+    "view:invites",
+    "view:orient"
+   ],
+   "src": "d => toast(\"Не решено. \" + (Q[d.k] || \"\"))"
+  },
+  {
+   "id": "act:help",
+   "kind": "action",
+   "name": "help",
+   "action_kind": "open_sheet",
+   "opens_sheets": [
+    "help"
+   ],
+   "goes_to": [],
+   "data_nav": false,
+   "writes": [],
+   "labels": [
+    "Помощь"
+   ],
+   "used_in": [
+    "view:activity",
+    "view:actDetail"
+   ],
+   "src": "() => openSheet(\"help\")"
+  },
+  {
+   "id": "act:member",
+   "kind": "action",
+   "name": "member",
+   "action_kind": "navigate",
+   "opens_sheets": [],
+   "goes_to": [
+    "member"
+   ],
+   "data_nav": false,
+   "writes": [],
+   "labels": [
+    "МСМаксим С. (вы)Вы, владелец тарифа",
+    "ААнна С.Супруга, полный доступ к тарифу",
+    "ЛЛев15 лет, 9 классСвой аккаунт"
+   ],
+   "used_in": [
+    "view:home",
+    "view:family",
+    "view:member"
+   ],
+   "src": "d => go(\"root\", \"member\", {id: d.id})"
+  },
+  {
+   "id": "act:acc-member",
+   "kind": "action",
+   "name": "acc-member",
+   "action_kind": "navigate",
+   "opens_sheets": [],
+   "goes_to": [
+    "member"
+   ],
+   "data_nav": false,
+   "writes": [],
+   "labels": [
+    "ААннаПолный доступ к тарифу",
+    "ЛЛев, 15 летДетский аккаунт",
+    "ЕЕва, 12 летАккаунта нет"
+   ],
+   "used_in": [
+    "sheet:accounts"
+   ],
+   "src": "d => go(\"root\", \"member\", {id: d.id})"
+  },
+  {
+   "id": "act:act",
+   "kind": "action",
+   "name": "act",
+   "action_kind": "navigate",
+   "opens_sheets": [],
+   "goes_to": [
+    "actDetail"
+   ],
+   "data_nav": false,
+   "writes": [
+    "acts"
+   ],
+   "labels": [
+    "Рисование и скетчингЕва, пробное занятиеСостоялось",
+    "Сохранили подборкуIT, Великобритания, 2029: 4 программы",
+    "Тест Big FiveЛевОтчёт готов"
+   ],
+   "used_in": [
+    "view:home",
+    "view:activity",
+    "view:actDetail"
+   ],
+   "src": "d => { const a = S.acts.find(x => x.id === d.id); if (a && a.go) go(a.go[0], a.go[1], a.go[2] || {}); else go(\"root\", \"actDetail\", {id: d.id}); }"
+  },
+  {
+   "id": "act:act-tab",
+   "kind": "action",
+   "name": "act-tab",
+   "action_kind": "navigate",
+   "opens_sheets": [],
+   "goes_to": [],
+   "data_nav": true,
+   "writes": [
+    "actTab"
+   ],
+   "labels": [
+    "Все",
+    "Профориентация",
+    "Обучение"
+   ],
+   "used_in": [
+    "view:activity",
+    "view:actDetail"
+   ],
+   "src": "d => { S.actTab = d.v; rerender(); }"
+  },
+  {
+   "id": "act:remind",
+   "kind": "action",
+   "name": "remind",
+   "action_kind": "system",
+   "opens_sheets": [],
+   "goes_to": [],
+   "data_nav": false,
+   "writes": [],
+   "labels": [
+    "Напомнить Льву",
+    "ПрофориентацияЛев проходит тест RIASECОсталась последняя часть из трёхНапомнить "
+   ],
+   "used_in": [
+    "view:home",
+    "view:orient",
+    "view:riasec"
+   ],
+   "src": "d => toast(\"Отправили \" + FAM[d.id].d + \" напоминание о тесте RIASEC\")"
+  },
+  {
+   "id": "act:test-start",
+   "kind": "action",
+   "name": "test-start",
+   "action_kind": "open_sheet",
+   "opens_sheets": [
+    "testPick"
+   ],
+   "goes_to": [],
+   "data_nav": false,
+   "writes": [],
+   "labels": [
+    "Тест ребёнку",
+    "Пройти тест",
+    "Тест или скрининг ребёнку"
+   ],
+   "used_in": [
+    "view:home",
+    "view:orient",
+    "sheet:quick"
+   ],
+   "src": "() => openSheet(\"testPick\")"
+  },
+  {
+   "id": "act:test-who",
+   "kind": "action",
+   "name": "test-who",
+   "action_kind": "navigate",
+   "opens_sheets": [],
+   "goes_to": [
+    "screening"
+   ],
+   "data_nav": false,
+   "writes": [],
+   "labels": [
+    "ЛЛевПроходит RIASEC в своём приложении",
+    "ЕЕваНачните со скрининга: 8 вопросов о Еве"
+   ],
+   "used_in": [
+    "sheet:testPick"
+   ],
+   "src": "d => { closeSheet(true); if (d.id === \"lev\") toast(\"Лев проходит тест сам. Отправили ему напоминание\"); else go(\"orient\", \"screening\", {who: \"eva\"}); }"
+  },
+  {
+   "id": "act:promo-off",
+   "kind": "action",
+   "name": "promo-off",
+   "action_kind": "state",
+   "opens_sheets": [],
+   "goes_to": [],
+   "data_nav": false,
+   "writes": [
+    "promoOff"
+   ],
+   "labels": [
+    "Скрыть"
+   ],
+   "used_in": [
+    "view:home"
+   ],
+   "src": "() => { S.promoOff = true; rerender(); }"
+  },
+  {
+   "id": "act:kid-off",
+   "kind": "action",
+   "name": "kid-off",
+   "action_kind": "state",
+   "opens_sheets": [],
+   "goes_to": [],
+   "data_nav": false,
+   "writes": [
+    "kidPromoOff"
+   ],
+   "labels": [
+    "Скрыть"
+   ],
+   "used_in": [
+    "view:family",
+    "view:member"
+   ],
+   "src": "() => { S.kidPromoOff = true; rerender(); }"
+  },
+  {
+   "id": "act:kid-off-back",
+   "kind": "action",
+   "name": "kid-off-back",
+   "action_kind": "state",
+   "opens_sheets": [],
+   "goes_to": [],
+   "data_nav": false,
+   "writes": [
+    "kidPromoOff"
+   ],
+   "labels": [
+    "Скрыть"
+   ],
+   "used_in": [
+    "view:kidsAcc"
+   ],
+   "src": "() => { S.kidPromoOff = true; back(); }"
+  },
+  {
+   "id": "act:kid-create",
+   "kind": "action",
+   "name": "kid-create",
+   "action_kind": "system",
+   "opens_sheets": [],
+   "goes_to": [],
+   "data_nav": false,
+   "writes": [],
+   "labels": [],
+   "used_in": [],
+   "src": "() => { FAM.eva.acc = true; closeSheet(true); toast(\"Отправили Еве приглашение в приложение\"); rerender(); }"
+  },
+  {
+   "id": "act:setup-open",
+   "kind": "action",
+   "name": "setup-open",
+   "action_kind": "state",
+   "opens_sheets": [],
+   "goes_to": [],
+   "data_nav": false,
+   "writes": [
+    "setup"
+   ],
+   "labels": [],
+   "used_in": [],
+   "src": "() => { S.setup = \"open\"; rerender(); }"
+  },
+  {
+   "id": "act:setup-mini",
+   "kind": "action",
+   "name": "setup-mini",
+   "action_kind": "state",
+   "opens_sheets": [],
+   "goes_to": [],
+   "data_nav": false,
+   "writes": [
+    "setup"
+   ],
+   "labels": [
+    "Свернуть"
+   ],
+   "used_in": [
+    "view:home"
+   ],
+   "src": "() => { S.setup = \"mini\"; rerender(); }"
+  },
+  {
+   "id": "act:plan-tab",
+   "kind": "action",
+   "name": "plan-tab",
+   "action_kind": "state",
+   "opens_sheets": [],
+   "goes_to": [],
+   "data_nav": false,
+   "writes": [
+    "planTab"
+   ],
+   "labels": [
+    "Старт",
+    "Клуб",
+    "Семья"
+   ],
+   "used_in": [
+    "view:plans",
+    "view:gPlans"
+   ],
+   "src": "d => { cur().p.k = d.k; S.planTab = d.k; rerender(); }"
+  },
+  {
+   "id": "act:plan-go",
+   "kind": "action",
+   "name": "plan-go",
+   "action_kind": "system",
+   "opens_sheets": [],
+   "goes_to": [],
+   "data_nav": false,
+   "writes": [],
+   "labels": [],
+   "used_in": [],
+   "src": "d => openSheet(d.k === \"private\" ? \"privateReq\" : \"planConfirm\", {k: d.k})"
+  },
+  {
+   "id": "act:role",
+   "kind": "action",
+   "name": "role",
+   "action_kind": "system",
+   "opens_sheets": [],
+   "goes_to": [],
+   "data_nav": false,
+   "writes": [],
+   "labels": [
+    "Личный",
+    "Перейти в личный аккаунтСемья, тариф «Семья»",
+    "Аккаунт экспертаЗаявки, календарь, клиенты, выплаты"
+   ],
+   "used_in": [
+    "view:eProfile",
+    "view:profile",
+    "sheet:accounts"
+   ],
+   "src": "d => { _role(d); }"
+  },
+  {
+   "id": "act:side-role",
+   "kind": "action",
+   "name": "side-role",
+   "action_kind": "system",
+   "opens_sheets": [],
+   "goes_to": [],
+   "data_nav": false,
+   "writes": [],
+   "labels": [
+    "Родитель",
+    "Эксперт",
+    "Подросток"
+   ],
+   "used_in": [
+    "view:proto"
+   ],
+   "src": "d => ACT.role(d)"
+  },
+  {
+   "id": "act:variant",
+   "kind": "action",
+   "name": "variant",
+   "action_kind": "navigate",
+   "opens_sheets": [],
+   "goes_to": [],
+   "data_nav": true,
+   "writes": [
+    "bk",
+    "variant"
+   ],
+   "labels": [
+    "A: как такси",
+    "B: по шагам"
+   ],
+   "used_in": [
+    "view:bk",
+    "view:bkConfirm"
+   ],
+   "src": "d => { S.variant = d.v; if (S.bk) S.bk.step = 1; rerender(); }"
+  },
+  {
+   "id": "act:side-variant",
+   "kind": "action",
+   "name": "side-variant",
+   "action_kind": "navigate",
+   "opens_sheets": [],
+   "goes_to": [],
+   "data_nav": true,
+   "writes": [
+    "bk",
+    "variant"
+   ],
+   "labels": [
+    "A: как такси",
+    "B: по шагам"
+   ],
+   "used_in": [
+    "view:proto"
+   ],
+   "src": "d => { S.variant = d.v; if (S.bk) S.bk.step = 1; if ([\"bk\"].includes(cur().v)) rerender(); else syncSide(); }"
+  },
+  {
+   "id": "act:interest",
+   "kind": "action",
+   "name": "interest",
+   "action_kind": "commit_free",
+   "opens_sheets": [],
+   "goes_to": [],
+   "data_nav": true,
+   "writes": [
+    "interest"
+   ],
+   "labels": [],
+   "used_in": [],
+   "src": "d => { S.interest[d.k] = d.v; paintSheets(); toast(d.v === \"want\" ? \"Отметили интерес. Напишем, когда запустим\" : \"Передали команде. Свяжемся с вами\"); }"
+  },
+  {
+   "id": "act:invite-send",
+   "kind": "action",
+   "name": "invite-send",
+   "action_kind": "commit_free",
+   "opens_sheets": [],
+   "goes_to": [],
+   "data_nav": false,
+   "writes": [
+    "invited",
+    "invitesLeft",
+    "setupDone"
+   ],
+   "labels": [
+    "Скопировать ссылку",
+    "Отправить в Telegram",
+    "Отправить в WhatsApp"
+   ],
+   "used_in": [
+    "sheet:invite"
+   ],
+   "src": "d => { if (S.invitesLeft <= 0) { closeSheet(true); toast(\"Приглашения на ноябрь закончились\"); return; } S.invitesLeft--; S.setupDone.invite = true; S.invited.unshift({n: \"Новый друг\", s: \"Приглашение отправлено сегодня\", st: \"wait\"}); addAct({svc: \"club\", t: "
+  },
+  {
+   "id": "act:spend",
+   "kind": "action",
+   "name": "spend",
+   "action_kind": "commit_paid",
+   "opens_sheets": [],
+   "goes_to": [],
+   "data_nav": true,
+   "writes": [
+    "points"
+   ],
+   "labels": [
+    "Скидка на консультацию эксперта500 баллов",
+    "Занятие в кружке сверх тарифа300 баллов",
+    "Скидка на летний лагерь партнёра1 000 баллов"
+   ],
+   "used_in": [
+    "sheet:spend"
+   ],
+   "src": "d => { S.points -= Number(d.v); addAct({g: \"2026-11-27\", svc: \"club\", t: d.t, s: \"Списали баллы\", val: \"−\" + num(d.v)}); closeSheet(true); toast(\"Списали \" + num(d.v) + \" баллов\"); rerender(); }"
+  },
+  {
+   "id": "act:login",
+   "kind": "action",
+   "name": "login",
+   "action_kind": "navigate",
+   "opens_sheets": [],
+   "goes_to": [
+    "home"
+   ],
+   "data_nav": false,
+   "writes": [
+    "role"
+   ],
+   "labels": [
+    "Получить код и войти"
+   ],
+   "used_in": [
+    "view:gJoin"
+   ],
+   "src": "() => { closeSheet(true); S.role = \"parent\"; enter(\"root\", \"home\"); toast(\"С возвращением, Максим\"); }"
+  },
+  {
+   "id": "act:for-who",
+   "kind": "action",
+   "name": "for-who",
+   "action_kind": "commit_free",
+   "opens_sheets": [],
+   "goes_to": [],
+   "data_nav": false,
+   "writes": [
+    "edu"
+   ],
+   "labels": [
+    "ЛЛев15 лет, 9 класс",
+    "ЕЕва12 лет, 6 класс",
+    "МСДля себяВы, владелец тарифа"
+   ],
+   "used_in": [
+    "sheet:forWho"
+   ],
+   "src": "d => { S.edu.who = d.id; closeSheet(true); rerender(); }"
+  },
+  {
+   "id": "act:edu-d",
+   "kind": "action",
+   "name": "edu-d",
+   "action_kind": "commit_free",
+   "opens_sheets": [],
+   "goes_to": [],
+   "data_nav": true,
+   "writes": [
+    "edu"
+   ],
+   "labels": [
+    "Вузы",
+    "Колледжи",
+    "Короткие программы"
+   ],
+   "used_in": [
+    "view:gSearch",
+    "view:edu",
+    "view:program"
+   ],
+   "src": "d => { S.edu.d = d.v; if (d.v !== \"kp\") S.edu.fmt = \"\"; if (d.v === \"col\" && S.edu.dir === \"design\") S.edu.dir = \"any\"; rerender(); }"
+  },
+  {
+   "id": "act:edu-set",
+   "kind": "action",
+   "name": "edu-set",
+   "action_kind": "commit_free",
+   "opens_sheets": [],
+   "goes_to": [],
+   "data_nav": true,
+   "writes": [
+    "edu"
+   ],
+   "labels": [],
+   "used_in": [],
+   "src": "d => { S.edu[d.k] = d.v; closeSheet(true); rerender(); }"
+  },
+  {
+   "id": "act:edu-search",
+   "kind": "action",
+   "name": "edu-search",
+   "action_kind": "commit_free",
+   "opens_sheets": [],
+   "goes_to": [
+    "eduResults"
+   ],
+   "data_nav": false,
+   "writes": [
+    "edu"
+   ],
+   "labels": [
+    "Найти колледжи"
+   ],
+   "used_in": [
+    "view:gSearch",
+    "view:edu",
+    "view:program"
+   ],
+   "src": "d => { S.edu.fit = null; push(\"eduResults\", {}); }"
+  },
+  {
+   "id": "act:edu-saved",
+   "kind": "action",
+   "name": "edu-saved",
+   "action_kind": "commit_free",
+   "opens_sheets": [],
+   "goes_to": [
+    "eduResults"
+   ],
+   "data_nav": false,
+   "writes": [
+    "edu"
+   ],
+   "labels": [
+    "Колледжи, Великобритания4 программы",
+    "IT, Великобритания, 20291 программа"
+   ],
+   "used_in": [
+    "view:edu",
+    "view:program"
+   ],
+   "src": "d => { const x = S.edu.saved[Number(d.i)]; Object.assign(S.edu, {d: \"vuz\", dir: \"any\", to: \"any\", fmt: \"\", budget: 0, qs: 0, fit: null}, x.q); go(\"edu\", \"eduResults\", {}); }"
+  },
+  {
+   "id": "act:edu-pop",
+   "kind": "action",
+   "name": "edu-pop",
+   "action_kind": "commit_free",
+   "opens_sheets": [],
+   "goes_to": [],
+   "data_nav": true,
+   "writes": [
+    "edu"
+   ],
+   "labels": [
+    "Вузы",
+    "Колледжи",
+    "Лето"
+   ],
+   "used_in": [
+    "view:edu",
+    "view:program"
+   ],
+   "src": "d => { S.edu.pop = d.v; rerender(); }"
+  },
+  {
+   "id": "act:edu-fit",
+   "kind": "action",
+   "name": "edu-fit",
+   "action_kind": "commit_free",
+   "opens_sheets": [],
+   "goes_to": [],
+   "data_nav": true,
+   "writes": [
+    "edu"
+   ],
+   "labels": [
+    "Да",
+    "Нет"
+   ],
+   "used_in": [
+    "view:eduResults"
+   ],
+   "src": "d => { S.edu.fit = d.v; rerender(); }"
+  },
+  {
+   "id": "act:edu-save",
+   "kind": "action",
+   "name": "edu-save",
+   "action_kind": "commit_free",
+   "opens_sheets": [],
+   "goes_to": [],
+   "data_nav": false,
+   "writes": [
+    "edu"
+   ],
+   "labels": [],
+   "used_in": [],
+   "src": "() => { const e = S.edu, n = [e.d === \"col\" ? \"Колледжи\" : e.d === \"kp\" ? \"Лето\" : fv(\"dir\"), e.to === \"any\" ? \"любая страна\" : TO[e.to], e.d === \"vuz\" ? e.year : \"\"].filter(Boolean).join(\", \"); S.edu.saved.unshift({n, q: {d: e.d, to: e.to, dir: e.dir, year: e"
+  },
+  {
+   "id": "act:edu-relax",
+   "kind": "action",
+   "name": "edu-relax",
+   "action_kind": "commit_free",
+   "opens_sheets": [],
+   "goes_to": [],
+   "data_nav": false,
+   "writes": [
+    "edu"
+   ],
+   "labels": [],
+   "used_in": [],
+   "src": "d => { S.edu[d.k] = \"any\"; rerender(); }"
+  },
+  {
+   "id": "act:fav",
+   "kind": "action",
+   "name": "fav",
+   "action_kind": "commit_free",
+   "opens_sheets": [],
+   "goes_to": [
+    "eduSaved"
+   ],
+   "data_nav": true,
+   "writes": [
+    "edu",
+    "role"
+   ],
+   "labels": [
+    "В избранное"
+   ],
+   "used_in": [
+    "view:eduResults"
+   ],
+   "src": "d => { const f = S.edu.favs, i = f.indexOf(d.id); if (i < 0) { f.push(d.id); S.edu.alerts[d.id] = true; if (S.role === \"guest\") toast(\"Сохранили на этом устройстве. Войдите, чтобы не потерять\"); else toast(\"Сохранено. Напомним о сроке подачи\", \"Избранное\", () "
+  },
+  {
+   "id": "act:cmp",
+   "kind": "action",
+   "name": "cmp",
+   "action_kind": "commit_free",
+   "opens_sheets": [],
+   "goes_to": [
+    "eduCompare"
+   ],
+   "data_nav": true,
+   "writes": [
+    "edu"
+   ],
+   "labels": [
+    "Сравнить",
+    "Убрать"
+   ],
+   "used_in": [
+    "view:eduResults",
+    "view:eduCompare"
+   ],
+   "src": "d => { const c = S.edu.cmp, i = c.indexOf(d.id); if (i < 0) { if (c.length >= 5) { toast(\"Сравнить можно до 5 вариантов\"); return; } c.push(d.id); toast(\"В сравнении \" + c.length + \" из 5\", c.length >= 2 ? \"Сравнить\" : \"\", c.length >= 2 ? () => go(\"edu\", \"eduC"
+  },
+  {
+   "id": "act:apply",
+   "kind": "action",
+   "name": "apply",
+   "action_kind": "open_sheet",
+   "opens_sheets": [
+    "apply",
+    "join"
+   ],
+   "goes_to": [],
+   "data_nav": false,
+   "writes": [
+    "role"
+   ],
+   "labels": [
+    "Подать заявку"
+   ],
+   "used_in": [
+    "view:eduResults"
+   ],
+   "src": "d => { if (S.role === \"guest\") { openSheet(\"join\"); return; } openSheet(\"apply\", {id: d.id}); }"
+  },
+  {
+   "id": "act:to-site",
+   "kind": "action",
+   "name": "to-site",
+   "action_kind": "open_sheet",
+   "opens_sheets": [
+    "status"
+   ],
+   "goes_to": [],
+   "data_nav": false,
+   "writes": [],
+   "labels": [
+    "Перейти на сайт вузаСайт откроется в новой вкладке, подборка останется здесь. На"
+   ],
+   "used_in": [
+    "sheet:apply"
+   ],
+   "src": "d => { closeSheet(true); toast(\"Сайт вуза открылся бы в новой вкладке. Вы вернулись\"); openSheet(\"status\", {id: d.id}); }"
+  },
+  {
+   "id": "act:pseudo",
+   "kind": "action",
+   "name": "pseudo",
+   "action_kind": "commit_free",
+   "opens_sheets": [],
+   "goes_to": [
+    "eduApps"
+   ],
+   "data_nav": false,
+   "writes": [
+    "edu"
+   ],
+   "labels": [],
+   "used_in": [],
+   "src": "d => { if (!S.edu.apps.some(a => a.id === d.id)) S.edu.apps.unshift({id: d.id, st: \"Готовим заявку\"}); const p = PR.find(x => x.id === d.id); addAct({svc: \"edu\", t: p.uni, s: \"Заявка через портал\", st: \"Готовим заявку\", stc: \"blue\", go: [\"edu\", \"eduApps\"]}); c"
+  },
+  {
+   "id": "act:app-st",
+   "kind": "action",
+   "name": "app-st",
+   "action_kind": "commit_free",
+   "opens_sheets": [],
+   "goes_to": [
+    "eduApps"
+   ],
+   "data_nav": true,
+   "writes": [
+    "edu"
+   ],
+   "labels": [
+    "Готовим заявку",
+    "Подал заявку",
+    "Записался"
+   ],
+   "used_in": [
+    "sheet:status"
+   ],
+   "src": "d => { let a = S.edu.apps.find(x => x.id === d.id); if (!a) { a = {id: d.id, st: d.v}; S.edu.apps.unshift(a); } a.st = d.v; closeSheet(true); toast(\"Статус: \" + d.v.toLowerCase(), \"Заявки\", () => go(\"edu\", \"eduApps\")); rerender(); }"
+  },
+  {
+   "id": "act:alert",
+   "kind": "action",
+   "name": "alert",
+   "action_kind": "commit_free",
+   "opens_sheets": [],
+   "goes_to": [],
+   "data_nav": false,
+   "writes": [
+    "edu"
+   ],
+   "labels": [],
+   "used_in": [],
+   "src": "d => { S.edu.alerts[d.id] = !S.edu.alerts[d.id]; rerender(); }"
+  },
+  {
+   "id": "act:wait",
+   "kind": "action",
+   "name": "wait",
+   "action_kind": "commit_free",
+   "opens_sheets": [],
+   "goes_to": [],
+   "data_nav": true,
+   "writes": [
+    "edu"
+   ],
+   "labels": [
+    "Встать в лист ожидания",
+    "Узнать цену первым",
+    "Вы в листе ожидания"
+   ],
+   "used_in": [
+    "view:orientPacks",
+    "view:packs",
+    "view:savedList"
+   ],
+   "src": "d => { const w = S.edu.wait, i = w.indexOf(d.v); if (i < 0) { w.push(d.v); toast(\"Вы в листе ожидания. Напишем, когда появится\"); } else { w.splice(i, 1); toast(\"Убрали из листа ожидания\"); } rerender(); }"
+  },
+  {
+   "id": "act:bk-start",
+   "kind": "action",
+   "name": "bk-start",
+   "action_kind": "system",
+   "opens_sheets": [],
+   "goes_to": [],
+   "data_nav": false,
+   "writes": [],
+   "labels": [
+    "Записаться к эксперту",
+    "Мотивационное письмо с экспертомОльга Нестерова, ближайшее в понедельник",
+    "К эксперту"
+   ],
+   "used_in": [
+    "view:home",
+    "view:experts",
+    "view:eduCompare",
+    "view:eduApps",
+    "view:appDetail",
+    "view:appForm",
+    "view:expert",
+    "view:bookings"
+   ],
+   "src": "d => startBk(d)"
+  },
+  {
+   "id": "act:bk-f",
+   "kind": "action",
+   "name": "bk-f",
+   "action_kind": "navigate",
+   "opens_sheets": [],
+   "goes_to": [],
+   "data_nav": true,
+   "writes": [
+    "bk"
+   ],
+   "labels": [
+    "Предложено",
+    "Избранные",
+    "Профориентация"
+   ],
+   "used_in": [
+    "view:bk",
+    "view:bkConfirm"
+   ],
+   "src": "d => { S.bk.f = d.v; rerender(); }"
+  },
+  {
+   "id": "act:bk-exp",
+   "kind": "action",
+   "name": "bk-exp",
+   "action_kind": "navigate",
+   "opens_sheets": [],
+   "goes_to": [
+    "bkConfirm"
+   ],
+   "data_nav": false,
+   "writes": [
+    "bk"
+   ],
+   "labels": [
+    "ИКИрина КовалёваПрофориентологСегодня, 19:30",
+    "ДАДмитрий АрсеньевПоступление в ВеликобританиюЗавтра, 11:00",
+    "МЛМария ЛебедеваПодростковый психологСб, 10:00"
+   ],
+   "used_in": [
+    "view:bk",
+    "view:bkConfirm"
+   ],
+   "src": "d => { S.bk.exp = d.id; _push(\"bkConfirm\", {}); }"
+  },
+  {
+   "id": "act:bk-auto",
+   "kind": "action",
+   "name": "bk-auto",
+   "action_kind": "navigate",
+   "opens_sheets": [],
+   "goes_to": [
+    "bkConfirm"
+   ],
+   "data_nav": false,
+   "writes": [
+    "bk"
+   ],
+   "labels": [
+    "ЭкспертВыберите ниже или доверьте нам",
+    "Подобрать эксперта за меня"
+   ],
+   "used_in": [
+    "view:bk",
+    "view:bkConfirm"
+   ],
+   "src": "() => { const e = bkExperts()[0]; S.bk.exp = e.id; _push(\"bkConfirm\", {}); toast(\"Подобрали: \" + e.n); }"
+  },
+  {
+   "id": "act:bk-who",
+   "kind": "action",
+   "name": "bk-who",
+   "action_kind": "state",
+   "opens_sheets": [],
+   "goes_to": [],
+   "data_nav": false,
+   "writes": [
+    "bk",
+    "sheets"
+   ],
+   "labels": [
+    "МСЯВы, владелец тарифа",
+    "ААнна С.Супруга, полный доступ к тарифу",
+    "ЛЛев15 лет, 9 класс"
+   ],
+   "used_in": [
+    "sheet:bkWho"
+   ],
+   "src": "d => { S.bk.who = d.id; if (d.close) closeSheet(); if (S.sheets.length) paintSheets(); rerender(); }"
+  },
+  {
+   "id": "act:bk-topic",
+   "kind": "action",
+   "name": "bk-topic",
+   "action_kind": "state",
+   "opens_sheets": [],
+   "goes_to": [],
+   "data_nav": false,
+   "writes": [
+    "bk"
+   ],
+   "labels": [
+    "Разобрать тесты Big Five и RIASEC",
+    "Выбрать страну и вуз",
+    "Подготовить мотивационное письмо"
+   ],
+   "used_in": [
+    "sheet:topics"
+   ],
+   "src": "d => { S.bk.topic = d.k; if (d.close) closeSheet(); rerender(); }"
+  },
+  {
+   "id": "act:bk-step",
+   "kind": "action",
+   "name": "bk-step",
+   "action_kind": "state",
+   "opens_sheets": [],
+   "goes_to": [],
+   "data_nav": false,
+   "writes": [
+    "bk"
+   ],
+   "labels": [],
+   "used_in": [],
+   "src": "d => { const s = S.bk.step + Number(d.d); if (s < 1) { back(); return; } if (s > 4) return; S.bk.step = s; render(\"new\"); }"
+  },
+  {
+   "id": "act:bk-soon",
+   "kind": "action",
+   "name": "bk-soon",
+   "action_kind": "state",
+   "opens_sheets": [],
+   "goes_to": [],
+   "data_nav": false,
+   "writes": [
+    "bk",
+    "sheets"
+   ],
+   "labels": [],
+   "used_in": [],
+   "src": "d => { S.bk.day = null; S.bk.time = null; if (d.close) closeSheet(); if (S.sheets.length) paintSheets(); rerender(); }"
+  },
+  {
+   "id": "act:bk-day",
+   "kind": "action",
+   "name": "bk-day",
+   "action_kind": "state",
+   "opens_sheets": [],
+   "goes_to": [],
+   "data_nav": false,
+   "writes": [
+    "bk",
+    "sheets"
+   ],
+   "labels": [
+    "Сегодня27",
+    "Завтра28",
+    "Вс29"
+   ],
+   "used_in": [
+    "sheet:bkWhen"
+   ],
+   "src": "d => { S.bk.day = d.k; S.bk.time = null; if (S.sheets.length) paintSheets(); else rerender(); }"
+  },
+  {
+   "id": "act:bk-time",
+   "kind": "action",
+   "name": "bk-time",
+   "action_kind": "state",
+   "opens_sheets": [],
+   "goes_to": [],
+   "data_nav": false,
+   "writes": [
+    "bk",
+    "sheets"
+   ],
+   "labels": [
+    "10:00",
+    "11:00",
+    "13:30"
+   ],
+   "used_in": [
+    "sheet:bkWhen"
+   ],
+   "src": "d => { if (!S.bk.day) S.bk.day = \"d27\"; S.bk.time = d.t; if (S.sheets.length) paintSheets(); else rerender(); }"
+  },
+  {
+   "id": "act:bk-when-ok",
+   "kind": "action",
+   "name": "bk-when-ok",
+   "action_kind": "state",
+   "opens_sheets": [],
+   "goes_to": [],
+   "data_nav": false,
+   "writes": [
+    "sheets"
+   ],
+   "labels": [],
+   "used_in": [],
+   "src": "() => { closeSheet(); if (S.sheets.length) paintSheets(); rerender(); }"
+  },
+  {
+   "id": "act:bk-go",
+   "kind": "action",
+   "name": "bk-go",
+   "action_kind": "commit_paid",
+   "opens_sheets": [],
+   "goes_to": [],
+   "data_nav": false,
+   "writes": [
+    "bills",
+    "bk",
+    "bookings",
+    "cards",
+    "payCard"
+   ],
+   "labels": [],
+   "used_in": [],
+   "src": "d => { const paid = !!d.paid; closeSheet(true); if (paid) { const e = EXP.find(x => x.id === S.bk.exp); S.bills.unshift({no: \"ME-2611-\" + (2000 + S.bills.length), d: \"27 ноября 2026\", t: \"Консультация: \" + e.n + \", 50 минут\", v: \"? £\", card: (S.cards.find(c =>"
+  },
+  {
+   "id": "act:bk-cancel",
+   "kind": "action",
+   "name": "bk-cancel",
+   "action_kind": "commit_paid",
+   "opens_sheets": [],
+   "goes_to": [],
+   "data_nav": false,
+   "writes": [
+    "bookings",
+    "reviews"
+   ],
+   "labels": [],
+   "used_in": [],
+   "src": "d => { const b = S.bookings.find(x => x.id === d.id); if (b && b.inc) S.reviews[b.who] = 0; S.bookings = S.bookings.filter(x => x.id !== d.id); closeSheet(true); toast(\"Запись отменена\"); back(); }"
+  },
+  {
+   "id": "act:send",
+   "kind": "action",
+   "name": "send",
+   "action_kind": "system",
+   "opens_sheets": [],
+   "goes_to": [],
+   "data_nav": false,
+   "writes": [],
+   "labels": [],
+   "used_in": [],
+   "src": "d => { const i = $(\"#msgIn\"), v = i && i.value.trim(); if (v) sendMsg(d.id, v); }"
+  },
+  {
+   "id": "act:crs-free",
+   "kind": "action",
+   "name": "crs-free",
+   "action_kind": "open_sheet",
+   "opens_sheets": [
+    "enroll"
+   ],
+   "goes_to": [],
+   "data_nav": false,
+   "writes": [],
+   "labels": [
+    "Взять бесплатное занятие"
+   ],
+   "used_in": [
+    "view:courses",
+    "view:course"
+   ],
+   "src": "() => openSheet(\"enroll\", {id: \"draw\"})"
+  },
+  {
+   "id": "act:crs-seg",
+   "kind": "action",
+   "name": "crs-seg",
+   "action_kind": "navigate",
+   "opens_sheets": [],
+   "goes_to": [],
+   "data_nav": true,
+   "writes": [
+    "crsSeg"
+   ],
+   "labels": [
+    "Детям",
+    "Родителям"
+   ],
+   "used_in": [
+    "view:courses",
+    "view:course"
+   ],
+   "src": "d => { S.crsSeg = d.v; rerender(); }"
+  },
+  {
+   "id": "act:enr-who",
+   "kind": "action",
+   "name": "enr-who",
+   "action_kind": "commit_paid",
+   "opens_sheets": [],
+   "goes_to": [],
+   "data_nav": false,
+   "writes": [
+    "enr"
+   ],
+   "labels": [
+    "ЛЛев15 лет, 9 класс",
+    "ЕЕва12 лет, 6 класс"
+   ],
+   "used_in": [
+    "sheet:enroll"
+   ],
+   "src": "d => { S.enr.who = d.id; paintSheets(); }"
+  },
+  {
+   "id": "act:enr-d",
+   "kind": "action",
+   "name": "enr-d",
+   "action_kind": "commit_paid",
+   "opens_sheets": [],
+   "goes_to": [],
+   "data_nav": false,
+   "writes": [
+    "enr"
+   ],
+   "labels": [
+    "29 ноября, 11:00",
+    "6 декабря, 11:00",
+    "13 декабря, 11:00"
+   ],
+   "used_in": [
+    "sheet:enroll"
+   ],
+   "src": "d => { S.enr.d = Number(d.k); paintSheets(); }"
+  },
+  {
+   "id": "act:enr-go",
+   "kind": "action",
+   "name": "enr-go",
+   "action_kind": "commit_paid",
+   "opens_sheets": [],
+   "goes_to": [],
+   "data_nav": false,
+   "writes": [
+    "enr",
+    "find",
+    "freeUsed",
+    "mine"
+   ],
+   "labels": [],
+   "used_in": [],
+   "src": "d => { const c = CRS.find(x => x.id === d.id), dates = c.id === \"talk\" ? [\"17 декабря, 19:00\"] : [\"29 ноября, 11:00\", \"6 декабря, 11:00\", \"13 декабря, 11:00\"], when = dates[S.enr.d] || dates[0]; const ex = S.mine.find(m => m.id === c.id && m.who === S.enr.who)"
+  },
+  {
+   "id": "act:ev-f",
+   "kind": "action",
+   "name": "ev-f",
+   "action_kind": "navigate",
+   "opens_sheets": [],
+   "goes_to": [],
+   "data_nav": true,
+   "writes": [
+    "evF"
+   ],
+   "labels": [
+    "Все",
+    "Экскурсии",
+    "Встречи"
+   ],
+   "used_in": [
+    "view:events"
+   ],
+   "src": "d => { S.evF = d.v; rerender(); }"
+  },
+  {
+   "id": "act:tr-who",
+   "kind": "action",
+   "name": "tr-who",
+   "action_kind": "navigate",
+   "opens_sheets": [],
+   "goes_to": [],
+   "data_nav": true,
+   "writes": [
+    "tr"
+   ],
+   "labels": [
+    "МСЯ",
+    "ААнна",
+    "ЛЛев"
+   ],
+   "used_in": [
+    "sheet:tour"
+   ],
+   "src": "d => { const w = S.tr.who, i = w.indexOf(d.id); if (i < 0) w.push(d.id); else w.splice(i, 1); paintSheets(); }"
+  },
+  {
+   "id": "act:tr-d",
+   "kind": "action",
+   "name": "tr-d",
+   "action_kind": "state",
+   "opens_sheets": [],
+   "goes_to": [],
+   "data_nav": false,
+   "writes": [
+    "tr"
+   ],
+   "labels": [
+    "5 декабря, 10:00",
+    "6 декабря, 11:00",
+    "12 декабря, 10:00"
+   ],
+   "used_in": [
+    "sheet:tour"
+   ],
+   "src": "d => { S.tr.d = Number(d.k); paintSheets(); }"
+  },
+  {
+   "id": "act:tr-go",
+   "kind": "action",
+   "name": "tr-go",
+   "action_kind": "state",
+   "opens_sheets": [],
+   "goes_to": [],
+   "data_nav": false,
+   "writes": [
+    "find",
+    "tr"
+   ],
+   "labels": [],
+   "used_in": [],
+   "src": "d => { const pt = PARTNERS.find(x => x.id === d.id), dates = [\"5 декабря, 10:00\", \"6 декабря, 11:00\", \"12 декабря, 10:00\"], when = dates[S.tr.d]; let ev = EVENTS.find(e => e.p === pt.id && e.when === when); if (!ev) { ev = {id: \"e\" + Math.random().toString(36)"
+  },
+  {
+   "id": "act:ev-go",
+   "kind": "action",
+   "name": "ev-go",
+   "action_kind": "commit_free",
+   "opens_sheets": [],
+   "goes_to": [],
+   "data_nav": false,
+   "writes": [
+    "evBook",
+    "find"
+   ],
+   "labels": [],
+   "used_in": [],
+   "src": "d => { S.evBook.unshift({e: d.id, who: [\"me\"]}); const e = EVENTS.find(x => x.id === d.id); addAct({svc: \"events\", t: e.n, s: e.when, st: \"Записаны\", stc: \"ok\", go: [\"events\", \"myBookings\"]}); closeSheet(true); toast(\"Записали вас: \" + e.when); }"
+  },
+  {
+   "id": "act:scr-who",
+   "kind": "action",
+   "name": "scr-who",
+   "action_kind": "state",
+   "opens_sheets": [],
+   "goes_to": [],
+   "data_nav": false,
+   "writes": [
+    "scr"
+   ],
+   "labels": [
+    "ЛЛев15 лет, 9 класс, уже пройден",
+    "ЕЕва12 лет, 6 класс"
+   ],
+   "used_in": [
+    "view:screening"
+   ],
+   "src": "d => { S.scr.who = d.id; rerender(); }"
+  },
+  {
+   "id": "act:scr-next",
+   "kind": "action",
+   "name": "scr-next",
+   "action_kind": "commit_free",
+   "opens_sheets": [],
+   "goes_to": [],
+   "data_nav": false,
+   "writes": [
+    "orient",
+    "scr",
+    "scrAns",
+    "scrRes",
+    "setupDone"
+   ],
+   "labels": [],
+   "used_in": [],
+   "src": "() => { if (S.scr.q === 0) S.scrAns = {}; S.scr.q++; const age = (S.scrAns.q1_age || [])[0]; if (S.scr.q === 2 && (age === \"under12\" || age === \"18plus\")) S.scr.q = 9; if (S.scr.q === 9) { const w = S.scr.who; S.scrRes[w] = JSON.parse(JSON.stringify(S.scrAns))"
+  },
+  {
+   "id": "act:scr-prev",
+   "kind": "action",
+   "name": "scr-prev",
+   "action_kind": "state",
+   "opens_sheets": [],
+   "goes_to": [],
+   "data_nav": false,
+   "writes": [
+    "scr"
+   ],
+   "labels": [],
+   "used_in": [],
+   "src": "() => { S.scr.q = Math.max(0, S.scr.q - 1); render(\"new\"); }"
+  },
+  {
+   "id": "act:ereq-tab",
+   "kind": "action",
+   "name": "ereq-tab",
+   "action_kind": "navigate",
+   "opens_sheets": [],
+   "goes_to": [],
+   "data_nav": true,
+   "writes": [
+    "eReqTab"
+   ],
+   "labels": [
+    "Новые",
+    "Принятые",
+    "Архив"
+   ],
+   "used_in": [
+    "view:eReq",
+    "view:eReqDetail"
+   ],
+   "src": "d => { S.eReqTab = d.v; rerender(); }"
+  },
+  {
+   "id": "act:ereq",
+   "kind": "action",
+   "name": "ereq",
+   "action_kind": "system",
+   "opens_sheets": [],
+   "goes_to": [],
+   "data_nav": false,
+   "writes": [],
+   "labels": [],
+   "used_in": [],
+   "src": "d => { closeSheet(true); _ereq(d); }"
+  },
+  {
+   "id": "act:eday",
+   "kind": "action",
+   "name": "eday",
+   "action_kind": "state",
+   "opens_sheets": [],
+   "goes_to": [],
+   "data_nav": false,
+   "writes": [
+    "eDay"
+   ],
+   "labels": [
+    "Пт27",
+    "Сб28",
+    "Вс29"
+   ],
+   "used_in": [
+    "view:eCal"
+   ],
+   "src": "d => { S.eDay = d.k; rerender(); }"
+  },
+  {
+   "id": "act:eslot",
+   "kind": "action",
+   "name": "eslot",
+   "action_kind": "navigate",
+   "opens_sheets": [],
+   "goes_to": [],
+   "data_nav": true,
+   "writes": [
+    "eDay",
+    "eSlots"
+   ],
+   "labels": [
+    "Закрыт. Нажмите, чтобы открыть"
+   ],
+   "used_in": [
+    "view:eCal"
+   ],
+   "src": "d => { (S.eSlots[S.eDay] = S.eSlots[S.eDay] || []).push(d.t); toast(\"Слот \" + d.t + \" открыт для записи\"); rerender(); }"
+  },
+  {
+   "id": "act:esess-end",
+   "kind": "action",
+   "name": "esess-end",
+   "action_kind": "navigate",
+   "opens_sheets": [],
+   "goes_to": [
+    "eNote"
+   ],
+   "data_nav": false,
+   "writes": [],
+   "labels": [
+    "Завершить"
+   ],
+   "used_in": [
+    "view:eSession"
+   ],
+   "src": "() => { toast(\"Сессия завершена. Напишите заключение\"); go(\"expert\", \"eNote\"); }"
+  },
+  {
+   "id": "act:enote-send",
+   "kind": "action",
+   "name": "enote-send",
+   "action_kind": "navigate",
+   "opens_sheets": [],
+   "goes_to": [
+    "eHome"
+   ],
+   "data_nav": false,
+   "writes": [],
+   "labels": [],
+   "used_in": [],
+   "src": "() => { toast(\"Заключение отправлено семье\"); go(\"expert\", \"eHome\"); }"
+  },
+  {
+   "id": "act:sq",
+   "kind": "action",
+   "name": "sq",
+   "action_kind": "navigate",
+   "opens_sheets": [],
+   "goes_to": [],
+   "data_nav": true,
+   "writes": [
+    "q"
+   ],
+   "labels": [
+    "IT",
+    "инженерия",
+    "IB"
+   ],
+   "used_in": [
+    "view:search"
+   ],
+   "src": "d => { S.q = d.v; const i = $(\"#sq\"); if (i) i.value = d.v; $(\"#sres\").innerHTML = searchRes(); }"
+  },
+  {
+   "id": "act:notif",
+   "kind": "action",
+   "name": "notif",
+   "action_kind": "state",
+   "opens_sheets": [],
+   "goes_to": [],
+   "data_nav": false,
+   "writes": [
+    "notifs"
+   ],
+   "labels": [
+    "Ирина Ковалёва получила запись на 2 декабряПодтвердит до вечера",
+    "Лев продолжил тест RIASECОсталась последняя часть из трёх",
+    "Новая встреча клуба 10 декабряКак выбрать страну для учёбы"
+   ],
+   "used_in": [
+    "view:notifs"
+   ],
+   "src": "d => { const n = S.notifs.find(x => x.id === d.id); n.unread = false; go(n.go[0], n.go[1], n.go[2] || {}); }"
+  },
+  {
+   "id": "act:enotif",
+   "kind": "action",
+   "name": "enotif",
+   "action_kind": "state",
+   "opens_sheets": [],
+   "goes_to": [],
+   "data_nav": false,
+   "writes": [
+    "enotifs"
+   ],
+   "labels": [
+    "Новая заявка от Сауле Т.Алия, 17 лет: выбрать страну и вуз",
+    "Елена В. открыла отчёты ТимураBig Five и RIASEC",
+    "Оценка 5 от семьи Дмитрия К.Сессия 20 ноября"
+   ],
+   "used_in": [
+    "view:eNotifs"
+   ],
+   "src": "d => { const n = S.enotifs.find(x => x.id === d.id); n.unread = false; go(n.go[0], n.go[1], n.go[2] || {}); }"
+  },
+  {
+   "id": "act:notif-all",
+   "kind": "action",
+   "name": "notif-all",
+   "action_kind": "state",
+   "opens_sheets": [],
+   "goes_to": [],
+   "data_nav": false,
+   "writes": [
+    "enotifs",
+    "notifs",
+    "role"
+   ],
+   "labels": [
+    "Прочитать все"
+   ],
+   "used_in": [
+    "view:notifs",
+    "view:eNotifs"
+   ],
+   "src": "() => { (S.role === \"expert\" ? S.enotifs : S.notifs).forEach(n => n.unread = false); rerender(); }"
+  },
+  {
+   "id": "act:sec-t",
+   "kind": "action",
+   "name": "sec-t",
+   "action_kind": "state",
+   "opens_sheets": [],
+   "goes_to": [],
+   "data_nav": false,
+   "writes": [
+    "sec"
+   ],
+   "labels": [],
+   "used_in": [
+    "view:security"
+   ],
+   "src": "d => { const on = toggle(S.sec, d.k); rerender(); toast((d.k === \"faceid\" ? \"Face ID \" : \"Код-пароль \") + (on ? \"включён\" : \"выключен\")); }"
+  },
+  {
+   "id": "act:acc-t",
+   "kind": "action",
+   "name": "acc-t",
+   "action_kind": "state",
+   "opens_sheets": [],
+   "goes_to": [],
+   "data_nav": false,
+   "writes": [
+    "access"
+   ],
+   "labels": [],
+   "used_in": [
+    "view:security"
+   ],
+   "src": "d => { toggle(S.access[d.m], d.k); rerender(); }"
+  },
+  {
+   "id": "act:dev-out",
+   "kind": "action",
+   "name": "dev-out",
+   "action_kind": "state",
+   "opens_sheets": [],
+   "goes_to": [],
+   "data_nav": false,
+   "writes": [
+    "devices"
+   ],
+   "labels": [
+    "Выйти"
+   ],
+   "used_in": [
+    "view:security"
+   ],
+   "src": "d => { S.devices = S.devices.filter(x => x.id !== d.id); rerender(); toast(\"Вышли на этом устройстве\"); }"
+  },
+  {
+   "id": "act:card-main",
+   "kind": "action",
+   "name": "card-main",
+   "action_kind": "commit_paid",
+   "opens_sheets": [],
+   "goes_to": [],
+   "data_nav": false,
+   "writes": [
+    "cards"
+   ],
+   "labels": [
+    "Сделать основной"
+   ],
+   "used_in": [
+    "view:billing"
+   ],
+   "src": "d => { S.cards.forEach(c => c.main = c.id === d.id); S.cards.forEach(c => { if (c.id !== \"apay\") c.s = c.main ? \"Основная, до 08/29\" : \"Резервная\"; }); rerender(); toast(\"Основная карта изменена\"); }"
+  },
+  {
+   "id": "act:card-add",
+   "kind": "action",
+   "name": "card-add",
+   "action_kind": "commit_paid",
+   "opens_sheets": [],
+   "goes_to": [],
+   "data_nav": false,
+   "writes": [
+    "cards"
+   ],
+   "labels": [],
+   "used_in": [],
+   "src": "() => { S.cards.push({id: \"m0019\", n: \"Mastercard •• 0019\", s: \"Резервная, до 11/28\"}); closeSheet(true); rerender(); toast(\"Карта добавлена\"); }"
+  },
+  {
+   "id": "act:nset",
+   "kind": "action",
+   "name": "nset",
+   "action_kind": "state",
+   "opens_sheets": [],
+   "goes_to": [],
+   "data_nav": false,
+   "writes": [
+    "notifSet"
+   ],
+   "labels": [],
+   "used_in": [
+    "view:notifSet",
+    "view:eduSaved"
+   ],
+   "src": "d => { toggle(S.notifSet, d.k); rerender(); }"
+  },
+  {
+   "id": "act:me-save",
+   "kind": "action",
+   "name": "me-save",
+   "action_kind": "state",
+   "opens_sheets": [],
+   "goes_to": [],
+   "data_nav": false,
+   "writes": [
+    "me"
+   ],
+   "labels": [],
+   "used_in": [],
+   "src": "d => { const v = ($(\"#meIn\") || {}).value; if (v && v.trim()) S.me[d.k] = v.trim(); closeSheet(true); rerender(); toast(\"Сохранено\"); }"
+  },
+  {
+   "id": "act:region-set",
+   "kind": "action",
+   "name": "region-set",
+   "action_kind": "navigate",
+   "opens_sheets": [],
+   "goes_to": [],
+   "data_nav": true,
+   "writes": [
+    "curSel",
+    "region"
+   ],
+   "labels": [],
+   "used_in": [],
+   "src": "d => { if (d.k === \"cur\") { S.curSel = d.v; toast(d.v ? \"Цены программ покажем в выбранной валюте\" : \"Цены как в программе\"); } else { S.region[d.k] = d.v; toast(\"Сохранено\"); } closeSheet(true); rerender(); }"
+  },
+  {
+   "id": "act:kid-age",
+   "kind": "action",
+   "name": "kid-age",
+   "action_kind": "commit_free",
+   "opens_sheets": [],
+   "goes_to": [],
+   "data_nav": true,
+   "writes": [
+    "kidNew"
+   ],
+   "labels": [
+    "10",
+    "11",
+    "12"
+   ],
+   "used_in": [
+    "sheet:addChild"
+   ],
+   "src": "d => { S.kidNew.age = d.v; const n = ($(\"#kidName\") || {}).value || \"\"; paintSheets(); const i = $(\"#kidName\"); if (i) i.value = n; }"
+  },
+  {
+   "id": "act:kid-add",
+   "kind": "action",
+   "name": "kid-add",
+   "action_kind": "commit_free",
+   "opens_sheets": [],
+   "goes_to": [],
+   "data_nav": false,
+   "writes": [
+    "kidNew",
+    "or",
+    "push"
+   ],
+   "labels": [],
+   "used_in": [],
+   "src": "() => { const name = (($(\"#kidName\") || {}).value || \"\").trim() || \"Миша\", id = \"k\" + Math.random().toString(36).slice(2, 6), dc = decl(name), age = Number(S.kidNew.age || 12); FAM[id] = Object.assign({id, n: name, full: name, ini: name[0].toUpperCase(), c: KI"
+  },
+  {
+   "id": "act:adult-add",
+   "kind": "action",
+   "name": "adult-add",
+   "action_kind": "commit_free",
+   "opens_sheets": [],
+   "goes_to": [],
+   "data_nav": false,
+   "writes": [
+    "pendingAdults"
+   ],
+   "labels": [],
+   "used_in": [],
+   "src": "() => { const n = (($(\"#adName\") || {}).value || \"\").trim() || \"Нина\"; S.pendingAdults.push({n, s: \"Приглашение отправлено сегодня\"}); closeSheet(true); rerender(); toast(\"Приглашение отправлено: \" + n); }"
+  },
+  {
+   "id": "act:flt",
+   "kind": "action",
+   "name": "flt",
+   "action_kind": "commit_free",
+   "opens_sheets": [],
+   "goes_to": [],
+   "data_nav": true,
+   "writes": [
+    "edu"
+   ],
+   "labels": [
+    "Любой",
+    "до 20 000 £",
+    "до 35 000 £"
+   ],
+   "used_in": [
+    "sheet:filters"
+   ],
+   "src": "d => { S.edu[d.k] = Number(d.v); paintSheets(); rerender(); }"
+  },
+  {
+   "id": "act:sort",
+   "kind": "action",
+   "name": "sort",
+   "action_kind": "commit_free",
+   "opens_sheets": [],
+   "goes_to": [],
+   "data_nav": true,
+   "writes": [
+    "edu"
+   ],
+   "labels": [
+    "По сроку подачиСначала ближайший",
+    "Сначала дешевлеПо стоимости обучения",
+    "По рейтингу QSСначала выше в рейтинге"
+   ],
+   "used_in": [
+    "sheet:sort"
+   ],
+   "src": "d => { S.edu.sort = d.v; closeSheet(true); rerender(); }"
+  },
+  {
+   "id": "act:edu-unf",
+   "kind": "action",
+   "name": "edu-unf",
+   "action_kind": "commit_free",
+   "opens_sheets": [],
+   "goes_to": [],
+   "data_nav": false,
+   "writes": [
+    "edu"
+   ],
+   "labels": [],
+   "used_in": [],
+   "src": "d => { S.edu[d.k] = 0; rerender(); }"
+  },
+  {
+   "id": "act:edu-clear",
+   "kind": "action",
+   "name": "edu-clear",
+   "action_kind": "commit_free",
+   "opens_sheets": [],
+   "goes_to": [],
+   "data_nav": false,
+   "writes": [
+    "edu"
+   ],
+   "labels": [],
+   "used_in": [],
+   "src": "() => { S.edu.budget = 0; S.edu.qs = 0; rerender(); }"
+  },
+  {
+   "id": "act:ds",
+   "kind": "action",
+   "name": "ds",
+   "action_kind": "commit_free",
+   "opens_sheets": [],
+   "goes_to": [],
+   "data_nav": false,
+   "writes": [
+    "edu"
+   ],
+   "labels": [],
+   "used_in": [],
+   "src": "d => { toggle(S.edu.ds, d.k); rerender(); }"
+  },
+  {
+   "id": "act:af-start",
+   "kind": "action",
+   "name": "af-start",
+   "action_kind": "navigate",
+   "opens_sheets": [],
+   "goes_to": [
+    "appForm"
+   ],
+   "data_nav": false,
+   "writes": [
+    "appForm"
+   ],
+   "labels": [
+    "Подготовить заявку через портал гипотезаЦифровая копия анкеты. Заполните сами ил"
+   ],
+   "used_in": [
+    "sheet:apply"
+   ],
+   "src": "d => { closeSheet(true); S.appForm = {id: d.id, step: 1, name: \"Лев С.\", bd: \"14.03.2011\", school: \"Международная школа, Дубай, 9 класс\", docs: {grades: true}, letter: \"\"}; _push(\"appForm\", {}); }"
+  },
+  {
+   "id": "act:af-step",
+   "kind": "action",
+   "name": "af-step",
+   "action_kind": "commit_free",
+   "opens_sheets": [],
+   "goes_to": [],
+   "data_nav": false,
+   "writes": [
+    "appForm",
+    "edu"
+   ],
+   "labels": [],
+   "used_in": [],
+   "src": "d => { const f = S.appForm, s = f.step + Number(d.d); if (s < 1) { S.appForm = null; back(); return; } if (s > 4) { const p = PR.find(x => x.id === f.id); let a = S.edu.apps.find(x => x.id === f.id); if (!a) { a = {id: f.id, st: \"Готовим заявку\", via: \"portal\""
+  },
+  {
+   "id": "act:af-doc",
+   "kind": "action",
+   "name": "af-doc",
+   "action_kind": "state",
+   "opens_sheets": [],
+   "goes_to": [],
+   "data_nav": false,
+   "writes": [
+    "appForm"
+   ],
+   "labels": [],
+   "used_in": [],
+   "src": "d => { toggle(S.appForm.docs, d.k); rerender(); }"
+  },
+  {
+   "id": "act:app-doc",
+   "kind": "action",
+   "name": "app-doc",
+   "action_kind": "commit_free",
+   "opens_sheets": [],
+   "goes_to": [],
+   "data_nav": false,
+   "writes": [
+    "edu"
+   ],
+   "labels": [],
+   "used_in": [],
+   "src": "d => { const a = S.edu.apps.find(x => x.id === d.id); a.docs = a.docs || {}; const on = toggle(a.docs, d.k); rerender(); toast(on ? \"Файл загружен\" : \"Файл удалён\"); }"
+  },
+  {
+   "id": "act:exp-fav",
+   "kind": "action",
+   "name": "exp-fav",
+   "action_kind": "commit_free",
+   "opens_sheets": [],
+   "goes_to": [],
+   "data_nav": false,
+   "writes": [
+    "expFav"
+   ],
+   "labels": [],
+   "used_in": [],
+   "src": "d => { S.expFav = S.expFav || {}; toast(toggle(S.expFav, d.id) ? \"Эксперт в избранном\" : \"Убрали из избранного\"); }"
+  },
+  {
+   "id": "act:bk-share",
+   "kind": "action",
+   "name": "bk-share",
+   "action_kind": "state",
+   "opens_sheets": [],
+   "goes_to": [],
+   "data_nav": false,
+   "writes": [
+    "bk"
+   ],
+   "labels": [],
+   "used_in": [],
+   "src": "() => { S.bk.share = S.bk.share === false; rerender(); }"
+  },
+  {
+   "id": "act:pay-pts",
+   "kind": "action",
+   "name": "pay-pts",
+   "action_kind": "commit_paid",
+   "opens_sheets": [],
+   "goes_to": [],
+   "data_nav": false,
+   "writes": [
+    "payPts"
+   ],
+   "labels": [],
+   "used_in": [],
+   "src": "() => { S.payPts = !S.payPts; paintSheets(); }"
+  },
+  {
+   "id": "act:pay-card",
+   "kind": "action",
+   "name": "pay-card",
+   "action_kind": "commit_paid",
+   "opens_sheets": [],
+   "goes_to": [],
+   "data_nav": false,
+   "writes": [
+    "payCard"
+   ],
+   "labels": [],
+   "used_in": [],
+   "src": "d => { S.payCard = d.id; paintSheets(); }"
+  },
+  {
+   "id": "act:rs-day",
+   "kind": "action",
+   "name": "rs-day",
+   "action_kind": "state",
+   "opens_sheets": [],
+   "goes_to": [],
+   "data_nav": false,
+   "writes": [
+    "rs"
+   ],
+   "labels": [
+    "Сегодня27",
+    "Завтра28",
+    "Вс29"
+   ],
+   "used_in": [
+    "sheet:resched"
+   ],
+   "src": "d => { S.rs.day = d.k; S.rs.time = null; paintSheets(); }"
+  },
+  {
+   "id": "act:rs-time",
+   "kind": "action",
+   "name": "rs-time",
+   "action_kind": "state",
+   "opens_sheets": [],
+   "goes_to": [],
+   "data_nav": false,
+   "writes": [
+    "rs"
+   ],
+   "labels": [
+    "10:00",
+    "11:00",
+    "13:30"
+   ],
+   "used_in": [
+    "sheet:resched"
+   ],
+   "src": "d => { if (!S.rs.day) S.rs.day = \"d28\"; S.rs.time = d.t; paintSheets(); }"
+  },
+  {
+   "id": "act:rs-go",
+   "kind": "action",
+   "name": "rs-go",
+   "action_kind": "commit_paid",
+   "opens_sheets": [],
+   "goes_to": [],
+   "data_nav": false,
+   "writes": [
+    "bookings",
+    "find",
+    "rs"
+   ],
+   "labels": [],
+   "used_in": [],
+   "src": "() => { const b = S.bookings.find(x => x.id === S.rs.id); b.when = cap1(DAYS.find(x => x.k === S.rs.day).full) + \", \" + S.rs.time; b.st = \"wait\"; addAct({svc: \"experts\", t: \"Перенесли запись\", s: b.when, st: \"Ждёт подтверждения\", stc: \"warn\", go: [\"experts\", \""
+  },
+  {
+   "id": "act:call-t",
+   "kind": "action",
+   "name": "call-t",
+   "action_kind": "state",
+   "opens_sheets": [],
+   "goes_to": [],
+   "data_nav": false,
+   "writes": [
+    "callSt"
+   ],
+   "labels": [
+    "Микрофон",
+    "Камера"
+   ],
+   "used_in": [
+    "view:call"
+   ],
+   "src": "d => { toggle(S.callSt, d.k); rerender(); }"
+  },
+  {
+   "id": "act:call-end",
+   "kind": "action",
+   "name": "call-end",
+   "action_kind": "open_sheet",
+   "opens_sheets": [
+    "rate"
+   ],
+   "goes_to": [],
+   "data_nav": false,
+   "writes": [
+    "rt"
+   ],
+   "labels": [
+    "Выйти"
+   ],
+   "used_in": [
+    "view:call"
+   ],
+   "src": "d => { back(); if (!d.test) { S.rt = {id: d.id, n: 0, tags: []}; openSheet(\"rate\", {id: d.id}); } }"
+  },
+  {
+   "id": "act:rt-n",
+   "kind": "action",
+   "name": "rt-n",
+   "action_kind": "navigate",
+   "opens_sheets": [],
+   "goes_to": [],
+   "data_nav": true,
+   "writes": [
+    "rt"
+   ],
+   "labels": [
+    "★"
+   ],
+   "used_in": [
+    "sheet:rate"
+   ],
+   "src": "d => { S.rt.n = Number(d.v); paintSheets(); }"
+  },
+  {
+   "id": "act:rt-tag",
+   "kind": "action",
+   "name": "rt-tag",
+   "action_kind": "navigate",
+   "opens_sheets": [],
+   "goes_to": [],
+   "data_nav": true,
+   "writes": [
+    "rt"
+   ],
+   "labels": [
+    "Понятно объясняет",
+    "Подросток раскрылся",
+    "Чёткий план после встречи"
+   ],
+   "used_in": [
+    "sheet:rate"
+   ],
+   "src": "d => { const t = S.rt.tags, i = t.indexOf(d.v); if (i < 0) t.push(d.v); else t.splice(i, 1); paintSheets(); }"
+  },
+  {
+   "id": "act:rt-go",
+   "kind": "action",
+   "name": "rt-go",
+   "action_kind": "commit_paid",
+   "opens_sheets": [],
+   "goes_to": [],
+   "data_nav": false,
+   "writes": [
+    "points",
+    "rated",
+    "rt"
+   ],
+   "labels": [],
+   "used_in": [],
+   "src": "() => { S.rated[S.rt.id] = S.rt.n; S.points += 20; addAct({g: \"2026-11-27\", svc: \"club\", t: \"Начислили 20 баллов\", s: \"За оценку сессии\", val: \"+20\", go: [\"root\", \"points\"]}); closeSheet(true); rerender(); toast(\"Спасибо! +20 баллов\"); }"
+  },
+  {
+   "id": "act:send-q",
+   "kind": "action",
+   "name": "send-q",
+   "action_kind": "system",
+   "opens_sheets": [],
+   "goes_to": [],
+   "data_nav": false,
+   "writes": [],
+   "labels": [],
+   "used_in": [],
+   "src": "d => sendMsg(d.id, d.t)"
+  },
+  {
+   "id": "act:send-file",
+   "kind": "action",
+   "name": "send-file",
+   "action_kind": "state",
+   "opens_sheets": [],
+   "goes_to": [],
+   "data_nav": false,
+   "writes": [
+    "chats"
+   ],
+   "labels": [
+    "Отчёт Big Five, Лев",
+    "Скрининг о Льве",
+    "Табель за 8 класс"
+   ],
+   "used_in": [
+    "sheet:attach"
+   ],
+   "src": "d => { S.chats[d.id].push({me: true, t: \"\", file: d.t, tm: \"20:51\"}); closeSheet(true); rerender(); }"
+  },
+  {
+   "id": "act:crs-buy",
+   "kind": "action",
+   "name": "crs-buy",
+   "action_kind": "commit_paid",
+   "opens_sheets": [],
+   "goes_to": [],
+   "data_nav": false,
+   "writes": [
+    "bills",
+    "crsBought",
+    "find"
+   ],
+   "labels": [],
+   "used_in": [],
+   "src": "d => { S.crsBought[d.id] = true; const c = CRS.find(x => x.id === d.id); S.bills.unshift({no: \"ME-2611-\" + (1000 + S.bills.length), d: \"27 ноября 2026\", t: \"Курс «\" + c.n + \"»\", v: \"? £\", card: \"Visa •• 4417\"}); addAct({g: \"2026-11-27\", svc: \"courses\", t: \"Опл"
+  },
+  {
+   "id": "act:ev-cancel",
+   "kind": "action",
+   "name": "ev-cancel",
+   "action_kind": "commit_free",
+   "opens_sheets": [],
+   "goes_to": [
+    "myBookings"
+   ],
+   "data_nav": false,
+   "writes": [
+    "evBook"
+   ],
+   "labels": [
+    "Отменить"
+   ],
+   "used_in": [
+    "view:pass"
+   ],
+   "src": "d => { const b = S.evBook.splice(Number(d.i), 1)[0]; toast(\"Бронь отменена\"); go(\"events\", \"myBookings\"); }"
+  },
+  {
+   "id": "act:pact-go",
+   "kind": "action",
+   "name": "pact-go",
+   "action_kind": "system",
+   "opens_sheets": [],
+   "goes_to": [],
+   "data_nav": false,
+   "writes": [],
+   "labels": [],
+   "used_in": [],
+   "src": "d => { closeSheet(true); addAct({svc: \"events\", t: d.t, s: \"Запрос школе по карте клуба\", st: \"Отправлен\", stc: \"warn\", go: [\"events\", \"myBookings\"]}); toast(\"Запрос отправлен. Школа ответит в течение двух дней\"); }"
+  },
+  {
+   "id": "act:plan-do",
+   "kind": "action",
+   "name": "plan-do",
+   "action_kind": "state",
+   "opens_sheets": [],
+   "goes_to": [],
+   "data_nav": false,
+   "writes": [
+    "find"
+   ],
+   "labels": [],
+   "used_in": [],
+   "src": "d => { const pl = PLANS.find(x => x.k === d.k); closeSheet(true); addAct({svc: \"club\", t: \"Смена тарифа\", s: \"На «\" + pl.n + \"» с 14 декабря\", st: \"Запланирована\", stc: \"warn\", go: [\"root\", \"billing\"]}); toast(\"Тариф сменится на «\" + pl.n + \"» 14 декабря\"); }"
+  },
+  {
+   "id": "act:eprof-save",
+   "kind": "action",
+   "name": "eprof-save",
+   "action_kind": "system",
+   "opens_sheets": [],
+   "goes_to": [],
+   "data_nav": false,
+   "writes": [],
+   "labels": [],
+   "used_in": [],
+   "src": "() => { toast(\"Витрина обновлена. Семьи увидят её сразу\"); back(); }"
+  },
+  {
+   "id": "act:esvc-add",
+   "kind": "action",
+   "name": "esvc-add",
+   "action_kind": "state",
+   "opens_sheets": [],
+   "goes_to": [],
+   "data_nav": false,
+   "writes": [
+    "eSvc"
+   ],
+   "labels": [
+    "Добавить услугу"
+   ],
+   "used_in": [
+    "view:eProfileEdit"
+   ],
+   "src": "() => { S.eSvc.push({n: \"Новая услуга\", t: \"50 минут\", p: \"? £\"}); rerender(); }"
+  },
+  {
+   "id": "act:onb-start",
+   "kind": "action",
+   "name": "onb-start",
+   "action_kind": "navigate",
+   "opens_sheets": [],
+   "goes_to": [
+    "onb"
+   ],
+   "data_nav": false,
+   "writes": [
+    "onb",
+    "role",
+    "st",
+    "w"
+   ],
+   "labels": [
+    "Вступить в клуб",
+    "У меня есть приглашение"
+   ],
+   "used_in": [
+    "view:gHome",
+    "view:gJoin"
+   ],
+   "src": "() => { closeSheet(true); S.onb = {step: 1}; if (S.role !== \"guest\") { S.role = \"guest\"; S.w = \"guest\"; S.st = [{v: \"gHome\", p: {}, y: 0}]; } _push(\"onb\", {}); }"
+  },
+  {
+   "id": "act:onb-step",
+   "kind": "action",
+   "name": "onb-step",
+   "action_kind": "navigate",
+   "opens_sheets": [],
+   "goes_to": [
+    "home"
+   ],
+   "data_nav": false,
+   "writes": [
+    "onb",
+    "role"
+   ],
+   "labels": [],
+   "used_in": [],
+   "src": "d => { const o = S.onb, s = o.step + Number(d.d); if (s < 1) { back(); return; } if (s > ONB.length) { S.role = \"parent\"; enter(\"root\", \"home\"); toast(\"Добро пожаловать в клуб\"); return; } o.step = s; render(\"new\"); }"
+  },
+  {
+   "id": "act:onb-doc",
+   "kind": "action",
+   "name": "onb-doc",
+   "action_kind": "state",
+   "opens_sheets": [],
+   "goes_to": [],
+   "data_nav": false,
+   "writes": [
+    "onb"
+   ],
+   "labels": [],
+   "used_in": [],
+   "src": "d => { S.onb[d.k] = true; rerender(); }"
+  },
+  {
+   "id": "act:onb-skip",
+   "kind": "action",
+   "name": "onb-skip",
+   "action_kind": "state",
+   "opens_sheets": [],
+   "goes_to": [],
+   "data_nav": false,
+   "writes": [
+    "onb"
+   ],
+   "labels": [],
+   "used_in": [],
+   "src": "() => { S.onb.pass = S.onb.selfie = true; S.onb.step++; render(\"new\"); toast(\"Напомним подтвердить личность завтра\"); }"
+  },
+  {
+   "id": "act:onb-plan",
+   "kind": "action",
+   "name": "onb-plan",
+   "action_kind": "state",
+   "opens_sheets": [],
+   "goes_to": [],
+   "data_nav": false,
+   "writes": [
+    "onb"
+   ],
+   "labels": [],
+   "used_in": [],
+   "src": "d => { S.onb.plan = d.k; rerender(); }"
+  },
+  {
+   "id": "act:onb-pay",
+   "kind": "action",
+   "name": "onb-pay",
+   "action_kind": "state",
+   "opens_sheets": [],
+   "goes_to": [],
+   "data_nav": false,
+   "writes": [
+    "onb"
+   ],
+   "labels": [],
+   "used_in": [],
+   "src": "d => { S.onb.pay = d.k; rerender(); }"
+  },
+  {
+   "id": "act:onb-age",
+   "kind": "action",
+   "name": "onb-age",
+   "action_kind": "navigate",
+   "opens_sheets": [],
+   "goes_to": [],
+   "data_nav": true,
+   "writes": [
+    "onb"
+   ],
+   "labels": [],
+   "used_in": [],
+   "src": "d => { S.onb.age = d.v; rerender(); }"
+  },
+  {
+   "id": "act:onb-kid",
+   "kind": "action",
+   "name": "onb-kid",
+   "action_kind": "state",
+   "opens_sheets": [],
+   "goes_to": [],
+   "data_nav": false,
+   "writes": [
+    "onb"
+   ],
+   "labels": [],
+   "used_in": [],
+   "src": "() => { const n = (($(\"#onbKid\") || {}).value || \"\").trim(); if (!n) { toast(\"Введите имя ребёнка\"); return; } (S.onb.kids = S.onb.kids || []).push([n, S.onb.age || \"14\"]); rerender(); }"
+  },
+  {
+   "id": "act:teen-open",
+   "kind": "action",
+   "name": "teen-open",
+   "action_kind": "navigate",
+   "opens_sheets": [],
+   "goes_to": [
+    "tHome"
+   ],
+   "data_nav": false,
+   "writes": [],
+   "labels": [
+    "Как видит Лев"
+   ],
+   "used_in": [
+    "view:riasec"
+   ],
+   "src": "() => go(\"teen\", \"tHome\")"
+  },
+  {
+   "id": "act:teen-exit",
+   "kind": "action",
+   "name": "teen-exit",
+   "action_kind": "navigate",
+   "opens_sheets": [],
+   "goes_to": [
+    "member"
+   ],
+   "data_nav": false,
+   "writes": [
+    "role"
+   ],
+   "labels": [
+    "Выйти из режима"
+   ],
+   "used_in": [
+    "view:tHome"
+   ],
+   "src": "() => { S.role = \"parent\"; go(\"root\", \"member\", {id: \"lev\"}); }"
+  },
+  {
+   "id": "act:teen-ans",
+   "kind": "action",
+   "name": "teen-ans",
+   "action_kind": "commit_free",
+   "opens_sheets": [],
+   "goes_to": [],
+   "data_nav": true,
+   "writes": [
+    "notifs",
+    "orient",
+    "teen"
+   ],
+   "labels": [
+    "👍Нравится",
+    "🤔Не знаю",
+    "👎Не нравится"
+   ],
+   "used_in": [
+    "view:tTest"
+   ],
+   "src": "d => { S.teen.ans.push(d.v); S.teen.q++; if (S.teen.q >= TEEN_Q.length) { S.teen.done = true; S.teen.points += 100; S.orient.lev.riasec = \"done\"; S.notifs.unshift({id: \"nT\", g: \"Сегодня\", svc: \"orient\", t: \"Лев прошёл RIASEC\", s: \"Отчёт пришлём завтра\", go: [\""
+  },
+  {
+   "id": "act:teen-like",
+   "kind": "action",
+   "name": "teen-like",
+   "action_kind": "navigate",
+   "opens_sheets": [],
+   "goes_to": [],
+   "data_nav": true,
+   "writes": [
+    "teen"
+   ],
+   "labels": [
+    "Отметить"
+   ],
+   "used_in": [
+    "view:tStudy"
+   ],
+   "src": "d => { const g = S.teen.got, i = g.indexOf(d.id); if (i < 0) { g.push(d.id); toast(\"Родители увидят, что тебе нравится\"); } else g.splice(i, 1); rerender(); }"
+  },
+  {
+   "id": "act:teen-buy",
+   "kind": "action",
+   "name": "teen-buy",
+   "action_kind": "navigate",
+   "opens_sheets": [],
+   "goes_to": [],
+   "data_nav": true,
+   "writes": [
+    "teen"
+   ],
+   "labels": [
+    "Обменять"
+   ],
+   "used_in": [
+    "view:tPoints"
+   ],
+   "src": "d => { S.teen.points -= Number(d.v); rerender(); toast(\"Обменял на «\" + d.t + \"». Родителям придёт уведомление\"); }"
+  },
+  {
+   "id": "act:bm",
+   "kind": "action",
+   "name": "bm",
+   "action_kind": "state",
+   "opens_sheets": [],
+   "goes_to": [],
+   "data_nav": false,
+   "writes": [
+    "bm"
+   ],
+   "labels": [
+    "Закладка"
+   ],
+   "used_in": [
+    "view:screenResult"
+   ],
+   "src": "d => { toggle(S.bm, d.k); rerender(); }"
+  },
+  {
+   "id": "act:scr-opt",
+   "kind": "action",
+   "name": "scr-opt",
+   "action_kind": "commit_free",
+   "opens_sheets": [],
+   "goes_to": [],
+   "data_nav": true,
+   "writes": [
+    "scrAns"
+   ],
+   "labels": [],
+   "used_in": [],
+   "src": "d => { const Q = SCR_Q.find(x => x.id === d.q), cur = S.scrAns[d.q] || [], ex = !!(Q.o.find(o => o[0] === d.v) || [])[2]; if (Q.kind === \"single\") S.scrAns[d.q] = [d.v]; else if (cur.includes(d.v)) S.scrAns[d.q] = cur.filter(x => x !== d.v); else if (ex) S.scr"
+  },
+  {
+   "id": "act:scr-skip",
+   "kind": "action",
+   "name": "scr-skip",
+   "action_kind": "commit_free",
+   "opens_sheets": [],
+   "goes_to": [],
+   "data_nav": false,
+   "writes": [
+    "orient",
+    "scr",
+    "scrAns",
+    "scrRes",
+    "setupDone"
+   ],
+   "labels": [],
+   "used_in": [],
+   "src": "() => { S.scr.q++; if (S.scr.q === 9) { const w = S.scr.who; S.scrRes[w] = JSON.parse(JSON.stringify(S.scrAns)); S.orient[w].screen = \"27 ноября\"; if (w === \"eva\") S.setupDone.screen = true; } render(\"new\"); }"
+  },
+  {
+   "id": "act:tab-orient",
+   "kind": "action",
+   "name": "tab-orient",
+   "action_kind": "navigate",
+   "opens_sheets": [],
+   "goes_to": [
+    "orient"
+   ],
+   "data_nav": true,
+   "writes": [],
+   "labels": [
+    "Что входит в полную профориентацию"
+   ],
+   "used_in": [
+    "view:screenResult"
+   ],
+   "src": "d => go(\"orient\", d.v)"
+  },
+  {
+   "id": "act:eprof-edit",
+   "kind": "action",
+   "name": "eprof-edit",
+   "action_kind": "navigate",
+   "opens_sheets": [],
+   "goes_to": [
+    "eProfileEdit"
+   ],
+   "data_nav": false,
+   "writes": [],
+   "labels": [
+    "Изменить витрину, услуги и цены"
+   ],
+   "used_in": [
+    "view:eProfile"
+   ],
+   "src": "() => go(\"expert\", \"eProfileEdit\")"
+  },
+  {
+   "id": "ent:E01",
+   "kind": "entity",
+   "name": "Участник семьи"
+  },
+  {
+   "id": "ent:E02",
+   "kind": "entity",
+   "name": "Подписка"
+  },
+  {
+   "id": "ent:E03",
+   "kind": "entity",
+   "name": "Программа"
+  },
+  {
+   "id": "ent:E04",
+   "kind": "entity",
+   "name": "Подборка"
+  },
+  {
+   "id": "ent:E05",
+   "kind": "entity",
+   "name": "Заявка"
+  },
+  {
+   "id": "ent:E06",
+   "kind": "entity",
+   "name": "Эксперт"
+  },
+  {
+   "id": "ent:E07",
+   "kind": "entity",
+   "name": "Запись"
+  },
+  {
+   "id": "ent:E08",
+   "kind": "entity",
+   "name": "Прошедшая сессия"
+  },
+  {
+   "id": "ent:E09",
+   "kind": "entity",
+   "name": "Курс и запись на курс"
+  },
+  {
+   "id": "ent:E10",
+   "kind": "entity",
+   "name": "Событие, бронь и пропуск"
+  },
+  {
+   "id": "ent:E11",
+   "kind": "entity",
+   "name": "Партнёр"
+  },
+  {
+   "id": "ent:E12",
+   "kind": "entity",
+   "name": "Активность"
+  },
+  {
+   "id": "ent:E13",
+   "kind": "entity",
+   "name": "Уведомление"
+  },
+  {
+   "id": "ent:E14",
+   "kind": "entity",
+   "name": "Баллы и приглашения"
+  },
+  {
+   "id": "ent:E15",
+   "kind": "entity",
+   "name": "Скрининг"
+  },
+  {
+   "id": "ent:E16",
+   "kind": "entity",
+   "name": "Платёж, чек, карта, устройство"
+  },
+  {
+   "id": "ent:E17",
+   "kind": "entity",
+   "name": "Сторона эксперта: заявки, слоты, клиенты, выплаты"
+  }
+ ],
+ "edges": [
+  {
+   "src": "view:home",
+   "act": "profile",
+   "label": "МС",
+   "dst": "view:profile"
+  },
+  {
+   "src": "view:home",
+   "act": "search",
+   "label": "Поиск",
+   "dst": "view:search"
+  },
+  {
+   "src": "view:home",
+   "act": "card",
+   "label": "Карта клуба",
+   "dst": "view:card"
+  },
+  {
+   "src": "view:home",
+   "act": "quick",
+   "label": "Быстрые действия",
+   "dst": "sheet:quick"
+  },
+  {
+   "src": "view:home",
+   "act": "member",
+   "label": "МСВы",
+   "dst": "view:member"
+  },
+  {
+   "src": "view:home",
+   "act": "member",
+   "label": "ААнна",
+   "dst": "view:member"
+  },
+  {
+   "src": "view:home",
+   "act": "member",
+   "label": "Л1Лев",
+   "dst": "view:member"
+  },
+  {
+   "src": "view:home",
+   "act": "member",
+   "label": "ЕЕва",
+   "dst": "view:member"
+  },
+  {
+   "src": "view:home",
+   "act": "jump",
+   "label": "Подбор вуза",
+   "dst": "view:edu"
+  },
+  {
+   "src": "view:home",
+   "act": "test-start",
+   "label": "Тест ребёнку",
+   "dst": "sheet:testPick"
+  },
+  {
+   "src": "view:home",
+   "act": "quick",
+   "label": "Ещё",
+   "dst": "sheet:quick"
+  },
+  {
+   "src": "view:home",
+   "act": "jump",
+   "label": "ЭкспертыРазбор с Ириной Ковалёвой2 декабря, 19:30, для ЛьваОткрыть запись",
+   "dst": "view:booking"
+  },
+  {
+   "src": "view:home",
+   "act": "jump",
+   "label": "ОбучениеSt Clare's: подача до 30 апреляОсталось 154 дня. Документы 2 из 4Открыть",
+   "dst": "view:appDetail"
+  },
+  {
+   "src": "view:home",
+   "act": "card",
+   "label": "АфишаЭкскурсия в «Горизонт»5 декабря, 10:00, вся семьяПоказать карту",
+   "dst": "view:card"
+  },
+  {
+   "src": "view:home",
+   "act": "jump",
+   "label": "КурсыРисование для ЕвыСуббота, 29 ноября, 11:00Подробнее",
+   "dst": "view:myCourses"
+  },
+  {
+   "src": "view:home",
+   "act": "tab",
+   "label": "Все задачи",
+   "dst": "view:services"
+  },
+  {
+   "src": "view:home",
+   "act": "jump",
+   "label": "Проф­ориентация",
+   "dst": "view:orient"
+  },
+  {
+   "src": "view:home",
+   "act": "jump",
+   "label": "Обучение",
+   "dst": "view:edu"
+  },
+  {
+   "src": "view:home",
+   "act": "jump",
+   "label": "Эксперты",
+   "dst": "view:experts"
+  },
+  {
+   "src": "view:home",
+   "act": "jump",
+   "label": "Курсы",
+   "dst": "view:courses"
+  },
+  {
+   "src": "view:home",
+   "act": "jump",
+   "label": "Афиша",
+   "dst": "view:events"
+  },
+  {
+   "src": "view:home",
+   "act": "jump",
+   "label": "Пакеты",
+   "dst": "view:packs"
+  },
+  {
+   "src": "view:home",
+   "act": "jump",
+   "label": "Баллы",
+   "dst": "view:points"
+  },
+  {
+   "src": "view:home",
+   "act": "tab",
+   "label": "Все",
+   "dst": "view:services"
+  },
+  {
+   "src": "view:home",
+   "act": "tab",
+   "label": "Все",
+   "dst": "view:activity"
+  },
+  {
+   "src": "view:home",
+   "act": "act",
+   "label": "Рисование и скетчингЕва, пробное занятиеСостоялось",
+   "dst": "view:actDetail"
+  },
+  {
+   "src": "view:home",
+   "act": "act",
+   "label": "Сохранили подборкуIT, Великобритания, 2029: 4 программы",
+   "dst": "view:actDetail"
+  },
+  {
+   "src": "view:home",
+   "act": "act",
+   "label": "Тест Big FiveЛевОтчёт готов",
+   "dst": "view:actDetail"
+  },
+  {
+   "src": "view:services",
+   "act": "profile",
+   "label": "МС",
+   "dst": "view:profile"
+  },
+  {
+   "src": "view:services",
+   "act": "search",
+   "label": "Поиск",
+   "dst": "view:search"
+  },
+  {
+   "src": "view:services",
+   "act": "card",
+   "label": "Карта клуба",
+   "dst": "view:card"
+  },
+  {
+   "src": "view:services",
+   "act": "quick",
+   "label": "Быстрые действия",
+   "dst": "sheet:quick"
+  },
+  {
+   "src": "view:services",
+   "act": "jump",
+   "label": "1Ответить на 8 вопросов о ребёнкеСкрининг «Первое знакомство с профессиями», око",
+   "dst": "view:screening"
+  },
+  {
+   "src": "view:services",
+   "act": "jump",
+   "label": "2Пройти тесты Big Five и RIASECРебёнок проходит их в своём приложенииВходит",
+   "dst": "view:riasec"
+  },
+  {
+   "src": "view:services",
+   "act": "jump",
+   "label": "3Разобрать результаты с экспертомОдин разбор на ребёнка в квартал входит в тариф",
+   "dst": "view:bk"
+  },
+  {
+   "src": "view:services",
+   "act": "jump",
+   "label": "4Подобрать вуз, колледж или летнюю программуПодборка за минуту, без оценки шансо",
+   "dst": "view:edu"
+  },
+  {
+   "src": "view:services",
+   "act": "jump",
+   "label": "5Сравнить до 5 вариантовСтоимость, сроки и требования рядомВходит",
+   "dst": "view:eduCompare"
+  },
+  {
+   "src": "view:services",
+   "act": "jump",
+   "label": "6Следить за сроками подачиНапомним за 30 дней до срокаВходит",
+   "dst": "view:eduSaved"
+  },
+  {
+   "src": "view:services",
+   "act": "jump",
+   "label": "7Подать заявкуСами на сайте, через портал или с экспертомВходит",
+   "dst": "view:appDetail"
+  },
+  {
+   "src": "view:services",
+   "act": "jump",
+   "label": "8Отмечать статус заявокПодал, записался, пока думаюВходит",
+   "dst": "view:eduApps"
+  },
+  {
+   "src": "view:services",
+   "act": "jump",
+   "label": "9Взять пакет «под ключ» или «плюс виза»Состав и цену определяем?",
+   "dst": "view:packs"
+  },
+  {
+   "src": "view:services",
+   "act": "jump",
+   "label": "10Записать ребёнка на курсPython, английский, выступления, деньги",
+   "dst": "view:courses"
+  },
+  {
+   "src": "view:services",
+   "act": "jump",
+   "label": "11Взять бесплатное занятие2 занятия в месяц входят в тарифВходит",
+   "dst": "view:course"
+  },
+  {
+   "src": "view:services",
+   "act": "jump",
+   "label": "12Найти эксперта под задачуПрофориентация, поступление, психолог, эссе",
+   "dst": "view:experts"
+  },
+  {
+   "src": "view:services",
+   "act": "jump",
+   "label": "13Записаться: когда и для когоБлижайшее время или своя дата, для себя или ребёнк",
+   "dst": "view:bk"
+  },
+  {
+   "src": "view:services",
+   "act": "jump",
+   "label": "14Сходить на экскурсию в школу по картеБронь здесь, QR на входеВходит",
+   "dst": "view:partner"
+  },
+  {
+   "src": "view:services",
+   "act": "jump",
+   "label": "15Пригласить друга и получить баллыОсталось 2 приглашения в ноябре?",
+   "dst": "view:invites"
+  },
+  {
+   "src": "view:activity",
+   "act": "help",
+   "label": "Помощь",
+   "dst": "sheet:help"
+  },
+  {
+   "src": "view:activity",
+   "act": "act-tab",
+   "label": "Все",
+   "dst": "view:all"
+  },
+  {
+   "src": "view:activity",
+   "act": "act-tab",
+   "label": "Профориентация",
+   "dst": "view:orient"
+  },
+  {
+   "src": "view:activity",
+   "act": "act-tab",
+   "label": "Обучение",
+   "dst": "view:edu"
+  },
+  {
+   "src": "view:activity",
+   "act": "act-tab",
+   "label": "Эксперты",
+   "dst": "view:experts"
+  },
+  {
+   "src": "view:activity",
+   "act": "act-tab",
+   "label": "Курсы",
+   "dst": "view:courses"
+  },
+  {
+   "src": "view:activity",
+   "act": "act-tab",
+   "label": "Афиша",
+   "dst": "view:events"
+  },
+  {
+   "src": "view:activity",
+   "act": "act-tab",
+   "label": "Клуб",
+   "dst": "view:club"
+  },
+  {
+   "src": "view:activity",
+   "act": "act",
+   "label": "Разбор тестов с Ириной КовалёвойДля Льва, 2 декабря, 19:30Ждёт подтверждения",
+   "dst": "view:actDetail"
+  },
+  {
+   "src": "view:activity",
+   "act": "act",
+   "label": "Тест RIASECЛев проходит в своём приложенииВ процессе",
+   "dst": "view:actDetail"
+  },
+  {
+   "src": "view:activity",
+   "act": "act",
+   "label": "St Clare's, Oxford: IB DiplomaПодача до 30 апреляГотовим заявку",
+   "dst": "view:actDetail"
+  },
+  {
+   "src": "view:activity",
+   "act": "act",
+   "label": "Экскурсия в школу «Горизонт»Семья, 5 декабря, 10:00Забронировано",
+   "dst": "view:actDetail"
+  },
+  {
+   "src": "view:activity",
+   "act": "act",
+   "label": "Рисование и скетчингЕва, пробное занятиеСостоялось",
+   "dst": "view:actDetail"
+  },
+  {
+   "src": "view:activity",
+   "act": "act",
+   "label": "Сохранили подборкуIT, Великобритания, 2029: 4 программы",
+   "dst": "view:actDetail"
+  },
+  {
+   "src": "view:activity",
+   "act": "act",
+   "label": "Тест Big FiveЛевОтчёт готов",
+   "dst": "view:actDetail"
+  },
+  {
+   "src": "view:activity",
+   "act": "act",
+   "label": "Начислили 500 балловИрина Л. вступила по вашему приглашению+500",
+   "dst": "view:actDetail"
+  },
+  {
+   "src": "view:activity",
+   "act": "act",
+   "label": "Оплата тарифа «Семья»Следующее списание 14 декабря? £",
+   "dst": "view:actDetail"
+  },
+  {
+   "src": "view:activity",
+   "act": "act",
+   "label": "Скрининг «Первое знакомство с профессиями»Вы ответили на 8 вопросов о ЛьвеГотово",
+   "dst": "view:actDetail"
+  },
+  {
+   "src": "view:actDetail",
+   "act": "help",
+   "label": "Помощь",
+   "dst": "sheet:help"
+  },
+  {
+   "src": "view:actDetail",
+   "act": "act-tab",
+   "label": "Все",
+   "dst": "view:all"
+  },
+  {
+   "src": "view:actDetail",
+   "act": "act-tab",
+   "label": "Профориентация",
+   "dst": "view:orient"
+  },
+  {
+   "src": "view:actDetail",
+   "act": "act-tab",
+   "label": "Обучение",
+   "dst": "view:edu"
+  },
+  {
+   "src": "view:actDetail",
+   "act": "act-tab",
+   "label": "Эксперты",
+   "dst": "view:experts"
+  },
+  {
+   "src": "view:actDetail",
+   "act": "act-tab",
+   "label": "Курсы",
+   "dst": "view:courses"
+  },
+  {
+   "src": "view:actDetail",
+   "act": "act-tab",
+   "label": "Афиша",
+   "dst": "view:events"
+  },
+  {
+   "src": "view:actDetail",
+   "act": "act-tab",
+   "label": "Клуб",
+   "dst": "view:club"
+  },
+  {
+   "src": "view:actDetail",
+   "act": "act",
+   "label": "Разбор тестов с Ириной КовалёвойДля Льва, 2 декабря, 19:30Ждёт подтверждения",
+   "dst": "view:actDetail"
+  },
+  {
+   "src": "view:actDetail",
+   "act": "act",
+   "label": "Тест RIASECЛев проходит в своём приложенииВ процессе",
+   "dst": "view:actDetail"
+  },
+  {
+   "src": "view:actDetail",
+   "act": "act",
+   "label": "St Clare's, Oxford: IB DiplomaПодача до 30 апреляГотовим заявку",
+   "dst": "view:actDetail"
+  },
+  {
+   "src": "view:actDetail",
+   "act": "act",
+   "label": "Экскурсия в школу «Горизонт»Семья, 5 декабря, 10:00Забронировано",
+   "dst": "view:actDetail"
+  },
+  {
+   "src": "view:actDetail",
+   "act": "act",
+   "label": "Рисование и скетчингЕва, пробное занятиеСостоялось",
+   "dst": "view:actDetail"
+  },
+  {
+   "src": "view:actDetail",
+   "act": "act",
+   "label": "Сохранили подборкуIT, Великобритания, 2029: 4 программы",
+   "dst": "view:actDetail"
+  },
+  {
+   "src": "view:actDetail",
+   "act": "act",
+   "label": "Тест Big FiveЛевОтчёт готов",
+   "dst": "view:actDetail"
+  },
+  {
+   "src": "view:actDetail",
+   "act": "act",
+   "label": "Начислили 500 балловИрина Л. вступила по вашему приглашению+500",
+   "dst": "view:actDetail"
+  },
+  {
+   "src": "view:actDetail",
+   "act": "act",
+   "label": "Оплата тарифа «Семья»Следующее списание 14 декабря? £",
+   "dst": "view:actDetail"
+  },
+  {
+   "src": "view:actDetail",
+   "act": "act",
+   "label": "Скрининг «Первое знакомство с профессиями»Вы ответили на 8 вопросов о ЛьвеГотово",
+   "dst": "view:actDetail"
+  },
+  {
+   "src": "view:family",
+   "act": "profile",
+   "label": "МС",
+   "dst": "view:profile"
+  },
+  {
+   "src": "view:family",
+   "act": "search",
+   "label": "Поиск",
+   "dst": "view:search"
+  },
+  {
+   "src": "view:family",
+   "act": "card",
+   "label": "Карта клуба",
+   "dst": "view:card"
+  },
+  {
+   "src": "view:family",
+   "act": "quick",
+   "label": "Быстрые действия",
+   "dst": "sheet:quick"
+  },
+  {
+   "src": "view:family",
+   "act": "member",
+   "label": "МСМаксим С. (вы)Вы, владелец тарифа",
+   "dst": "view:member"
+  },
+  {
+   "src": "view:family",
+   "act": "member",
+   "label": "ААнна С.Супруга, полный доступ к тарифу",
+   "dst": "view:member"
+  },
+  {
+   "src": "view:family",
+   "act": "member",
+   "label": "ЛЛев15 лет, 9 классСвой аккаунт",
+   "dst": "view:member"
+  },
+  {
+   "src": "view:family",
+   "act": "member",
+   "label": "ЕЕва12 лет, 6 классБез аккаунта",
+   "dst": "view:member"
+  },
+  {
+   "src": "view:family",
+   "act": "jump",
+   "label": "Подробнее",
+   "dst": "view:kidsAcc"
+  },
+  {
+   "src": "view:club",
+   "act": "profile",
+   "label": "МС",
+   "dst": "view:profile"
+  },
+  {
+   "src": "view:club",
+   "act": "search",
+   "label": "Поиск",
+   "dst": "view:search"
+  },
+  {
+   "src": "view:club",
+   "act": "card",
+   "label": "Карта клуба",
+   "dst": "view:card"
+  },
+  {
+   "src": "view:club",
+   "act": "quick",
+   "label": "Быстрые действия",
+   "dst": "sheet:quick"
+  },
+  {
+   "src": "view:club",
+   "act": "card",
+   "label": "Показать QR",
+   "dst": "view:card"
+  },
+  {
+   "src": "view:club",
+   "act": "jump",
+   "label": "Тарифы",
+   "dst": "view:plans"
+  },
+  {
+   "src": "view:club",
+   "act": "jump",
+   "label": "Тариф «Семья»Следующее списание 14 декабря? £?",
+   "dst": "view:plans"
+  },
+  {
+   "src": "view:club",
+   "act": "jump",
+   "label": "Оплата и чекиVisa •• 4417",
+   "dst": "view:billing"
+  },
+  {
+   "src": "view:club",
+   "act": "jump",
+   "label": "БаллыКопите за развитие1 240",
+   "dst": "view:points"
+  },
+  {
+   "src": "view:club",
+   "act": "jump",
+   "label": "ПриглашенияКлуб растёт по рекомендациямОсталось 2",
+   "dst": "view:invites"
+  },
+  {
+   "src": "view:club",
+   "act": "jump",
+   "label": "ГМеждународная школа «Горизонт»Дубай, школа, 11–18 лет",
+   "dst": "view:partner"
+  },
+  {
+   "src": "view:club",
+   "act": "jump",
+   "label": "ВКолледж «Вектор»Лондон, it-колледж, 16–19 лет",
+   "dst": "view:partner"
+  },
+  {
+   "src": "view:club",
+   "act": "jump",
+   "label": "ПШкола искусств «Палитра»Онлайн, кружки, 8–17 лет",
+   "dst": "view:partner"
+  },
+  {
+   "src": "view:club",
+   "act": "jump",
+   "label": "ЛЯзыковой лагерь «Линия»Мальта, лагерь, 12–17 лет",
+   "dst": "view:partner"
+  },
+  {
+   "src": "view:card",
+   "act": "jump",
+   "label": "ГМеждународная школа «Горизонт»Дубай",
+   "dst": "view:partner"
+  },
+  {
+   "src": "view:card",
+   "act": "jump",
+   "label": "ВКолледж «Вектор»Лондон",
+   "dst": "view:partner"
+  },
+  {
+   "src": "view:card",
+   "act": "jump",
+   "label": "ПШкола искусств «Палитра»Онлайн",
+   "dst": "view:partner"
+  },
+  {
+   "src": "view:card",
+   "act": "jump",
+   "label": "ЛЯзыковой лагерь «Линия»Мальта",
+   "dst": "view:partner"
+  },
+  {
+   "src": "view:search",
+   "act": "sq",
+   "label": "IT",
+   "dst": "view:IT"
+  },
+  {
+   "src": "view:search",
+   "act": "sq",
+   "label": "инженерия",
+   "dst": "view:инженерия"
+  },
+  {
+   "src": "view:search",
+   "act": "sq",
+   "label": "IB",
+   "dst": "view:IB"
+  },
+  {
+   "src": "view:search",
+   "act": "sq",
+   "label": "IELTS",
+   "dst": "view:IELTS"
+  },
+  {
+   "src": "view:search",
+   "act": "sq",
+   "label": "экскурсия",
+   "dst": "view:экскурсия"
+  },
+  {
+   "src": "view:search",
+   "act": "sq",
+   "label": "Python",
+   "dst": "view:Python"
+  },
+  {
+   "src": "view:search",
+   "act": "sq",
+   "label": "Дубай",
+   "dst": "view:Дубай"
+  },
+  {
+   "src": "view:search",
+   "act": "jump",
+   "label": "St Clare's, Oxford: IB Diploma ProgrammeКолледж",
+   "dst": "view:program"
+  },
+  {
+   "src": "view:search",
+   "act": "jump",
+   "label": "Ирина КовалёваЭксперт",
+   "dst": "view:expert"
+  },
+  {
+   "src": "view:proto",
+   "act": "side-variant",
+   "label": "A: как такси",
+   "dst": "view:A"
+  },
+  {
+   "src": "view:proto",
+   "act": "side-variant",
+   "label": "B: по шагам",
+   "dst": "view:B"
+  },
+  {
+   "src": "view:proto",
+   "act": "side-jump",
+   "label": "Открыть запись",
+   "dst": "view:bk"
+  },
+  {
+   "src": "view:proto",
+   "act": "side-jump",
+   "label": "1Ответить на 8 вопросов о ребёнке",
+   "dst": "view:screening"
+  },
+  {
+   "src": "view:proto",
+   "act": "side-jump",
+   "label": "2Пройти тесты Big Five и RIASEC",
+   "dst": "view:riasec"
+  },
+  {
+   "src": "view:proto",
+   "act": "side-jump",
+   "label": "3Разобрать результаты с экспертом",
+   "dst": "view:bk"
+  },
+  {
+   "src": "view:proto",
+   "act": "side-jump",
+   "label": "4Подобрать вуз, колледж или летнюю программу",
+   "dst": "view:edu"
+  },
+  {
+   "src": "view:proto",
+   "act": "side-jump",
+   "label": "5Сравнить до 5 вариантов",
+   "dst": "view:eduCompare"
+  },
+  {
+   "src": "view:proto",
+   "act": "side-jump",
+   "label": "6Следить за сроками подачи",
+   "dst": "view:eduSaved"
+  },
+  {
+   "src": "view:proto",
+   "act": "side-jump",
+   "label": "7Подать заявку",
+   "dst": "view:appDetail"
+  },
+  {
+   "src": "view:proto",
+   "act": "side-jump",
+   "label": "8Отмечать статус заявок",
+   "dst": "view:eduApps"
+  },
+  {
+   "src": "view:proto",
+   "act": "side-jump",
+   "label": "9Взять пакет «под ключ» или «плюс виза» ?",
+   "dst": "view:packs"
+  },
+  {
+   "src": "view:proto",
+   "act": "side-jump",
+   "label": "10Записать ребёнка на курс",
+   "dst": "view:courses"
+  },
+  {
+   "src": "view:proto",
+   "act": "side-jump",
+   "label": "11Взять бесплатное занятие",
+   "dst": "view:course"
+  },
+  {
+   "src": "view:proto",
+   "act": "side-jump",
+   "label": "12Найти эксперта под задачу",
+   "dst": "view:experts"
+  },
+  {
+   "src": "view:proto",
+   "act": "side-jump",
+   "label": "13Записаться: когда и для кого",
+   "dst": "view:bk"
+  },
+  {
+   "src": "view:proto",
+   "act": "side-jump",
+   "label": "14Сходить на экскурсию в школу по карте",
+   "dst": "view:partner"
+  },
+  {
+   "src": "view:proto",
+   "act": "side-jump",
+   "label": "15Пригласить друга и получить баллы ?",
+   "dst": "view:invites"
+  },
+  {
+   "src": "view:proto",
+   "act": "side-jump",
+   "label": "Главная",
+   "dst": "view:home"
+  },
+  {
+   "src": "view:proto",
+   "act": "side-jump",
+   "label": "Сервисы",
+   "dst": "view:services"
+  },
+  {
+   "src": "view:proto",
+   "act": "side-jump",
+   "label": "Активности",
+   "dst": "view:activity"
+  },
+  {
+   "src": "view:proto",
+   "act": "side-jump",
+   "label": "Семья",
+   "dst": "view:family"
+  },
+  {
+   "src": "view:proto",
+   "act": "side-jump",
+   "label": "Клуб",
+   "dst": "view:club"
+  },
+  {
+   "src": "view:proto",
+   "act": "side-jump",
+   "label": "Обзор",
+   "dst": "view:orient"
+  },
+  {
+   "src": "view:proto",
+   "act": "side-jump",
+   "label": "Тесты",
+   "dst": "view:orientTests"
+  },
+  {
+   "src": "view:proto",
+   "act": "side-jump",
+   "label": "Отчёты",
+   "dst": "view:orientReports"
+  },
+  {
+   "src": "view:proto",
+   "act": "side-jump",
+   "label": "Пакеты",
+   "dst": "view:orientPacks"
+  },
+  {
+   "src": "view:proto",
+   "act": "side-jump",
+   "label": "Поиск",
+   "dst": "view:edu"
+  },
+  {
+   "src": "view:proto",
+   "act": "side-jump",
+   "label": "Избранное",
+   "dst": "view:eduSaved"
+  },
+  {
+   "src": "view:proto",
+   "act": "side-jump",
+   "label": "Сравнение",
+   "dst": "view:eduCompare"
+  },
+  {
+   "src": "view:proto",
+   "act": "side-jump",
+   "label": "Заявки",
+   "dst": "view:eduApps"
+  },
+  {
+   "src": "view:proto",
+   "act": "side-jump",
+   "label": "Эксперты",
+   "dst": "view:experts"
+  },
+  {
+   "src": "view:proto",
+   "act": "side-jump",
+   "label": "Записи",
+   "dst": "view:bookings"
+  },
+  {
+   "src": "view:proto",
+   "act": "side-jump",
+   "label": "Чаты",
+   "dst": "view:chats"
+  },
+  {
+   "src": "view:proto",
+   "act": "side-jump",
+   "label": "Курсы",
+   "dst": "view:courses"
+  },
+  {
+   "src": "view:proto",
+   "act": "side-jump",
+   "label": "Расписание",
+   "dst": "view:schedule"
+  },
+  {
+   "src": "view:proto",
+   "act": "side-jump",
+   "label": "Мои курсы",
+   "dst": "view:myCourses"
+  },
+  {
+   "src": "view:proto",
+   "act": "side-jump",
+   "label": "Афиша",
+   "dst": "view:events"
+  },
+  {
+   "src": "view:proto",
+   "act": "side-jump",
+   "label": "Брони",
+   "dst": "view:myBookings"
+  },
+  {
+   "src": "view:proto",
+   "act": "side-jump",
+   "label": "Карта",
+   "dst": "view:clubCard"
+  },
+  {
+   "src": "view:proto",
+   "act": "side-jump",
+   "label": "Главная",
+   "dst": "view:eHome"
+  },
+  {
+   "src": "view:proto",
+   "act": "side-jump",
+   "label": "Заявки",
+   "dst": "view:eReq"
+  },
+  {
+   "src": "view:proto",
+   "act": "side-jump",
+   "label": "Календарь",
+   "dst": "view:eCal"
+  },
+  {
+   "src": "view:proto",
+   "act": "side-jump",
+   "label": "Клиенты",
+   "dst": "view:eClients"
+  },
+  {
+   "src": "view:proto",
+   "act": "side-jump",
+   "label": "Финансы",
+   "dst": "view:eFin"
+  },
+  {
+   "src": "view:proto",
+   "act": "side-jump",
+   "label": "Главная",
+   "dst": "view:tHome"
+  },
+  {
+   "src": "view:proto",
+   "act": "side-jump",
+   "label": "Тест",
+   "dst": "view:tTest"
+  },
+  {
+   "src": "view:proto",
+   "act": "side-jump",
+   "label": "Учёба",
+   "dst": "view:tStudy"
+  },
+  {
+   "src": "view:proto",
+   "act": "side-jump",
+   "label": "Баллы",
+   "dst": "view:tPoints"
+  },
+  {
+   "src": "view:proto",
+   "act": "side-jump",
+   "label": "Главная",
+   "dst": "view:gHome"
+  },
+  {
+   "src": "view:proto",
+   "act": "side-jump",
+   "label": "Поиск",
+   "dst": "view:gSearch"
+  },
+  {
+   "src": "view:proto",
+   "act": "side-jump",
+   "label": "Тарифы",
+   "dst": "view:gPlans"
+  },
+  {
+   "src": "view:proto",
+   "act": "side-jump",
+   "label": "Войти",
+   "dst": "view:gJoin"
+  },
+  {
+   "src": "view:proto",
+   "act": "side-jump",
+   "label": "Открыть",
+   "dst": "view:profile"
+  },
+  {
+   "src": "view:proto",
+   "act": "side-jump",
+   "label": "Открыть",
+   "dst": "view:notifs"
+  },
+  {
+   "src": "view:proto",
+   "act": "side-jump",
+   "label": "Открыть",
+   "dst": "view:personal"
+  },
+  {
+   "src": "view:proto",
+   "act": "side-jump",
+   "label": "Открыть",
+   "dst": "view:billing"
+  },
+  {
+   "src": "view:proto",
+   "act": "side-jump",
+   "label": "Открыть",
+   "dst": "view:security"
+  },
+  {
+   "src": "view:proto",
+   "act": "side-jump",
+   "label": "Открыть",
+   "dst": "view:helpc"
+  },
+  {
+   "src": "view:proto",
+   "act": "side-jump",
+   "label": "Открыть",
+   "dst": "view:card"
+  },
+  {
+   "src": "view:proto",
+   "act": "side-jump",
+   "label": "Открыть",
+   "dst": "view:search"
+  },
+  {
+   "src": "view:proto",
+   "act": "side-jump",
+   "label": "Открыть",
+   "dst": "view:plans"
+  },
+  {
+   "src": "view:proto",
+   "act": "side-jump",
+   "label": "Открыть",
+   "dst": "view:points"
+  },
+  {
+   "src": "view:proto",
+   "act": "side-jump",
+   "label": "Открыть",
+   "dst": "view:invites"
+  },
+  {
+   "src": "view:proto",
+   "act": "side-jump",
+   "label": "Открыть",
+   "dst": "view:docs"
+  },
+  {
+   "src": "view:proto",
+   "act": "side-jump",
+   "label": "Открыть",
+   "dst": "view:chats"
+  },
+  {
+   "src": "view:proto",
+   "act": "side-jump",
+   "label": "Открыть",
+   "dst": "view:packs"
+  },
+  {
+   "src": "view:proto",
+   "act": "side-jump",
+   "label": "Открыть",
+   "dst": "view:kidsAcc"
+  },
+  {
+   "src": "view:orient",
+   "act": "profile",
+   "label": "МС",
+   "dst": "view:profile"
+  },
+  {
+   "src": "view:orient",
+   "act": "search",
+   "label": "Поиск в профориентации",
+   "dst": "view:search"
+  },
+  {
+   "src": "view:orient",
+   "act": "card",
+   "label": "Карта клуба",
+   "dst": "view:card"
+  },
+  {
+   "src": "view:orient",
+   "act": "quick",
+   "label": "Быстрые действия",
+   "dst": "sheet:quick"
+  },
+  {
+   "src": "view:orient",
+   "act": "test-start",
+   "label": "Пройти тест",
+   "dst": "sheet:testPick"
+  },
+  {
+   "src": "view:orient",
+   "act": "jump",
+   "label": "1. Скрининг: вы отвечаете о ребёнкеПройден 10 ноябряГотово",
+   "dst": "view:screenResult"
+  },
+  {
+   "src": "view:orient",
+   "act": "jump",
+   "label": "2. Тест Big FiveОтчёт готов 21 ноябряГотово",
+   "dst": "view:report"
+  },
+  {
+   "src": "view:orient",
+   "act": "jump",
+   "label": "3. Тест RIASECОсталась последняя частьВ процессе",
+   "dst": "view:riasec"
+  },
+  {
+   "src": "view:orient",
+   "act": "jump",
+   "label": "Отчёт Big Five",
+   "dst": "view:report"
+  },
+  {
+   "src": "view:orient",
+   "act": "jump",
+   "label": "Ответить на 8 вопросов о Еве",
+   "dst": "view:screening"
+  },
+  {
+   "src": "view:orient",
+   "act": "jump",
+   "label": "Нашли направление?Подберите вузы и летние программы под него",
+   "dst": "view:edu"
+  },
+  {
+   "src": "view:orientTests",
+   "act": "profile",
+   "label": "МС",
+   "dst": "view:profile"
+  },
+  {
+   "src": "view:orientTests",
+   "act": "search",
+   "label": "Поиск в профориентации",
+   "dst": "view:search"
+  },
+  {
+   "src": "view:orientTests",
+   "act": "card",
+   "label": "Карта клуба",
+   "dst": "view:card"
+  },
+  {
+   "src": "view:orientTests",
+   "act": "quick",
+   "label": "Быстрые действия",
+   "dst": "sheet:quick"
+  },
+  {
+   "src": "view:orientTests",
+   "act": "jump",
+   "label": "Скрининг о ЛьвеПройден 10 ноябряГотово",
+   "dst": "view:screenResult"
+  },
+  {
+   "src": "view:orientTests",
+   "act": "jump",
+   "label": "Скрининг о Еве8 вопросов, около 4 минутНачать",
+   "dst": "view:screening"
+  },
+  {
+   "src": "view:orientTests",
+   "act": "jump",
+   "label": "Big FiveОтчёт готов 21 ноябряГотово",
+   "dst": "view:report"
+  },
+  {
+   "src": "view:orientTests",
+   "act": "jump",
+   "label": "RIASECОсталась последняя частьВ процессе",
+   "dst": "view:riasec"
+  },
+  {
+   "src": "view:orientTests",
+   "act": "jump",
+   "label": "Создать аккаунт Еве",
+   "dst": "view:kidsAcc"
+  },
+  {
+   "src": "view:orientPacks",
+   "act": "profile",
+   "label": "МС",
+   "dst": "view:profile"
+  },
+  {
+   "src": "view:orientPacks",
+   "act": "search",
+   "label": "Поиск в профориентации",
+   "dst": "view:search"
+  },
+  {
+   "src": "view:orientPacks",
+   "act": "card",
+   "label": "Карта клуба",
+   "dst": "view:card"
+  },
+  {
+   "src": "view:orientPacks",
+   "act": "quick",
+   "label": "Быстрые действия",
+   "dst": "sheet:quick"
+  },
+  {
+   "src": "view:orientPacks",
+   "act": "wait",
+   "label": "Узнать цену первым",
+   "dst": "view:Полная профориентация"
+  },
+  {
+   "src": "view:packs",
+   "act": "wait",
+   "label": "Встать в лист ожидания",
+   "dst": "view:Поступление: подготовка и подача заявок"
+  },
+  {
+   "src": "view:packs",
+   "act": "wait",
+   "label": "Встать в лист ожидания",
+   "dst": "view:Индивидуальный подбор"
+  },
+  {
+   "src": "view:packs",
+   "act": "wait",
+   "label": "Встать в лист ожидания",
+   "dst": "view:Поступление «под ключ»"
+  },
+  {
+   "src": "view:packs",
+   "act": "wait",
+   "label": "Вы в листе ожидания",
+   "dst": "view:Поступление плюс виза"
+  },
+  {
+   "src": "view:packs",
+   "act": "wait",
+   "label": "Встать в лист ожидания",
+   "dst": "view:Сопровождение при переезде"
+  },
+  {
+   "src": "view:experts",
+   "act": "profile",
+   "label": "МС",
+   "dst": "view:profile"
+  },
+  {
+   "src": "view:experts",
+   "act": "search",
+   "label": "Эксперт или задача",
+   "dst": "view:search"
+  },
+  {
+   "src": "view:experts",
+   "act": "tab",
+   "label": "Записи",
+   "dst": "view:bookings"
+  },
+  {
+   "src": "view:experts",
+   "act": "jump",
+   "label": "ИКИрина КовалёваРазбор для Льва 2 декабря, 19:30",
+   "dst": "view:expert"
+  },
+  {
+   "src": "view:experts",
+   "act": "jump",
+   "label": "Все",
+   "dst": "view:expCat"
+  },
+  {
+   "src": "view:experts",
+   "act": "jump",
+   "label": "ИКИрина КовалёваПрофориентолог, ★ 4,9Сегодня, 19:30Входит",
+   "dst": "view:expert"
+  },
+  {
+   "src": "view:experts",
+   "act": "jump",
+   "label": "АКАлексей КимПодготовка к IELTS и SAT, ★ 4,7Сегодня, 20:00",
+   "dst": "view:expert"
+  },
+  {
+   "src": "view:experts",
+   "act": "jump",
+   "label": "Профориентация1 эксперт",
+   "dst": "view:expCat"
+  },
+  {
+   "src": "view:experts",
+   "act": "jump",
+   "label": "Поступление в вузы3 эксперта",
+   "dst": "view:expCat"
+  },
+  {
+   "src": "view:experts",
+   "act": "jump",
+   "label": "Психолог1 эксперт",
+   "dst": "view:expCat"
+  },
+  {
+   "src": "view:experts",
+   "act": "jump",
+   "label": "IELTS и SAT1 эксперт",
+   "dst": "view:expCat"
+  },
+  {
+   "src": "view:experts",
+   "act": "jump",
+   "label": "Эссе и письма1 эксперт",
+   "dst": "view:expCat"
+  },
+  {
+   "src": "view:experts",
+   "act": "jump",
+   "label": "Предметы1 эксперт",
+   "dst": "view:expCat"
+  },
+  {
+   "src": "view:experts",
+   "act": "jump",
+   "label": "Школы и колледжи1 эксперт",
+   "dst": "view:expCat"
+  },
+  {
+   "src": "view:experts",
+   "act": "jump",
+   "label": "Детям 12–14 лет2 эксперта",
+   "dst": "view:expCat"
+  },
+  {
+   "src": "view:bk",
+   "act": "tab-exp",
+   "label": "Мои записи",
+   "dst": "view:experts"
+  },
+  {
+   "src": "view:bk",
+   "act": "tab-exp",
+   "label": "Мои записи",
+   "dst": "view:bookings"
+  },
+  {
+   "src": "view:bk",
+   "act": "bk-auto",
+   "label": "ЭкспертВыберите ниже или доверьте нам",
+   "dst": "view:bkConfirm"
+  },
+  {
+   "src": "view:bk",
+   "act": "variant",
+   "label": "A: как такси",
+   "dst": "view:A"
+  },
+  {
+   "src": "view:bk",
+   "act": "variant",
+   "label": "B: по шагам",
+   "dst": "view:B"
+  },
+  {
+   "src": "view:bk",
+   "act": "bk-f",
+   "label": "Предложено",
+   "dst": "view:sug"
+  },
+  {
+   "src": "view:bk",
+   "act": "bk-f",
+   "label": "Избранные",
+   "dst": "view:fav"
+  },
+  {
+   "src": "view:bk",
+   "act": "bk-f",
+   "label": "Профориентация",
+   "dst": "view:orient"
+  },
+  {
+   "src": "view:bk",
+   "act": "bk-f",
+   "label": "Поступление",
+   "dst": "view:admission"
+  },
+  {
+   "src": "view:bk",
+   "act": "bk-f",
+   "label": "Психолог",
+   "dst": "view:psy"
+  },
+  {
+   "src": "view:bk",
+   "act": "bk-f",
+   "label": "Эссе",
+   "dst": "view:essay"
+  },
+  {
+   "src": "view:bk",
+   "act": "bk-exp",
+   "label": "ИКИрина КовалёваПрофориентологСегодня, 19:30",
+   "dst": "view:bkConfirm"
+  },
+  {
+   "src": "view:bk",
+   "act": "bk-exp",
+   "label": "ДАДмитрий АрсеньевПоступление в ВеликобританиюЗавтра, 11:00",
+   "dst": "view:bkConfirm"
+  },
+  {
+   "src": "view:bk",
+   "act": "bk-exp",
+   "label": "МЛМария ЛебедеваПодростковый психологСб, 10:00",
+   "dst": "view:bkConfirm"
+  },
+  {
+   "src": "view:bk",
+   "act": "bk-exp",
+   "label": "АКАлексей КимПодготовка к IELTS и SATСегодня, 20:00",
+   "dst": "view:bkConfirm"
+  },
+  {
+   "src": "view:bk",
+   "act": "bk-exp",
+   "label": "ОНОльга НестероваЭссе и мотивационные письмаПн, 18:00",
+   "dst": "view:bkConfirm"
+  },
+  {
+   "src": "view:bk",
+   "act": "bk-exp",
+   "label": "ПГПавел ГромовБиология и медицинаВт, 17:30",
+   "dst": "view:bkConfirm"
+  },
+  {
+   "src": "view:bk",
+   "act": "bk-exp",
+   "label": "ЕСЕлена СорокинаШколы и колледжи за рубежомЗавтра, 15:00",
+   "dst": "view:bkConfirm"
+  },
+  {
+   "src": "view:bk",
+   "act": "bk-auto",
+   "label": "Подобрать эксперта за меня",
+   "dst": "view:bkConfirm"
+  },
+  {
+   "src": "view:courses",
+   "act": "profile",
+   "label": "МС",
+   "dst": "view:profile"
+  },
+  {
+   "src": "view:courses",
+   "act": "search",
+   "label": "Курс или кружок",
+   "dst": "view:search"
+  },
+  {
+   "src": "view:courses",
+   "act": "card",
+   "label": "Карта клуба",
+   "dst": "view:card"
+  },
+  {
+   "src": "view:courses",
+   "act": "quick",
+   "label": "Быстрые действия",
+   "dst": "sheet:quick"
+  },
+  {
+   "src": "view:courses",
+   "act": "crs-free",
+   "label": "Взять бесплатное занятие",
+   "dst": "sheet:enroll"
+  },
+  {
+   "src": "view:courses",
+   "act": "crs-seg",
+   "label": "Детям",
+   "dst": "view:kids"
+  },
+  {
+   "src": "view:courses",
+   "act": "crs-seg",
+   "label": "Родителям",
+   "dst": "view:parents"
+  },
+  {
+   "src": "view:courses",
+   "act": "jump",
+   "label": "Рисование и скетчинг11–15 лет, онлайн, по субботам в 11:00Входит",
+   "dst": "view:course"
+  },
+  {
+   "src": "view:courses",
+   "act": "jump",
+   "label": "Python для подростков13–17 лет, онлайн, 8 недель? £",
+   "dst": "view:course"
+  },
+  {
+   "src": "view:courses",
+   "act": "jump",
+   "label": "Английский: цель IELTS 6.514–17 лет, онлайн, 12 недель? £",
+   "dst": "view:course"
+  },
+  {
+   "src": "view:courses",
+   "act": "jump",
+   "label": "Публичные выступления12–17 лет, онлайн, 6 занятий? £",
+   "dst": "view:course"
+  },
+  {
+   "src": "view:courses",
+   "act": "jump",
+   "label": "Деньги и первые решения13–17 лет, онлайн, 4 занятия? £",
+   "dst": "view:course"
+  },
+  {
+   "src": "view:eHome",
+   "act": "profile",
+   "label": "МС",
+   "dst": "view:profile"
+  },
+  {
+   "src": "view:eHome",
+   "act": "search",
+   "label": "Клиенты и заявки",
+   "dst": "view:search"
+  },
+  {
+   "src": "view:eHome",
+   "act": "jump",
+   "label": "Уведомления",
+   "dst": "view:eNotifs"
+  },
+  {
+   "src": "view:eHome",
+   "act": "jump",
+   "label": "Открыть ближайшую сессию",
+   "dst": "view:eSession"
+  },
+  {
+   "src": "view:eHome",
+   "act": "tab",
+   "label": "Открыть слоты",
+   "dst": "view:eCal"
+  },
+  {
+   "src": "view:eHome",
+   "act": "tab",
+   "label": "Заявки",
+   "dst": "view:eReq"
+  },
+  {
+   "src": "view:eHome",
+   "act": "eProfile",
+   "label": "Витрина",
+   "dst": "view:eProfile"
+  },
+  {
+   "src": "view:eHome",
+   "act": "tab",
+   "label": "Все",
+   "dst": "view:eReq"
+  },
+  {
+   "src": "view:eHome",
+   "act": "jump",
+   "label": "АОАнна О., Даша, 16 летРазобрать тесты Big Five и RIASEC3 декабря, 18:00Новая",
+   "dst": "view:eReqDetail"
+  },
+  {
+   "src": "view:eHome",
+   "act": "jump",
+   "label": "ИЛИгорь Л., Марк, 14 летПервая консультация по профориентации4 декабря, 11:00Нов",
+   "dst": "view:eReqDetail"
+  },
+  {
+   "src": "view:eHome",
+   "act": "jump",
+   "label": "СТСауле Т., Алия, 17 летВыбрать страну и вуз5 декабря, 16:30Новая",
+   "dst": "view:eReqDetail"
+  },
+  {
+   "src": "view:eHome",
+   "act": "jump",
+   "label": "ЕВ17:00, Тимур, 15 летРазобрать тесты Big Five и RIASECПо подписке",
+   "dst": "view:eSession"
+  },
+  {
+   "src": "view:eHome",
+   "act": "jump",
+   "label": "ОР19:30, Ника, 13 летПрофориентация для 12–14 летОплачено",
+   "dst": "view:eSession"
+  },
+  {
+   "src": "view:eHome",
+   "act": "jump",
+   "label": "1Принять или перенести заявку",
+   "dst": "view:eReq"
+  },
+  {
+   "src": "view:eHome",
+   "act": "jump",
+   "label": "2Обновить витрину: услуги и цены",
+   "dst": "view:eProfile"
+  },
+  {
+   "src": "view:eHome",
+   "act": "jump",
+   "label": "3Ответить на отзыв",
+   "dst": "view:eProfile"
+  },
+  {
+   "src": "view:eHome",
+   "act": "jump",
+   "label": "4Открыть слоты в календаре",
+   "dst": "view:eCal"
+  },
+  {
+   "src": "view:eHome",
+   "act": "jump",
+   "label": "5Провести сессию",
+   "dst": "view:eSession"
+  },
+  {
+   "src": "view:eHome",
+   "act": "jump",
+   "label": "6Изучить отчёты клиента с согласия семьи",
+   "dst": "view:eClient"
+  },
+  {
+   "src": "view:eHome",
+   "act": "jump",
+   "label": "7Написать заключение после сессии",
+   "dst": "view:eNote"
+  },
+  {
+   "src": "view:eHome",
+   "act": "jump",
+   "label": "8Проверить баланс и вывести деньги",
+   "dst": "view:eFin"
+  },
+  {
+   "src": "view:eHome",
+   "act": "jump",
+   "label": "9Скачать акты и документы",
+   "dst": "view:eFin"
+  },
+  {
+   "src": "view:eHome",
+   "act": "jump",
+   "label": "10Посмотреть рейтинг, уровень и баллы",
+   "dst": "view:eRating"
+  },
+  {
+   "src": "view:eHome",
+   "act": "jump",
+   "label": "11Предложить курс или вебинар для клуба",
+   "dst": "view:eRating"
+  },
+  {
+   "src": "view:eReq",
+   "act": "profile",
+   "label": "МС",
+   "dst": "view:profile"
+  },
+  {
+   "src": "view:eReq",
+   "act": "search",
+   "label": "Клиенты и заявки",
+   "dst": "view:search"
+  },
+  {
+   "src": "view:eReq",
+   "act": "ereq-tab",
+   "label": "Новые",
+   "dst": "view:new"
+  },
+  {
+   "src": "view:eReq",
+   "act": "ereq-tab",
+   "label": "Принятые",
+   "dst": "view:ok"
+  },
+  {
+   "src": "view:eReq",
+   "act": "ereq-tab",
+   "label": "Архив",
+   "dst": "view:arch"
+  },
+  {
+   "src": "view:eReq",
+   "act": "jump",
+   "label": "АОАнна О., Даша, 16 летРазобрать тесты Big Five и RIASEC3 декабря, 18:00Новая",
+   "dst": "view:eReqDetail"
+  },
+  {
+   "src": "view:eReq",
+   "act": "jump",
+   "label": "ИЛИгорь Л., Марк, 14 летПервая консультация по профориентации4 декабря, 11:00Нов",
+   "dst": "view:eReqDetail"
+  },
+  {
+   "src": "view:eReq",
+   "act": "jump",
+   "label": "СТСауле Т., Алия, 17 летВыбрать страну и вуз5 декабря, 16:30Новая",
+   "dst": "view:eReqDetail"
+  },
+  {
+   "src": "view:eReqDetail",
+   "act": "profile",
+   "label": "МС",
+   "dst": "view:profile"
+  },
+  {
+   "src": "view:eReqDetail",
+   "act": "search",
+   "label": "Клиенты и заявки",
+   "dst": "view:search"
+  },
+  {
+   "src": "view:eReqDetail",
+   "act": "ereq-tab",
+   "label": "Новые",
+   "dst": "view:new"
+  },
+  {
+   "src": "view:eReqDetail",
+   "act": "ereq-tab",
+   "label": "Принятые",
+   "dst": "view:ok"
+  },
+  {
+   "src": "view:eReqDetail",
+   "act": "ereq-tab",
+   "label": "Архив",
+   "dst": "view:arch"
+  },
+  {
+   "src": "view:eReqDetail",
+   "act": "jump",
+   "label": "АОАнна О., Даша, 16 летРазобрать тесты Big Five и RIASEC3 декабря, 18:00Новая",
+   "dst": "view:eReqDetail"
+  },
+  {
+   "src": "view:eReqDetail",
+   "act": "jump",
+   "label": "ИЛИгорь Л., Марк, 14 летПервая консультация по профориентации4 декабря, 11:00Нов",
+   "dst": "view:eReqDetail"
+  },
+  {
+   "src": "view:eReqDetail",
+   "act": "jump",
+   "label": "СТСауле Т., Алия, 17 летВыбрать страну и вуз5 декабря, 16:30Новая",
+   "dst": "view:eReqDetail"
+  },
+  {
+   "src": "view:eCal",
+   "act": "profile",
+   "label": "МС",
+   "dst": "view:profile"
+  },
+  {
+   "src": "view:eCal",
+   "act": "search",
+   "label": "Клиенты и заявки",
+   "dst": "view:search"
+  },
+  {
+   "src": "view:eClients",
+   "act": "profile",
+   "label": "МС",
+   "dst": "view:profile"
+  },
+  {
+   "src": "view:eClients",
+   "act": "search",
+   "label": "Клиенты и заявки",
+   "dst": "view:search"
+  },
+  {
+   "src": "view:eClients",
+   "act": "jump",
+   "label": "ЕВЕлена В., Тимур, 15 летОтчёты Big Five и RIASEC открытыПоследняя сессия: Сегод",
+   "dst": "view:eClient"
+  },
+  {
+   "src": "view:eClients",
+   "act": "jump",
+   "label": "ОРОльга Р., Ника, 13 летСкрининг родителя открытПоследняя сессия: Сегодня в 19:3",
+   "dst": "view:eClient"
+  },
+  {
+   "src": "view:eClients",
+   "act": "jump",
+   "label": "АОАнна О., Даша, 16 летЖдём согласия семьиПоследняя сессия: 3 декабря",
+   "dst": "view:eClient"
+  },
+  {
+   "src": "view:eClients",
+   "act": "jump",
+   "label": "ДКДмитрий К., Влад, 17 летЗаключение отправленоПоследняя сессия: 20 ноября",
+   "dst": "view:eClient"
+  },
+  {
+   "src": "view:eClient",
+   "act": "jump",
+   "label": "Отчёт Big FiveДоступ открыт семьёй",
+   "dst": "view:docView"
+  },
+  {
+   "src": "view:eClient",
+   "act": "jump",
+   "label": "Отчёт RIASECДоступ открыт семьёй",
+   "dst": "view:docView"
+  },
+  {
+   "src": "view:eClient",
+   "act": "jump",
+   "label": "Скрининг родителяОтветы на 8 вопросов",
+   "dst": "view:docView"
+  },
+  {
+   "src": "view:eClient",
+   "act": "jump",
+   "label": "Написать",
+   "dst": "view:chat"
+  },
+  {
+   "src": "view:eClient",
+   "act": "jump",
+   "label": "Заключение",
+   "dst": "view:eNote"
+  },
+  {
+   "src": "view:eFin",
+   "act": "profile",
+   "label": "МС",
+   "dst": "view:profile"
+  },
+  {
+   "src": "view:eFin",
+   "act": "search",
+   "label": "Клиенты и заявки",
+   "dst": "view:search"
+  },
+  {
+   "src": "view:eFin",
+   "act": "jump",
+   "label": "Акт за октябрьPDF",
+   "dst": "view:docView"
+  },
+  {
+   "src": "view:eFin",
+   "act": "jump",
+   "label": "Договор эксперта клуба",
+   "dst": "view:docView"
+  },
+  {
+   "src": "view:eSession",
+   "act": "jump",
+   "label": "Отчёты",
+   "dst": "view:eClient"
+  },
+  {
+   "src": "view:eSession",
+   "act": "jump",
+   "label": "Заметки",
+   "dst": "view:eNote"
+  },
+  {
+   "src": "view:eSession",
+   "act": "jump",
+   "label": "Чат",
+   "dst": "view:chat"
+  },
+  {
+   "src": "view:eSession",
+   "act": "esess-end",
+   "label": "Завершить",
+   "dst": "view:eNote"
+  },
+  {
+   "src": "view:eProfile",
+   "act": "eprof-edit",
+   "label": "Изменить витрину, услуги и цены",
+   "dst": "view:eProfileEdit"
+  },
+  {
+   "src": "view:gHome",
+   "act": "tab",
+   "label": "Войти",
+   "dst": "view:gJoin"
+  },
+  {
+   "src": "view:gHome",
+   "act": "onb-start",
+   "label": "Вступить в клуб",
+   "dst": "view:onb"
+  },
+  {
+   "src": "view:gHome",
+   "act": "tab",
+   "label": "Поиск программ работает без входа",
+   "dst": "view:gSearch"
+  },
+  {
+   "src": "view:gSearch",
+   "act": "tab",
+   "label": "Войти",
+   "dst": "view:gJoin"
+  },
+  {
+   "src": "view:gSearch",
+   "act": "edu-d",
+   "label": "Вузы",
+   "dst": "view:vuz"
+  },
+  {
+   "src": "view:gSearch",
+   "act": "edu-d",
+   "label": "Колледжи",
+   "dst": "view:col"
+  },
+  {
+   "src": "view:gSearch",
+   "act": "edu-d",
+   "label": "Короткие программы",
+   "dst": "view:kp"
+  },
+  {
+   "src": "view:gSearch",
+   "act": "edu-search",
+   "label": "Найти колледжи",
+   "dst": "view:eduResults"
+  },
+  {
+   "src": "view:profile",
+   "act": "jump",
+   "label": "Повысить",
+   "dst": "view:plans"
+  },
+  {
+   "src": "view:profile",
+   "act": "card",
+   "label": "Карта клуба",
+   "dst": "view:card"
+  },
+  {
+   "src": "view:profile",
+   "act": "jump",
+   "label": "СемьяПреимущества тарифа",
+   "dst": "view:plans"
+  },
+  {
+   "src": "view:profile",
+   "act": "jump",
+   "label": "Уведомления3",
+   "dst": "view:notifs"
+  },
+  {
+   "src": "view:profile",
+   "act": "jump",
+   "label": "Пригласить друзейОсталось 2 приглашения",
+   "dst": "view:invites"
+  },
+  {
+   "src": "view:profile",
+   "act": "jump",
+   "label": "Чаты3",
+   "dst": "view:chats"
+  },
+  {
+   "src": "view:profile",
+   "act": "jump",
+   "label": "Личные данныеТелефон, почта, регион и валюта",
+   "dst": "view:personal"
+  },
+  {
+   "src": "view:profile",
+   "act": "tab-root",
+   "label": "Семья и доступ",
+   "dst": "view:root"
+  },
+  {
+   "src": "view:profile",
+   "act": "tab-root",
+   "label": "Семья и доступ",
+   "dst": "view:family"
+  },
+  {
+   "src": "view:profile",
+   "act": "jump",
+   "label": "Оплата и чекиТариф, карты, история платежей",
+   "dst": "view:billing"
+  },
+  {
+   "src": "view:profile",
+   "act": "jump",
+   "label": "Документы и отчёты",
+   "dst": "view:docs"
+  },
+  {
+   "src": "view:profile",
+   "act": "jump",
+   "label": "БезопасностьКод, Face ID, устройства",
+   "dst": "view:security"
+  },
+  {
+   "src": "view:profile",
+   "act": "jump",
+   "label": "Настройки уведомлений",
+   "dst": "view:notifSet"
+  },
+  {
+   "src": "view:profile",
+   "act": "jump",
+   "label": "Вопросы и помощь",
+   "dst": "view:helpc"
+  },
+  {
+   "src": "view:profile",
+   "act": "jump",
+   "label": "О прототипеРеестр задач, карта меню, открытые вопросы",
+   "dst": "view:proto"
+  },
+  {
+   "src": "view:notifs",
+   "act": "jump",
+   "label": "Настроить уведомления",
+   "dst": "view:notifSet"
+  },
+  {
+   "src": "view:billing",
+   "act": "jump",
+   "label": "Сменить тариф",
+   "dst": "view:plans"
+  },
+  {
+   "src": "view:billing",
+   "act": "jump",
+   "label": "Тариф «Семья», ноябрь14 ноября 2026, Visa •• 4417? £",
+   "dst": "view:receipt"
+  },
+  {
+   "src": "view:billing",
+   "act": "jump",
+   "label": "Тариф «Семья», октябрь14 октября 2026, Visa •• 4417? £",
+   "dst": "view:receipt"
+  },
+  {
+   "src": "view:billing",
+   "act": "jump",
+   "label": "Консультация: Дмитрий Арсеньев, 50 минут3 октября 2026, Apple Pay? £",
+   "dst": "view:receipt"
+  },
+  {
+   "src": "view:billing",
+   "act": "jump",
+   "label": "Тариф «Семья», сентябрь14 сентября 2026, Visa •• 4417? £",
+   "dst": "view:receipt"
+  },
+  {
+   "src": "view:helpc",
+   "act": "jump",
+   "label": "Куратор клубаОтвет в течение часа, в рабочее время",
+   "dst": "view:chat"
+  },
+  {
+   "src": "view:helpc",
+   "act": "jump",
+   "label": "ПоддержкаОплата, доступ, технические вопросы",
+   "dst": "view:chat"
+  },
+  {
+   "src": "view:docs",
+   "act": "jump",
+   "label": "ЛBig Five, Лев21 ноября",
+   "dst": "view:report"
+  },
+  {
+   "src": "view:docs",
+   "act": "jump",
+   "label": "ЛСкрининг о Льве10 ноября",
+   "dst": "view:screenResult"
+  },
+  {
+   "src": "view:docs",
+   "act": "jump",
+   "label": "Заключение экспертаИрина Ковалёва, 12 ноября",
+   "dst": "view:pastBooking"
+  },
+  {
+   "src": "view:docs",
+   "act": "jump",
+   "label": "Чек: Тариф «Семья», ноябрь14 ноября 2026",
+   "dst": "view:receipt"
+  },
+  {
+   "src": "view:docs",
+   "act": "jump",
+   "label": "Чек: Тариф «Семья», октябрь14 октября 2026",
+   "dst": "view:receipt"
+  },
+  {
+   "src": "view:docs",
+   "act": "jump",
+   "label": "Чек: Консультация: Дмитрий Арсеньев, 50 минут3 октября 2026",
+   "dst": "view:receipt"
+  },
+  {
+   "src": "view:docs",
+   "act": "jump",
+   "label": "Условия клубаОферта, версия 1",
+   "dst": "view:docView"
+  },
+  {
+   "src": "view:docs",
+   "act": "jump",
+   "label": "Политика данныхКак храним отчёты детей",
+   "dst": "view:docView"
+  },
+  {
+   "src": "view:member",
+   "act": "profile",
+   "label": "МС",
+   "dst": "view:profile"
+  },
+  {
+   "src": "view:member",
+   "act": "search",
+   "label": "Поиск",
+   "dst": "view:search"
+  },
+  {
+   "src": "view:member",
+   "act": "card",
+   "label": "Карта клуба",
+   "dst": "view:card"
+  },
+  {
+   "src": "view:member",
+   "act": "quick",
+   "label": "Быстрые действия",
+   "dst": "sheet:quick"
+  },
+  {
+   "src": "view:member",
+   "act": "member",
+   "label": "МСМаксим С. (вы)Вы, владелец тарифа",
+   "dst": "view:member"
+  },
+  {
+   "src": "view:member",
+   "act": "member",
+   "label": "ААнна С.Супруга, полный доступ к тарифу",
+   "dst": "view:member"
+  },
+  {
+   "src": "view:member",
+   "act": "member",
+   "label": "ЛЛев15 лет, 9 классСвой аккаунт",
+   "dst": "view:member"
+  },
+  {
+   "src": "view:member",
+   "act": "member",
+   "label": "ЕЕва12 лет, 6 классБез аккаунта",
+   "dst": "view:member"
+  },
+  {
+   "src": "view:member",
+   "act": "jump",
+   "label": "Подробнее",
+   "dst": "view:kidsAcc"
+  },
+  {
+   "src": "view:tHome",
+   "act": "teen-exit",
+   "label": "Выйти из режима",
+   "dst": "view:member"
+  },
+  {
+   "src": "view:tHome",
+   "act": "tab",
+   "label": "Продолжи RIASECОсталась часть 3 из 3, около 5 минут",
+   "dst": "view:tTest"
+  },
+  {
+   "src": "view:tHome",
+   "act": "tab",
+   "label": "St Clare's, OxfordРодители готовят заявку",
+   "dst": "view:tStudy"
+  },
+  {
+   "src": "view:tHome",
+   "act": "tab",
+   "label": "БаллыОбменяй на мерч или скидку320",
+   "dst": "view:tPoints"
+  },
+  {
+   "src": "view:tTest",
+   "act": "teen-ans",
+   "label": "👍Нравится",
+   "dst": "view:Нравится"
+  },
+  {
+   "src": "view:tTest",
+   "act": "teen-ans",
+   "label": "🤔Не знаю",
+   "dst": "view:Не знаю"
+  },
+  {
+   "src": "view:tTest",
+   "act": "teen-ans",
+   "label": "👎Не нравится",
+   "dst": "view:Не нравится"
+  },
+  {
+   "src": "view:tPoints",
+   "act": "teen-buy",
+   "label": "Обменять",
+   "dst": "view:150"
+  },
+  {
+   "src": "view:tPoints",
+   "act": "teen-buy",
+   "label": "Обменять",
+   "dst": "view:400"
+  },
+  {
+   "src": "view:tPoints",
+   "act": "teen-buy",
+   "label": "Обменять",
+   "dst": "view:900"
+  },
+  {
+   "src": "view:screenResult",
+   "act": "tab-orient",
+   "label": "Что входит в полную профориентацию",
+   "dst": "view:orient"
+  },
+  {
+   "src": "view:screenResult",
+   "act": "tab-orient",
+   "label": "Что входит в полную профориентацию",
+   "dst": "view:orientPacks"
+  },
+  {
+   "src": "view:orientReports",
+   "act": "profile",
+   "label": "МС",
+   "dst": "view:profile"
+  },
+  {
+   "src": "view:orientReports",
+   "act": "search",
+   "label": "Поиск в профориентации",
+   "dst": "view:search"
+  },
+  {
+   "src": "view:orientReports",
+   "act": "card",
+   "label": "Карта клуба",
+   "dst": "view:card"
+  },
+  {
+   "src": "view:orientReports",
+   "act": "quick",
+   "label": "Быстрые действия",
+   "dst": "sheet:quick"
+  },
+  {
+   "src": "view:orientReports",
+   "act": "jump",
+   "label": "Скрининг о Льве10 ноября, отвечали вы",
+   "dst": "view:screenResult"
+  },
+  {
+   "src": "view:orientReports",
+   "act": "jump",
+   "label": "Big Five21 ноября",
+   "dst": "view:report"
+  },
+  {
+   "src": "view:orientReports",
+   "act": "jump",
+   "label": "RIASECЛев проходит последнюю частьВ процессе",
+   "dst": "view:riasec"
+  },
+  {
+   "src": "view:orientReports",
+   "act": "jump",
+   "label": "Заключение Ирины Ковалёвой12 ноября, знакомство и план тестов",
+   "dst": "view:pastBooking"
+  },
+  {
+   "src": "view:orientReports",
+   "act": "jump",
+   "label": "Скрининг о ЕвеЕщё не пройденНачать",
+   "dst": "view:screening"
+  },
+  {
+   "src": "view:riasec",
+   "act": "teen-open",
+   "label": "Как видит Лев",
+   "dst": "view:tHome"
+  },
+  {
+   "src": "view:edu",
+   "act": "profile",
+   "label": "МС",
+   "dst": "view:profile"
+  },
+  {
+   "src": "view:edu",
+   "act": "search",
+   "label": "Вуз, программа или город",
+   "dst": "view:search"
+  },
+  {
+   "src": "view:edu",
+   "act": "tab",
+   "label": "Избранное",
+   "dst": "view:eduSaved"
+  },
+  {
+   "src": "view:edu",
+   "act": "edu-d",
+   "label": "Вузы",
+   "dst": "view:vuz"
+  },
+  {
+   "src": "view:edu",
+   "act": "edu-d",
+   "label": "Колледжи",
+   "dst": "view:col"
+  },
+  {
+   "src": "view:edu",
+   "act": "edu-d",
+   "label": "Короткие программы",
+   "dst": "view:kp"
+  },
+  {
+   "src": "view:edu",
+   "act": "edu-search",
+   "label": "Найти колледжи",
+   "dst": "view:eduResults"
+  },
+  {
+   "src": "view:edu",
+   "act": "edu-saved",
+   "label": "Колледжи, Великобритания4 программы",
+   "dst": "view:eduResults"
+  },
+  {
+   "src": "view:edu",
+   "act": "edu-saved",
+   "label": "IT, Великобритания, 20291 программа",
+   "dst": "view:eduResults"
+  },
+  {
+   "src": "view:edu",
+   "act": "edu-pop",
+   "label": "Вузы",
+   "dst": "view:vuz"
+  },
+  {
+   "src": "view:edu",
+   "act": "edu-pop",
+   "label": "Колледжи",
+   "dst": "view:col"
+  },
+  {
+   "src": "view:edu",
+   "act": "edu-pop",
+   "label": "Лето",
+   "dst": "view:kp"
+  },
+  {
+   "src": "view:edu",
+   "act": "jump",
+   "label": "TU DelftBSc Computer Science and Engineering19 000 €",
+   "dst": "view:program"
+  },
+  {
+   "src": "view:edu",
+   "act": "jump",
+   "label": "University of ManchesterBSc Computer Science36 000 £",
+   "dst": "view:program"
+  },
+  {
+   "src": "view:edu",
+   "act": "jump",
+   "label": "University College LondonBSc Psychology37 000 £",
+   "dst": "view:program"
+  },
+  {
+   "src": "view:edu",
+   "act": "jump",
+   "label": "Не знаете, что выбрать?Пройдите профориентацию: тесты и разбор с экспертом",
+   "dst": "view:orient"
+  },
+  {
+   "src": "view:eduResults",
+   "act": "jump",
+   "label": "CC",
+   "dst": "view:program"
+  },
+  {
+   "src": "view:eduResults",
+   "act": "fav",
+   "label": "В избранное",
+   "dst": "view:eduSaved"
+  },
+  {
+   "src": "view:eduResults",
+   "act": "jump",
+   "label": "Concord College, ШрусбериA Level Programme57 000 £ в год с проживаниемПодача до ",
+   "dst": "view:program"
+  },
+  {
+   "src": "view:eduResults",
+   "act": "cmp",
+   "label": "Сравнить",
+   "dst": "view:eduCompare"
+  },
+  {
+   "src": "view:eduResults",
+   "act": "apply",
+   "label": "Подать заявку",
+   "dst": "sheet:apply"
+  },
+  {
+   "src": "view:eduResults",
+   "act": "apply",
+   "label": "Подать заявку",
+   "dst": "sheet:join"
+  },
+  {
+   "src": "view:eduResults",
+   "act": "jump",
+   "label": "SC",
+   "dst": "view:program"
+  },
+  {
+   "src": "view:eduResults",
+   "act": "fav",
+   "label": "В избранное",
+   "dst": "view:eduSaved"
+  },
+  {
+   "src": "view:eduResults",
+   "act": "jump",
+   "label": "St Clare's, Oxford, ОксфордIB Diploma Programme66 000 £ в год с проживаниемПодач",
+   "dst": "view:program"
+  },
+  {
+   "src": "view:eduResults",
+   "act": "cmp",
+   "label": "Сравнить",
+   "dst": "view:eduCompare"
+  },
+  {
+   "src": "view:eduResults",
+   "act": "apply",
+   "label": "Подать заявку",
+   "dst": "sheet:apply"
+  },
+  {
+   "src": "view:eduResults",
+   "act": "apply",
+   "label": "Подать заявку",
+   "dst": "sheet:join"
+  },
+  {
+   "src": "view:eduResults",
+   "act": "jump",
+   "label": "CATS",
+   "dst": "view:program"
+  },
+  {
+   "src": "view:eduResults",
+   "act": "fav",
+   "label": "В избранное",
+   "dst": "view:eduSaved"
+  },
+  {
+   "src": "view:eduResults",
+   "act": "jump",
+   "label": "CATS College Cambridge, КембриджA Level Programme58 000 £ в год с проживаниемПод",
+   "dst": "view:program"
+  },
+  {
+   "src": "view:eduResults",
+   "act": "cmp",
+   "label": "Сравнить",
+   "dst": "view:eduCompare"
+  },
+  {
+   "src": "view:eduResults",
+   "act": "apply",
+   "label": "Подать заявку",
+   "dst": "sheet:apply"
+  },
+  {
+   "src": "view:eduResults",
+   "act": "apply",
+   "label": "Подать заявку",
+   "dst": "sheet:join"
+  },
+  {
+   "src": "view:eduResults",
+   "act": "jump",
+   "label": "DLD",
+   "dst": "view:program"
+  },
+  {
+   "src": "view:eduResults",
+   "act": "fav",
+   "label": "В избранное",
+   "dst": "view:eduSaved"
+  },
+  {
+   "src": "view:eduResults",
+   "act": "jump",
+   "label": "DLD College London, ЛондонA Level Programme59 000 £ в год с проживаниемПодача до",
+   "dst": "view:program"
+  },
+  {
+   "src": "view:eduResults",
+   "act": "cmp",
+   "label": "Сравнить",
+   "dst": "view:eduCompare"
+  },
+  {
+   "src": "view:eduResults",
+   "act": "apply",
+   "label": "Подать заявку",
+   "dst": "sheet:apply"
+  },
+  {
+   "src": "view:eduResults",
+   "act": "apply",
+   "label": "Подать заявку",
+   "dst": "sheet:join"
+  },
+  {
+   "src": "view:eduResults",
+   "act": "edu-fit",
+   "label": "Да",
+   "dst": "view:yes"
+  },
+  {
+   "src": "view:eduResults",
+   "act": "edu-fit",
+   "label": "Нет",
+   "dst": "view:no"
+  },
+  {
+   "src": "view:program",
+   "act": "profile",
+   "label": "МС",
+   "dst": "view:profile"
+  },
+  {
+   "src": "view:program",
+   "act": "search",
+   "label": "Вуз, программа или город",
+   "dst": "view:search"
+  },
+  {
+   "src": "view:program",
+   "act": "tab",
+   "label": "Избранное",
+   "dst": "view:eduSaved"
+  },
+  {
+   "src": "view:program",
+   "act": "edu-d",
+   "label": "Вузы",
+   "dst": "view:vuz"
+  },
+  {
+   "src": "view:program",
+   "act": "edu-d",
+   "label": "Колледжи",
+   "dst": "view:col"
+  },
+  {
+   "src": "view:program",
+   "act": "edu-d",
+   "label": "Короткие программы",
+   "dst": "view:kp"
+  },
+  {
+   "src": "view:program",
+   "act": "edu-search",
+   "label": "Найти колледжи",
+   "dst": "view:eduResults"
+  },
+  {
+   "src": "view:program",
+   "act": "edu-saved",
+   "label": "Колледжи, Великобритания4 программы",
+   "dst": "view:eduResults"
+  },
+  {
+   "src": "view:program",
+   "act": "edu-saved",
+   "label": "IT, Великобритания, 20291 программа",
+   "dst": "view:eduResults"
+  },
+  {
+   "src": "view:program",
+   "act": "edu-pop",
+   "label": "Вузы",
+   "dst": "view:vuz"
+  },
+  {
+   "src": "view:program",
+   "act": "edu-pop",
+   "label": "Колледжи",
+   "dst": "view:col"
+  },
+  {
+   "src": "view:program",
+   "act": "edu-pop",
+   "label": "Лето",
+   "dst": "view:kp"
+  },
+  {
+   "src": "view:program",
+   "act": "jump",
+   "label": "TU DelftBSc Computer Science and Engineering19 000 €",
+   "dst": "view:program"
+  },
+  {
+   "src": "view:program",
+   "act": "jump",
+   "label": "University of ManchesterBSc Computer Science36 000 £",
+   "dst": "view:program"
+  },
+  {
+   "src": "view:program",
+   "act": "jump",
+   "label": "University College LondonBSc Psychology37 000 £",
+   "dst": "view:program"
+  },
+  {
+   "src": "view:program",
+   "act": "jump",
+   "label": "Не знаете, что выбрать?Пройдите профориентацию: тесты и разбор с экспертом",
+   "dst": "view:orient"
+  },
+  {
+   "src": "view:eduSaved",
+   "act": "profile",
+   "label": "МС",
+   "dst": "view:profile"
+  },
+  {
+   "src": "view:eduSaved",
+   "act": "search",
+   "label": "Вуз, программа или город",
+   "dst": "view:search"
+  },
+  {
+   "src": "view:eduSaved",
+   "act": "card",
+   "label": "Карта клуба",
+   "dst": "view:card"
+  },
+  {
+   "src": "view:eduSaved",
+   "act": "quick",
+   "label": "Быстрые действия",
+   "dst": "sheet:quick"
+  },
+  {
+   "src": "view:eduSaved",
+   "act": "jump",
+   "label": "University of ManchesterBSc Computer Science",
+   "dst": "view:program"
+  },
+  {
+   "src": "view:eduSaved",
+   "act": "jump",
+   "label": "TU DelftBSc Computer Science and Engineering",
+   "dst": "view:program"
+  },
+  {
+   "src": "view:eduSaved",
+   "act": "tab",
+   "label": "Сравнить 2 из 5",
+   "dst": "view:eduCompare"
+  },
+  {
+   "src": "view:eduSaved",
+   "act": "jump",
+   "label": "2ВузыОткрыть",
+   "dst": "view:savedList"
+  },
+  {
+   "src": "view:eduSaved",
+   "act": "jump",
+   "label": "2КолледжиОткрыть",
+   "dst": "view:savedList"
+  },
+  {
+   "src": "view:eduSaved",
+   "act": "jump",
+   "label": "1Короткие программыОткрыть",
+   "dst": "view:savedList"
+  },
+  {
+   "src": "view:eduSaved",
+   "act": "jump",
+   "label": "2ПодборкиОткрыть",
+   "dst": "view:savedList"
+  },
+  {
+   "src": "view:eduSaved",
+   "act": "tab",
+   "label": "2Заявки и статусыОткрыть",
+   "dst": "view:eduApps"
+  },
+  {
+   "src": "view:eduSaved",
+   "act": "jump",
+   "label": "1Лист ожиданияОткрыть",
+   "dst": "view:savedList"
+  },
+  {
+   "src": "view:savedList",
+   "act": "wait",
+   "label": "Убрать",
+   "dst": "view:Поступление плюс виза"
+  },
+  {
+   "src": "view:eduCompare",
+   "act": "profile",
+   "label": "МС",
+   "dst": "view:profile"
+  },
+  {
+   "src": "view:eduCompare",
+   "act": "search",
+   "label": "Вуз, программа или город",
+   "dst": "view:search"
+  },
+  {
+   "src": "view:eduCompare",
+   "act": "card",
+   "label": "Карта клуба",
+   "dst": "view:card"
+  },
+  {
+   "src": "view:eduCompare",
+   "act": "quick",
+   "label": "Быстрые действия",
+   "dst": "sheet:quick"
+  },
+  {
+   "src": "view:eduCompare",
+   "act": "jump",
+   "label": "University of Manchester",
+   "dst": "view:program"
+  },
+  {
+   "src": "view:eduCompare",
+   "act": "cmp",
+   "label": "Убрать",
+   "dst": "view:eduCompare"
+  },
+  {
+   "src": "view:eduCompare",
+   "act": "jump",
+   "label": "TU Delft",
+   "dst": "view:program"
+  },
+  {
+   "src": "view:eduCompare",
+   "act": "cmp",
+   "label": "Убрать",
+   "dst": "view:eduCompare"
+  },
+  {
+   "src": "view:eduApps",
+   "act": "profile",
+   "label": "МС",
+   "dst": "view:profile"
+  },
+  {
+   "src": "view:eduApps",
+   "act": "search",
+   "label": "Вуз, программа или город",
+   "dst": "view:search"
+  },
+  {
+   "src": "view:eduApps",
+   "act": "card",
+   "label": "Карта клуба",
+   "dst": "view:card"
+  },
+  {
+   "src": "view:eduApps",
+   "act": "quick",
+   "label": "Быстрые действия",
+   "dst": "sheet:quick"
+  },
+  {
+   "src": "view:eduApps",
+   "act": "jump",
+   "label": "SCSt Clare's, OxfordIB Diploma ProgrammeДо 30 апреля 2027, документы 2 из 4Готов",
+   "dst": "view:appDetail"
+  },
+  {
+   "src": "view:eduApps",
+   "act": "jump",
+   "label": "CCConcord CollegeA Level ProgrammeДо 31 марта 2027, документы 0 из 4Пока думаю",
+   "dst": "view:appDetail"
+  },
+  {
+   "src": "view:eduApps",
+   "act": "jump",
+   "label": "Услуги и пакетыПод ключ, плюс виза, переезд",
+   "dst": "view:packs"
+  },
+  {
+   "src": "view:appDetail",
+   "act": "profile",
+   "label": "МС",
+   "dst": "view:profile"
+  },
+  {
+   "src": "view:appDetail",
+   "act": "search",
+   "label": "Вуз, программа или город",
+   "dst": "view:search"
+  },
+  {
+   "src": "view:appDetail",
+   "act": "card",
+   "label": "Карта клуба",
+   "dst": "view:card"
+  },
+  {
+   "src": "view:appDetail",
+   "act": "quick",
+   "label": "Быстрые действия",
+   "dst": "sheet:quick"
+  },
+  {
+   "src": "view:appDetail",
+   "act": "jump",
+   "label": "SCSt Clare's, OxfordIB Diploma ProgrammeДо 30 апреля 2027, документы 2 из 4Готов",
+   "dst": "view:appDetail"
+  },
+  {
+   "src": "view:appDetail",
+   "act": "jump",
+   "label": "CCConcord CollegeA Level ProgrammeДо 31 марта 2027, документы 0 из 4Пока думаю",
+   "dst": "view:appDetail"
+  },
+  {
+   "src": "view:appDetail",
+   "act": "jump",
+   "label": "Услуги и пакетыПод ключ, плюс виза, переезд",
+   "dst": "view:packs"
+  },
+  {
+   "src": "view:appForm",
+   "act": "profile",
+   "label": "МС",
+   "dst": "view:profile"
+  },
+  {
+   "src": "view:appForm",
+   "act": "search",
+   "label": "Вуз, программа или город",
+   "dst": "view:search"
+  },
+  {
+   "src": "view:appForm",
+   "act": "card",
+   "label": "Карта клуба",
+   "dst": "view:card"
+  },
+  {
+   "src": "view:appForm",
+   "act": "quick",
+   "label": "Быстрые действия",
+   "dst": "sheet:quick"
+  },
+  {
+   "src": "view:appForm",
+   "act": "jump",
+   "label": "SCSt Clare's, OxfordIB Diploma ProgrammeДо 30 апреля 2027, документы 2 из 4Готов",
+   "dst": "view:appDetail"
+  },
+  {
+   "src": "view:appForm",
+   "act": "jump",
+   "label": "CCConcord CollegeA Level ProgrammeДо 31 марта 2027, документы 0 из 4Пока думаю",
+   "dst": "view:appDetail"
+  },
+  {
+   "src": "view:appForm",
+   "act": "jump",
+   "label": "Услуги и пакетыПод ключ, плюс виза, переезд",
+   "dst": "view:packs"
+  },
+  {
+   "src": "view:expert",
+   "act": "profile",
+   "label": "МС",
+   "dst": "view:profile"
+  },
+  {
+   "src": "view:expert",
+   "act": "search",
+   "label": "Эксперт или задача",
+   "dst": "view:search"
+  },
+  {
+   "src": "view:expert",
+   "act": "tab",
+   "label": "Записи",
+   "dst": "view:bookings"
+  },
+  {
+   "src": "view:expert",
+   "act": "jump",
+   "label": "ИКИрина КовалёваРазбор для Льва 2 декабря, 19:30",
+   "dst": "view:expert"
+  },
+  {
+   "src": "view:expert",
+   "act": "jump",
+   "label": "Все",
+   "dst": "view:expCat"
+  },
+  {
+   "src": "view:expert",
+   "act": "jump",
+   "label": "ИКИрина КовалёваПрофориентолог, ★ 4,9Сегодня, 19:30Входит",
+   "dst": "view:expert"
+  },
+  {
+   "src": "view:expert",
+   "act": "jump",
+   "label": "АКАлексей КимПодготовка к IELTS и SAT, ★ 4,7Сегодня, 20:00",
+   "dst": "view:expert"
+  },
+  {
+   "src": "view:expert",
+   "act": "jump",
+   "label": "Профориентация1 эксперт",
+   "dst": "view:expCat"
+  },
+  {
+   "src": "view:expert",
+   "act": "jump",
+   "label": "Поступление в вузы3 эксперта",
+   "dst": "view:expCat"
+  },
+  {
+   "src": "view:expert",
+   "act": "jump",
+   "label": "Психолог1 эксперт",
+   "dst": "view:expCat"
+  },
+  {
+   "src": "view:expert",
+   "act": "jump",
+   "label": "IELTS и SAT1 эксперт",
+   "dst": "view:expCat"
+  },
+  {
+   "src": "view:expert",
+   "act": "jump",
+   "label": "Эссе и письма1 эксперт",
+   "dst": "view:expCat"
+  },
+  {
+   "src": "view:expert",
+   "act": "jump",
+   "label": "Предметы1 эксперт",
+   "dst": "view:expCat"
+  },
+  {
+   "src": "view:expert",
+   "act": "jump",
+   "label": "Школы и колледжи1 эксперт",
+   "dst": "view:expCat"
+  },
+  {
+   "src": "view:expert",
+   "act": "jump",
+   "label": "Детям 12–14 лет2 эксперта",
+   "dst": "view:expCat"
+  },
+  {
+   "src": "view:bkConfirm",
+   "act": "tab-exp",
+   "label": "Мои записи",
+   "dst": "view:experts"
+  },
+  {
+   "src": "view:bkConfirm",
+   "act": "tab-exp",
+   "label": "Мои записи",
+   "dst": "view:bookings"
+  },
+  {
+   "src": "view:bkConfirm",
+   "act": "bk-auto",
+   "label": "ЭкспертВыберите ниже или доверьте нам",
+   "dst": "view:bkConfirm"
+  },
+  {
+   "src": "view:bkConfirm",
+   "act": "variant",
+   "label": "A: как такси",
+   "dst": "view:A"
+  },
+  {
+   "src": "view:bkConfirm",
+   "act": "variant",
+   "label": "B: по шагам",
+   "dst": "view:B"
+  },
+  {
+   "src": "view:bkConfirm",
+   "act": "bk-f",
+   "label": "Предложено",
+   "dst": "view:sug"
+  },
+  {
+   "src": "view:bkConfirm",
+   "act": "bk-f",
+   "label": "Избранные",
+   "dst": "view:fav"
+  },
+  {
+   "src": "view:bkConfirm",
+   "act": "bk-f",
+   "label": "Профориентация",
+   "dst": "view:orient"
+  },
+  {
+   "src": "view:bkConfirm",
+   "act": "bk-f",
+   "label": "Поступление",
+   "dst": "view:admission"
+  },
+  {
+   "src": "view:bkConfirm",
+   "act": "bk-f",
+   "label": "Психолог",
+   "dst": "view:psy"
+  },
+  {
+   "src": "view:bkConfirm",
+   "act": "bk-f",
+   "label": "Эссе",
+   "dst": "view:essay"
+  },
+  {
+   "src": "view:bkConfirm",
+   "act": "bk-exp",
+   "label": "ИКИрина КовалёваПрофориентологСегодня, 19:30",
+   "dst": "view:bkConfirm"
+  },
+  {
+   "src": "view:bkConfirm",
+   "act": "bk-exp",
+   "label": "ДАДмитрий АрсеньевПоступление в ВеликобританиюЗавтра, 11:00",
+   "dst": "view:bkConfirm"
+  },
+  {
+   "src": "view:bkConfirm",
+   "act": "bk-exp",
+   "label": "МЛМария ЛебедеваПодростковый психологСб, 10:00",
+   "dst": "view:bkConfirm"
+  },
+  {
+   "src": "view:bkConfirm",
+   "act": "bk-exp",
+   "label": "АКАлексей КимПодготовка к IELTS и SATСегодня, 20:00",
+   "dst": "view:bkConfirm"
+  },
+  {
+   "src": "view:bkConfirm",
+   "act": "bk-exp",
+   "label": "ОНОльга НестероваЭссе и мотивационные письмаПн, 18:00",
+   "dst": "view:bkConfirm"
+  },
+  {
+   "src": "view:bkConfirm",
+   "act": "bk-exp",
+   "label": "ПГПавел ГромовБиология и медицинаВт, 17:30",
+   "dst": "view:bkConfirm"
+  },
+  {
+   "src": "view:bkConfirm",
+   "act": "bk-exp",
+   "label": "ЕСЕлена СорокинаШколы и колледжи за рубежомЗавтра, 15:00",
+   "dst": "view:bkConfirm"
+  },
+  {
+   "src": "view:bkConfirm",
+   "act": "bk-auto",
+   "label": "Подобрать эксперта за меня",
+   "dst": "view:bkConfirm"
+  },
+  {
+   "src": "view:booking",
+   "act": "jump",
+   "label": "Проверить связь",
+   "dst": "view:call"
+  },
+  {
+   "src": "view:booking",
+   "act": "jump",
+   "label": "Демо: как выглядит сессия",
+   "dst": "view:call"
+  },
+  {
+   "src": "view:booking",
+   "act": "jump",
+   "label": "Пока ждётеОтветьте на 8 вопросов о Еве. Эксперт сможет разобрать обоих детей.",
+   "dst": "view:screening"
+  },
+  {
+   "src": "view:booking",
+   "act": "jump",
+   "label": "ИКИрина КовалёваПрофориентолог",
+   "dst": "view:expert"
+  },
+  {
+   "src": "view:booking",
+   "act": "jump",
+   "label": "Написать",
+   "dst": "view:chat"
+  },
+  {
+   "src": "view:booking",
+   "act": "sheet",
+   "label": "Перенести",
+   "dst": "sheet:b1"
+  },
+  {
+   "src": "view:booking",
+   "act": "sheet",
+   "label": "Отменить",
+   "dst": "sheet:b1"
+  },
+  {
+   "src": "view:bookings",
+   "act": "profile",
+   "label": "МС",
+   "dst": "view:profile"
+  },
+  {
+   "src": "view:bookings",
+   "act": "search",
+   "label": "Эксперт или задача",
+   "dst": "view:search"
+  },
+  {
+   "src": "view:bookings",
+   "act": "card",
+   "label": "Карта клуба",
+   "dst": "view:card"
+  },
+  {
+   "src": "view:bookings",
+   "act": "quick",
+   "label": "Быстрые действия",
+   "dst": "sheet:quick"
+  },
+  {
+   "src": "view:bookings",
+   "act": "jump",
+   "label": "ИКИрина Ковалёва2 декабря, 19:30, для ЛьваЖдёт",
+   "dst": "view:booking"
+  },
+  {
+   "src": "view:bookings",
+   "act": "jump",
+   "label": "ИКИрина Ковалёва12 ноября, знакомство и план тестов для ЛьваОценить",
+   "dst": "view:pastBooking"
+  },
+  {
+   "src": "view:bookings",
+   "act": "jump",
+   "label": "ДАДмитрий Арсеньев3 октября, колледжи Великобритании★★★★★",
+   "dst": "view:pastBooking"
+  },
+  {
+   "src": "view:pastBooking",
+   "act": "sheet",
+   "label": "Оценить сессию",
+   "dst": "sheet:undefined"
+  },
+  {
+   "src": "view:call",
+   "act": "jump",
+   "label": "Чат",
+   "dst": "view:chat"
+  },
+  {
+   "src": "view:call",
+   "act": "jump",
+   "label": "Отчёты",
+   "dst": "view:report"
+  },
+  {
+   "src": "view:call",
+   "act": "call-end",
+   "label": "Выйти",
+   "dst": "sheet:rate"
+  },
+  {
+   "src": "view:chats",
+   "act": "profile",
+   "label": "МС",
+   "dst": "view:profile"
+  },
+  {
+   "src": "view:chats",
+   "act": "search",
+   "label": "Поиск по чатам",
+   "dst": "view:search"
+  },
+  {
+   "src": "view:chats",
+   "act": "card",
+   "label": "Карта клуба",
+   "dst": "view:card"
+  },
+  {
+   "src": "view:chats",
+   "act": "quick",
+   "label": "Быстрые действия",
+   "dst": "sheet:quick"
+  },
+  {
+   "src": "view:chats",
+   "act": "jump",
+   "label": "ИКИрина КовалёваДа, откройте, пожалуйста. И напишите, какие предметы Льву нр…18:",
+   "dst": "view:chat"
+  },
+  {
+   "src": "view:chats",
+   "act": "jump",
+   "label": "ККуратор клубаМаксим, напоминаю: экскурсия в «Горизонт» 5 декабря в 10:00.…Вчера",
+   "dst": "view:chat"
+  },
+  {
+   "src": "view:chats",
+   "act": "jump",
+   "label": "?ПоддержкаЗдравствуйте! Чем помочь?12 ноября",
+   "dst": "view:chat"
+  },
+  {
+   "src": "view:course",
+   "act": "profile",
+   "label": "МС",
+   "dst": "view:profile"
+  },
+  {
+   "src": "view:course",
+   "act": "search",
+   "label": "Курс или кружок",
+   "dst": "view:search"
+  },
+  {
+   "src": "view:course",
+   "act": "card",
+   "label": "Карта клуба",
+   "dst": "view:card"
+  },
+  {
+   "src": "view:course",
+   "act": "quick",
+   "label": "Быстрые действия",
+   "dst": "sheet:quick"
+  },
+  {
+   "src": "view:course",
+   "act": "crs-free",
+   "label": "Взять бесплатное занятие",
+   "dst": "sheet:enroll"
+  },
+  {
+   "src": "view:course",
+   "act": "crs-seg",
+   "label": "Детям",
+   "dst": "view:kids"
+  },
+  {
+   "src": "view:course",
+   "act": "crs-seg",
+   "label": "Родителям",
+   "dst": "view:parents"
+  },
+  {
+   "src": "view:course",
+   "act": "jump",
+   "label": "Рисование и скетчинг11–15 лет, онлайн, по субботам в 11:00Входит",
+   "dst": "view:course"
+  },
+  {
+   "src": "view:course",
+   "act": "jump",
+   "label": "Python для подростков13–17 лет, онлайн, 8 недель? £",
+   "dst": "view:course"
+  },
+  {
+   "src": "view:course",
+   "act": "jump",
+   "label": "Английский: цель IELTS 6.514–17 лет, онлайн, 12 недель? £",
+   "dst": "view:course"
+  },
+  {
+   "src": "view:course",
+   "act": "jump",
+   "label": "Публичные выступления12–17 лет, онлайн, 6 занятий? £",
+   "dst": "view:course"
+  },
+  {
+   "src": "view:course",
+   "act": "jump",
+   "label": "Деньги и первые решения13–17 лет, онлайн, 4 занятия? £",
+   "dst": "view:course"
+  },
+  {
+   "src": "view:lesson",
+   "act": "jump",
+   "label": "Подключиться к занятию",
+   "dst": "view:classCall"
+  },
+  {
+   "src": "view:lesson",
+   "act": "sheet",
+   "label": "Перенести",
+   "dst": "sheet:draw"
+  },
+  {
+   "src": "view:schedule",
+   "act": "profile",
+   "label": "МС",
+   "dst": "view:profile"
+  },
+  {
+   "src": "view:schedule",
+   "act": "search",
+   "label": "Курс или кружок",
+   "dst": "view:search"
+  },
+  {
+   "src": "view:schedule",
+   "act": "card",
+   "label": "Карта клуба",
+   "dst": "view:card"
+  },
+  {
+   "src": "view:schedule",
+   "act": "quick",
+   "label": "Быстрые действия",
+   "dst": "sheet:quick"
+  },
+  {
+   "src": "view:schedule",
+   "act": "jump",
+   "label": "Рисование и скетчингСуббота, 29 ноября, 11:00, ЕваВходит",
+   "dst": "view:lesson"
+  },
+  {
+   "src": "view:myCourses",
+   "act": "profile",
+   "label": "МС",
+   "dst": "view:profile"
+  },
+  {
+   "src": "view:myCourses",
+   "act": "search",
+   "label": "Курс или кружок",
+   "dst": "view:search"
+  },
+  {
+   "src": "view:myCourses",
+   "act": "card",
+   "label": "Карта клуба",
+   "dst": "view:card"
+  },
+  {
+   "src": "view:myCourses",
+   "act": "quick",
+   "label": "Быстрые действия",
+   "dst": "sheet:quick"
+  },
+  {
+   "src": "view:myCourses",
+   "act": "jump",
+   "label": "Рисование и скетчингЕва, следующее: Суббота, 29 ноября, 11:00",
+   "dst": "view:course"
+  },
+  {
+   "src": "view:events",
+   "act": "profile",
+   "label": "МС",
+   "dst": "view:profile"
+  },
+  {
+   "src": "view:events",
+   "act": "search",
+   "label": "Школа, встреча или город",
+   "dst": "view:search"
+  },
+  {
+   "src": "view:events",
+   "act": "card",
+   "label": "Карта клуба",
+   "dst": "view:card"
+  },
+  {
+   "src": "view:events",
+   "act": "quick",
+   "label": "Быстрые действия",
+   "dst": "sheet:quick"
+  },
+  {
+   "src": "view:events",
+   "act": "ev-f",
+   "label": "Все",
+   "dst": "view:all"
+  },
+  {
+   "src": "view:events",
+   "act": "ev-f",
+   "label": "Экскурсии",
+   "dst": "view:tour"
+  },
+  {
+   "src": "view:events",
+   "act": "ev-f",
+   "label": "Встречи",
+   "dst": "view:meet"
+  },
+  {
+   "src": "view:events",
+   "act": "ev-f",
+   "label": "Вебинары",
+   "dst": "view:web"
+  },
+  {
+   "src": "view:events",
+   "act": "jump",
+   "label": "Школа «Горизонт»Экскурсия, Дубай, 5 декабря, 10:00Вы идёте",
+   "dst": "view:event"
+  },
+  {
+   "src": "view:events",
+   "act": "jump",
+   "label": "Как выбрать страну для учёбыВстреча клуба, Онлайн, 10 декабря, 19:00Входит",
+   "dst": "view:event"
+  },
+  {
+   "src": "view:events",
+   "act": "jump",
+   "label": "Колледж «Вектор»День открытых дверей, Лондон, 12 декабря, 14:00По карте",
+   "dst": "view:event"
+  },
+  {
+   "src": "view:events",
+   "act": "jump",
+   "label": "Как говорить с подростком о профессииВебинар, Онлайн, 17 декабря, 19:00Входит",
+   "dst": "view:event"
+  },
+  {
+   "src": "view:events",
+   "act": "jump",
+   "label": "ГМеждународная школа «Горизонт»Дубай, школа, 11–18 лет",
+   "dst": "view:partner"
+  },
+  {
+   "src": "view:events",
+   "act": "jump",
+   "label": "ВКолледж «Вектор»Лондон, it-колледж, 16–19 лет",
+   "dst": "view:partner"
+  },
+  {
+   "src": "view:events",
+   "act": "jump",
+   "label": "ПШкола искусств «Палитра»Онлайн, кружки, 8–17 лет",
+   "dst": "view:partner"
+  },
+  {
+   "src": "view:events",
+   "act": "jump",
+   "label": "ЛЯзыковой лагерь «Линия»Мальта, лагерь, 12–17 лет",
+   "dst": "view:partner"
+  },
+  {
+   "src": "view:event",
+   "act": "jump",
+   "label": "Международная школа «Горизонт»Дубай, Аль-Барша, школа «Горизонт»",
+   "dst": "view:partner"
+  },
+  {
+   "src": "view:partner",
+   "act": "sheet",
+   "label": "Экскурсия по школеПо карте, бесплатноПо карте",
+   "dst": "sheet:gor"
+  },
+  {
+   "src": "view:partner",
+   "act": "sheet",
+   "label": "Пробный учебный деньПо карте, бесплатноПо карте",
+   "dst": "sheet:gor"
+  },
+  {
+   "src": "view:partner",
+   "act": "sheet",
+   "label": "Встреча с приёмной комиссиейПо картеПо карте",
+   "dst": "sheet:gor"
+  },
+  {
+   "src": "view:partner",
+   "act": "sheet",
+   "label": "Подать документы через клубВходит в пакет «Поступление»?",
+   "dst": "sheet:gor"
+  },
+  {
+   "src": "view:partner",
+   "act": "sheet",
+   "label": "Летний лагерь школыСкидка по карте?",
+   "dst": "sheet:gor"
+  },
+  {
+   "src": "view:myBookings",
+   "act": "profile",
+   "label": "МС",
+   "dst": "view:profile"
+  },
+  {
+   "src": "view:myBookings",
+   "act": "search",
+   "label": "Школа, встреча или город",
+   "dst": "view:search"
+  },
+  {
+   "src": "view:myBookings",
+   "act": "card",
+   "label": "Карта клуба",
+   "dst": "view:card"
+  },
+  {
+   "src": "view:myBookings",
+   "act": "quick",
+   "label": "Быстрые действия",
+   "dst": "sheet:quick"
+  },
+  {
+   "src": "view:myBookings",
+   "act": "jump",
+   "label": "Экскурсия: Школа «Горизонт»5 декабря, 10:00, вы, Анна, Лев, ЕваПропуск",
+   "dst": "view:pass"
+  },
+  {
+   "src": "view:pass",
+   "act": "ev-cancel",
+   "label": "Отменить",
+   "dst": "view:myBookings"
+  },
+  {
+   "src": "view:clubCard",
+   "act": "profile",
+   "label": "МС",
+   "dst": "view:profile"
+  },
+  {
+   "src": "view:clubCard",
+   "act": "search",
+   "label": "Школа, встреча или город",
+   "dst": "view:search"
+  },
+  {
+   "src": "view:clubCard",
+   "act": "card",
+   "label": "Карта клуба",
+   "dst": "view:card"
+  },
+  {
+   "src": "view:clubCard",
+   "act": "quick",
+   "label": "Быстрые действия",
+   "dst": "sheet:quick"
+  },
+  {
+   "src": "view:gJoin",
+   "act": "login",
+   "label": "Получить код и войти",
+   "dst": "view:home"
+  },
+  {
+   "src": "view:gJoin",
+   "act": "onb-start",
+   "label": "У меня есть приглашение",
+   "dst": "view:onb"
+  },
+  {
+   "src": "sheet:accounts",
+   "act": "acc-member",
+   "label": "ААннаПолный доступ к тарифу",
+   "dst": "view:member"
+  },
+  {
+   "src": "sheet:accounts",
+   "act": "acc-member",
+   "label": "ЛЛев, 15 летДетский аккаунт",
+   "dst": "view:member"
+  },
+  {
+   "src": "sheet:accounts",
+   "act": "acc-member",
+   "label": "ЕЕва, 12 летАккаунта нет",
+   "dst": "view:member"
+  },
+  {
+   "src": "sheet:quick",
+   "act": "test-start",
+   "label": "Тест или скрининг ребёнку",
+   "dst": "sheet:testPick"
+  },
+  {
+   "src": "sheet:apply",
+   "act": "to-site",
+   "label": "Перейти на сайт вузаСайт откроется в новой вкладке, подборка останется здесь. На",
+   "dst": "sheet:status"
+  },
+  {
+   "src": "sheet:apply",
+   "act": "af-start",
+   "label": "Подготовить заявку через портал гипотезаЦифровая копия анкеты. Заполните сами ил",
+   "dst": "view:appForm"
+  },
+  {
+   "src": "sheet:status",
+   "act": "app-st",
+   "label": "Готовим заявку",
+   "dst": "view:eduApps"
+  },
+  {
+   "src": "sheet:status",
+   "act": "app-st",
+   "label": "Подал заявку",
+   "dst": "view:eduApps"
+  },
+  {
+   "src": "sheet:status",
+   "act": "app-st",
+   "label": "Записался",
+   "dst": "view:eduApps"
+  },
+  {
+   "src": "sheet:status",
+   "act": "app-st",
+   "label": "Пока думаю",
+   "dst": "view:eduApps"
+  },
+  {
+   "src": "sheet:status",
+   "act": "app-st",
+   "label": "Не буду подавать",
+   "dst": "view:eduApps"
+  },
+  {
+   "src": "sheet:testPick",
+   "act": "test-who",
+   "label": "ЛЛевПроходит RIASEC в своём приложении",
+   "dst": "view:screening"
+  },
+  {
+   "src": "sheet:testPick",
+   "act": "test-who",
+   "label": "ЕЕваНачните со скрининга: 8 вопросов о Еве",
+   "dst": "view:screening"
+  }
+ ],
+ "world_of": {
+  "home": "root",
+  "services": "root",
+  "activity": "root",
+  "family": "root",
+  "club": "root",
+  "orient": "orient",
+  "orientTests": "orient",
+  "orientPacks": "orient",
+  "experts": "experts",
+  "courses": "courses",
+  "eHome": "expert",
+  "eReq": "expert",
+  "eCal": "expert",
+  "eClients": "expert",
+  "eFin": "expert",
+  "gHome": "guest",
+  "gSearch": "guest",
+  "gPlans": "guest",
+  "tHome": "teen",
+  "tTest": "teen",
+  "tStudy": "teen",
+  "tPoints": "teen",
+  "orientReports": "orient",
+  "edu": "edu",
+  "eduSaved": "edu",
+  "eduCompare": "edu",
+  "eduApps": "edu",
+  "bookings": "experts",
+  "chats": "experts",
+  "schedule": "courses",
+  "myCourses": "courses",
+  "events": "events",
+  "myBookings": "events",
+  "clubCard": "events",
+  "gJoin": "guest",
+  "actDetail": "root",
+  "kidsAcc": "root",
+  "plans": "root",
+  "points": "root",
+  "invites": "root",
+  "card": "root",
+  "search": "root",
+  "proto": "root",
+  "packs": "edu",
+  "expCat": "experts",
+  "bk": "experts",
+  "eReqDetail": "expert",
+  "eClient": "expert",
+  "eSession": "expert",
+  "eRating": "expert",
+  "eProfile": "expert",
+  "profile": "root",
+  "notifs": "root",
+  "eNotifs": "expert",
+  "personal": "root",
+  "security": "root",
+  "billing": "root",
+  "receipt": "root",
+  "notifSet": "root",
+  "helpc": "root",
+  "docs": "root",
+  "docView": "root",
+  "member": "root",
+  "screening": "orient",
+  "screenResult": "orient",
+  "report": "orient",
+  "riasec": "orient",
+  "eduResults": "edu",
+  "program": "edu",
+  "savedList": "edu",
+  "appDetail": "edu",
+  "appForm": "edu",
+  "expert": "experts",
+  "bkConfirm": "experts",
+  "booking": "experts",
+  "pastBooking": "experts",
+  "call": "experts",
+  "chat": "experts",
+  "course": "courses",
+  "lesson": "courses",
+  "classCall": "courses",
+  "event": "events",
+  "partner": "events",
+  "pass": "events",
+  "eNote": "expert",
+  "eProfileEdit": "expert",
+  "onb": "root"
+ }
+}

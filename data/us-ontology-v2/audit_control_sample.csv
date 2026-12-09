@@ -1,0 +1,251 @@
+n,phrase,assigned,rule,confidence,verdict,comment,group
+0,sacred heart cost of attendance,US14.04,CORE:US14.04#27,high,1.0,,Ядро v1.1 (US01–US23)
+1,how do you leverage home language and cultural assets,OUT.TEACH,URL_PROF,low,1.0,,NAV и исходы вне дерева
+2,little mountaineers daycare,US27.01,CHILD_ENTITY,medium,1.0,,K-12 и дошкольный уход (US24–US28)
+3,colonial elementary school,US24.01,SCHOOL_NAME,medium,1.0,,K-12 и дошкольный уход (US24–US28)
+4,univeristy of st. thomas,US02.01,URL_COLLEGE,low,1.0,,Ядро v1.1 (US01–US23)
+5,saint martin's school,US24.01,SCHOOL_NAME,medium,1.0,,K-12 и дошкольный уход (US24–US28)
+6,ezzedine fishere,OUT.GEN,NO_EDU_VOCAB,low,1.0,,NAV и исходы вне дерева
+7,average gpa for gonzaga,US23.04,CORE:US23.04#90,high,1.0,,Ядро v1.1 (US01–US23)
+8,do schools have security guards,UNK,none,low,,,не определено
+9,linfield university nursing acceptance rate,US12.10,CORE:US12.10#72,high,1.0,,Ядро v1.1 (US01–US23)
+10,lemonwood school,US24.01,SCHOOL_NAME,medium,1.0,,K-12 и дошкольный уход (US24–US28)
+11,horse boarding schools,US24.08,K12:US24.08#0,high,0.5,,K-12 и дошкольный уход (US24–US28)
+12,is oxford mississippi a good place to live,OUT.PLACE,OUT_PLACE,medium,1.0,,NAV и исходы вне дерева
+13,purchase college acceptance rate,US12.10,CORE:US12.10#72,high,1.0,,Ядро v1.1 (US01–US23)
+14,william paterson university reviews,US02.01,INSTITUTION,medium,0.5,,Ядро v1.1 (US01–US23)
+15,where is east tennessee state,US02.02,COREB:US02.02#26,high,1.0,,Ядро v1.1 (US01–US23)
+16,people who study how the brain works,UNK,none,low,,,не определено
+17,harverd,OUT.GEN,NO_EDU_VOCAB,low,0.0,опечатка Harvard,NAV и исходы вне дерева
+18,action research in classroom examples,OUT.TEACH,URL_PROF,low,1.0,,NAV и исходы вне дерева
+19,southwest college of naturopathic medicine,US02.04,COREB:US02.04#24,high,0.5,,Ядро v1.1 (US01–US23)
+20,difference between doctoral and doctorate,OUT.GEN,NO_EDU_VOCAB,low,0.0,"сравнение степеней, не определено",NAV и исходы вне дерева
+21,icard elementary,US24.01,SCHOOL_NAME,medium,1.0,,K-12 и дошкольный уход (US24–US28)
+22,top anthropology phd programs,US03.06,COREB:US03.06#0,high,1.0,,Ядро v1.1 (US01–US23)
+23,kinder college west point ms,US27.01,CHILD:US27.01#10,high,0.5,,K-12 и дошкольный уход (US24–US28)
+24,liberty peak elementary,US24.01,SCHOOL_NAME,medium,1.0,,K-12 и дошкольный уход (US24–US28)
+25,heritage early learning center,US27.01,CHILD_ENTITY,medium,1.0,,K-12 и дошкольный уход (US24–US28)
+26,baptist health child care,US27.01,CHILD_ENTITY,medium,1.0,,K-12 и дошкольный уход (US24–US28)
+27,best greek life schools,US19.03,CORE:US19.03#182,high,1.0,,Ядро v1.1 (US01–US23)
+28,collegbaord,US02.01,URL_COLLEGE,low,0.5,,Ядро v1.1 (US01–US23)
+29,athletic director jobs pennsylvania,OUT.SPORT,OUT_SPORT,high,0.5,,NAV и исходы вне дерева
+30,us news film school rankings,US02.05,COREB:US02.05#23,high,0.5,,Ядро v1.1 (US01–US23)
+31,how many all black colleges are there,UNK,none,low,,,не определено
+32,sunrise mountain high school reviews,US24.02,K12:US24.02#19@school,high,1.0,,K-12 и дошкольный уход (US24–US28)
+33,arlington ca,OUT.PLACE,URL_PLACE,low,1.0,,NAV и исходы вне дерева
+34,lester holt race,OUT.GEN,NO_EDU_VOCAB,low,1.0,,NAV и исходы вне дерева
+35,ames community college,US02.01,INSTITUTION,medium,1.0,,Ядро v1.1 (US01–US23)
+36,what is famu,OUT.GEN,NO_EDU_VOCAB,low,0.0,что такое FAMU: профиль вуза,NAV и исходы вне дерева
+37,bishop feehan cost,US24.01,URL_K12,low,0.5,,K-12 и дошкольный уход (US24–US28)
+38,what programs is stanford known for,US02.01,TAIL:US02.01#0,low,0.5,,Ядро v1.1 (US01–US23)
+39,schools with biomedical engineering major,US03.05,COREB:US03.05#18,high,1.0,,Ядро v1.1 (US01–US23)
+40,what is a mcat test,US07.01,CORE:US07.01#52,high,1.0,,Ядро v1.1 (US01–US23)
+41,oakcrest preschool,US27.01,CHILD_ENTITY,medium,1.0,,K-12 и дошкольный уход (US24–US28)
+42,brick high school graduation 2023,US24.01,URL_K12,low,0.5,,K-12 и дошкольный уход (US24–US28)
+43,top 10 party colleges in the us,US19.03,CORE:US19.03#182,high,1.0,,Ядро v1.1 (US01–US23)
+44,csu san diego tuition,US14.01,CORE:US14.01#30,high,1.0,,Ядро v1.1 (US01–US23)
+45,all about the little ones holbrook,US27.01,CHILD:US27.01#10,high,1.0,,K-12 и дошкольный уход (US24–US28)
+46,best journalism degrees,US03.06,COREB:US03.06#17,high,1.0,,Ядро v1.1 (US01–US23)
+47,st louis university out of state tuition,US14.03,CORE:US14.03#28,high,1.0,,Ядро v1.1 (US01–US23)
+48,creating social media accounts for business,OUT.GEN,NO_EDU_VOCAB,low,1.0,,NAV и исходы вне дерева
+49,al burruss elementary,US24.01,SCHOOL_NAME,medium,1.0,,K-12 и дошкольный уход (US24–US28)
+50,braden river high,US24.01,URL_K12,low,1.0,,K-12 и дошкольный уход (US24–US28)
+51,act sign uo,US02.01,URL_COLLEGE,low,0.0,запись на экзамен,Ядро v1.1 (US01–US23)
+52,mathematics in early childhood education,OUT.TEACH,EARLY_CHILDHOOD_CONTENT,low,1.0,,NAV и исходы вне дерева
+53,best areas to live in albany ny,OUT.PLACE,OUT_PLACE,medium,1.0,,NAV и исходы вне дерева
+54,laroche university,US02.01,INSTITUTION,medium,1.0,,Ядро v1.1 (US01–US23)
+55,what are good extracurriculars for college,US23.05,CORE:US23.05#93,high,1.0,,Ядро v1.1 (US01–US23)
+56,pick career quiz,US01.01,COREB:US01.01#16,high,1.0,,Ядро v1.1 (US01–US23)
+57,is act mandatory,UNK,none,low,,,не определено
+58,90 hour child care certification online,US27.01,CHILD_ENTITY,medium,0.0,сертификат педагога,K-12 и дошкольный уход (US24–US28)
+59,stats to get into nyu,US02.01,URL_COLLEGE,low,0.0,профиль набора,Ядро v1.1 (US01–US23)
+60,how much do pediatric surgeons make,US01.06,COREB:US01.06#11,high,1.0,,Ядро v1.1 (US01–US23)
+61,what happened to the aral sea and why,OUT.GEN,NO_EDU_VOCAB,low,1.0,,NAV и исходы вне дерева
+62,i school virtual,US24.01,SCHOOL_NAME,medium,0.5,,K-12 и дошкольный уход (US24–US28)
+63,what letter grade is a 3.1 gpa,US06.01,CORE:US06.01#160,high,0.5,,Ядро v1.1 (US01–US23)
+64,what is earthquake weather,OUT.PLACE,OUT_PLACE,medium,1.0,,NAV и исходы вне дерева
+65,viera high school news,US24.01,SCHOOL_NAME,medium,0.5,,K-12 и дошкольный уход (US24–US28)
+66,university of new hampshire manchester,US02.01,INSTITUTION,medium,1.0,,Ядро v1.1 (US01–US23)
+67,san diego state location,US02.01,INSTITUTION,medium,0.5,,Ядро v1.1 (US01–US23)
+68,pitt student body,US19.03,CORE:US19.03#182,high,1.0,,Ядро v1.1 (US01–US23)
+69,management curriculum,UNK,none,low,,,не определено
+70,find the college for me,US03.05,COREB:US03.05#18,high,0.0,подбор колледжа,Ядро v1.1 (US01–US23)
+71,find a major,US03.02,TAIL:US03.02#9,low,0.5,,Ядро v1.1 (US01–US23)
+72,harris stowe scholarships,US15.02,CORE:US15.02#18,high,1.0,,Ядро v1.1 (US01–US23)
+73,new horizon downtown saint paul,US27.01,URL_WINNIE,low,1.0,,K-12 и дошкольный уход (US24–US28)
+74,is peoria illinois a safe place to live,OUT.PLACE,OUT_PLACE,medium,1.0,,NAV и исходы вне дерева
+75,f-1 student,US18.01,CORE:US18.01#190,high,1.0,,Ядро v1.1 (US01–US23)
+76,cliffside park high school,US24.01,SCHOOL_NAME,medium,1.0,,K-12 и дошкольный уход (US24–US28)
+77,mccallum high school,US24.01,SCHOOL_NAME,medium,1.0,,K-12 и дошкольный уход (US24–US28)
+78,memitos daycare,US27.01,CHILD_ENTITY,medium,1.0,,K-12 и дошкольный уход (US24–US28)
+79,miami majors,US03.01,COREB:US03.01#2,high,1.0,,Ядро v1.1 (US01–US23)
+80,nj hs gymnastics,US24.01,URL_K12,low,0.0,спорт школы,K-12 и дошкольный уход (US24–US28)
+81,new york community colleges with dorms,US19.04,CORE:US19.04#181,high,0.5,,Ядро v1.1 (US01–US23)
+82,where aaron rodgers from,OUT.GEN,NO_EDU_VOCAB,low,1.0,,NAV и исходы вне дерева
+83,gpa %,US06.01,CORE:US06.01#160,high,0.5,,Ядро v1.1 (US01–US23)
+84,bloom moriches,US27.01,URL_WINNIE,low,0.5,,K-12 и дошкольный уход (US24–US28)
+85,skye harris,OUT.GEN,NO_EDU_VOCAB,low,1.0,,NAV и исходы вне дерева
+86,football college preparatory school,US26.01,K12:US26.01#12,high,0.0,спорт школы,K-12 и дошкольный уход (US24–US28)
+87,is cheyenne wyoming a good place to live,OUT.PLACE,OUT_PLACE,medium,1.0,,NAV и исходы вне дерева
+88,early childhood remote jobs,OUT.TEACH,EARLY_CHILDHOOD_CONTENT,low,0.0,вакансия,NAV и исходы вне дерева
+89,commercial paper program,US03.05,PROGRAM_WORD,low,0.0,не образовательный,Ядро v1.1 (US01–US23)
+90,best colleges for mis,US03.06,COREB:US03.06#17,high,1.0,,Ядро v1.1 (US01–US23)
+91,pa child care license application,US27.06,CHILD:US27.06#2,high,1.0,,K-12 и дошкольный уход (US24–US28)
+92,university of alaska fairbanks,US02.01,INSTITUTION,medium,1.0,,Ядро v1.1 (US01–US23)
+93,elliot child care center,US27.01,CHILD_ENTITY,medium,1.0,,K-12 и дошкольный уход (US24–US28)
+94,enrichment activities meaning,OUT.TEACH,OUT_TEACH,medium,1.0,,NAV и исходы вне дерева
+95,ap lang frq examples,US08.02,CORE:US08.02#54,high,1.0,,Ядро v1.1 (US01–US23)
+96,incarnation school,US24.01,SCHOOL_NAME,medium,1.0,,K-12 и дошкольный уход (US24–US28)
+97,la grulla high school,US24.01,SCHOOL_NAME,medium,1.0,,K-12 и дошкольный уход (US24–US28)
+98,savannah college of art and design ranking,US02.05,COREB:US02.05#23,high,1.0,,Ядро v1.1 (US01–US23)
+99,north western university tuition,US14.01,CORE:US14.01#30,high,1.0,,Ядро v1.1 (US01–US23)
+100,darpa provers,OUT.GEN,NO_EDU_VOCAB,low,1.0,,NAV и исходы вне дерева
+101,best psychology topics,OUT.GEN,NO_EDU_VOCAB,low,1.0,,NAV и исходы вне дерева
+102,university of arkansas acceptance rate 2023,US12.10,CORE:US12.10#72,high,1.0,,Ядро v1.1 (US01–US23)
+103,free boarding schools in oregon,US24.08,K12:US24.08#0,high,1.0,,K-12 и дошкольный уход (US24–US28)
+104,fordham acceptance rate 2024,US12.10,CORE:US12.10#72,high,1.0,,Ядро v1.1 (US01–US23)
+105,marshall university west virginia,US02.01,INSTITUTION,medium,1.0,,Ядро v1.1 (US01–US23)
+106,isu sat requirements,US23.04,CORE:US23.04#95,high,1.0,,Ядро v1.1 (US01–US23)
+107,ib bartow,US24.01,URL_K12,low,0.5,,K-12 и дошкольный уход (US24–US28)
+108,won a nobel prize in chemistry,OUT.GEN,NO_EDU_VOCAB,low,1.0,,NAV и исходы вне дерева
+109,student test scores,UNK,none,low,,,не определено
+110,central high school kentucky,US24.01,SCHOOL_NAME,medium,1.0,,K-12 и дошкольный уход (US24–US28)
+111,anaheim kindercare,US27.01,CHILD_ENTITY,medium,1.0,,K-12 и дошкольный уход (US24–US28)
+112,best place to move in the us,OUT.PLACE,OUT_PLACE,medium,1.0,,NAV и исходы вне дерева
+113,top 50 us colleges,US02.05,COREB:US02.05#29,high,1.0,,Ядро v1.1 (US01–US23)
+114,tutoring goals,US08.06,CORE:US08.06#58,high,0.5,,Ядро v1.1 (US01–US23)
+115,gonzaga school size,US24.10,K12:US24.10#18@school,high,0.5,,K-12 и дошкольный уход (US24–US28)
+116,indirect college costs,US14.01,CORE:US14.01#30,high,0.5,,Ядро v1.1 (US01–US23)
+117,business school interview questions,US02.01,URL_COLLEGE,low,0.0,интервью при поступлении,Ядро v1.1 (US01–US23)
+118,what is child development?,OUT.TEACH,OUT_TEACH@child,medium,1.0,,NAV и исходы вне дерева
+119,azusa pacific acceptance rate,US12.10,CORE:US12.10#72,high,1.0,,Ядро v1.1 (US01–US23)
+120,insight schools,US24.01,URL_K12,low,1.0,,K-12 и дошкольный уход (US24–US28)
+121,massage therapy schools utah,UNK,none,low,,,не определено
+122,fred moore day nursery,US27.01,CHILD_ENTITY,medium,1.0,,K-12 и дошкольный уход (US24–US28)
+123,uwash acceptance rate,US12.10,CORE:US12.10#72,high,1.0,,Ядро v1.1 (US01–US23)
+124,american rescue plan act 2023,UNK,none,low,,,не определено
+125,otis college tuition,US14.01,CORE:US14.01#30,high,1.0,,Ядро v1.1 (US01–US23)
+126,what is the minimum asvab score for the coast guard,US23.04,CORE:US23.04#94,high,0.5,,Ядро v1.1 (US01–US23)
+127,what is the concentration gradient,US04.03,CORE:US04.03#193,high,0.0,наука,Ядро v1.1 (US01–US23)
+128,examples of positive reinforcers,OUT.TEACH,URL_PROF,low,1.0,,NAV и исходы вне дерева
+129,new york university masters,US02.01,INSTITUTION,medium,0.5,,Ядро v1.1 (US01–US23)
+130,best science colleges in the world,US03.06,COREB:US03.06#17,high,1.0,,Ядро v1.1 (US01–US23)
+131,bright beginnings christian academy,US24.01,SCHOOL_NAME,medium,1.0,,K-12 и дошкольный уход (US24–US28)
+132,richmond burton rockets,US24.01,URL_K12,low,0.5,,K-12 и дошкольный уход (US24–US28)
+133,rock creek forest elementary school,US24.01,SCHOOL_NAME,medium,1.0,,K-12 и дошкольный уход (US24–US28)
+134,wellington kindercare,US27.01,CHILD_ENTITY,medium,1.0,,K-12 и дошкольный уход (US24–US28)
+135,holiday daycare,US27.01,CHILD_ENTITY,medium,0.5,,K-12 и дошкольный уход (US24–US28)
+136,high schools in alaska,US24.04,K12:US24.04#14,high,1.0,,K-12 и дошкольный уход (US24–US28)
+137,aronimink elementary school,US24.01,SCHOOL_NAME,medium,1.0,,K-12 и дошкольный уход (US24–US28)
+138,kentucky state university demographics,US02.01,INSTITUTION,medium,1.0,,Ядро v1.1 (US01–US23)
+139,beverly elementary school plano,US24.01,SCHOOL_NAME,medium,1.0,,K-12 и дошкольный уход (US24–US28)
+140,fillmore central school,US24.01,SCHOOL_NAME,medium,1.0,,K-12 и дошкольный уход (US24–US28)
+141,structure of the mcat,US02.01,URL_COLLEGE,low,0.0,структура экзамена,Ядро v1.1 (US01–US23)
+142,when are fall 2024 college applications due,US12.03,CORE:US12.03#78,high,1.0,,Ядро v1.1 (US01–US23)
+143,nhs scholarships,US15.02,CORE:US15.02#18,high,1.0,,Ядро v1.1 (US01–US23)
+144,broward college - north campus,US02.01,INSTITUTION,medium,1.0,,Ядро v1.1 (US01–US23)
+145,breaking all barriers,US27.01,URL_WINNIE,low,0.5,,K-12 и дошкольный уход (US24–US28)
+146,how many catholic universities in usa,US02.04,COREB:US02.04#24,high,1.0,,Ядро v1.1 (US01–US23)
+147,is marco island a good place to live,OUT.PLACE,OUT_PLACE,medium,1.0,,NAV и исходы вне дерева
+148,kinesiology study,US02.01,URL_COLLEGE,low,0.0,описание специальности,Ядро v1.1 (US01–US23)
+149,is texas a&m an ivy league school,UNK,none,low,,,не определено
+150,rumford high school maine,US24.01,SCHOOL_NAME,medium,1.0,,K-12 и дошкольный уход (US24–US28)
+151,how big is famu,OUT.GEN,NO_EDU_VOCAB,low,0.0,профиль вуза,NAV и исходы вне дерева
+152,25 year old average salary,US01.06,COREB:US01.06#11,high,1.0,,Ядро v1.1 (US01–US23)
+153,daily toddler schedule,US27.01,CHILD:US27.01#10,high,0.0,методика,K-12 и дошкольный уход (US24–US28)
+154,how financial aid works,US16.01,CORE:US16.01#10,high,1.0,,Ядро v1.1 (US01–US23)
+155,what does tuition cover,US14.01,CORE:US14.01#30,high,1.0,,Ядро v1.1 (US01–US23)
+156,what is an average weighted gpa,US06.01,CORE:US06.01#160,high,1.0,,Ядро v1.1 (US01–US23)
+157,james madison university us news,US02.01,INSTITUTION,medium,0.5,,Ядро v1.1 (US01–US23)
+158,best areas in raleigh nc,OUT.PLACE,OUT_PLACE,medium,1.0,,NAV и исходы вне дерева
+159,best newark preschool,US27.01,CHILD_ENTITY,medium,0.5,,K-12 и дошкольный уход (US24–US28)
+160,vogel intermediate school,US24.01,SCHOOL_NAME,medium,1.0,,K-12 и дошкольный уход (US24–US28)
+161,next generation children's center walpole,US27.01,CHILD_ENTITY,medium,1.0,,K-12 и дошкольный уход (US24–US28)
+162,mi escuelita daycare,US27.01,CHILD_ENTITY,medium,1.0,,K-12 и дошкольный уход (US24–US28)
+163,living in bentonville ar,OUT.PLACE,OUT_PLACE,medium,1.0,,NAV и исходы вне дерева
+164,treasure forest elementary,US24.01,SCHOOL_NAME,medium,1.0,,K-12 и дошкольный уход (US24–US28)
+165,adams-arapahoe school district 28j,US24.06,K12:US24.06#16@school,high,1.0,,K-12 и дошкольный уход (US24–US28)
+166,reynolds middle school reviews,US24.02,K12:US24.02#19@school,high,1.0,,K-12 и дошкольный уход (US24–US28)
+167,how to get school grants,US15.06,CORE:US15.06#13,high,1.0,,Ядро v1.1 (US01–US23)
+168,sat test questions and answers,US07.04,CORE:US07.04#49,high,0.0,задания экзамена,Ядро v1.1 (US01–US23)
+169,lisle community unit school district 202,US24.06,K12:US24.06#16@school,high,1.0,,K-12 и дошкольный уход (US24–US28)
+170,taft school tuition,US24.09,TUITION@school,high,1.0,,K-12 и дошкольный уход (US24–US28)
+171,our lady of calvary school,US24.01,URL_K12,low,1.0,,K-12 и дошкольный уход (US24–US28)
+172,tidewater community college cost,US14.01,CORE:US14.01#30,high,1.0,,Ядро v1.1 (US01–US23)
+173,yale university admission requirements,US11.01,CORE:US11.01#202,high,1.0,,Ядро v1.1 (US01–US23)
+174,ascii character numbers,OUT.GEN,NO_EDU_VOCAB,low,1.0,,NAV и исходы вне дерева
+175,drop off day care near me,US27.02,CHILD:US27.02#9,high,1.0,,K-12 и дошкольный уход (US24–US28)
+176,standford sat,US02.01,URL_COLLEGE,low,0.5,,Ядро v1.1 (US01–US23)
+177,10305 zip code,OUT.PLACE,OUT_PLACE,medium,1.0,,NAV и исходы вне дерева
+178,when can i retake the sat,US07.12,CORE:US07.12#41,high,1.0,,Ядро v1.1 (US01–US23)
+179,guidepost montessori kentwood,US27.01,CHILD_ENTITY,medium,1.0,,K-12 и дошкольный уход (US24–US28)
+180,what does it mean when a college is private,UNK,none,low,,,не определено
+181,1420 sat,US02.01,URL_COLLEGE,low,0.0,оценка балла,Ядро v1.1 (US01–US23)
+182,csu near me,US02.01,BRAND,medium,0.5,,Ядро v1.1 (US01–US23)
+183,downingtown east high school ranking,US24.03,K12:US24.03#20@school,high,1.0,,K-12 и дошкольный уход (US24–US28)
+184,university of eau claire admissions,US02.01,INSTITUTION,medium,0.5,,Ядро v1.1 (US01–US23)
+185,free police exam practice test,US08.01,CORE:US08.01#62,high,1.0,,Ядро v1.1 (US01–US23)
+186,best colleges and universities in the us,US03.06,COREB:US03.06#17,high,0.0,рейтинг вузов,Ядро v1.1 (US01–US23)
+187,cps text,OUT.TEACH,URL_PROF,low,0.5,,NAV и исходы вне дерева
+188,uhd sat requirements,US23.04,CORE:US23.04#95,high,1.0,,Ядро v1.1 (US01–US23)
+189,private preschool boca raton fl,US27.02,CHILD:US27.02#9,high,1.0,,K-12 и дошкольный уход (US24–US28)
+190,bay area child development center,OUT.TEACH,OUT_TEACH@child,medium,0.0,профиль центра,NAV и исходы вне дерева
+191,history for preschoolers,OUT.TEACH,URL_PROF,low,1.0,,NAV и исходы вне дерева
+192,mark day school tuition,US24.09,TUITION@school,high,1.0,,K-12 и дошкольный уход (US24–US28)
+193,day cares bear me,US27.01,URL_WINNIE,low,0.5,,K-12 и дошкольный уход (US24–US28)
+194,does john jay have dorms,US19.04,CORE:US19.04#181,high,1.0,,Ядро v1.1 (US01–US23)
+195,james johnson elementary school,US24.01,SCHOOL_NAME,medium,1.0,,K-12 и дошкольный уход (US24–US28)
+196,iu bloomington enrollment,US02.01,URL_COLLEGE,low,1.0,,Ядро v1.1 (US01–US23)
+197,elizabeth town college,US02.01,INSTITUTION,medium,1.0,,Ядро v1.1 (US01–US23)
+198,lighthouse christian academy millington tn,US24.01,SCHOOL_NAME,medium,1.0,,K-12 и дошкольный уход (US24–US28)
+199,colleges that have criminal justice,US02.01,INSTITUTION,medium,0.0,подбор программ,Ядро v1.1 (US01–US23)
+200,what job do i want,UNK,none,low,,,не определено
+201,boston college ranking us news,US02.05,COREB:US02.05#23,high,1.0,,Ядро v1.1 (US01–US23)
+202,public preschool,US27.02,CHILD:US27.02#9,high,1.0,,K-12 и дошкольный уход (US24–US28)
+203,preschool food activities,OUT.TEACH,OUT_TEACH@child,medium,1.0,,NAV и исходы вне дерева
+204,how long is school for pharmacist,US03.05,COREB:US03.05#18,high,0.5,,Ядро v1.1 (US01–US23)
+205,best place to live with kids,OUT.PLACE,OUT_PLACE,medium,1.0,,NAV и исходы вне дерева
+206,how big is jmu campus,UNK,none,low,,,не определено
+207,philadophia,OUT.PLACE,URL_PLACE,low,1.0,,NAV и исходы вне дерева
+208,what percent of schools have dress codes,UNK,none,low,,,не определено
+209,college math tutoring,US08.06,CORE:US08.06#58,high,1.0,,Ядро v1.1 (US01–US23)
+210,alessandra russo,OUT.GEN,NO_EDU_VOCAB,low,1.0,,NAV и исходы вне дерева
+211,university of utah in state tuition,US14.03,CORE:US14.03#28,high,1.0,,Ядро v1.1 (US01–US23)
+212,charles r. drew university of medicine and science cost,UNK,none,low,,,не определено
+213,is athletic training a major,OUT.SPORT,OUT_SPORT,high,0.0,описание специальности,NAV и исходы вне дерева
+214,riverdale high school reviews,US24.02,K12:US24.02#19@school,high,1.0,,K-12 и дошкольный уход (US24–US28)
+215,folds of honor higher education scholarship,US15.02,CORE:US15.02#18,high,1.0,,Ядро v1.1 (US01–US23)
+216,edmonds college esl,US02.01,INSTITUTION,medium,0.5,,Ядро v1.1 (US01–US23)
+217,2 out of 4 grade percentage,US02.01,URL_COLLEGE,low,0.0,перевод оценок,Ядро v1.1 (US01–US23)
+218,agricultural engineering programs,US02.01,URL_COLLEGE,low,0.0,подбор программ,Ядро v1.1 (US01–US23)
+219,franciscan university of steubenville tuition,US14.01,CORE:US14.01#30,high,1.0,,Ядро v1.1 (US01–US23)
+220,linguistic diversity,OUT.TEACH,URL_PROF,low,1.0,,NAV и исходы вне дерева
+221,holy names albany tuition,US14.01,CORE:US14.01#30,high,1.0,,Ядро v1.1 (US01–US23)
+222,how many students attend wvu,US02.01,TAIL:US02.01#0,low,1.0,,Ядро v1.1 (US01–US23)
+223,largest high school in ohio,US24.05,K12:US24.05#13,high,1.0,,K-12 и дошкольный уход (US24–US28)
+224,valdosta state gpa requirements,US23.01,CORE:US23.01#91,high,1.0,,Ядро v1.1 (US01–US23)
+225,when should i start preparing for mcat,OUT.GEN,NO_EDU_VOCAB,low,0.0,подготовка к экзамену,NAV и исходы вне дерева
+226,leland high school ranking,US24.03,K12:US24.03#20@school,high,1.0,,K-12 и дошкольный уход (US24–US28)
+227,is 1050 a good psat score,US09.03,CORE:US09.03#36,high,1.0,,Ядро v1.1 (US01–US23)
+228,english language arts curriculum,US24.01,URL_K12,low,0.0,учебная программа,K-12 и дошкольный уход (US24–US28)
+229,mccloskey school of nursing,US24.01,SCHOOL_NAME,medium,0.0,профиль вуза,K-12 и дошкольный уход (US24–US28)
+230,work based learning benefits,UNK,none,low,,,не определено
+231,iub history department,US02.01,URL_COLLEGE,low,0.5,,Ядро v1.1 (US01–US23)
+232,little eyes daycare,US27.01,CHILD_ENTITY,medium,1.0,,K-12 и дошкольный уход (US24–US28)
+233,how long is the ap stats test,US07.04,CORE:US07.04#49,high,1.0,,Ядро v1.1 (US01–US23)
+234,harvard westlake high school,US24.01,SCHOOL_NAME,medium,1.0,,K-12 и дошкольный уход (US24–US28)
+235,popular majors at columbia university,US03.01,COREB:US03.01#2,high,1.0,,Ядро v1.1 (US01–US23)
+236,university of puerto rico school of medicine,US02.01,INSTITUTION,medium,1.0,,Ядро v1.1 (US01–US23)
+237,sample act english questions,US08.01,CORE:US08.01#62,high,0.5,,Ядро v1.1 (US01–US23)
+238,competency standards,OUT.TEACH,URL_PROF,low,1.0,,NAV и исходы вне дерева
+239,defend itself uphold its values,OUT.GEN,NO_EDU_VOCAB,low,1.0,,NAV и исходы вне дерева
+240,stonehaven school,US24.01,SCHOOL_NAME,medium,1.0,,K-12 и дошкольный уход (US24–US28)
+241,drexel admission,US02.01,URL_COLLEGE,low,0.5,,Ядро v1.1 (US01–US23)
+242,ridge park elementary,US24.01,SCHOOL_NAME,medium,1.0,,K-12 и дошкольный уход (US24–US28)
+243,vehicle electrification technologies,OUT.GEN,NO_EDU_VOCAB,low,1.0,,NAV и исходы вне дерева
+244,estem middle school reviews,US24.02,K12:US24.02#19@school,high,1.0,,K-12 и дошкольный уход (US24–US28)
+245,texas wesleyan cost,US02.01,URL_COLLEGE,low,0.0,стоимость,Ядро v1.1 (US01–US23)
+246,colleges for nurses,US03.05,COREB:US03.05#18,high,1.0,,Ядро v1.1 (US01–US23)
+247,woodlawn birmingham alabama,US24.01,URL_K12,low,0.0,место жительства,K-12 и дошкольный уход (US24–US28)
+248,college of america colorado,US02.04,COREB:US02.04#24,high,0.5,,Ядро v1.1 (US01–US23)
+249,college in lake charles,US02.04,COREB:US02.04#24,high,1.0,,Ядро v1.1 (US01–US23)

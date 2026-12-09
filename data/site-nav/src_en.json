@@ -1,0 +1,1613 @@
+{
+ "v4_branches": {
+  "W01": "Career and personal route",
+  "W02": "Education system structure and calendar",
+  "W03": "School and preschool: special tasks",
+  "W04": "Finding an institution and its details",
+  "W05": "Finding a program or course",
+  "W06": "Admission: requirements, scores, applying",
+  "W07": "Exams and preparation",
+  "W08": "Recognition of documents and qualifications",
+  "W09": "Price, funding, scholarships",
+  "W10": "Visa, migration and country",
+  "W11": "Housing and student life",
+  "W12": "Studies and progress",
+  "W13": "Study materials and school subjects",
+  "W14": "Intermediaries and consultations"
+ },
+ "sections": {
+  "choose": {
+   "name": "Choose a path",
+   "desc": "Goal, constraints, how systems and levels are organized"
+  },
+  "careers": {
+   "name": "Careers and work",
+   "desc": "Profession, entry requirements, internship, employment, teaching profession"
+  },
+  "study": {
+   "name": "Find and compare",
+   "desc": "Institutions, programs, intakes, search, indicators, status; schools and preschool care"
+  },
+  "exams": {
+   "name": "Exams and preparation",
+   "desc": "Tests, results, materials and preparation plan"
+  },
+  "admission": {
+   "name": "Apply",
+   "desc": "Eligibility, submitting an application, decision and enrollment"
+  },
+  "recognition": {
+   "name": "Qualifications and recognition",
+   "desc": "What a document certifies and where it is recognized"
+  },
+  "money": {
+   "name": "Money",
+   "desc": "Price, budget, funding"
+  },
+  "life": {
+   "name": "Visa and life",
+   "desc": "Entry and stay, housing, support"
+  },
+  "studying": {
+   "name": "Studies and transitions",
+   "desc": "Course of study, transfer, pause, completion"
+  },
+  "help": {
+   "name": "Help and contacts",
+   "desc": "Admissions offices, events, trial lessons, consultations"
+  }
+ },
+ "roles": {
+  "GST": {
+   "name": "Guest",
+   "who": "A person without an account",
+   "can": "browse catalogs, take the screening, add to the cart, use the heart (save) button",
+   "cannot": "pay without registering; see family results; submit an application"
+  },
+  "PAR": {
+   "name": "Parent",
+   "who": "Adult payer, head of the family",
+   "can": "everything, including payment, subscription, applications, consents, viewing children's reports",
+   "cannot": "—"
+  },
+  "TEEN": {
+   "name": "Teen",
+   "who": "Minor family member",
+   "can": "browse, use the heart (save) button, compare, take the test, choose activities, send a \"want\" request to a parent",
+   "cannot": "pay; submit applications; set up a subscription; see the family's money and plan"
+  },
+  "EXP": {
+   "name": "Expert",
+   "who": "Platform consultant",
+   "can": "accept requests, manage the calendar and clients",
+   "cannot": "see family data without consent to share it"
+  }
+ },
+ "gates": {
+  "G-1": {
+   "name": "Registration before payment",
+   "rule": "The Cart is available to a guest; the pay button leads to sign-in; after sign-in the Cart is kept and opens payment"
+  },
+  "G-2": {
+   "name": "The payer is an adult",
+   "rule": "Payment, subscription and applications are made only from an adult's account; a teen sends an A7 request"
+  },
+  "G-3": {
+   "name": "Catalog limit",
+   "rule": "Twenty programs are shown for free; the rest after joining the Club (B1)"
+  },
+  "G-4": {
+   "name": "Subscription outside the Cart",
+   "rule": "Subscription and joining the Club are made on a separate screen, not together with the Cart services (K3)"
+  },
+  "G-5": {
+   "name": "Payments to institutions and partners outside the Cart",
+   "rule": "Payments to a university, school or partner are made separately from the MainExperts Cart; only paid MainExperts items go into the Cart (K1)"
+  }
+ },
+ "tariffs": {
+  "Старт": {
+   "price": "Free",
+   "includes": "Search for universities, colleges and summer programs; favorites and comparison of up to 5 options; application deadline reminders; screening; open Club meetings; one invitation per month"
+  },
+  "Клуб": {
+   "price": "£29 per month",
+   "includes": "Everything in \"Start\"; Big Five and RIASEC tests for one child; expert review once a quarter; Club map with tours of partner schools; 2 club sessions per month; points; chat with a mentor on working days"
+  },
+  "Семья": {
+   "price": "£69 per month",
+   "includes": "Everything in \"Club\"; up to 3 children and two adults; tests and review for each child; children's accounts with parental control; 3 invitations per month; double points for children's sessions; shared family calendar. This is the plan of the demo family"
+  },
+  "Private": {
+   "price": "£390 per month, by invitation",
+   "includes": "Everything in \"Family\"; personal mentor and chat with no days off; turnkey admission at the Club price; priority booking with experts; private meetings and university visits; relocation support"
+  }
+ },
+ "nav_rules": [
+  "The service panel does not change when moving between its tabs",
+  "A panel item does not lead to another service; links between services live in the screen content",
+  "The Cart appears in the panel only for services with purchases",
+  "The heart (save) button exists only in \"Find and compare\"",
+  "The first item \"← Home\" leads to the root",
+  "Profile enters the root through the avatar in the header, not as a bottom-menu item"
+ ],
+ "nav_root": [
+  [
+   "Home",
+   "showcase, search, service tiles"
+  ],
+  [
+   "Activity",
+   "tasks, bookings, sessions, history"
+  ],
+  [
+   "Cart",
+   "paid MainExperts items; for a teen, \"Want\""
+  ],
+  [
+   "Avatar in the header, left",
+   "profile: family, documents, plan, points, payment and receipts"
+  ]
+ ],
+ "stages": {
+  "p1": "1. Goal and route",
+  "p2": "2. Search and choosing an option",
+  "p3": "3. Status and eligibility",
+  "p4": "4. Assessment and preparation",
+  "p5": "5. Application and decision",
+  "p6": "6. Recognition, price, funding",
+  "p7": "7. Relocation and living conditions",
+  "p8": "8. Studies and practice",
+  "p9": "9. Transfer, change, completion"
+ },
+ "values": {
+  "V01": {
+   "name": "First look at directions",
+   "domain_name": "Understand yourself and your goal",
+   "result": "The parent gets up to two directions with example professions and a next step"
+  },
+  "V02": {
+   "name": "Interests and abilities profile",
+   "domain_name": "Understand yourself and your goal",
+   "result": "Reports on the child's tests (working names instead of Big Five and RIASEC)"
+  },
+  "V03": {
+   "name": "Results review and route with an expert",
+   "domain_name": "Understand yourself and your goal",
+   "result": "Expert conclusion and route plan"
+  },
+  "V04": {
+   "name": "Understanding how the education system works",
+   "domain_name": "Understand yourself and your goal",
+   "result": "Reference on levels, formats and transitions in the chosen country"
+  },
+  "V33": {
+   "name": "Understanding each other",
+   "domain_name": "Understand yourself and your goal",
+   "result": "Parent understands the child and vice versa: comparison of interests, requests and expectations; a shared language for the route (call of 02.12, proposal)"
+  },
+  "V05": {
+   "name": "Profession content, income, demand",
+   "domain_name": "Career and work",
+   "result": "Role description, skills, labor indicators with source and period"
+  },
+  "V06": {
+   "name": "Path from study to work",
+   "domain_name": "Career and work",
+   "result": "Internship, practice, professional licensing"
+  },
+  "V07": {
+   "name": "Shortlist of options",
+   "domain_name": "Find and compare where to study",
+   "result": "List of universities, colleges, programs, schools or centers by parameters"
+  },
+  "V08": {
+   "name": "Comparing options",
+   "domain_name": "Find and compare where to study",
+   "result": "Table of options by selected criteria"
+  },
+  "V09": {
+   "name": "Checking status and reputation",
+   "domain_name": "Find and compare where to study",
+   "result": "License status, accreditation, register, indicators and ranking with source"
+  },
+  "V10": {
+   "name": "Choosing a K-12 school or children's center",
+   "domain_name": "Find and compare where to study",
+   "result": "Profile and comparison of schools, preschool institutions, enrollment zones"
+  },
+  "V11": {
+   "name": "Choosing and booking an exam",
+   "domain_name": "Exams and preparation",
+   "result": "Rules, centers, dates, official booking operator"
+  },
+  "V12": {
+   "name": "Exam preparation",
+   "domain_name": "Exams and preparation",
+   "result": "Materials, practice tests, courses, preparation plan"
+  },
+  "V13": {
+   "name": "Eligibility check",
+   "domain_name": "Apply",
+   "result": "Admission conditions, criteria, eligibility rules applied to the person"
+  },
+  "V14": {
+   "name": "Submitting an application",
+   "domain_name": "Apply",
+   "result": "Submitting on your own, via a portal or with an expert; document package"
+  },
+  "V15": {
+   "name": "Tracking applications and deadlines",
+   "domain_name": "Apply",
+   "result": "Statuses, reminders 30, 7 and 1 day ahead, documents"
+  },
+  "V16": {
+   "name": "Offer and enrollment",
+   "domain_name": "Apply",
+   "result": "Offer terms, accepting a place, confirming enrollment"
+  },
+  "V17": {
+   "name": "Route budget",
+   "domain_name": "Money",
+   "result": "Cost including accommodation and mandatory fees in the required currency"
+  },
+  "V18": {
+   "name": "Funding",
+   "domain_name": "Money",
+   "result": "Search for scholarships and aid, eligibility check, funding application"
+  },
+  "V19": {
+   "name": "Recognition of qualifications and certified documents",
+   "domain_name": "Recognition and documents",
+   "result": "Recognition procedure, document package, translation and certification"
+  },
+  "V20": {
+   "name": "Entry and right to stay",
+   "domain_name": "Visa and life",
+   "result": "Applicable procedure, documents, submission and case status"
+  },
+  "V21": {
+   "name": "Housing, insurance, daily life",
+   "domain_name": "Visa and life",
+   "result": "Housing options, booking, insurance, adaptation and support"
+  },
+  "V22": {
+   "name": "Study support",
+   "domain_name": "Studies and transitions",
+   "result": "Entry into the learning environment, progress, certificates, academic support"
+  },
+  "V23": {
+   "name": "Transfer, change, break and completion",
+   "domain_name": "Studies and transitions",
+   "result": "Rules, credit transfer, reinstatement, program completion"
+  },
+  "V36": {
+   "name": "Managing paid sessions and the package",
+   "domain_name": "Studies and transitions",
+   "result": "Rescheduling, cancelling, pausing, completing sessions and the package; marking convenient time (call of 02.12)"
+  },
+  "V24": {
+   "name": "Live contact with an institution",
+   "domain_name": "Contact and events",
+   "result": "Open day, tour, trial lesson, admissions office, independent consultant"
+  },
+  "V25": {
+   "name": "Club card privileges",
+   "domain_name": "Club values",
+   "result": "Pass, tours, partner discounts"
+  },
+  "V26": {
+   "name": "Points and rewards",
+   "domain_name": "Club values",
+   "result": "Earning for activity and exchanging for rewards"
+  },
+  "V27": {
+   "name": "Referrals and invitations",
+   "domain_name": "Club values",
+   "result": "Inviting friends and families"
+  },
+  "V28": {
+   "name": "Family access and control",
+   "domain_name": "Club values",
+   "result": "Shared subscription, children's accounts, member permissions"
+  },
+  "V29": {
+   "name": "Personal mentor and support",
+   "domain_name": "Club values",
+   "result": "Mentor and chat; turnkey support for Private"
+  },
+  "V32": {
+   "name": "Client voice in the roadmap",
+   "domain_name": "Club values",
+   "result": "Club wishes and ratings influence what is built next (proposal, not in the personal account)"
+  },
+  "V31": {
+   "name": "Getting results: skill development and more",
+   "domain_name": "Skill development",
+   "result": "Courses, clubs, free sessions by plan, schedule and online class; the outcome of sessions is a skill, ability, qualification or knowledge; the recipient is not only the child (call of 02.12)"
+  },
+  "V34": {
+   "name": "Matching a suitable expert or service",
+   "domain_name": "Matching and allocation",
+   "result": "3–5 suitable options, or a service without choosing an expert, for an abstract request; platform allocator (call of 02.12)"
+  },
+  "V35": {
+   "name": "Set of offers after a conversation",
+   "domain_name": "Matching and allocation",
+   "result": "After a meeting the expert assembles an offer cart from services, packages, experts; the family chooses (call of 02.12)"
+  },
+  "V30": {
+   "name": "Expert's clients, work and payouts",
+   "domain_name": "Expert side",
+   "result": "Requests, calendar, sessions, conclusions, payouts, showcase"
+  }
+ },
+ "services": {
+  "R0": {
+   "name": "Root: Home, Activity, Cart, Profile",
+   "desc": "Showcase, service tiles, activity, one cart for all services, profile, family, points, card, settings",
+   "nav_items": []
+  },
+  "SV01": {
+   "name": "Choose a path",
+   "desc": "Screening, tests, reports, goal and route, professions",
+   "nav_items": [
+    "Test",
+    "Route",
+    "Professions",
+    "Cart"
+   ]
+  },
+  "SV02": {
+   "name": "Find and compare",
+   "desc": "Search, results, card, favorites, comparison, schools and children's centers",
+   "nav_items": [
+    "Universities",
+    "Schools",
+    "Favorites"
+   ]
+  },
+  "SV03": {
+   "name": "Apply",
+   "desc": "Eligibility, deadlines, applications, documents, offer, enrollment",
+   "nav_items": [
+    "Deadlines",
+    "Applications",
+    "Cart"
+   ]
+  },
+  "SV04": {
+   "name": "Exams",
+   "desc": "Choosing, booking, results, preparation",
+   "nav_items": [
+    "Exams",
+    "Preparation"
+   ]
+  },
+  "SV05": {
+   "name": "Sessions",
+   "desc": "Course catalog, booking, schedule, my sessions, online class, session operations",
+   "nav_items": [
+    "Catalog",
+    "My sessions",
+    "My time",
+    "Cart"
+   ]
+  },
+  "SV06": {
+   "name": "Experts",
+   "desc": "Matching, booking, video session, conclusions, chats, expert's offer cart",
+   "nav_items": [
+    "Matching",
+    "My meetings",
+    "Cart"
+   ]
+  },
+  "SV07": {
+   "name": "Events",
+   "desc": "Events, tours, bookings, QR pass, partner page",
+   "nav_items": [
+    "Events",
+    "My bookings"
+   ]
+  },
+  "SV13": {
+   "name": "Meetings",
+   "desc": "Call with a board and recording, summaries, meeting creation by an expert (reference: prototype v3.3)",
+   "nav_items": [
+    "Meeting",
+    "Recordings"
+   ]
+  },
+  "SV08": {
+   "name": "Services and packages",
+   "desc": "Service catalog, packages, my packages, service recipient",
+   "nav_items": [
+    "Catalog",
+    "My packages",
+    "Cart"
+   ]
+  },
+  "SV09": {
+   "name": "Documents and recognition",
+   "desc": "Recognition, family documents, translation and certification via a partner (phase 2)",
+   "nav_items": [
+    "Recognition",
+    "Documents"
+   ]
+  },
+  "SV10": {
+   "name": "Money",
+   "desc": "Route budget, funding (phase 2)",
+   "nav_items": [
+    "Budget",
+    "Funding"
+   ]
+  },
+  "SV11": {
+   "name": "Visa and life",
+   "desc": "Entry, stay, housing and daily life (phase 2)",
+   "nav_items": [
+    "Entry",
+    "Housing and daily life"
+   ]
+  },
+  "SV12": {
+   "name": "Club",
+   "desc": "Plan, card, points, invitations, mentor",
+   "nav_items": [
+    "Plan",
+    "Points"
+   ]
+  },
+  "SV14": {
+   "name": "Internships",
+   "desc": "Trying a profession at a company, vacancies for students (phase 2, \"coming soon\")",
+   "nav_items": [
+    "Trial",
+    "Vacancies"
+   ]
+  },
+  "TEEN": {
+   "name": "Teen app",
+   "desc": "Test, studies, points, the child's point of view",
+   "nav_items": []
+  },
+  "EXP": {
+   "name": "Expert account",
+   "desc": "Requests, calendar, clients, sessions, finances, showcase",
+   "nav_items": []
+  },
+  "GST": {
+   "name": "Guest and Club entry",
+   "desc": "Guest home, search without signing in, plans, code-based entry in 9 steps",
+   "nav_items": []
+  }
+ },
+ "tx": {
+  "A1": {
+   "name": "Registration and joining",
+   "cls_name": "Conversion without payment",
+   "payee": "—",
+   "rev": "No (entry into the funnel)",
+   "recur": "one-time"
+  },
+  "A2": {
+   "name": "Questionnaire or screening",
+   "cls_name": "Conversion without payment",
+   "payee": "—",
+   "rev": "No (data)",
+   "recur": "one-time"
+  },
+  "A3": {
+   "name": "Saving and subscribing to changes",
+   "cls_name": "Conversion without payment",
+   "payee": "—",
+   "rev": "No (return visits)",
+   "recur": "ongoing"
+  },
+  "A4": {
+   "name": "Interest request",
+   "cls_name": "Conversion without payment",
+   "payee": "—",
+   "rev": "No (demand)",
+   "recur": "one-time"
+  },
+  "A5": {
+   "name": "Inviting a friend",
+   "cls_name": "Conversion without payment",
+   "payee": "—",
+   "rev": "No (growth)",
+   "recur": "ongoing"
+  },
+  "A6": {
+   "name": "Transfer to an operator",
+   "cls_name": "Conversion without payment",
+   "payee": "operator",
+   "rev": "No; revenue model unknown",
+   "recur": "one-time"
+  },
+  "A7": {
+   "name": "\"Want\" request to a parent",
+   "cls_name": "Conversion without payment",
+   "payee": "—",
+   "rev": "No (handing the purchase decision to the payer)",
+   "recur": "one-time"
+  },
+  "B1": {
+   "name": "Plan subscription",
+   "cls_name": "MainExperts payment",
+   "payee": "MainExperts",
+   "rev": "Subscription stream",
+   "recur": "ongoing"
+  },
+  "B2": {
+   "name": "One-off expert service",
+   "cls_name": "MainExperts payment",
+   "payee": "MainExperts and expert",
+   "rev": "One-off sale",
+   "recur": "one-time"
+  },
+  "B3": {
+   "name": "Package",
+   "cls_name": "MainExperts payment",
+   "payee": "MainExperts",
+   "rev": "One-off sale",
+   "recur": "one-time"
+  },
+  "B4": {
+   "name": "Course or session",
+   "cls_name": "MainExperts payment",
+   "payee": "MainExperts and provider",
+   "rev": "One-off sale",
+   "recur": "one-time or series"
+  },
+  "B5": {
+   "name": "Extra payment for a partner's action under the card",
+   "cls_name": "MainExperts payment",
+   "payee": "partner, MainExperts commission not set",
+   "rev": "Model not set",
+   "recur": "one-time"
+  },
+  "B6": {
+   "name": "Points as internal currency",
+   "cls_name": "MainExperts payment",
+   "payee": "MainExperts",
+   "rev": "No (retention, LTV)",
+   "recur": "ongoing"
+  },
+  "C1": {
+   "name": "Service of an authorized partner",
+   "cls_name": "Payment to a partner",
+   "payee": "partner",
+   "rev": "Revenue model not set",
+   "recur": "one-time"
+  },
+  "C2": {
+   "name": "Housing booking and daily services",
+   "cls_name": "Payment to a partner",
+   "payee": "partner",
+   "rev": "Revenue model not set",
+   "recur": "one-time"
+  },
+  "C3": {
+   "name": "Translation, certification and delivery of documents",
+   "cls_name": "Payment to a partner",
+   "payee": "partner",
+   "rev": "Revenue model not set",
+   "recur": "one-time"
+  },
+  "E1": {
+   "name": "Rescheduling or cancelling a session",
+   "cls_name": "Operation on a paid item",
+   "payee": "—",
+   "rev": "No new payment; affects balance and refund",
+   "recur": "per event"
+  },
+  "E2": {
+   "name": "Pausing sessions or the package",
+   "cls_name": "Operation on a paid item",
+   "payee": "—",
+   "rev": "No new payment; affects term and retention",
+   "recur": "per event"
+  },
+  "E3": {
+   "name": "Completing sessions or the package",
+   "cls_name": "Operation on a paid item",
+   "payee": "—",
+   "rev": "No new payment; reason to renew",
+   "recur": "per event"
+  },
+  "D1": {
+   "name": "Payment to an institution or the state",
+   "cls_name": "Mandatory external payment",
+   "payee": "educational institution, operator, government body",
+   "rev": "No; the platform is not the recipient",
+   "recur": "one-time"
+  }
+ },
+ "v4_leaves": {
+  "W01.01": {
+   "name": "Determine a direction: test, interest diagnostics",
+   "definition": "Interests and aptitudes profile, direction hypotheses.",
+   "boundary": "Choosing from the career map — W01.02."
+  },
+  "W01.02": {
+   "name": "Study a profession or a list of professions",
+   "definition": "What the specialist does, work tasks, types of professions, industries.",
+   "boundary": "Salary — W01.03; path to the profession — W01.04."
+  },
+  "W01.03": {
+   "name": "Find out salary and demand for a profession",
+   "definition": "Income range, demand, labor market state for a profession or industry.",
+   "boundary": "Vacancies not linked to study — OUT.WORK."
+  },
+  "W01.04": {
+   "name": "Find out the path and requirements for a profession",
+   "definition": "Education, license, entry requirements, steps from start to profession.",
+   "boundary": "License as a document — W08.03."
+  },
+  "W01.05": {
+   "name": "Find practice, internship, part-time work, student work",
+   "definition": "Employment options during study or right after, employment rules.",
+   "boundary": "Work not linked to study — OUT.WORK."
+  },
+  "W02.01": {
+   "name": "Understand a country's education levels and system",
+   "definition": "Diagram of levels, ages, transitions.",
+   "boundary": "A specific program — W05."
+  },
+  "W02.02": {
+   "name": "Find out the calendar: academic year, holidays, semesters",
+   "definition": "Dates of periods with the year and territory.",
+   "boundary": "Exam dates — W07.02; application deadlines — W06.04."
+  },
+  "W02.03": {
+   "name": "Find out the conditions of study in a country",
+   "definition": "General picture of \"studying in country X\": conditions, opportunities, specifics.",
+   "boundary": "Visa — W10; price — W09; list of universities — W04.01."
+  },
+  "W02.04": {
+   "name": "Choose a path after a level",
+   "definition": "Options for continuing after school, grade 9 or 11, college.",
+   "boundary": "Choosing a specific program — W05.01."
+  },
+  "W03.01": {
+   "name": "Choose a kindergarten or preschool program",
+   "definition": "Care and early learning options.",
+   "boundary": ""
+  },
+  "W03.02": {
+   "name": "Choose a school by type, district, ranking",
+   "definition": "Schools with selection criteria.",
+   "boundary": "Enrollment — W03.03."
+  },
+  "W03.03": {
+   "name": "Enroll and go through allocation",
+   "definition": "Enrollment procedure, deadlines and rules.",
+   "boundary": ""
+  },
+  "W03.04": {
+   "name": "Choose a club, camp, extracurricular or alternative education",
+   "definition": "Activities outside the main school, home schooling.",
+   "boundary": ""
+  },
+  "W03.05": {
+   "name": "Find olympiads, awards, medals",
+   "definition": "Competitions, awards, their conditions and significance.",
+   "boundary": ""
+  },
+  "W04.01": {
+   "name": "Get a list of institutions by territory",
+   "definition": "List by country, region, city or proximity.",
+   "boundary": "With a quality criterion — W04.07."
+  },
+  "W04.02": {
+   "name": "Get a list of institutions by type, level, field",
+   "definition": "Selection by kind, level, profile, form of ownership.",
+   "boundary": ""
+  },
+  "W04.03": {
+   "name": "Find out about a specific institution",
+   "definition": "Institution card: key facts.",
+   "boundary": "Contacts — W04.04; reviews — W04.05; ranking — W04.07."
+  },
+  "W04.04": {
+   "name": "Find contacts, address, emblem, photos",
+   "definition": "Verified contacts, addresses, images.",
+   "boundary": ""
+  },
+  "W04.05": {
+   "name": "Read reviews of an institution",
+   "definition": "Reviews and ratings with source.",
+   "boundary": ""
+  },
+  "W04.06": {
+   "name": "Sign in to an institution's account or portal",
+   "definition": "Official link and access hint.",
+   "boundary": ""
+  },
+  "W04.07": {
+   "name": "Find out the ranking, position, quality of an institution",
+   "definition": "Ranking position with methodology and publisher.",
+   "boundary": "Comparing two options — W04.08."
+  },
+  "W04.08": {
+   "name": "Compare institutions with each other",
+   "definition": "Comparison table by given parameters.",
+   "boundary": ""
+  },
+  "W04.09": {
+   "name": "Find out size, composition, graduate statistics, accreditation",
+   "definition": "Measurable indicators and register entry status.",
+   "boundary": ""
+  },
+  "W04.10": {
+   "name": "Decode an institution's name or abbreviation",
+   "definition": "Expansion of an abbreviation, matching of names.",
+   "boundary": ""
+  },
+  "W04.11": {
+   "name": "Find out about the campus, open days, tours",
+   "definition": "Campus facilities and events for getting acquainted.",
+   "boundary": ""
+  },
+  "W05.01": {
+   "name": "Find programs by field or subject",
+   "definition": "List of programs by subject.",
+   "boundary": "By level — W05.02."
+  },
+  "W05.02": {
+   "name": "Find programs by level, format, country, city",
+   "definition": "List by level, form, territory.",
+   "boundary": ""
+  },
+  "W05.03": {
+   "name": "Choose a program in general terms",
+   "definition": "A general \"where to study\" request without specifying a subject.",
+   "boundary": ""
+  },
+  "W05.04": {
+   "name": "Find courses, certificates, short programs",
+   "definition": "Short courses without a level.",
+   "boundary": ""
+  },
+  "W05.05": {
+   "name": "Find vocational or preparatory education",
+   "definition": "Vocational training, vocational colleges, preparatory courses.",
+   "boundary": ""
+  },
+  "W05.06": {
+   "name": "Find out a program's content, duration and scope",
+   "definition": "Curriculum, length, workload.",
+   "boundary": ""
+  },
+  "W05.07": {
+   "name": "Find a program at a specific institution",
+   "definition": "List of the institution's programs.",
+   "boundary": ""
+  },
+  "W06.01": {
+   "name": "Find out requirements for applicants",
+   "definition": "Documents, subjects, entry conditions.",
+   "boundary": ""
+  },
+  "W06.02": {
+   "name": "Find out the passing score and calculate points",
+   "definition": "Scores of past cycles, calculation formula.",
+   "boundary": ""
+  },
+  "W06.03": {
+   "name": "Assess chances of admission",
+   "definition": "Probability estimate from the person's data.",
+   "boundary": ""
+  },
+  "W06.04": {
+   "name": "Find out the application procedure and deadlines",
+   "definition": "Steps, channels, application windows.",
+   "boundary": ""
+  },
+  "W06.05": {
+   "name": "Prepare application documents",
+   "definition": "CV, motivation and cover letter, essay, portfolio, application form, templates.",
+   "boundary": ""
+  },
+  "W06.06": {
+   "name": "Find a centralized application portal",
+   "definition": "Admissions platform and instructions.",
+   "boundary": ""
+  },
+  "W06.07": {
+   "name": "Find out about quotas, limited places, an institution's entrance tests",
+   "definition": "Quotas, place limits, own tests.",
+   "boundary": ""
+  },
+  "W06.08": {
+   "name": "Find out the decision, offer status, enrollment",
+   "definition": "Decision deadline, conditional and unconditional offer, enrollment.",
+   "boundary": ""
+  },
+  "W07.01": {
+   "name": "Understand how an exam is organized",
+   "definition": "Format, content, eligibility.",
+   "boundary": ""
+  },
+  "W07.02": {
+   "name": "Find out dates, registration, results",
+   "definition": "Sessions, registration, publication of results.",
+   "boundary": ""
+  },
+  "W07.03": {
+   "name": "Understand the scale and convert scores",
+   "definition": "Scale, thresholds, conversion between scales.",
+   "boundary": ""
+  },
+  "W07.04": {
+   "name": "Prepare for an exam or interview",
+   "definition": "Materials, samples, preparation plan, interview questions, audition.",
+   "boundary": "School assignments — W13."
+  },
+  "W08.01": {
+   "name": "Have a foreign diploma recognized",
+   "definition": "Authority, procedure, recognition deadlines.",
+   "boundary": ""
+  },
+  "W08.02": {
+   "name": "Match levels and qualifications",
+   "definition": "Equivalents and levels between systems.",
+   "boundary": ""
+  },
+  "W08.03": {
+   "name": "Obtain a professional license or permit",
+   "definition": "Requirements and licensing authority.",
+   "boundary": ""
+  },
+  "W09.01": {
+   "name": "Find out the cost of study",
+   "definition": "Fee with currency and period.",
+   "boundary": ""
+  },
+  "W09.02": {
+   "name": "Find out the cost of living and a student budget",
+   "definition": "Expense items, budget calculation.",
+   "boundary": ""
+  },
+  "W09.03": {
+   "name": "Find scholarships and grants",
+   "definition": "List of sources and their conditions.",
+   "boundary": ""
+  },
+  "W09.04": {
+   "name": "Arrange a loan, installment plan, allowance",
+   "definition": "Terms of a loan, state aid.",
+   "boundary": ""
+  },
+  "W09.05": {
+   "name": "Find free and low-cost education",
+   "definition": "Selection of low-price options.",
+   "boundary": ""
+  },
+  "W10.01": {
+   "name": "Get a student visa",
+   "definition": "Requirements, steps, documents.",
+   "boundary": ""
+  },
+  "W10.02": {
+   "name": "Get the right to work and stay after study",
+   "definition": "Work visa, permanent residence, residence permit.",
+   "boundary": ""
+  },
+  "W10.03": {
+   "name": "Find out about a country and city",
+   "definition": "Reference information, living conditions, choosing a city.",
+   "boundary": "General geography not linked to education — OUT.GEN."
+  },
+  "W11.01": {
+   "name": "Find housing",
+   "definition": "Dormitory, rental, price and conditions.",
+   "boundary": ""
+  },
+  "W11.02": {
+   "name": "Find out about student status, services and support",
+   "definition": "Student rights, services, support.",
+   "boundary": ""
+  },
+  "W11.03": {
+   "name": "Arrange insurance and medical care",
+   "definition": "Mandatory requirements and coverage.",
+   "boundary": ""
+  },
+  "W12.01": {
+   "name": "Build a schedule and find resources",
+   "definition": "Timetable of classes and exams, access.",
+   "boundary": ""
+  },
+  "W12.02": {
+   "name": "Understand grades, GPA, the grading system",
+   "definition": "Scales, calculation rules.",
+   "boundary": ""
+  },
+  "W12.03": {
+   "name": "Find out study rules: attendance, transfer, leave, expulsion",
+   "definition": "Norms and consequences.",
+   "boundary": ""
+  },
+  "W12.04": {
+   "name": "Prepare a written work",
+   "definition": "Thesis, citation, formatting.",
+   "boundary": ""
+  },
+  "W13.01": {
+   "name": "Study a school subject",
+   "definition": "Material by subject, topic, age.",
+   "boundary": ""
+  },
+  "W13.02": {
+   "name": "Find a solution, answer, assignment",
+   "definition": "Assignment with solution and checking.",
+   "boundary": ""
+  },
+  "W13.03": {
+   "name": "Find a textbook, notes, summary, sample",
+   "definition": "Publication or sample with access.",
+   "boundary": ""
+  },
+  "W13.04": {
+   "name": "Find out a subject's rules",
+   "definition": "Grammar, spelling, formulas.",
+   "boundary": ""
+  },
+  "W13.05": {
+   "name": "Learn a foreign language",
+   "definition": "Course, level, methods.",
+   "boundary": ""
+  },
+  "W13.06": {
+   "name": "Find an online course, video lesson, tutor",
+   "definition": "Platform, provider.",
+   "boundary": ""
+  },
+  "W14.01": {
+   "name": "Find a consultant, mentor, agency",
+   "definition": "Support service.",
+   "boundary": ""
+  },
+  "W14.02": {
+   "name": "Order translation or document processing",
+   "definition": "Service provider.",
+   "boundary": ""
+  }
+ },
+ "functions": {
+  "F-01": {
+   "name": "Home: \"In progress\", quick actions, services, \"Coming soon\", invitation, recent actions",
+   "why": "Resume what was started in one tap",
+   "lever": "Return",
+   "access": "Start",
+   "group": "Club and account"
+  },
+  "F-02": {
+   "name": "\"Finish setup 3/5\": identity, plan, family, screening, inviting a friend",
+   "why": "Bring a newcomer to first value without bothering regular users",
+   "lever": "Activation",
+   "access": "Start",
+   "group": "Club and account"
+  },
+  "F-03": {
+   "name": "Accounts: personal, family, expert, groups",
+   "why": "One sign-in for all of a person's roles",
+   "lever": "Return",
+   "access": "Start",
+   "group": "Club and account"
+  },
+  "F-04": {
+   "name": "Services: 15 tasks in 6 cycles",
+   "why": "Show what else can be done in the Club",
+   "lever": "Order value",
+   "access": "Start",
+   "group": "Club and account"
+  },
+  "F-05": {
+   "name": "Activity: transaction feed filtered by service, with a card for each",
+   "why": "History and statuses in one place",
+   "lever": "Return",
+   "access": "Start",
+   "group": "Club and account"
+  },
+  "F-06": {
+   "name": "Search across the Club",
+   "why": "Find an expert, program, course or meeting",
+   "lever": "Return",
+   "access": "Start",
+   "group": "Club and account"
+  },
+  "F-07": {
+   "name": "Quick actions \"+\": to an expert, choose a program, test for a child, course, tour, invite",
+   "why": "Short path to frequent transactions",
+   "lever": "Return",
+   "access": "Start",
+   "group": "Club and account"
+  },
+  "F-08": {
+   "name": "Family: members, plan seats (4 of 5 used), add a child or adult, each member's permissions",
+   "why": "The subscription works for the whole family",
+   "lever": "Order value, возврат",
+   "access": "Family",
+   "group": "Club and account"
+  },
+  "F-09": {
+   "name": "Child account: teen app inside the subscription",
+   "why": "The child takes tests alone, the parent sees progress",
+   "lever": "Return",
+   "access": "Family",
+   "group": "Club and account"
+  },
+  "F-10": {
+   "name": "Club: plan, remaining limits (reviews, sessions, tours), where the card works",
+   "why": "See what is already paid for and unused",
+   "lever": "Return",
+   "access": "Club",
+   "group": "Club and account"
+  },
+  "F-11": {
+   "name": "Club card with QR and an \"Add to Wallet\" button",
+   "why": "Pass to partner schools",
+   "lever": "Trust, возврат",
+   "access": "Club",
+   "group": "Club and account"
+  },
+  "F-12": {
+   "name": "Plans: comparison, change, Private by request, subscription pause",
+   "why": "Upgrade the plan or retain the client with a pause instead of cancellation",
+   "lever": "Order value",
+   "access": "Guest",
+   "group": "Club and account"
+  },
+  "F-13": {
+   "name": "Points: earning, spending, history",
+   "why": "Reward for the family's activity",
+   "lever": "Return",
+   "access": "Club",
+   "group": "Club and account"
+  },
+  "F-14": {
+   "name": "Invitations: monthly limit, status of those invited",
+   "why": "Growth through referrals",
+   "lever": "Referrals",
+   "access": "Start: 1 per month, Family: 3",
+   "group": "Club and account"
+  },
+  "F-15": {
+   "name": "Profile: QR and nickname, \"Upgrade\", chats, invitations, settings",
+   "why": "Personal items gathered behind the avatar",
+   "lever": "Trust",
+   "access": "Start",
+   "group": "Club and account"
+  },
+  "F-16": {
+   "name": "Notifications and settings: application deadlines (30, 7 and 1 day ahead), bookings, children's progress, Club news; push and email",
+   "why": "Call people back with a real reason",
+   "lever": "Return",
+   "access": "Start",
+   "group": "Club and account"
+  },
+  "F-17": {
+   "name": "Personal data, country, language, price currency",
+   "why": "Prices in a clear currency",
+   "lever": "Trust",
+   "access": "Start",
+   "group": "Club and account"
+  },
+  "F-18": {
+   "name": "Security: code, Face ID, devices, who sees children's reports, download data, delete account",
+   "why": "Control over children's data",
+   "lever": "Trust",
+   "access": "Start",
+   "group": "Club and account"
+  },
+  "F-19": {
+   "name": "Payment and receipts: cards, payment history, receipt",
+   "why": "Transparent charges",
+   "lever": "Trust",
+   "access": "Start",
+   "group": "Club and account"
+  },
+  "F-20": {
+   "name": "Help: 7 questions with search, mentor, support, call",
+   "why": "Resolve the question before the subscription is cancelled",
+   "lever": "Return",
+   "access": "Start, mentor from Club",
+   "group": "Club and account"
+  },
+  "F-21": {
+   "name": "Documents and reports: children's reports, expert conclusions, receipts, Club terms, data policy",
+   "why": "Everything paid for is kept in one place",
+   "lever": "Trust",
+   "access": "Start",
+   "group": "Club and account"
+  },
+  "F-22": {
+   "name": "\"Coming soon\": Professions, Internships, Relocation, Journal",
+   "why": "Gather interest and investors before launch",
+   "lever": "Demand",
+   "access": "Start",
+   "group": "Club and account"
+  },
+  "F-23": {
+   "name": "Screening \"First look at professions\": 8 questions about the child, about 4 minutes",
+   "why": "First value without payment and a reason to return for the tests",
+   "lever": "Activation",
+   "access": "Start",
+   "group": "Career guidance"
+  },
+  "F-24": {
+   "name": "Screening result: up to two directions with example professions, a trial and a check, plus \"More directions\" and a next step",
+   "why": "Give the parent specifics and a path forward",
+   "lever": "Activation, чек",
+   "access": "Start",
+   "group": "Career guidance"
+  },
+  "F-25": {
+   "name": "Big Five and RIASEC tests: the child takes them in their own app, the report goes to the parent",
+   "why": "Basis for the review with an expert",
+   "lever": "Return",
+   "access": "Club: one child, Family: all",
+   "group": "Career guidance"
+  },
+  "F-26": {
+   "name": "Career guidance packages 1, 2, 3",
+   "why": "Ladder from free to full career guidance",
+   "lever": "Order value",
+   "access": "Packages 1 and 2 from Club, package 3 for an extra fee",
+   "group": "Career guidance"
+  },
+  "F-27": {
+   "name": "Review of results with an expert, based on the report",
+   "why": "Turn the report into a plan",
+   "lever": "Order value, возврат",
+   "access": "Club: one per child per quarter",
+   "group": "Career guidance"
+  },
+  "F-28": {
+   "name": "Reports for each child: screening, Big Five, RIASEC",
+   "why": "Return to the results before a decision",
+   "lever": "Return",
+   "access": "Club",
+   "group": "Career guidance"
+  },
+  "F-29": {
+   "name": "Search: universities, colleges, short programs. Fields: from where, to where, direction, start year; for universities also level, for short programs format",
+   "why": "A shortlist in a minute, without assessing chances",
+   "lever": "Activation",
+   "access": "Guest: 5 cards",
+   "group": "Study (portal inside the personal account)"
+  },
+  "F-30": {
+   "name": "Results: filters by budget and ranking position, sorting, clearing filters",
+   "why": "Narrow the choice to fit the family",
+   "lever": "Return",
+   "access": "Start",
+   "group": "Study (portal inside the personal account)"
+  },
+  "F-31": {
+   "name": "Program card: cost including accommodation, application deadline, requirements, program and university descriptions, website, \"Share\"",
+   "why": "Decide whether to apply",
+   "lever": "Trust",
+   "access": "Start",
+   "group": "Study (portal inside the personal account)"
+  },
+  "F-32": {
+   "name": "Favorites and saved shortlists with deadline alerts",
+   "why": "A reason to return by the application deadline",
+   "lever": "Return",
+   "access": "Start",
+   "group": "Study (portal inside the personal account)"
+  },
+  "F-33": {
+   "name": "Comparison of up to 5 programs",
+   "why": "Choose between options",
+   "lever": "Activation",
+   "access": "Start",
+   "group": "Study (portal inside the personal account)"
+  },
+  "F-34": {
+   "name": "Applications: statuses, application progress, documents (for example, 2 of 4)",
+   "why": "Take admission through to the end",
+   "lever": "Return",
+   "access": "Start",
+   "group": "Study (portal inside the personal account)"
+  },
+  "F-35": {
+   "name": "Applying in three ways: university website, via the portal, with an expert",
+   "why": "Some families will take help",
+   "lever": "Order value",
+   "access": "Start, expert for an extra fee",
+   "group": "Study (portal inside the personal account)"
+  },
+  "F-36": {
+   "name": "Application form via the portal in 4 steps",
+   "why": "Test demand for digital application",
+   "lever": "Order value",
+   "access": "?",
+   "group": "Study (portal inside the personal account)"
+  },
+  "F-37": {
+   "name": "Admission services and packages: preparation and application, individual matching, turnkey, \"plus visa\", relocation",
+   "why": "Measure demand before launch",
+   "lever": "Demand, чек",
+   "access": "Extra fee, turnkey at the Club price in Private",
+   "group": "Study (portal inside the personal account)"
+  },
+  "F-38": {
+   "name": "Catalog: 8 categories. Expert card: \"Verified expert\" block with ID and education, languages, rating distribution, tags, services and prices",
+   "why": "Trust in the expert before booking",
+   "lever": "Trust",
+   "access": "Start",
+   "group": "Experts"
+  },
+  "F-39": {
+   "name": "Booking A \"like a taxi\": at the top \"Nearest / For Lev\", below the request and a list of experts with the nearest time, a \"Match an expert for me\" button",
+   "why": "Fast booking for those who know the task",
+   "lever": "Order value",
+   "access": "Start",
+   "group": "Experts"
+  },
+  "F-40": {
+   "name": "Booking B \"step by step\": for whom, what to discuss, when, who will conduct it",
+   "why": "Booking for those who do not know an expert",
+   "lever": "Order value",
+   "access": "Start",
+   "group": "Experts"
+  },
+  "F-41": {
+   "name": "For whom: me, a family member, another contact",
+   "why": "Book for a child or a friend",
+   "lever": "Referrals",
+   "access": "Start, family members in Family",
+   "group": "Experts"
+  },
+  "F-42": {
+   "name": "Booking confirmation: expert's access to the child's reports, payment within the plan, with points, by card or after the session",
+   "why": "Remove payment friction and prepare the expert",
+   "lever": "Order value",
+   "access": "Start",
+   "group": "Experts"
+  },
+  "F-43": {
+   "name": "My bookings: reschedule, cancel, connection check, add to calendar, message the expert",
+   "why": "Manage a booking without support",
+   "lever": "Return",
+   "access": "Start",
+   "group": "Experts"
+  },
+  "F-44": {
+   "name": "Video session and rating after it (+20 points)",
+   "why": "Collect an honest rating without written reviews",
+   "lever": "Trust",
+   "access": "Start",
+   "group": "Experts"
+  },
+  "F-45": {
+   "name": "Past sessions with the expert's conclusion",
+   "why": "The result stays with the family",
+   "lever": "Trust, возврат",
+   "access": "Start",
+   "group": "Experts"
+  },
+  "F-46": {
+   "name": "Chats: expert, Club mentor, support; files and quick replies",
+   "why": "Contact between sessions",
+   "lever": "Return",
+   "access": "Start, mentor from Club",
+   "group": "Experts"
+  },
+  "F-47": {
+   "name": "Catalog: 5 courses for teens, 2 for parents",
+   "why": "Invest in the child's skills",
+   "lever": "Order value",
+   "access": "Start",
+   "group": "Courses"
+  },
+  "F-48": {
+   "name": "Enroll a child, buy a paid course",
+   "why": "Additional sale within the subscription",
+   "lever": "Order value",
+   "access": "Extra fee",
+   "group": "Courses"
+  },
+  "F-49": {
+   "name": "Free sessions by plan: 2 per month",
+   "why": "A regular reason to come in",
+   "lever": "Return",
+   "access": "Club",
+   "group": "Courses"
+  },
+  "F-50": {
+   "name": "Schedule, \"My courses\", session, online class",
+   "why": "Studying inside the Club",
+   "lever": "Return",
+   "access": "Club or extra fee",
+   "group": "Courses"
+  },
+  "F-51": {
+   "name": "Events: Club meetings, webinars, tours and partners' open days",
+   "why": "Reasons to meet online and in person",
+   "lever": "Return",
+   "access": "Start: open meetings",
+   "group": "Events and card"
+  },
+  "F-52": {
+   "name": "Booking for family members and a pass with QR or a link",
+   "why": "A transaction with a clear end",
+   "lever": "Return",
+   "access": "Club: by card",
+   "group": "Events and card"
+  },
+  "F-53": {
+   "name": "Partner page: card actions (tour, trial day, meeting with the admissions committee, discount, extra payment)",
+   "why": "The card opens doors",
+   "lever": "Order value, доверие",
+   "access": "Club",
+   "group": "Events and card"
+  },
+  "F-54": {
+   "name": "Four tabs: Home, Test (third part of RIASEC), Study (mark options from the family's favorites), Points (exchange for rewards)",
+   "why": "The child takes part alone, the parent sees progress",
+   "lever": "Return",
+   "access": "Family",
+   "group": "Teen app"
+  },
+  "F-55": {
+   "name": "\"See through Lev's eyes\" from a family member's card",
+   "why": "The parent understands what the child sees",
+   "lever": "Trust",
+   "access": "Family",
+   "group": "Teen app"
+  },
+  "F-56": {
+   "name": "Home: today's sessions, new requests, quick actions",
+   "why": "The expert's working day on one screen",
+   "lever": "Return",
+   "access": "Expert",
+   "group": "Expert account"
+  },
+  "F-57": {
+   "name": "Requests: accept or propose another time",
+   "why": "Do not lose a family over an inconvenient time",
+   "lever": "Order value",
+   "access": "Expert",
+   "group": "Expert account"
+  },
+  "F-58": {
+   "name": "Calendar and slots",
+   "why": "Give families time to book",
+   "lever": "Order value",
+   "access": "Expert",
+   "group": "Expert account"
+  },
+  "F-59": {
+   "name": "Clients: card, child's reports with the family's consent, session history",
+   "why": "Preparing for the session",
+   "lever": "Trust",
+   "access": "Expert",
+   "group": "Expert account"
+  },
+  "F-60": {
+   "name": "Session and conclusion by structure",
+   "why": "The result goes to the family in \"Documents\"",
+   "lever": "Trust",
+   "access": "Expert",
+   "group": "Expert account"
+  },
+  "F-61": {
+   "name": "Finances: payable, withdrawal, statements, contract",
+   "why": "The expert understands what they are paid for",
+   "lever": "Trust",
+   "access": "Expert",
+   "group": "Expert account"
+  },
+  "F-62": {
+   "name": "Expert's rating, level, points, \"Propose a course or webinar\"",
+   "why": "Motivation and new courses for the Club",
+   "lever": "Order value",
+   "access": "Expert",
+   "group": "Expert account"
+  },
+  "F-63": {
+   "name": "Showcase: about me, services and prices, editing",
+   "why": "The expert manages their own offer",
+   "lever": "Order value",
+   "access": "Expert",
+   "group": "Expert account"
+  },
+  "F-64": {
+   "name": "Guest home: what the Club offers and how to join",
+   "why": "Explain the value before registration",
+   "lever": "Activation",
+   "access": "Guest",
+   "group": "Guest and Club entry"
+  },
+  "F-65": {
+   "name": "Search without signing in: 5 cards, then sign-in",
+   "why": "Show value before joining",
+   "lever": "Activation",
+   "access": "Guest",
+   "group": "Guest and Club entry"
+  },
+  "F-66": {
+   "name": "Plans for a guest",
+   "why": "Choose a plan before payment",
+   "lever": "Order value",
+   "access": "Guest",
+   "group": "Guest and Club entry"
+  },
+  "F-67": {
+   "name": "Club entry: invitation code, phone, SMS code, name, identity confirmation, plan, payment, family, done",
+   "why": "Short path from invitation to first value",
+   "lever": "Activation, рекомендации",
+   "access": "Guest",
+   "group": "Guest and Club entry"
+  },
+  "F-68": {
+   "name": "Expert's offer cart: after the conversation the expert fills it with offers (services, packages, experts, courses), the family chooses",
+   "why": "Turn a conversation into a set of next steps",
+   "lever": "Conversion",
+   "access": "Club",
+   "group": "Experts"
+  },
+  "F-69": {
+   "name": "Matching: 3–5 suitable experts, or a service without choosing an expert, for an abstract request",
+   "why": "No need to search among hundreds of options",
+   "lever": "Conversion",
+   "access": "Club",
+   "group": "Experts"
+  },
+  "F-70": {
+   "name": "Allocator: a platform entity routes the request to suitable experts and books a slot",
+   "why": "One entry point instead of manual selection",
+   "lever": "Conversion, нагрузка",
+   "access": "Club",
+   "group": "Experts"
+  },
+  "F-71": {
+   "name": "Closed expert catalog: shown only on request and in a shortlist",
+   "why": "Protecting experts and quality of matching",
+   "lever": "Trust",
+   "access": "Club",
+   "group": "Experts"
+  },
+  "F-72": {
+   "name": "Service not tied to an expert: replacing the expert in the same slot or package",
+   "why": "Do not lose what was paid for when the expert changes",
+   "lever": "Retention",
+   "access": "Club",
+   "group": "Services"
+  },
+  "F-73": {
+   "name": "Service recipient: for yourself, a child, another family member or a friend",
+   "why": "Buy for any close person",
+   "lever": "Conversion",
+   "access": "Club",
+   "group": "Services"
+  },
+  "F-74": {
+   "name": "Session operations: reschedule and cancel with the balance and refund terms",
+   "why": "Manage what is paid for without contacting a mentor",
+   "lever": "Retention",
+   "access": "Club",
+   "group": "Courses"
+  },
+  "F-75": {
+   "name": "Pause and completion: pausing sessions, pausing the package, completing sessions, completing the package",
+   "why": "Close the cycle and see the outcome",
+   "lever": "Retention, продление",
+   "access": "Club",
+   "group": "Courses"
+  },
+  "F-76": {
+   "name": "Student's free time: marking convenient and inconvenient time in the app",
+   "why": "No need to negotiate in messages",
+   "lever": "Retention",
+   "access": "Club",
+   "group": "Courses"
+  },
+  "F-77": {
+   "name": "Booking for a future date and \"want now\" for short sessions",
+   "why": "Buy a session today or for Sunday",
+   "lever": "Conversion",
+   "access": "Club",
+   "group": "Courses"
+  },
+  "F-78": {
+   "name": "Route budget: goal, point B, options with a term and budget (like Google Maps for programs)",
+   "why": "See the cost of the path before choosing",
+   "lever": "Conversion",
+   "access": "Club",
+   "group": "Money"
+  },
+  "F-79": {
+   "name": "Built-in browser: the university website opens inside the app",
+   "why": "Do not lose the person on the way to the operator",
+   "lever": "Retention",
+   "access": "Club",
+   "group": "Study"
+  },
+  "F-80": {
+   "name": "Access check and an \"Apply\" button on the university card: eligibility by profile, then application",
+   "why": "One step from the card to submission",
+   "lever": "Conversion",
+   "access": "Club",
+   "group": "Apply"
+  },
+  "F-81": {
+   "name": "Application deadlines and start dates on the course and program card",
+   "why": "Do not miss a deadline",
+   "lever": "Conversion",
+   "access": "Club",
+   "group": "Apply"
+  },
+  "F-82": {
+   "name": "Spending report by child: what was spent and on which child",
+   "why": "Control of the family budget",
+   "lever": "Trust, удержание",
+   "access": "Family",
+   "group": "Profile"
+  },
+  "F-83": {
+   "name": "Banners and carousel on Home: tapping leads to a service, each service has its own banners",
+   "why": "Show offers right on entry",
+   "lever": "Conversion",
+   "access": "Club",
+   "group": "Home"
+  },
+  "F-84": {
+   "name": "\"Your action needed\" on Home: unfinished steps from all services (replaces \"Finish setting up\")",
+   "why": "See the next step right on entry",
+   "lever": "Return, конверсия",
+   "access": "Club",
+   "group": "Home"
+  },
+  "F-85": {
+   "name": "\"In progress\": everything started in all services shown in \"Activity\" with progress and \"for whom\"",
+   "why": "One place for everything started",
+   "lever": "Return",
+   "access": "Club",
+   "group": "Activity"
+  },
+  "F-86": {
+   "name": "Transferring the remaining services between children: the elder finished the cycle, the younger gets the remainder",
+   "why": "Do not lose what was paid for when the child changes",
+   "lever": "Retention, LTV",
+   "access": "Family",
+   "group": "Services"
+  },
+  "F-87": {
+   "name": "\"For whom\": a single choice of recipient (child, family) at the top of a service, like a delivery address",
+   "why": "No need to choose the recipient at each step",
+   "lever": "Conversion",
+   "access": "Club",
+   "group": "Home"
+  },
+  "F-88": {
+   "name": "Meeting: video and board together, recording and summary; a service without a bottom menu",
+   "why": "One screen for live contact",
+   "lever": "Conversion, удержание",
+   "access": "Club",
+   "group": "Meetings"
+  },
+  "F-89": {
+   "name": "Meeting creation by an expert and assembling an offer for the family from the catalog",
+   "why": "Turn an introduction into a next step",
+   "lever": "Conversion",
+   "access": "Expert",
+   "group": "Expert account"
+  },
+  "F-90": {
+   "name": "Student invitation banner: copy the link, send again",
+   "why": "The student starts their own tests",
+   "lever": "Activation",
+   "access": "Club",
+   "group": "Profile"
+  }
+ }
+}
